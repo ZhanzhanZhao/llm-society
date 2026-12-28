@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this version of the research code and data and the accompanying paper when using the results."
+type: software
+title: "When cooperative LLM agents self-organize into inefficient societies — research code and data"
+authors:
+  - family-names: Zhao
+    given-names: Zhanzhan
+  - family-names: Jiang
+    given-names: Yilin
+  - family-names: Li
+    given-names: Haoyang
+  - family-names: Xu
+    given-names: Zihong
+repository-code: "https://github.com/ZhanzhanZhao/llm-society"
+keywords:
+  - large language models
+  - multi-agent systems
+  - collective efficiency
+  - self-organization
+  - cooperation
