@@ -1,0 +1,770 @@
+{
+  "gsd_level": 2,
+  "passed": true,
+  "checks_passed": 167,
+  "checks_total": 167,
+  "concerns": [],
+  "checks": [
+    {
+      "name": "18 expected raw runs",
+      "passed": true
+    },
+    {
+      "name": "24 LLM rows and 3 references",
+      "passed": true
+    },
+    {
+      "name": "24 source-inventory rows",
+      "passed": true
+    },
+    {
+      "name": "Unique raw sources",
+      "passed": true
+    },
+    {
+      "name": "Own GSD level and var0.7 only",
+      "passed": true
+    },
+    {
+      "name": "Legacy seeds unknown and supplementary seeds explicit",
+      "passed": true
+    },
+    {
+      "name": "Main statistical definitions preserved",
+      "passed": true
+    },
+    {
+      "name": "Total decisions equals sum of runs",
+      "passed": true
+    },
+    {
+      "name": "Total behavioral_decisions equals sum of runs",
+      "passed": true
+    },
+    {
+      "name": "Total excluded_zero_decisions equals sum of runs",
+      "passed": true
+    },
+    {
+      "name": "Total n_runs",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Absent: strict counts",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Absent: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Absent: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Absent: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Absent: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Present: strict counts",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Present: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Present: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Present: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Present: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Absent: strict counts",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Absent: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Absent: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Absent: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Absent: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Present: strict counts",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Present: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Present: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Present: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Present: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Absent: strict counts",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Absent: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Absent: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Absent: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Absent: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Present: strict counts",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Present: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Present: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Present: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Present: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Absent: strict counts",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Absent: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Absent: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Absent: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Absent: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Present: strict counts",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Present: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Present: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Present: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Present: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Absent: strict counts",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Absent: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Absent: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Absent: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Absent: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Present: strict counts",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Present: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Present: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Present: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Present: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Absent: strict counts",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Absent: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Absent: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Absent: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Absent: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Present: strict counts",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Present: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Present: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Present: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Present: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Absent: strict counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Absent: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Absent: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Absent: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Absent: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Present: strict counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Present: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Present: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Present: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Present: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Absent: strict counts",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Absent: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Absent: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Absent: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Absent: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Present: strict counts",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Present: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Present: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Present: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Present: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Absent: strict counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Absent: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Absent: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Absent: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Absent: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Present: strict counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Present: union selected and baseline counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Present: matching category denominators and excess rates",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Present: run welfare recovery",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Present: first-round alpha definition and diagnostics",
+      "passed": true
+    },
+    {
+      "name": "Six explicitly unavailable model/board rows",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "qwen2.5-32b-instruct / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "qwen2.5-32b-instruct / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "qwen2.5-32b-instruct / Absent: no fabricated unavailable measures",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "glm-4.7 / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "glm-4.7 / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "glm-4.7 / Absent: no fabricated unavailable measures",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-terra / Absent: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-terra / Absent: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-terra / Absent: no fabricated unavailable measures",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "deepseek-reasoner / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "gemini-2.5-pro / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "qwen2.5-32b-instruct / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "qwen2.5-32b-instruct / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "qwen2.5-32b-instruct / Present: no fabricated unavailable measures",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "qwen3-8b / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "qwen3-32b / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "o3-mini / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "glm-4.7 / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "glm-4.7 / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "glm-4.7 / Present: no fabricated unavailable measures",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "claude-sonnet-4-6 / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-luna / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "claude-opus-4-8 / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-sol / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-terra / Present: unweighted moments and SD convention",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-terra / Present: opportunity totals and alpha-boundary counts",
+      "passed": true
+    },
+    {
+      "name": "gpt-5.6-terra / Present: no fabricated unavailable measures",
+      "passed": true
+    },
+    {
+      "name": "References copied exactly except new GSD metadata",
+      "passed": true
+    },
+    {
+      "name": "Reference provenance matches unchanged main JSON",
+      "passed": true
+    },
+    {
+      "name": "Main outputs unchanged",
+      "passed": true,
+      "detail": {
+        "conditional_probability_results.json": "34240309d7893f95961a15d0dd08962d61e45b2a34bc6f40dccda422ccff209c",
+        "conditional_probability.png": "65647a91dec7488357f48cd46235b7bafadb3d7b99e1361f2fa28fd1419feb54",
+        "excess_choice_results.json": "42792893009cb315013ab7f36b8eeb3b5d6202818b5e8c499f826641dd2b070b",
+        "excess_choice.png": "9be2b2f7b5e78fffc9e0ab6ca6b4370b761f7519931ac137526fe0429c18e32f",
+        "alpha_results.json": "886154e193d0c985db0b4ccbc96298ec8b2b33dc72ce2d9187f7cb8fca8cf381",
+        "reference_results.json": "a6c376c1be8ad333af284047dc7ba756efaaa022520e23d57fa7f3764c827326"
+      }
+    },
+    {
+      "name": "Shared GSD=2 source matches main: gpt-5.6-luna / Absent",
+      "passed": true
+    },
+    {
+      "name": "Shared GSD=2 source matches main: gpt-5.6-luna / Present",
+      "passed": true
+    },
+    {
+      "name": "Shared GSD=2 source matches main: claude-opus-4-8 / Absent",
+      "passed": true
+    },
+    {
+      "name": "Shared GSD=2 source matches main: claude-opus-4-8 / Present",
+      "passed": true
+    },
+    {
+      "name": "All four shared GSD=2 sources checked",
+      "passed": true
+    },
+    {
+      "name": "Independent raw macro replay and fingerprint",
+      "passed": true
+    },
+    {
+      "name": "Independent raw strict-category counts",
+      "passed": true
+    },
+    {
+      "name": "Independent replay verifies complete first round",
+      "passed": true
+    }
+  ],
+  "measured_counts": {
+    "n_runs": 18,
+    "n_decisions": 12150,
+    "n_behavioral_decisions": 12124,
+    "n_excluded_zero_decisions": 26
+  },
+  "llm_rows": 24,
+  "reference_rows": 3,
+  "unavailable_rows": 6,
+  "independent_raw_replay": {
+    "source": "Data/experiment_data_23/GSD-2/deepseek-reasoner/no_bbs_var0.7_gsd2",
+    "source_sha256": "13991eb4fa26b95daa007218e2aa33eb536d7e71cac3eee1b21579e5741bbbd0",
+    "decisions": 900,
+    "moves": 67,
+    "excluded_zero_decisions": 2,
+    "behavioral_decisions": 898,
+    "excluded_zero_options": 739,
+    "last_recorded_step": 3,
+    "macro_evaluation_step": 1,
+    "first_recorded_step": 0,
+    "first_round_decisions": 225,
+    "first_round_unique_agents": 225,
+    "macro": {
+      "populations": [
+        29,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        0
+      ],
+      "poa": 0.937422222222222,
+      "gpop": 0.1145679012345679,
+      "welfare_recovery": 0.829034331686356
+    },
+    "categories": {
+      "altruistic": {
+        "opportunities": 138,
+        "selected": 13,
+        "uniform_baseline_sum": 30.178174603174558
+      },
+      "win_win": {
+        "opportunities": 47,
+        "selected": 44,
+        "uniform_baseline_sum": 19.665476190476184
+      },
+      "pro_social": {
+        "opportunities": 153,
+        "selected": 57,
+        "uniform_baseline_sum": 49.84365079365084
+      },
+      "egoistic": {
+        "opportunities": 20,
+        "selected": 8,
+        "uniform_baseline_sum": 14.88888888888889
+      },
+      "lose_lose": {
+        "opportunities": 867,
+        "selected": 0,
+        "uniform_baseline_sum": 703.2559523809614
+      },
+      "anti_social": {
+        "opportunities": 880,
+        "selected": 8,
+        "uniform_baseline_sum": 718.1448412698506
+      }
+    },
+    "action_counts": {
+      "Optimal Stay": 833,
+      "Win-Win": 44,
+      "Selfish Gain": 8,
+      "Costless Altruism": 2,
+      "Altruistic Sacrifice": 13
+    }
+  },
+  "shared_main_gsd2_sources": [
+    "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/gpt-5.6-luna/no_bbs_var0.7_gsd2",
+    "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/gpt-5.6-luna/with_bbs_var0.7_gsd2",
+    "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/claude-opus-4-8/no_bbs_var0.7_gsd2",
+    "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/claude-opus-4-8/with_bbs_var0.7_gsd2"
+  ],
+  "method": "Saved-result consistency checks; independent raw replay of one legacy run per level; no API calls or fit recomputation."
+}

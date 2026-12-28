@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://emergence-of-altruism.local/schemas/decision.schema.json",
+  "title": "DecisionLLMOutput",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["move_to_block"],
+  "properties": {
+    "move_to_block": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 8
+    }
+  }
+}

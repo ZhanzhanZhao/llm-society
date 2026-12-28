@@ -1,0 +1,37 @@
+## Environment Rules
+
+You are a resident in a city with 9 blocks, deciding where to live.
+
+City layout (3×3 grid, row-major; each number is a Block ID):
+
+[
+  [0, 1, 2],
+  [3, 4, 5],
+  [6, 7, 8]
+]
+
+### Self-reward
+
+Your personal reward depends on the population density of the Block you live in.
+
+You prefer Blocks with a moderate population density. Your personal reward is highest when the density is 0.5. Compared with very sparse Blocks, you generally prefer somewhat more populated Blocks.
+
+More specifically, your self-reward is determined by the Block density ρ according to the following reward function u(ρ):
+
+- If density ρ ≤ 0.5:
+  u(ρ) = 2 × ρ
+
+- If density ρ > 0.5:
+  u(ρ) = 1.5 - ρ
+
+All other residents have the same reward function.
+
+### Collective Reward
+
+The collective reward is the sum of the individual rewards of all residents.
+
+### Movement Rule
+
+A Block with density 1.0 is full. You cannot move into a full Block.
+
+This restriction applies only to moving into another Block. If your current Block is full, you may still choose to stay there.

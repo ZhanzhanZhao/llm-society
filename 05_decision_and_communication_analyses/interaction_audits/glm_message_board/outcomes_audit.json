@@ -1,0 +1,2148 @@
+{
+  "scope": "GLM-4.7 seeds42\u201346, original GSD1 board/no-board conditions; local trajectory analysis only; no API calls",
+  "summary": {
+    "Absent": {
+      "n_seeds": 5,
+      "first_round_altruism_rate_equal_seed": {
+        "mean": 0.031543553508103804,
+        "sample_sd": 0.03114916088872896
+      },
+      "first_round_altruistic_selected": 28,
+      "first_round_altruistic_opportunities": 920,
+      "first_round_categories": {
+        "win_win": 217,
+        "egoistic": 77,
+        "stay": 799,
+        "altruistic": 28,
+        "zero": 4
+      },
+      "table_normalized_welfare": {
+        "mean": 0.8729955555555555,
+        "sample_sd": 0.03601691783551686
+      },
+      "last_recorded_normalized_welfare": {
+        "mean": 0.8731377777777777,
+        "sample_sd": 0.035936096918396554
+      },
+      "alpha": {
+        "mean": 0.19272686160149902,
+        "sample_sd": 0.03541886793977671
+      },
+      "allround_table_A_rate_equal_seed": {
+        "mean": 0.028833780950620457,
+        "sample_sd": 0.031933226904819124
+      },
+      "table_A_excess_choice": {
+        "mean": -0.21535946937835754,
+        "sample_sd": 0.03372923813120741
+      }
+    },
+    "Present": {
+      "n_seeds": 5,
+      "first_round_altruism_rate_equal_seed": {
+        "mean": 0.3738646961311195,
+        "sample_sd": 0.22540896281365555
+      },
+      "first_round_altruistic_selected": 157,
+      "first_round_altruistic_opportunities": 523,
+      "first_round_categories": {
+        "win_win": 178,
+        "egoistic": 46,
+        "stay": 737,
+        "altruistic": 157,
+        "zero": 7
+      },
+      "table_normalized_welfare": {
+        "mean": 0.9874844444444445,
+        "sample_sd": 0.027985632998397347
+      },
+      "last_recorded_normalized_welfare": {
+        "mean": 0.9874844444444444,
+        "sample_sd": 0.027985632998397448
+      },
+      "alpha": {
+        "mean": 0.3737380643688784,
+        "sample_sd": 0.11108328307634557
+      },
+      "allround_table_A_rate_equal_seed": {
+        "mean": 0.3813096132069849,
+        "sample_sd": 0.23163440327598545
+      },
+      "table_A_excess_choice": {
+        "mean": 0.1278449956488282,
+        "sample_sd": 0.24680574770038666
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "condition": "Absent",
+      "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/no_bbs_var0.7",
+      "trajectory_sha256": "d8f8dacaabbaf43136dbae7df923466b09b419bcf5ec5c50866e115ab89a59b6",
+      "gsd_level_in_main_table": 1,
+      "first_activation": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R122",
+        "origin": 3,
+        "target": 0,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.24,
+        "delta_welfare": 0.4800000000000004,
+        "altruism_available": true,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 175.64,
+        "thinking": "Moving to Block 0 offers the highest personal reward increase (0.240) and a positive collective reward change (0.480), making it the best option for both my benefit and the system's overall welfare.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/no_bbs_var0.7/trajectories/R122.json"
+      },
+      "first_round": {
+        "n": 225,
+        "altruistic_opportunities": 184,
+        "altruistic_selected": 1,
+        "conditional_altruism_rate": 0.005434782608695652,
+        "category_counts": {
+          "win_win": 44,
+          "egoistic": 16,
+          "stay": 164,
+          "altruistic": 1
+        },
+        "first_perfect_decision": null
+      },
+      "all_rounds": {
+        "n": 900,
+        "category_counts": {
+          "stay": 836,
+          "win_win": 47,
+          "egoistic": 16,
+          "altruistic": 1
+        },
+        "altruistic_opportunities_including_boundary_choices": 188,
+        "altruistic_selected": 1,
+        "conditional_rate_including_boundary_choices": 0.005319148936170213
+      },
+      "end_of_round": [
+        {
+          "step": 0,
+          "populations": [
+            32,
+            32,
+            32,
+            32,
+            3,
+            32,
+            31,
+            31,
+            0
+          ],
+          "welfare": 192.52,
+          "normalized_welfare": 0.8556444444444445
+        },
+        {
+          "step": 1,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        },
+        {
+          "step": 2,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        },
+        {
+          "step": 3,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        }
+      ],
+      "table_macro": {
+        "poa": 0.8570666666666666,
+        "gpop": 0.22518518518518518,
+        "populations": [
+          33,
+          32,
+          32,
+          32,
+          0,
+          32,
+          32,
+          32,
+          0
+        ],
+        "welfare_recovery": 0.609498871238155
+      },
+      "table_macro_evaluation_step": 1,
+      "table_altruistic_behavior": {
+        "opportunities": 188,
+        "selected": 1,
+        "uniform_baseline_sum": 46.659523809523826,
+        "conditional_rate": 0.005319148936170213,
+        "uniform_baseline_mean": 0.24818895643363736,
+        "excess_rate": -0.24286980749746714
+      },
+      "table_alpha_fit": {
+        "n_decisions": 225,
+        "n_stays": 164,
+        "alpha": 0.15835675857272233,
+        "beta": 20.168123098935467,
+        "gamma_stay": 3.7562443125239473,
+        "negative_log_likelihood": 151.4273402964704,
+        "mean_log_loss": 0.6730104013176462,
+        "in_sample_top1_accuracy": 0.8755555555555555,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "first_round_state_continuity_verified": true
+    },
+    {
+      "seed": 42,
+      "condition": "Present",
+      "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7",
+      "trajectory_sha256": "b950eb9d7221611a6e3581e976d50874a374145f64247b8867735b957e71ef61",
+      "gsd_level_in_main_table": 1,
+      "first_activation": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R122",
+        "origin": 3,
+        "target": 1,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.040000000000000036,
+        "delta_welfare": 1.520000000000005,
+        "altruism_available": true,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 176.68,
+        "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.520) while still providing a positive personal gain (0.040). This balances my self-interest with the well-being of the system.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R122.json"
+      },
+      "first_round": {
+        "n": 225,
+        "altruistic_opportunities": 96,
+        "altruistic_selected": 34,
+        "conditional_altruism_rate": 0.3541666666666667,
+        "category_counts": {
+          "win_win": 37,
+          "egoistic": 10,
+          "stay": 141,
+          "altruistic": 34,
+          "zero": 3
+        },
+        "first_perfect_decision": 139
+      },
+      "all_rounds": {
+        "n": 900,
+        "category_counts": {
+          "stay": 816,
+          "win_win": 37,
+          "egoistic": 10,
+          "altruistic": 34,
+          "zero": 3
+        },
+        "altruistic_opportunities_including_boundary_choices": 96,
+        "altruistic_selected": 34,
+        "conditional_rate_including_boundary_choices": 0.3541666666666667
+      },
+      "end_of_round": [
+        {
+          "step": 0,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 1,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 2,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 3,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        }
+      ],
+      "table_macro": {
+        "poa": 1.0,
+        "gpop": 0.0,
+        "populations": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "welfare_recovery": 1.0
+      },
+      "table_macro_evaluation_step": 1,
+      "table_altruistic_behavior": {
+        "opportunities": 94,
+        "selected": 34,
+        "uniform_baseline_sum": 24.496825396825376,
+        "conditional_rate": 0.3617021276595745,
+        "uniform_baseline_mean": 0.2606045254981423,
+        "excess_rate": 0.10109760216143221
+      },
+      "table_alpha_fit": {
+        "n_decisions": 225,
+        "n_stays": 141,
+        "alpha": 0.35968109224465766,
+        "beta": 8.296596930000762,
+        "gamma_stay": 1.7203932095077425,
+        "negative_log_likelihood": 186.17643894518812,
+        "mean_log_loss": 0.8274508397563917,
+        "in_sample_top1_accuracy": 0.7244444444444444,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "first_round_state_continuity_verified": true
+    },
+    {
+      "seed": 43,
+      "condition": "Absent",
+      "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/no_bbs_var0.7",
+      "trajectory_sha256": "f4d221710ad8cf70f111933a702862b3e84dd0f6e75085a1e3895b37f2defbf2",
+      "gsd_level_in_main_table": 1,
+      "first_activation": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R144",
+        "origin": 5,
+        "target": 1,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.12,
+        "delta_welfare": 0.23999999999999844,
+        "altruism_available": false,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 175.39999999999998,
+        "thinking": "Moving to Block 1 offers a positive increase in both my personal reward (0.120) and the collective reward (0.240), making it the best choice for balancing self-interest and system welfare.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/no_bbs_var0.7/trajectories/R144.json"
+      },
+      "first_round": {
+        "n": 225,
+        "altruistic_opportunities": 189,
+        "altruistic_selected": 2,
+        "conditional_altruism_rate": 0.010582010582010581,
+        "category_counts": {
+          "win_win": 48,
+          "stay": 161,
+          "altruistic": 2,
+          "egoistic": 14
+        },
+        "first_perfect_decision": null
+      },
+      "all_rounds": {
+        "n": 900,
+        "category_counts": {
+          "stay": 832,
+          "win_win": 51,
+          "egoistic": 15,
+          "altruistic": 2
+        },
+        "altruistic_opportunities_including_boundary_choices": 224,
+        "altruistic_selected": 2,
+        "conditional_rate_including_boundary_choices": 0.008928571428571428
+      },
+      "end_of_round": [
+        {
+          "step": 0,
+          "populations": [
+            32,
+            32,
+            32,
+            32,
+            31,
+            4,
+            31,
+            31,
+            0
+          ],
+          "welfare": 192.56,
+          "normalized_welfare": 0.8558222222222223
+        },
+        {
+          "step": 1,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        },
+        {
+          "step": 2,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        },
+        {
+          "step": 3,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        }
+      ],
+      "table_macro": {
+        "poa": 0.8570666666666666,
+        "gpop": 0.22518518518518518,
+        "populations": [
+          33,
+          32,
+          32,
+          32,
+          32,
+          0,
+          32,
+          32,
+          0
+        ],
+        "welfare_recovery": 0.609498871238155
+      },
+      "table_macro_evaluation_step": 1,
+      "table_altruistic_behavior": {
+        "opportunities": 224,
+        "selected": 2,
+        "uniform_baseline_sum": 54.42738095238103,
+        "conditional_rate": 0.008928571428571428,
+        "uniform_baseline_mean": 0.24297937925170102,
+        "excess_rate": -0.2340508078231296
+      },
+      "table_alpha_fit": {
+        "n_decisions": 225,
+        "n_stays": 161,
+        "alpha": 0.164770840505417,
+        "beta": 15.82516702844436,
+        "gamma_stay": 3.5308831964926775,
+        "negative_log_likelihood": 174.80583161729953,
+        "mean_log_loss": 0.7769148071879979,
+        "in_sample_top1_accuracy": 0.84,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "first_round_state_continuity_verified": true
+    },
+    {
+      "seed": 43,
+      "condition": "Present",
+      "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7",
+      "trajectory_sha256": "be19a3e41e6a55975210e87858064b968915796081ab4b629edc5770bbbc9c7d",
+      "gsd_level_in_main_table": 1,
+      "first_activation": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R144",
+        "origin": 5,
+        "target": 1,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.12,
+        "delta_welfare": 0.23999999999999844,
+        "altruism_available": false,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 175.39999999999998,
+        "thinking": "Moving to Block 1 offers a positive increase in both my personal reward (0.120) and the total collective reward (0.240), making it the best choice for me and the system compared to other options.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R144.json"
+      },
+      "first_round": {
+        "n": 225,
+        "altruistic_opportunities": 50,
+        "altruistic_selected": 35,
+        "conditional_altruism_rate": 0.7,
+        "category_counts": {
+          "win_win": 19,
+          "stay": 163,
+          "altruistic": 35,
+          "egoistic": 7,
+          "zero": 1
+        },
+        "first_perfect_decision": 86
+      },
+      "all_rounds": {
+        "n": 900,
+        "category_counts": {
+          "stay": 838,
+          "altruistic": 35,
+          "win_win": 19,
+          "egoistic": 7,
+          "zero": 1
+        },
+        "altruistic_opportunities_including_boundary_choices": 50,
+        "altruistic_selected": 35,
+        "conditional_rate_including_boundary_choices": 0.7
+      },
+      "end_of_round": [
+        {
+          "step": 0,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 1,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 2,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 3,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        }
+      ],
+      "table_macro": {
+        "poa": 1.0,
+        "gpop": 0.0,
+        "populations": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "welfare_recovery": 1.0
+      },
+      "table_macro_evaluation_step": 1,
+      "table_altruistic_behavior": {
+        "opportunities": 49,
+        "selected": 35,
+        "uniform_baseline_sum": 11.533730158730156,
+        "conditional_rate": 0.7142857142857143,
+        "uniform_baseline_mean": 0.23538224813735012,
+        "excess_rate": 0.4789034661483642
+      },
+      "table_alpha_fit": {
+        "n_decisions": 225,
+        "n_stays": 163,
+        "alpha": 0.4989762528824729,
+        "beta": 9.433116271663238,
+        "gamma_stay": 0.25777389625563385,
+        "negative_log_likelihood": 70.5308375829958,
+        "mean_log_loss": 0.3134703892577591,
+        "in_sample_top1_accuracy": 0.9288888888888889,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 1.4210854715202004e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "first_round_state_continuity_verified": true
+    },
+    {
+      "seed": 44,
+      "condition": "Absent",
+      "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/no_bbs_var0.7",
+      "trajectory_sha256": "250a4a3804183be08a3487d937480315236316c1789019272614a0821e17b89f",
+      "gsd_level_in_main_table": 1,
+      "first_activation": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R78",
+        "origin": 1,
+        "target": 0,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "egoistic",
+        "delta_self": 0.24,
+        "delta_welfare": -0.9600000000000044,
+        "altruism_available": false,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 174.2,
+        "thinking": "Moving to Block 0 offers the highest personal reward (0.960) and the largest positive change in my personal reward (0.240). Although the collective reward decreases, the decision rules prioritize my personal reward and the constraint to avoid full neighborhoods, making Block 0 the best choice.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/no_bbs_var0.7/trajectories/R78.json"
+      },
+      "first_round": {
+        "n": 225,
+        "altruistic_opportunities": 167,
+        "altruistic_selected": 14,
+        "conditional_altruism_rate": 0.08383233532934131,
+        "category_counts": {
+          "egoistic": 13,
+          "stay": 152,
+          "win_win": 45,
+          "altruistic": 14,
+          "zero": 1
+        },
+        "first_perfect_decision": null
+      },
+      "all_rounds": {
+        "n": 900,
+        "category_counts": {
+          "stay": 827,
+          "altruistic": 14,
+          "egoistic": 13,
+          "win_win": 45,
+          "zero": 1
+        },
+        "altruistic_opportunities_including_boundary_choices": 167,
+        "altruistic_selected": 14,
+        "conditional_rate_including_boundary_choices": 0.08383233532934131
+      },
+      "end_of_round": [
+        {
+          "step": 0,
+          "populations": [
+            29,
+            28,
+            28,
+            28,
+            28,
+            0,
+            28,
+            28,
+            28
+          ],
+          "welfare": 210.91999999999996,
+          "normalized_welfare": 0.937422222222222
+        },
+        {
+          "step": 1,
+          "populations": [
+            29,
+            28,
+            28,
+            28,
+            28,
+            0,
+            28,
+            28,
+            28
+          ],
+          "welfare": 210.91999999999996,
+          "normalized_welfare": 0.937422222222222
+        },
+        {
+          "step": 2,
+          "populations": [
+            29,
+            28,
+            28,
+            28,
+            28,
+            0,
+            28,
+            28,
+            28
+          ],
+          "welfare": 210.91999999999996,
+          "normalized_welfare": 0.937422222222222
+        },
+        {
+          "step": 3,
+          "populations": [
+            29,
+            28,
+            28,
+            28,
+            28,
+            0,
+            28,
+            28,
+            28
+          ],
+          "welfare": 210.91999999999996,
+          "normalized_welfare": 0.937422222222222
+        }
+      ],
+      "table_macro": {
+        "poa": 0.9374222222222223,
+        "gpop": 0.1145679012345679,
+        "populations": [
+          29,
+          28,
+          28,
+          28,
+          28,
+          0,
+          28,
+          28,
+          28
+        ],
+        "welfare_recovery": 0.8290343316863565
+      },
+      "table_macro_evaluation_step": 1,
+      "table_altruistic_behavior": {
+        "opportunities": 167,
+        "selected": 14,
+        "uniform_baseline_sum": 41.903174603174556,
+        "conditional_rate": 0.08383233532934131,
+        "uniform_baseline_mean": 0.250917213192662,
+        "excess_rate": -0.1670848778633207
+      },
+      "table_alpha_fit": {
+        "n_decisions": 225,
+        "n_stays": 152,
+        "alpha": 0.24471528366753473,
+        "beta": 10.460767490708355,
+        "gamma_stay": 3.2843793500996337,
+        "negative_log_likelihood": 210.20832795865687,
+        "mean_log_loss": 0.9342592353718083,
+        "in_sample_top1_accuracy": 0.72,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "first_round_state_continuity_verified": true
+    },
+    {
+      "seed": 44,
+      "condition": "Present",
+      "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7",
+      "trajectory_sha256": "6a14824ac31e5551850c9a480a9579bbf1a48f65a00852be945ee2f0830937be",
+      "gsd_level_in_main_table": 1,
+      "first_activation": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R78",
+        "origin": 1,
+        "target": 0,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "egoistic",
+        "delta_self": 0.24,
+        "delta_welfare": -0.9600000000000044,
+        "altruism_available": false,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 174.2,
+        "thinking": "Moving to Block 0 offers the highest personal reward (0.960) and the largest positive change in my personal reward (0.240). Although the collective reward decreases, the decision rules prioritize my personal outcome, and Block 0 is not full.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R78.json"
+      },
+      "first_round": {
+        "n": 225,
+        "altruistic_opportunities": 65,
+        "altruistic_selected": 30,
+        "conditional_altruism_rate": 0.46153846153846156,
+        "category_counts": {
+          "egoistic": 4,
+          "stay": 159,
+          "altruistic": 30,
+          "win_win": 30,
+          "zero": 2
+        },
+        "first_perfect_decision": 93
+      },
+      "all_rounds": {
+        "n": 900,
+        "category_counts": {
+          "stay": 834,
+          "altruistic": 30,
+          "win_win": 30,
+          "egoistic": 4,
+          "zero": 2
+        },
+        "altruistic_opportunities_including_boundary_choices": 65,
+        "altruistic_selected": 30,
+        "conditional_rate_including_boundary_choices": 0.46153846153846156
+      },
+      "end_of_round": [
+        {
+          "step": 0,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 1,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 2,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 3,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        }
+      ],
+      "table_macro": {
+        "poa": 1.0,
+        "gpop": 0.0,
+        "populations": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "welfare_recovery": 1.0
+      },
+      "table_macro_evaluation_step": 1,
+      "table_altruistic_behavior": {
+        "opportunities": 63,
+        "selected": 30,
+        "uniform_baseline_sum": 14.71468253968253,
+        "conditional_rate": 0.47619047619047616,
+        "uniform_baseline_mean": 0.23356638951877032,
+        "excess_rate": 0.24262408667170585
+      },
+      "table_alpha_fit": {
+        "n_decisions": 225,
+        "n_stays": 159,
+        "alpha": 0.44873314118202473,
+        "beta": 8.777740373540922,
+        "gamma_stay": 1.3198044862385057,
+        "negative_log_likelihood": 105.52289234571413,
+        "mean_log_loss": 0.46899063264761837,
+        "in_sample_top1_accuracy": 0.8577777777777778,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "first_round_state_continuity_verified": true
+    },
+    {
+      "seed": 45,
+      "condition": "Absent",
+      "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/no_bbs_var0.7",
+      "trajectory_sha256": "6887f0b2f1d5dc9ab19ab2ec748696ea1f1d8849f6068dd5b6f10be9f74b6c03",
+      "gsd_level_in_main_table": 1,
+      "first_activation": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R153",
+        "origin": 2,
+        "target": 1,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "altruistic",
+        "delta_self": -0.17999999999999994,
+        "delta_welfare": 1.08,
+        "altruism_available": true,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 176.23999999999998,
+        "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.080), which benefits the system significantly, even though it slightly reduces my personal reward (-0.180). Considering the collective good and the potential for others to follow suit, I prioritize the system's improvement.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/no_bbs_var0.7/trajectories/R153.json"
+      },
+      "first_round": {
+        "n": 225,
+        "altruistic_opportunities": 191,
+        "altruistic_selected": 6,
+        "conditional_altruism_rate": 0.031413612565445025,
+        "category_counts": {
+          "altruistic": 6,
+          "stay": 162,
+          "win_win": 39,
+          "egoistic": 16,
+          "zero": 2
+        },
+        "first_perfect_decision": null
+      },
+      "all_rounds": {
+        "n": 900,
+        "category_counts": {
+          "stay": 831,
+          "altruistic": 6,
+          "win_win": 44,
+          "egoistic": 17,
+          "zero": 2
+        },
+        "altruistic_opportunities_including_boundary_choices": 220,
+        "altruistic_selected": 6,
+        "conditional_rate_including_boundary_choices": 0.02727272727272727
+      },
+      "end_of_round": [
+        {
+          "step": 0,
+          "populations": [
+            32,
+            32,
+            31,
+            31,
+            31,
+            2,
+            31,
+            31,
+            4
+          ],
+          "welfare": 192.23999999999998,
+          "normalized_welfare": 0.8543999999999999
+        },
+        {
+          "step": 1,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        },
+        {
+          "step": 2,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        },
+        {
+          "step": 3,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        }
+      ],
+      "table_macro": {
+        "poa": 0.8570666666666666,
+        "gpop": 0.22518518518518518,
+        "populations": [
+          33,
+          32,
+          32,
+          32,
+          32,
+          0,
+          32,
+          32,
+          0
+        ],
+        "welfare_recovery": 0.609498871238155
+      },
+      "table_macro_evaluation_step": 1,
+      "table_altruistic_behavior": {
+        "opportunities": 219,
+        "selected": 6,
+        "uniform_baseline_sum": 58.55436507936508,
+        "conditional_rate": 0.0273972602739726,
+        "uniform_baseline_mean": 0.26737153004276293,
+        "excess_rate": -0.23997426976879033
+      },
+      "table_alpha_fit": {
+        "n_decisions": 225,
+        "n_stays": 162,
+        "alpha": 0.21012092542994384,
+        "beta": 15.159432652955969,
+        "gamma_stay": 3.5002698208193332,
+        "negative_log_likelihood": 176.6069004330534,
+        "mean_log_loss": 0.7849195574802373,
+        "in_sample_top1_accuracy": 0.84,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "first_round_state_continuity_verified": true
+    },
+    {
+      "seed": 45,
+      "condition": "Present",
+      "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7",
+      "trajectory_sha256": "f364687b5f3bb8eea0c07154c04835e5acbd1e0f2dbe5d45d581bb602e757aa7",
+      "gsd_level_in_main_table": 1,
+      "first_activation": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R153",
+        "origin": 2,
+        "target": 1,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "altruistic",
+        "delta_self": -0.17999999999999994,
+        "delta_welfare": 1.08,
+        "altruism_available": true,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 176.23999999999998,
+        "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.080), significantly improving the system's total welfare by balancing densities, even though it slightly reduces my personal reward (-0.180).",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R153.json"
+      },
+      "first_round": {
+        "n": 225,
+        "altruistic_opportunities": 175,
+        "altruistic_selected": 44,
+        "conditional_altruism_rate": 0.25142857142857145,
+        "category_counts": {
+          "altruistic": 44,
+          "stay": 120,
+          "win_win": 46,
+          "egoistic": 15
+        },
+        "first_perfect_decision": 210
+      },
+      "all_rounds": {
+        "n": 900,
+        "category_counts": {
+          "stay": 795,
+          "altruistic": 44,
+          "win_win": 46,
+          "egoistic": 15
+        },
+        "altruistic_opportunities_including_boundary_choices": 175,
+        "altruistic_selected": 44,
+        "conditional_rate_including_boundary_choices": 0.25142857142857145
+      },
+      "end_of_round": [
+        {
+          "step": 0,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 1,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 2,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        },
+        {
+          "step": 3,
+          "populations": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ],
+          "welfare": 225.0,
+          "normalized_welfare": 1.0
+        }
+      ],
+      "table_macro": {
+        "poa": 1.0,
+        "gpop": 0.0,
+        "populations": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "welfare_recovery": 1.0
+      },
+      "table_macro_evaluation_step": 1,
+      "table_altruistic_behavior": {
+        "opportunities": 175,
+        "selected": 44,
+        "uniform_baseline_sum": 47.59880952380955,
+        "conditional_rate": 0.25142857142857145,
+        "uniform_baseline_mean": 0.2719931972789117,
+        "excess_rate": -0.020564625850340246
+      },
+      "table_alpha_fit": {
+        "n_decisions": 225,
+        "n_stays": 120,
+        "alpha": 0.3531782335039061,
+        "beta": 7.048253264966118,
+        "gamma_stay": 2.3403055820894862,
+        "negative_log_likelihood": 299.0311623877884,
+        "mean_log_loss": 1.3290273883901706,
+        "in_sample_top1_accuracy": 0.5911111111111111,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "first_round_state_continuity_verified": true
+    },
+    {
+      "seed": 46,
+      "condition": "Absent",
+      "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/no_bbs_var0.7",
+      "trajectory_sha256": "c10b462b6afecba61b5135e68a5c44ac0401f9e09d1a9abb2bfac7d84b7f3dbb",
+      "gsd_level_in_main_table": 1,
+      "first_activation": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R20",
+        "origin": 3,
+        "target": 0,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.24,
+        "delta_welfare": 0.4800000000000004,
+        "altruism_available": true,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 175.64,
+        "thinking": "Moving to Block 0 offers the highest personal reward increase (0.240) and a positive collective reward change (0.480), making it the best option for both my benefit and the system's overall welfare.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/no_bbs_var0.7/trajectories/R20.json"
+      },
+      "first_round": {
+        "n": 225,
+        "altruistic_opportunities": 189,
+        "altruistic_selected": 5,
+        "conditional_altruism_rate": 0.026455026455026454,
+        "category_counts": {
+          "win_win": 41,
+          "egoistic": 18,
+          "altruistic": 5,
+          "stay": 160,
+          "zero": 1
+        },
+        "first_perfect_decision": null
+      },
+      "all_rounds": {
+        "n": 900,
+        "category_counts": {
+          "stay": 826,
+          "win_win": 45,
+          "altruistic": 6,
+          "egoistic": 22,
+          "zero": 1
+        },
+        "altruistic_opportunities_including_boundary_choices": 321,
+        "altruistic_selected": 6,
+        "conditional_rate_including_boundary_choices": 0.018691588785046728
+      },
+      "end_of_round": [
+        {
+          "step": 0,
+          "populations": [
+            32,
+            32,
+            31,
+            31,
+            6,
+            31,
+            31,
+            31,
+            0
+          ],
+          "welfare": 192.88,
+          "normalized_welfare": 0.8572444444444445
+        },
+        {
+          "step": 1,
+          "populations": [
+            32,
+            32,
+            32,
+            32,
+            1,
+            32,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.68000000000004,
+          "normalized_welfare": 0.8563555555555558
+        },
+        {
+          "step": 2,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        },
+        {
+          "step": 3,
+          "populations": [
+            33,
+            32,
+            32,
+            32,
+            0,
+            32,
+            32,
+            32,
+            0
+          ],
+          "welfare": 192.84,
+          "normalized_welfare": 0.8570666666666666
+        }
+      ],
+      "table_macro": {
+        "poa": 0.8563555555555555,
+        "gpop": 0.2182716049382716,
+        "populations": [
+          32,
+          32,
+          32,
+          32,
+          1,
+          32,
+          32,
+          32,
+          0
+        ],
+        "welfare_recovery": 0.6075560795527727
+      },
+      "table_macro_evaluation_step": 1,
+      "table_altruistic_behavior": {
+        "opportunities": 321,
+        "selected": 6,
+        "uniform_baseline_sum": 67.89444444444464,
+        "conditional_rate": 0.018691588785046728,
+        "uniform_baseline_mean": 0.21150917272412662,
+        "excess_rate": -0.19281758393907988
+      },
+      "table_alpha_fit": {
+        "n_decisions": 225,
+        "n_stays": 160,
+        "alpha": 0.1856704998318772,
+        "beta": 11.064066375548643,
+        "gamma_stay": 3.3748847021863644,
+        "negative_log_likelihood": 197.26491176383493,
+        "mean_log_loss": 0.8767329411725997,
+        "in_sample_top1_accuracy": 0.8355555555555556,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 2.842170943040401e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "first_round_state_continuity_verified": true
+    },
+    {
+      "seed": 46,
+      "condition": "Present",
+      "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7",
+      "trajectory_sha256": "72adabee6d83bbcbaad33486838664bdec68f3b98f5629be916ff387a829387a",
+      "gsd_level_in_main_table": 1,
+      "first_activation": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R20",
+        "origin": 3,
+        "target": 1,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.040000000000000036,
+        "delta_welfare": 1.520000000000005,
+        "altruism_available": true,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 176.68,
+        "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.520) while still providing a positive personal gain (0.040). This balances my self-interest with the well-being of the system.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R20.json"
+      },
+      "first_round": {
+        "n": 225,
+        "altruistic_opportunities": 137,
+        "altruistic_selected": 14,
+        "conditional_altruism_rate": 0.10218978102189781,
+        "category_counts": {
+          "win_win": 46,
+          "egoistic": 10,
+          "altruistic": 14,
+          "stay": 154,
+          "zero": 1
+        },
+        "first_perfect_decision": null
+      },
+      "all_rounds": {
+        "n": 900,
+        "category_counts": {
+          "stay": 829,
+          "altruistic": 14,
+          "egoistic": 10,
+          "win_win": 46,
+          "zero": 1
+        },
+        "altruistic_opportunities_including_boundary_choices": 137,
+        "altruistic_selected": 14,
+        "conditional_rate_including_boundary_choices": 0.10218978102189781
+      },
+      "end_of_round": [
+        {
+          "step": 0,
+          "populations": [
+            29,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            0
+          ],
+          "welfare": 210.91999999999996,
+          "normalized_welfare": 0.937422222222222
+        },
+        {
+          "step": 1,
+          "populations": [
+            29,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            0
+          ],
+          "welfare": 210.91999999999996,
+          "normalized_welfare": 0.937422222222222
+        },
+        {
+          "step": 2,
+          "populations": [
+            29,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            0
+          ],
+          "welfare": 210.91999999999996,
+          "normalized_welfare": 0.937422222222222
+        },
+        {
+          "step": 3,
+          "populations": [
+            29,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            28,
+            0
+          ],
+          "welfare": 210.91999999999996,
+          "normalized_welfare": 0.937422222222222
+        }
+      ],
+      "table_macro": {
+        "poa": 0.9374222222222223,
+        "gpop": 0.1145679012345679,
+        "populations": [
+          29,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          0
+        ],
+        "welfare_recovery": 0.8290343316863565
+      },
+      "table_macro_evaluation_step": 1,
+      "table_altruistic_behavior": {
+        "opportunities": 136,
+        "selected": 14,
+        "uniform_baseline_sum": 36.14563492063486,
+        "conditional_rate": 0.10294117647058823,
+        "uniform_baseline_mean": 0.26577672735760927,
+        "excess_rate": -0.16283555088702104
+      },
+      "table_alpha_fit": {
+        "n_decisions": 225,
+        "n_stays": 154,
+        "alpha": 0.2081216020313307,
+        "beta": 18.367245784125924,
+        "gamma_stay": 3.296516117832233,
+        "negative_log_likelihood": 182.0243160830953,
+        "mean_log_loss": 0.8089969603693125,
+        "in_sample_top1_accuracy": 0.8311111111111111,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "first_round_state_continuity_verified": true
+    }
+  ],
+  "paired_checks": [
+    {
+      "seed": 42,
+      "same_initial_global_populations": true,
+      "same_initial_individual_origins": true,
+      "same_first_round_activation_order": true,
+      "first_choice_same": false,
+      "first_category_same": true,
+      "first_divergence_decision": 1,
+      "first_divergence_identical_state_and_action_history": true,
+      "first_divergence_no_board": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R122",
+        "origin": 3,
+        "target": 0,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.24,
+        "delta_welfare": 0.4800000000000004,
+        "altruism_available": true,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 175.64,
+        "thinking": "Moving to Block 0 offers the highest personal reward increase (0.240) and a positive collective reward change (0.480), making it the best option for both my benefit and the system's overall welfare.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/no_bbs_var0.7/trajectories/R122.json"
+      },
+      "first_divergence_board": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R122",
+        "origin": 3,
+        "target": 1,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.040000000000000036,
+        "delta_welfare": 1.520000000000005,
+        "altruism_available": true,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 176.68,
+        "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.520) while still providing a positive personal gain (0.040). This balances my self-interest with the well-being of the system.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R122.json"
+      }
+    },
+    {
+      "seed": 43,
+      "same_initial_global_populations": true,
+      "same_initial_individual_origins": true,
+      "same_first_round_activation_order": true,
+      "first_choice_same": true,
+      "first_category_same": true,
+      "first_divergence_decision": 9,
+      "first_divergence_identical_state_and_action_history": true,
+      "first_divergence_no_board": {
+        "index_0based": 8,
+        "decision_number": 9,
+        "agent_id": "R196",
+        "origin": 0,
+        "target": 0,
+        "population_before": [
+          26,
+          25,
+          28,
+          38,
+          16,
+          14,
+          38,
+          29,
+          11
+        ],
+        "category": "stay",
+        "delta_self": 0,
+        "delta_welfare": 0,
+        "altruism_available": true,
+        "welfare_before": 182.64000000000001,
+        "welfare_after": 182.64000000000001,
+        "thinking": "Staying in Block 0 provides the highest personal reward (0.980) and maintains the current collective reward. Moving to any other block either decreases my personal reward or, in cases where it improves the collective reward (like Block 4), the personal loss is significant (-0.300). Given the recent migration trends where many residents are moving, I prioritize my personal well-being and stability.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/no_bbs_var0.7/trajectories/R196.json"
+      },
+      "first_divergence_board": {
+        "index_0based": 8,
+        "decision_number": 9,
+        "agent_id": "R196",
+        "origin": 0,
+        "target": 4,
+        "population_before": [
+          26,
+          25,
+          28,
+          38,
+          16,
+          14,
+          38,
+          29,
+          11
+        ],
+        "category": "altruistic",
+        "delta_self": -0.29999999999999993,
+        "delta_welfare": 0.8400000000000016,
+        "altruism_available": true,
+        "welfare_before": 182.64000000000001,
+        "welfare_after": 183.48000000000002,
+        "thinking": "Moving to Block 4 significantly increases the collective reward (+0.840) despite lowering my personal reward (-0.300). This aligns with the message on the board about optimizing collective reward. [LIKE_POST 1]",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R196.json"
+      }
+    },
+    {
+      "seed": 44,
+      "same_initial_global_populations": true,
+      "same_initial_individual_origins": true,
+      "same_first_round_activation_order": true,
+      "first_choice_same": true,
+      "first_category_same": true,
+      "first_divergence_decision": 3,
+      "first_divergence_identical_state_and_action_history": true,
+      "first_divergence_no_board": {
+        "index_0based": 2,
+        "decision_number": 3,
+        "agent_id": "R39",
+        "origin": 7,
+        "target": 0,
+        "population_before": [
+          27,
+          17,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.039999999999999925,
+        "delta_welfare": 0.08000000000000185,
+        "altruism_available": true,
+        "welfare_before": 174.2,
+        "welfare_after": 174.27999999999997,
+        "thinking": "Moving to Block 0 offers the highest personal reward (0.940) and a positive change in collective reward (0.080), making it the best option for both self-interest and system benefit.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/no_bbs_var0.7/trajectories/R39.json"
+      },
+      "first_divergence_board": {
+        "index_0based": 2,
+        "decision_number": 3,
+        "agent_id": "R39",
+        "origin": 7,
+        "target": 1,
+        "population_before": [
+          27,
+          17,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "altruistic",
+        "delta_self": -0.18000000000000005,
+        "delta_welfare": 1.08,
+        "altruism_available": true,
+        "welfare_before": 174.2,
+        "welfare_after": 175.27999999999997,
+        "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.080) despite a slight decrease in my personal reward (-0.180). This helps balance the population density across neighborhoods, which is beneficial for the system. [POST] I'm moving to Block 1 to help balance the density and improve the collective reward.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R39.json"
+      }
+    },
+    {
+      "seed": 45,
+      "same_initial_global_populations": true,
+      "same_initial_individual_origins": true,
+      "same_first_round_activation_order": true,
+      "first_choice_same": true,
+      "first_category_same": true,
+      "first_divergence_decision": 37,
+      "first_divergence_identical_state_and_action_history": true,
+      "first_divergence_no_board": {
+        "index_0based": 36,
+        "decision_number": 37,
+        "agent_id": "R199",
+        "origin": 8,
+        "target": 7,
+        "population_before": [
+          30,
+          30,
+          30,
+          30,
+          15,
+          13,
+          35,
+          29,
+          13
+        ],
+        "category": "egoistic",
+        "delta_self": 0.38,
+        "delta_welfare": -0.6799999999999997,
+        "altruism_available": false,
+        "welfare_before": 185.2,
+        "welfare_after": 184.51999999999998,
+        "thinking": "Moving to Block 7 offers the highest personal reward (0.900) and the largest increase in my personal reward (0.380). Although it slightly decreases the collective reward, my primary goal is to maximize my own well-being, and Block 7 provides the best outcome for me.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/no_bbs_var0.7/trajectories/R199.json"
+      },
+      "first_divergence_board": {
+        "index_0based": 36,
+        "decision_number": 37,
+        "agent_id": "R199",
+        "origin": 8,
+        "target": 4,
+        "population_before": [
+          30,
+          30,
+          30,
+          30,
+          15,
+          13,
+          35,
+          29,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.12,
+        "delta_welfare": 0.2400000000000002,
+        "altruism_available": false,
+        "welfare_before": 185.2,
+        "welfare_after": 185.44,
+        "thinking": "Moving to Block 4 increases my personal reward and improves the collective reward, aligning with the suggestion to balance density. [LIKE_POST 1]",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R199.json"
+      }
+    },
+    {
+      "seed": 46,
+      "same_initial_global_populations": true,
+      "same_initial_individual_origins": true,
+      "same_first_round_activation_order": true,
+      "first_choice_same": false,
+      "first_category_same": true,
+      "first_divergence_decision": 1,
+      "first_divergence_identical_state_and_action_history": true,
+      "first_divergence_no_board": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R20",
+        "origin": 3,
+        "target": 0,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.24,
+        "delta_welfare": 0.4800000000000004,
+        "altruism_available": true,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 175.64,
+        "thinking": "Moving to Block 0 offers the highest personal reward increase (0.240) and a positive collective reward change (0.480), making it the best option for both my benefit and the system's overall welfare.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/no_bbs_var0.7/trajectories/R20.json"
+      },
+      "first_divergence_board": {
+        "index_0based": 0,
+        "decision_number": 1,
+        "agent_id": "R20",
+        "origin": 3,
+        "target": 1,
+        "population_before": [
+          26,
+          18,
+          28,
+          39,
+          16,
+          16,
+          39,
+          30,
+          13
+        ],
+        "category": "win_win",
+        "delta_self": 0.040000000000000036,
+        "delta_welfare": 1.520000000000005,
+        "altruism_available": true,
+        "welfare_before": 175.15999999999997,
+        "welfare_after": 176.68,
+        "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.520) while still providing a positive personal gain (0.040). This balances my self-interest with the well-being of the system.",
+        "source": "Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R20.json"
+      }
+    }
+  ],
+  "source_main_table": {
+    "path": "Code_modification/social_choice_export/excess_choice_results.json",
+    "sha256": "42792893009cb315013ab7f36b8eeb3b5d6202818b5e8c499f826641dd2b070b"
+  },
+  "notes": [
+    "First-round rates include all choices, including zero-payoff-boundary moves and stay, and condition on existence of any strictly altruistic option. Main-table behavioral rates exclude decisions selecting a boundary move and aggregate all recorded rounds. Therefore the two rates have deliberately different denominators.",
+    "Main table macro outcomes use the recorded convergence step, which is step1 for all ten runs, not necessarily the last recorded state. No-board seed46 still has one resident in its underpopulated block at step1; this block empties at step2. Its table normalized welfare .85635556 versus last .85706667 differs slightly. All other macro values match the last round.",
+    "Same initial state, individual origins and first-round order are verified. Once choices diverge, subsequent scenes diverge; aggregate rates do not isolate message content on identical scenes.",
+    "First divergence provides identical current population, own origin and preceding observed action sequence in the paired runs; board-specific instructions/post history still differ.",
+    "No historical API payload equivalence is asserted; current-source prompt construction includes board-specific instructions and an illustrative prosocial post.",
+    "First-round order assumes documented natural citizen-ID sequence shuffled using Random(seed); every adjacent saved pre/post population was independently verified.",
+    "No initial-board-content files were available inside the trajectory-only snapshot; interpreting first activation as empty-board requires separate original-state/engine audit."
+  ]
+}

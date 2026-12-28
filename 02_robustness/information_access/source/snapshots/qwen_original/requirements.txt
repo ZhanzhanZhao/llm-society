@@ -1,0 +1,6 @@
+openai>=1.40
+httpx[socks]
+pyyaml
+numpy
+scipy
+tqdm

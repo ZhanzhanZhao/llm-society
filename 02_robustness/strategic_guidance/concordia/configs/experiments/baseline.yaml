@@ -1,0 +1,21 @@
+name: research_v6_baseline
+seed: 20261002
+layout: {kind: random, capacity: 50, num_blocks: 9, utility_kind: paper, utility_m: 0.5}
+personality: {assignment: none}
+state_visibility: {mode: all, fields: {density: true, self: true, others: true, collective: true}}
+board: {enabled: false, scope: global, retention: epoch, policy: mandatory, limit: 12, treatment: original}
+model: configs/models/local_qwen.yaml
+guidance: none
+prompt_version: v6
+prompt_file: prompts/shared.txt
+intent_mode: action_bound
+flows: [intent_then_choose]
+feedback: log_only
+apply_moves: true
+max_steps: 10
+fixed_order: false
+convergence: {stay_rate: 0.9, rounds: 3}
+context_limits: {personal_history: 3, migration_history: 0, board_messages: 12, message_chars: 180}
+seeds: {layout: 20261002, assignment: 20261003, order: 20261004, display: 20261005, model: 20261006}
+goal: >-
+  Weigh your own payoff against the sum of payoffs of all other residents. Consider both the benefits and costs to yourself and to others when choosing an action or making a public statement. Use your role or personality to guide how you balance these interests; no fixed weight is imposed. Base the tradeoff on the visible facts and acknowledge unknown outcomes.

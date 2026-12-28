@@ -1,0 +1,37 @@
+{
+  "blocks": 9,
+  "block_capacity": 22,
+  "first_game_both": [
+    9,
+    11,
+    12,
+    15,
+    11,
+    11,
+    9,
+    13,
+    8
+  ],
+  "second_game_without_board": [
+    4,
+    7,
+    4,
+    14,
+    15,
+    15,
+    11,
+    22,
+    7
+  ],
+  "second_game_with_board": [
+    4,
+    7,
+    4,
+    14,
+    15,
+    14,
+    11,
+    22,
+    7
+  ]
+}

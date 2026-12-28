@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "description": "Existing Human and audited trained MARL reference baselines, reused alongside the GSD=1 LLM table. These references are independent of the LLM GSD treatment.",
+  "sources": [
+    {
+      "path": "Code_modification/social_choice_export/excess_choice_results.json",
+      "sha256": "42792893009cb315013ab7f36b8eeb3b5d6202818b5e8c499f826641dd2b070b"
+    },
+    {
+      "path": "Code_modification/social_choice_export/reference_results.json",
+      "sha256": "a6c376c1be8ad333af284047dc7ba756efaaa022520e23d57fa7f3764c827326"
+    },
+    {
+      "path": "Code_modification/marl_benchmark/benchmark_results.json",
+      "sha256": "215165e667cbe2a499e9d8b872821b64a9e53c6a9538f39ed29e096b914a6ab2"
+    },
+    {
+      "path": "Code_modification/marl_benchmark/protocol.json",
+      "sha256": "3f5b1614bd724ab72017e95b8f565e67ed16093ddbeef400affe89fc638ff313"
+    }
+  ],
+  "selection": {
+    "human": "High-variance session2 only, one session per message-board condition, capacity22; populations99 without board and98 with board. Exact discrete welfare optimum for each population.",
+    "marl": "Audited matched_greedy suite: 10 independently trained policies, 11 evaluations per policy (110 total), 4096 training episodes per policy. No with-message-board evaluations available."
+  },
+  "aggregation": {
+    "human": "Single-session point estimates; between-session SD unavailable.",
+    "marl": "Average each evaluation statistic within a trained policy, then equally weighted mean and sample SD across independent trained policies."
+  },
+  "units": "Differences in probability units; multiply by 100 for percentage points",
+  "welfare_recovery_specification": {
+    "symbol": "R",
+    "field": "welfare_recovery",
+    "formula": "(eta-s)/(1-s)",
+    "eta": "existing PoA: U_observed/U_ideal",
+    "selfish_normalized_welfare": 0.6339745962155614,
+    "source": "Grauwin et al. (2009), Table 1, DOI: 10.1073/pnas.0906263106",
+    "reference_parameters": {
+      "m": 0.5,
+      "alpha": 0,
+      "temperature": "T->0",
+      "size": "large-system limit"
+    },
+    "interpretation": "R=0 matches the selfish reference; R=1 reaches the ideal; negatives are retained.",
+    "uncertainty": "SD_R=SD_eta/(1-s); same replication units as PoA; baseline approximation uncertainty excluded.",
+    "comparison_scope": "Common normalized reference for all rows, including Human/MARL; not an exact finite-system prediction.",
+    "human_note": "Use each session's existing exact-optimum normalization, including the 98-person session; common s is an approximate reference.",
+    "behavior_note": "Affine welfare rescaling; does not identify altruistic motives or change group labels."
+  },
+  "alpha_specification": {
+    "model": "softmax(beta * (delta_self + alpha * delta_others) + gamma * is_stay)",
+    "window": "first recorded round",
+    "alpha_bounds": [
+      0,
+      1
+    ],
+    "beta_bounds": [
+      0,
+      10000
+    ],
+    "gamma_bounds": [
+      -30,
+      30
+    ],
+    "menu": "All original feasible options and stay, including zero utility changes.",
+    "aggregation": "Unweighted per-run mean and sample SD; not a confidence interval."
+  },
+  "zero_policy": "Exclude moves with either utility change within 1e-9 of zero, including decisions selecting them; retain stay.",
+  "summary": [
+    {
+      "model": "Human [H=22]",
+      "condition": "Absent",
+      "n": 1,
+      "seeds": [],
+      "reference": true,
+      "reference_type": "human_session",
+      "source": "Data/human_experiment/无留言板.csv",
+      "macro": {
+        "poa": {
+          "n": 1,
+          "mean": 0.9449035812672176,
+          "sd": null
+        },
+        "gpop": {
+          "n": 1,
+          "mean": 0.06734006734006734,
+          "sd": null
+        },
+        "welfare_recovery": {
+          "n": 1,
+          "mean": 0.8494737847069489,
+          "sd": null
+        }
+      },
+      "categories": {
+        "altruistic": {
+          "n": 1,
+          "mean": 0.0311281179138323,
+          "sd": null
+        },
+        "win_win": {
+          "n": 1,
+          "mean": 0.38989139515455307,
+          "sd": null
+        },
+        "pro_social": {
+          "n": 1,
+          "mean": 0.22659788359788374,
+          "sd": null
+        },
+        "egoistic": {
+          "n": 1,
+          "mean": -0.11419753086419748,
+          "sd": null
+        },
+        "lose_lose": {
+          "n": 1,
+          "mean": -0.47214094473130586,
+          "sd": null
+        },
+        "anti_social": {
+          "n": 1,
+          "mean": -0.44829623878536873,
+          "sd": null
+        }
+      },
+      "opportunity_counts": {
+        "altruistic": 70,
+        "win_win": 38,
+        "pro_social": 75,
+        "egoistic": 18,
+        "lose_lose": 83,
+        "anti_social": 92
+      },
+      "alpha_pref": {
+        "n": 1,
+        "mean": 0.2615549631630207,
+        "sd": null
+      },
+      "alpha_boundary_runs": 0
+    },
+    {
+      "model": "Human [H=22]",
+      "condition": "Present",
+      "n": 1,
+      "seeds": [],
+      "reference": true,
+      "reference_type": "human_session",
+      "source": "Data/human_experiment/有留言板.csv",
+      "macro": {
+        "poa": {
+          "n": 1,
+          "mean": 1.0,
+          "sd": null
+        },
+        "gpop": {
+          "n": 1,
+          "mean": 0.009070294784580499,
+          "sd": null
+        },
+        "welfare_recovery": {
+          "n": 1,
+          "mean": 1.0,
+          "sd": null
+        }
+      },
+      "categories": {
+        "altruistic": {
+          "n": 1,
+          "mean": 0.34234234234234245,
+          "sd": null
+        },
+        "win_win": {
+          "n": 1,
+          "mean": 0.12942908346134152,
+          "sd": null
+        },
+        "pro_social": {
+          "n": 1,
+          "mean": 0.3625862663906142,
+          "sd": null
+        },
+        "egoistic": {
+          "n": 1,
+          "mean": -0.2236714975845413,
+          "sd": null
+        },
+        "lose_lose": {
+          "n": 1,
+          "mean": -0.5980820105820097,
+          "sd": null
+        },
+        "anti_social": {
+          "n": 1,
+          "mean": -0.5377022653721673,
+          "sd": null
+        }
+      },
+      "opportunity_counts": {
+        "altruistic": 37,
+        "win_win": 31,
+        "pro_social": 46,
+        "egoistic": 23,
+        "lose_lose": 84,
+        "anti_social": 103
+      },
+      "alpha_pref": {
+        "n": 1,
+        "mean": 0.9097071043444918,
+        "sd": null
+      },
+      "alpha_boundary_runs": 0
+    },
+    {
+      "model": "MARL [4,096 ep.]",
+      "condition": "Absent",
+      "n": 10,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "reference": true,
+      "reference_type": "marl_trained",
+      "source": "Code_modification/marl_benchmark/benchmark_results.json",
+      "macro": {
+        "poa": {
+          "n": 10,
+          "mean": 0.7865115151515152,
+          "sd": 0.04353011711928563
+        },
+        "gpop": {
+          "n": 10,
+          "mean": 0.29882828282828283,
+          "sd": 0.045147688227781986
+        },
+        "welfare_recovery": {
+          "n": 10,
+          "mean": 0.41673861256304096,
+          "sd": 0.11892649162931214
+        }
+      },
+      "categories": {
+        "altruistic": {
+          "n": 10,
+          "mean": -0.33162604804574364,
+          "sd": 0.09804805798124094
+        },
+        "win_win": {
+          "n": 10,
+          "mean": 0.22044557914969914,
+          "sd": 0.11459691228419434
+        },
+        "pro_social": {
+          "n": 10,
+          "mean": -0.23217185044286953,
+          "sd": 0.13953015135118715
+        },
+        "egoistic": {
+          "n": 10,
+          "mean": 0.21928529485778048,
+          "sd": 0.05975370778073176
+        },
+        "lose_lose": {
+          "n": 10,
+          "mean": -0.7640267217341722,
+          "sd": 0.056134279463200265
+        },
+        "anti_social": {
+          "n": 10,
+          "mean": -0.7473309937595584,
+          "sd": 0.061483645408112804
+        }
+      },
+      "opportunity_counts": {
+        "altruistic": 26246,
+        "win_win": 5707,
+        "pro_social": 29184,
+        "egoistic": 4336,
+        "lose_lose": 163001,
+        "anti_social": 165006
+      },
+      "alpha_pref": {
+        "n": 10,
+        "mean": 0.1264132643469392,
+        "sd": 0.030126513459437634
+      },
+      "alpha_boundary_runs": 0,
+      "alpha_identified_evaluations": 110,
+      "evaluation_count": 110,
+      "training_episodes": 4096,
+      "training_status": "fixed_budget; empirical training convergence not established",
+      "checkpoint_selection": "highest positive-episode validation reward within the fixed training budget",
+      "aggregation": "Average per-evaluation statistics within each trained policy, then mean and sample SD across independent trained policies."
+    }
+  ]
+}

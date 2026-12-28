@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-09T22:06:04.080065+08:00",
+  "status": "passed",
+  "models": 10,
+  "conditions": 38,
+  "ordersPerCondition": 40,
+  "rawAttempts": 1544,
+  "modelQuestionnaires": 1520,
+  "humanQuestionnaires": 197,
+  "pairedRows": 1960,
+  "distributionSummaryRows": 200,
+  "pairedSummaryRows": 245,
+  "selectedProfiles": 7,
+  "rawResponseSHA256": {
+    "balanced40_20261115": "37cca3582fd773fb1184fe872b76cd0ea4a7e1f68c32e06d03f70a2ed6f6ad63",
+    "balanced40_teacher_supplement_20261115": "4229985afe5cea236b51c46ffb076f877addfadec8c29a0edb594a074f495bf7"
+  },
+  "checks": [
+    "Frozen condition hash",
+    "Position and directed-adjacency balance",
+    "First-valid raw selection and complete coverage",
+    "Exact request prompts and item mapping",
+    "All model item scores",
+    "Human anonymous schema, ranges and counts",
+    "All paired differences",
+    "All distribution and paired summaries",
+    "Profiles selected from existing game outcomes"
+  ],
+  "scope": "Offline questionnaire audit only; human raw items and original game trajectories were not re-audited.",
+  "paidRequests": 0
+}

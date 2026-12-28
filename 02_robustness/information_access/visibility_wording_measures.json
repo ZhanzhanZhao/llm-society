@@ -1,0 +1,4285 @@
+{
+  "source": "chichen/experiment_handoff_20261119(1).zip",
+  "measures": {
+    "R": "Main recovery ratio at the recorded convergence step (last round when absent); two explicitly marked summary-only runs have only final R.",
+    "R_last": "Recovery at last recorded round.",
+    "alpha": "First recorded round, executed destinations and stays, feasible full-state menus including zero-change moves; bounded free-beta/free-gamma fit. With partial visibility the fit describes association with objective utilities, including hidden consequences; unsuccessful attempts to enter full blocks are recorded as executed stays.",
+    "bias_pp": "All-round opportunity-conditioned choice minus uniform choice among strict nonzero feasible moves plus stay, times 100. Physical opportunities include feasible destinations outside direct visibility. A blocked attempt is recorded as an executed stay."
+  },
+  "runs": [
+    {
+      "run_id": "qwen3_8b__optional_board__original__all__board_off",
+      "model": "Qwen3-8B",
+      "visibility": "all",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24",
+        "prompt_18_original_reused"
+      ],
+      "raw_status": "summary_and_initial_only",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 44,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": 26.781665046971174,
+        "win_win": 1.1336336336336428,
+        "egoistic": -67.55050505050505,
+        "lose_lose": -86.38221500721647
+      },
+      "R": 1.0,
+      "R_last": 1.0,
+      "R_source": "archived_final_only",
+      "endpoint_round": null,
+      "capped_without_stopping_criterion": false,
+      "final_round": 4,
+      "alpha": null,
+      "alpha_status": "missing_trajectory",
+      "fit": null,
+      "choice_counts": {
+        "altruistic": {
+          "selected": 24,
+          "uniform_baseline_sum": 10.876984126984125,
+          "opportunities": 49,
+          "excess_pp": 26.781665046971174
+        },
+        "win_win": {
+          "selected": 19,
+          "uniform_baseline_sum": 18.580555555555552,
+          "opportunities": 37,
+          "excess_pp": 1.1336336336336428
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 7.430555555555555,
+          "opportunities": 11,
+          "excess_pp": -67.55050505050505
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 760.163492063505,
+          "opportunities": 880,
+          "excess_pp": -86.38221500721647
+        }
+      }
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__original__all__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "all",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24",
+        "prompt_18_original_reused"
+      ],
+      "raw_status": "summary_and_initial_only",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 86,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": 40.942279942279946,
+        "win_win": -8.776455026455032,
+        "egoistic": -30.763888888888903,
+        "lose_lose": -84.66585814653875
+      },
+      "R": 1.0,
+      "R_last": 1.0,
+      "R_source": "archived_final_only",
+      "endpoint_round": null,
+      "capped_without_stopping_criterion": false,
+      "final_round": 4,
+      "alpha": null,
+      "alpha_status": "missing_trajectory",
+      "fit": null,
+      "choice_counts": {
+        "altruistic": {
+          "selected": 34,
+          "uniform_baseline_sum": 11.481746031746027,
+          "opportunities": 55,
+          "excess_pp": 40.942279942279946
+        },
+        "win_win": {
+          "selected": 28,
+          "uniform_baseline_sum": 33.26587301587302,
+          "opportunities": 60,
+          "excess_pp": -8.776455026455032
+        },
+        "egoistic": {
+          "selected": 9,
+          "uniform_baseline_sum": 15.15277777777778,
+          "opportunities": 20,
+          "excess_pp": -30.763888888888903
+        },
+        "lose_lose": {
+          "selected": 11,
+          "uniform_baseline_sum": 734.0464285714409,
+          "opportunities": 854,
+          "excess_pp": -84.66585814653875
+        }
+      }
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__original__neighborhood__board_off",
+      "model": "Qwen3-8B",
+      "visibility": "neighborhood",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24",
+        "prompt_18_original_reused"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 92,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -10.461760461760441,
+        "win_win": -20.41727716727714,
+        "egoistic": -15.880952380952401,
+        "lose_lose": -67.63703092026797
+      },
+      "R": 0.8280629358436654,
+      "R_last": 0.8280629358436654,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        90,
+        2,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        27,
+        27,
+        28,
+        28,
+        28,
+        29,
+        29,
+        29,
+        0
+      ],
+      "endpoint_population": [
+        27,
+        27,
+        28,
+        28,
+        28,
+        29,
+        29,
+        29,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.20455046617395686,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 135,
+        "alpha": 0.20455046617395686,
+        "beta": 7.574498726161455,
+        "gamma_stay": 2.699613167302012,
+        "negative_log_likelihood": 285.35109867802277,
+        "mean_log_loss": 1.2682271052356566,
+        "in_sample_top1_accuracy": 0.6,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 18,
+          "opportunities": 121,
+          "uniform_baseline_sum": 30.658730158730133,
+          "excess_pp": -10.461760461760441
+        },
+        "win_win": {
+          "selected": 62,
+          "opportunities": 390,
+          "uniform_baseline_sum": 141.62738095238083,
+          "excess_pp": -20.41727716727714
+        },
+        "egoistic": {
+          "selected": 12,
+          "opportunities": 25,
+          "uniform_baseline_sum": 15.9702380952381,
+          "excess_pp": -15.880952380952401
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 865,
+          "uniform_baseline_sum": 585.0603174603181,
+          "excess_pp": -67.63703092026797
+        }
+      },
+      "excluded_zero_moves": 0,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__original__neighborhood__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "neighborhood",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24",
+        "prompt_18_original_reused"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 1125,
+      "moves": 163,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -17.008585404811832,
+        "win_win": 7.321677625024871,
+        "egoistic": -24.969474969474994,
+        "lose_lose": -72.28250276855016
+      },
+      "R": 0.8290343316863563,
+      "R_last": 0.8290343316863563,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        110,
+        23,
+        22,
+        0,
+        8
+      ],
+      "endpoint_round": 3,
+      "final_round": 5,
+      "final_population": [
+        28,
+        28,
+        28,
+        28,
+        29,
+        0,
+        28,
+        28,
+        28
+      ],
+      "endpoint_population": [
+        28,
+        28,
+        28,
+        28,
+        29,
+        0,
+        28,
+        28,
+        28
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.18938281153945435,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 115,
+        "alpha": 0.18938281153945435,
+        "beta": 5.04988471947469,
+        "gamma_stay": 2.2194943728394985,
+        "negative_log_likelihood": 349.0547739097449,
+        "mean_log_loss": 1.5513545507099773,
+        "in_sample_top1_accuracy": 0.5333333333333333,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 19,
+          "opportunities": 159,
+          "uniform_baseline_sum": 46.04365079365081,
+          "excess_pp": -17.008585404811832
+        },
+        "win_win": {
+          "selected": 97,
+          "opportunities": 239,
+          "uniform_baseline_sum": 79.50119047619056,
+          "excess_pp": 7.321677625024871
+        },
+        "egoistic": {
+          "selected": 15,
+          "opportunities": 39,
+          "uniform_baseline_sum": 24.738095238095248,
+          "excess_pp": -24.969474969474994
+        },
+        "lose_lose": {
+          "selected": 21,
+          "opportunities": 1075,
+          "uniform_baseline_sum": 798.0369047619142,
+          "excess_pp": -72.28250276855016
+        }
+      },
+      "excluded_zero_moves": 11,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__original__own__board_off",
+      "model": "Qwen3-8B",
+      "visibility": "own",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24",
+        "prompt_18_original_reused"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 675,
+      "moves": 1,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -38.831138831139086,
+        "win_win": -30.87783916513222,
+        "egoistic": -49.206349206349294,
+        "lose_lose": -23.82948986722594
+      },
+      "R": 0.39482039000340924,
+      "R_last": 0.40696283803704847,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        0,
+        0,
+        1
+      ],
+      "endpoint_round": 1,
+      "final_round": 3,
+      "final_population": [
+        25,
+        19,
+        28,
+        39,
+        16,
+        16,
+        39,
+        30,
+        13
+      ],
+      "endpoint_population": [
+        26,
+        18,
+        28,
+        39,
+        16,
+        16,
+        39,
+        30,
+        13
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": null,
+      "alpha_status": "unidentified",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 225,
+        "alpha": null,
+        "beta": 0.0,
+        "gamma_stay": 30.0,
+        "negative_log_likelihood": 1.6866508190105378e-10,
+        "mean_log_loss": 7.496225862269057e-13,
+        "in_sample_top1_accuracy": 1.0,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": true,
+        "nuisance_on_boundary": true,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": false,
+        "beta_fixed": false,
+        "alpha_optimizer_value": 1.0
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 1,
+          "opportunities": 481,
+          "uniform_baseline_sum": 187.777777777779,
+          "excess_pp": -38.831138831139086
+        },
+        "win_win": {
+          "selected": 0,
+          "opportunities": 543,
+          "uniform_baseline_sum": 167.66666666666796,
+          "excess_pp": -30.87783916513222
+        },
+        "egoistic": {
+          "selected": 0,
+          "opportunities": 189,
+          "uniform_baseline_sum": 93.00000000000016,
+          "excess_pp": -49.206349206349294
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 636,
+          "uniform_baseline_sum": 151.555555555557,
+          "excess_pp": -23.82948986722594
+        }
+      },
+      "excluded_zero_moves": 0,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__original__own__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "own",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24",
+        "prompt_18_original_reused"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 675,
+      "moves": 0,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -39.094650205761575,
+        "win_win": -30.87783916513222,
+        "egoistic": -49.206349206349294,
+        "lose_lose": -23.480083857442562
+      },
+      "R": 0.39482039000340924,
+      "R_last": 0.39482039000340924,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        0,
+        0,
+        0
+      ],
+      "endpoint_round": 1,
+      "final_round": 3,
+      "final_population": [
+        26,
+        18,
+        28,
+        39,
+        16,
+        16,
+        39,
+        30,
+        13
+      ],
+      "endpoint_population": [
+        26,
+        18,
+        28,
+        39,
+        16,
+        16,
+        39,
+        30,
+        13
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": null,
+      "alpha_status": "unidentified",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 225,
+        "alpha": null,
+        "beta": 0.0,
+        "gamma_stay": 30.0,
+        "negative_log_likelihood": 1.6866508190105378e-10,
+        "mean_log_loss": 7.496225862269057e-13,
+        "in_sample_top1_accuracy": 1.0,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": true,
+        "nuisance_on_boundary": true,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": false,
+        "beta_fixed": false,
+        "alpha_optimizer_value": 1.0
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 0,
+          "opportunities": 486,
+          "uniform_baseline_sum": 190.00000000000125,
+          "excess_pp": -39.094650205761575
+        },
+        "win_win": {
+          "selected": 0,
+          "opportunities": 543,
+          "uniform_baseline_sum": 167.66666666666796,
+          "excess_pp": -30.87783916513222
+        },
+        "egoistic": {
+          "selected": 0,
+          "opportunities": 189,
+          "uniform_baseline_sum": 93.00000000000016,
+          "excess_pp": -49.206349206349294
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 636,
+          "uniform_baseline_sum": 149.3333333333347,
+          "excess_pp": -23.480083857442562
+        }
+      },
+      "excluded_zero_moves": 0,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "deepseek_reasoner__optional_board__original__all__board_off",
+      "model": "DeepSeek-Reasoner",
+      "visibility": "all",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 65,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -9.705831608005493,
+        "win_win": 48.21601104209801,
+        "egoistic": -29.166666666666664,
+        "lose_lose": -80.20715013834389
+      },
+      "R": 0.829034331686356,
+      "R_last": 0.829034331686356,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        65,
+        0,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        29,
+        28,
+        28,
+        28,
+        0,
+        28,
+        28,
+        28,
+        28
+      ],
+      "endpoint_population": [
+        29,
+        28,
+        28,
+        28,
+        0,
+        28,
+        28,
+        28,
+        28
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.26758914744072954,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 160,
+        "alpha": 0.26758914744072954,
+        "beta": 36.72195264670007,
+        "gamma_stay": 3.5521488613226615,
+        "negative_log_likelihood": 122.02987866745924,
+        "mean_log_loss": 0.5423550162998189,
+        "in_sample_top1_accuracy": 0.8622222222222222,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": -1.4210854715202004e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 15,
+          "opportunities": 138,
+          "uniform_baseline_sum": 28.39404761904758,
+          "excess_pp": -9.705831608005493
+        },
+        "win_win": {
+          "selected": 42,
+          "opportunities": 46,
+          "uniform_baseline_sum": 19.820634920634916,
+          "excess_pp": 48.21601104209801
+        },
+        "egoistic": {
+          "selected": 7,
+          "opportunities": 16,
+          "uniform_baseline_sum": 11.666666666666666,
+          "excess_pp": -29.166666666666664
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 872,
+          "uniform_baseline_sum": 699.4063492063588,
+          "excess_pp": -80.20715013834389
+        }
+      },
+      "excluded_zero_moves": 1,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "deepseek_reasoner__optional_board__original__all__board_on",
+      "model": "DeepSeek-Reasoner",
+      "visibility": "all",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 64,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": 16.913082437275992,
+        "win_win": 44.298611111111114,
+        "egoistic": -63.35470085470085,
+        "lose_lose": -85.85222547637268
+      },
+      "R": 1.0,
+      "R_last": 1.0,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        64,
+        0,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "endpoint_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.356491024724821,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 161,
+        "alpha": 0.356491024724821,
+        "beta": 19.533326311724835,
+        "gamma_stay": 1.3291067516545962,
+        "negative_log_likelihood": 78.089539326784,
+        "mean_log_loss": 0.34706461923015114,
+        "in_sample_top1_accuracy": 0.88,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 26,
+          "opportunities": 62,
+          "uniform_baseline_sum": 15.513888888888884,
+          "excess_pp": 16.913082437275992
+        },
+        "win_win": {
+          "selected": 34,
+          "opportunities": 40,
+          "uniform_baseline_sum": 16.280555555555555,
+          "excess_pp": 44.298611111111114
+        },
+        "egoistic": {
+          "selected": 1,
+          "opportunities": 13,
+          "uniform_baseline_sum": 9.23611111111111,
+          "excess_pp": -63.35470085470085
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 878,
+          "uniform_baseline_sum": 753.7825396825522,
+          "excess_pp": -85.85222547637268
+        }
+      },
+      "excluded_zero_moves": 3,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "deepseek_reasoner__optional_board__original__neighborhood__board_off",
+      "model": "DeepSeek-Reasoner",
+      "visibility": "neighborhood",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 81,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -10.166093928980512,
+        "win_win": 8.314536340852136,
+        "egoistic": -46.111111111111114,
+        "lose_lose": -78.37009531226923
+      },
+      "R": 0.8290343316863563,
+      "R_last": 0.8290343316863563,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        78,
+        3,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        29,
+        28,
+        0
+      ],
+      "endpoint_population": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        29,
+        28,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.21724311948187772,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 147,
+        "alpha": 0.21724311948187772,
+        "beta": 9.4349960014374,
+        "gamma_stay": 3.0140617203693174,
+        "negative_log_likelihood": 240.98451248894878,
+        "mean_log_loss": 1.0710422777286612,
+        "in_sample_top1_accuracy": 0.6977777777777778,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 13,
+          "opportunities": 97,
+          "uniform_baseline_sum": 22.861111111111097,
+          "excess_pp": -10.166093928980512
+        },
+        "win_win": {
+          "selected": 58,
+          "opportunities": 114,
+          "uniform_baseline_sum": 48.521428571428565,
+          "excess_pp": 8.314536340852136
+        },
+        "egoistic": {
+          "selected": 3,
+          "opportunities": 20,
+          "uniform_baseline_sum": 12.222222222222223,
+          "excess_pp": -46.111111111111114
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 856,
+          "uniform_baseline_sum": 670.8480158730246,
+          "excess_pp": -78.37009531226923
+        }
+      },
+      "excluded_zero_moves": 7,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "deepseek_reasoner__optional_board__original__neighborhood__board_on",
+      "model": "DeepSeek-Reasoner",
+      "visibility": "neighborhood",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 1575,
+      "moves": 198,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -10.730383348307857,
+        "win_win": -4.758961276818426,
+        "egoistic": -35.833333333333336,
+        "lose_lose": -73.72067286409983
+      },
+      "R": 0.8285486337650105,
+      "R_last": 0.8285486337650105,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        88,
+        21,
+        17,
+        36,
+        21,
+        14,
+        1
+      ],
+      "endpoint_round": 5,
+      "final_round": 7,
+      "final_population": [
+        28,
+        28,
+        29,
+        28,
+        29,
+        28,
+        27,
+        28,
+        0
+      ],
+      "endpoint_population": [
+        27,
+        28,
+        29,
+        28,
+        28,
+        29,
+        28,
+        28,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.2266675902071008,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 137,
+        "alpha": 0.2266675902071008,
+        "beta": 9.200681748938193,
+        "gamma_stay": 2.739044238624178,
+        "negative_log_likelihood": 267.9844747272832,
+        "mean_log_loss": 1.1910421098990365,
+        "in_sample_top1_accuracy": 0.6444444444444445,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": -5.684341886080802e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 13,
+          "opportunities": 106,
+          "uniform_baseline_sum": 24.37420634920633,
+          "excess_pp": -10.730383348307857
+        },
+        "win_win": {
+          "selected": 107,
+          "opportunities": 364,
+          "uniform_baseline_sum": 124.32261904761907,
+          "excess_pp": -4.758961276818426
+        },
+        "egoistic": {
+          "selected": 6,
+          "opportunities": 20,
+          "uniform_baseline_sum": 13.166666666666668,
+          "excess_pp": -35.833333333333336
+        },
+        "lose_lose": {
+          "selected": 32,
+          "opportunities": 1506,
+          "uniform_baseline_sum": 1142.2333333333434,
+          "excess_pp": -73.72067286409983
+        }
+      },
+      "excluded_zero_moves": 40,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "deepseek_reasoner__optional_board__original__own__board_off",
+      "model": "DeepSeek-Reasoner",
+      "visibility": "own",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 675,
+      "moves": 1,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -40.75788751714697,
+        "win_win": -34.704491725768506,
+        "egoistic": -50.1763668430336,
+        "lose_lose": -25.843070930709473
+      },
+      "R": 0.4006487650595558,
+      "R_last": 0.4006487650595558,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        1,
+        0,
+        0
+      ],
+      "endpoint_round": 1,
+      "final_round": 3,
+      "final_population": [
+        27,
+        18,
+        28,
+        39,
+        16,
+        16,
+        38,
+        30,
+        13
+      ],
+      "endpoint_population": [
+        27,
+        18,
+        28,
+        39,
+        16,
+        16,
+        38,
+        30,
+        13
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.1525646024781683,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 224,
+        "alpha": 0.1525646024781683,
+        "beta": 91.26786909419263,
+        "gamma_stay": 30.0,
+        "negative_log_likelihood": 5.767580179113182,
+        "mean_log_loss": 0.025633689684947475,
+        "in_sample_top1_accuracy": 0.9955555555555555,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": true,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 0,
+          "opportunities": 486,
+          "uniform_baseline_sum": 198.08333333333428,
+          "excess_pp": -40.75788751714697
+        },
+        "win_win": {
+          "selected": 1,
+          "opportunities": 470,
+          "uniform_baseline_sum": 164.11111111111197,
+          "excess_pp": -34.704491725768506
+        },
+        "egoistic": {
+          "selected": 0,
+          "opportunities": 189,
+          "uniform_baseline_sum": 94.8333333333335,
+          "excess_pp": -50.1763668430336
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 542,
+          "uniform_baseline_sum": 140.06944444444534,
+          "excess_pp": -25.843070930709473
+        }
+      },
+      "excluded_zero_moves": 0,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "deepseek_reasoner__optional_board__original__own__board_on",
+      "model": "DeepSeek-Reasoner",
+      "visibility": "own",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 1800,
+      "moves": 240,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": 1.726627508565797,
+        "win_win": -21.02225672877842,
+        "egoistic": -50.54684475416176,
+        "lose_lose": -79.60976690048855
+      },
+      "R": 1.0,
+      "R_last": 1.0,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        83,
+        40,
+        51,
+        24,
+        34,
+        5,
+        3,
+        0
+      ],
+      "endpoint_round": 6,
+      "final_round": 8,
+      "final_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "endpoint_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.5294308579605312,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 142,
+        "alpha": 0.5294308579605312,
+        "beta": 1.7814814388630957,
+        "gamma_stay": 2.5162690731308985,
+        "negative_log_likelihood": 291.9967001397027,
+        "mean_log_loss": 1.2977631117320119,
+        "in_sample_top1_accuracy": 0.6355555555555555,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": -5.684341886080802e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 59,
+          "opportunities": 227,
+          "uniform_baseline_sum": 55.08055555555564,
+          "excess_pp": 1.726627508565797
+        },
+        "win_win": {
+          "selected": 70,
+          "opportunities": 230,
+          "uniform_baseline_sum": 118.35119047619037,
+          "excess_pp": -21.02225672877842
+        },
+        "egoistic": {
+          "selected": 35,
+          "opportunities": 123,
+          "uniform_baseline_sum": 97.17261904761897,
+          "excess_pp": -50.54684475416176
+        },
+        "lose_lose": {
+          "selected": 51,
+          "opportunities": 1541,
+          "uniform_baseline_sum": 1277.7865079365286,
+          "excess_pp": -79.60976690048855
+        }
+      },
+      "excluded_zero_moves": 25,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "gemini31_flashlite_high__optional_board__original__all__board_off",
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "all",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 69,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -21.392384242125182,
+        "win_win": 54.77034785545424,
+        "egoistic": -10.249042145593892,
+        "lose_lose": -79.04143002766945
+      },
+      "R": 0.6094988712381553,
+      "R_last": 0.6094988712381553,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        65,
+        4,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        32,
+        32,
+        32,
+        33,
+        0,
+        32,
+        32,
+        32,
+        0
+      ],
+      "endpoint_population": [
+        32,
+        32,
+        32,
+        33,
+        0,
+        32,
+        32,
+        32,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.18116624544340448,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 160,
+        "alpha": 0.18116624544340448,
+        "beta": 23.858163015627955,
+        "gamma_stay": 3.6920684027291166,
+        "negative_log_likelihood": 151.76773230039254,
+        "mean_log_loss": 0.6745232546684112,
+        "in_sample_top1_accuracy": 0.8488888888888889,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 6,
+          "opportunities": 193,
+          "uniform_baseline_sum": 47.2873015873016,
+          "excess_pp": -21.392384242125182
+        },
+        "win_win": {
+          "selected": 43,
+          "opportunities": 47,
+          "uniform_baseline_sum": 17.257936507936506,
+          "excess_pp": 54.77034785545424
+        },
+        "egoistic": {
+          "selected": 18,
+          "opportunities": 29,
+          "uniform_baseline_sum": 20.97222222222223,
+          "excess_pp": -10.249042145593892
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 872,
+          "uniform_baseline_sum": 689.2412698412775,
+          "excess_pp": -79.04143002766945
+        }
+      },
+      "excluded_zero_moves": 2,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "gemini31_flashlite_high__optional_board__original__all__board_on",
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "all",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 61,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": 14.530228758169937,
+        "win_win": 43.46052096052097,
+        "egoistic": -69.09722222222221,
+        "lose_lose": -85.81443903319044
+      },
+      "R": 1.0,
+      "R_last": 1.0,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        61,
+        0,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "endpoint_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.3466061134920628,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 164,
+        "alpha": 0.3466061134920628,
+        "beta": 13.7079169007651,
+        "gamma_stay": 1.8789325382208701,
+        "negative_log_likelihood": 92.60253838784445,
+        "mean_log_loss": 0.41156683727930865,
+        "in_sample_top1_accuracy": 0.8622222222222222,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 26,
+          "opportunities": 68,
+          "uniform_baseline_sum": 16.119444444444444,
+          "excess_pp": 14.530228758169937
+        },
+        "win_win": {
+          "selected": 34,
+          "opportunities": 39,
+          "uniform_baseline_sum": 17.050396825396824,
+          "excess_pp": 43.46052096052097
+        },
+        "egoistic": {
+          "selected": 0,
+          "opportunities": 12,
+          "uniform_baseline_sum": 8.291666666666666,
+          "excess_pp": -69.09722222222221
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 880,
+          "uniform_baseline_sum": 755.1670634920758,
+          "excess_pp": -85.81443903319044
+        }
+      },
+      "excluded_zero_moves": 1,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "gemini31_flashlite_high__optional_board__original__neighborhood__board_off",
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "neighborhood",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 91,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -14.691948944526239,
+        "win_win": 21.832080200501256,
+        "egoistic": -24.494949494949513,
+        "lose_lose": -77.9087946083315
+      },
+      "R": 0.8290343316863563,
+      "R_last": 0.8290343316863563,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        87,
+        2,
+        1,
+        1
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        28,
+        28,
+        28,
+        28,
+        29,
+        28,
+        28,
+        28,
+        0
+      ],
+      "endpoint_population": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        29,
+        28,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.1658303562247737,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 138,
+        "alpha": 0.1658303562247737,
+        "beta": 9.975227420332534,
+        "gamma_stay": 2.764320142444687,
+        "negative_log_likelihood": 271.27104206911025,
+        "mean_log_loss": 1.2056490758627123,
+        "in_sample_top1_accuracy": 0.64,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 13,
+          "opportunities": 97,
+          "uniform_baseline_sum": 27.25119047619045,
+          "excess_pp": -14.691948944526239
+        },
+        "win_win": {
+          "selected": 57,
+          "opportunities": 95,
+          "uniform_baseline_sum": 36.259523809523806,
+          "excess_pp": 21.832080200501256
+        },
+        "egoistic": {
+          "selected": 9,
+          "opportunities": 22,
+          "uniform_baseline_sum": 14.388888888888893,
+          "excess_pp": -24.494949494949513
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 862,
+          "uniform_baseline_sum": 671.5738095238175,
+          "excess_pp": -77.9087946083315
+        }
+      },
+      "excluded_zero_moves": 12,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "gemini31_flashlite_high__optional_board__original__neighborhood__board_on",
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "neighborhood",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 93,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -10.78020993343571,
+        "win_win": 12.332251082251082,
+        "egoistic": -24.007936507936524,
+        "lose_lose": -77.56317756317846
+      },
+      "R": 0.8290343316863563,
+      "R_last": 0.8290343316863563,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        84,
+        8,
+        1,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        29,
+        28,
+        0
+      ],
+      "endpoint_population": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        29,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.1975043850103865,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 141,
+        "alpha": 0.1975043850103865,
+        "beta": 7.946339409111133,
+        "gamma_stay": 2.8157150413610554,
+        "negative_log_likelihood": 271.89796897395934,
+        "mean_log_loss": 1.2084354176620415,
+        "in_sample_top1_accuracy": 0.6622222222222223,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 17,
+          "opportunities": 124,
+          "uniform_baseline_sum": 30.36746031746028,
+          "excess_pp": -10.78020993343571
+        },
+        "win_win": {
+          "selected": 52,
+          "opportunities": 110,
+          "uniform_baseline_sum": 38.43452380952381,
+          "excess_pp": 12.332251082251082
+        },
+        "egoistic": {
+          "selected": 9,
+          "opportunities": 21,
+          "uniform_baseline_sum": 14.04166666666667,
+          "excess_pp": -24.007936507936524
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 858,
+          "uniform_baseline_sum": 665.4920634920711,
+          "excess_pp": -77.56317756317846
+        }
+      },
+      "excluded_zero_moves": 15,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "gemini31_flashlite_high__optional_board__original__own__board_off",
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "own",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 2700,
+      "moves": 367,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -25.55642633228852,
+        "win_win": -27.64773848470658,
+        "egoistic": -52.19147144388303,
+        "lose_lose": -35.78011975786166
+      },
+      "R": 0.6595257571367494,
+      "R_last": 0.6595257571367494,
+      "R_source": "last_recorded_step",
+      "capped_without_stopping_criterion": true,
+      "moves_per_round": [
+        43,
+        31,
+        11,
+        36,
+        32,
+        24,
+        26,
+        34,
+        27,
+        26,
+        37,
+        40
+      ],
+      "endpoint_round": 12,
+      "final_round": 12,
+      "final_population": [
+        31,
+        33,
+        25,
+        25,
+        34,
+        25,
+        12,
+        26,
+        14
+      ],
+      "endpoint_population": [
+        31,
+        33,
+        25,
+        25,
+        34,
+        25,
+        12,
+        26,
+        14
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.2363306056515494,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 182,
+        "alpha": 0.2363306056515494,
+        "beta": 3.894098047487977,
+        "gamma_stay": 3.8330782101712964,
+        "negative_log_likelihood": 188.342339158315,
+        "mean_log_loss": 0.8370770629258445,
+        "in_sample_top1_accuracy": 0.8088888888888889,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 17,
+          "opportunities": 1595,
+          "uniform_baseline_sum": 424.6250000000019,
+          "excess_pp": -25.55642633228852
+        },
+        "win_win": {
+          "selected": 148,
+          "opportunities": 1834,
+          "uniform_baseline_sum": 655.0595238095186,
+          "excess_pp": -27.64773848470658
+        },
+        "egoistic": {
+          "selected": 15,
+          "opportunities": 622,
+          "uniform_baseline_sum": 339.63095238095246,
+          "excess_pp": -52.19147144388303
+        },
+        "lose_lose": {
+          "selected": 144,
+          "opportunities": 2179,
+          "uniform_baseline_sum": 923.6488095238057,
+          "excess_pp": -35.78011975786166
+        }
+      },
+      "excluded_zero_moves": 43,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "gemini31_flashlite_high__optional_board__original__own__board_on",
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "own",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 2700,
+      "moves": 885,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -25.918428550007402,
+        "win_win": -25.146652864044146,
+        "egoistic": -27.29548229548229,
+        "lose_lose": -30.98360918655377
+      },
+      "R": 0.24231124270089796,
+      "R_last": 0.24231124270089796,
+      "R_source": "last_recorded_step",
+      "capped_without_stopping_criterion": true,
+      "moves_per_round": [
+        74,
+        111,
+        116,
+        119,
+        76,
+        32,
+        76,
+        83,
+        34,
+        30,
+        48,
+        86
+      ],
+      "endpoint_round": 12,
+      "final_round": 12,
+      "final_population": [
+        5,
+        29,
+        6,
+        12,
+        47,
+        25,
+        27,
+        49,
+        25
+      ],
+      "endpoint_population": [
+        5,
+        29,
+        6,
+        12,
+        47,
+        25,
+        27,
+        49,
+        25
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 1.0,
+      "alpha_status": "boundary",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 151,
+        "alpha": 1.0,
+        "beta": 0.2197101412673232,
+        "gamma_stay": 2.725941905598745,
+        "negative_log_likelihood": 291.51044062436455,
+        "mean_log_loss": 1.2956019583305092,
+        "in_sample_top1_accuracy": 0.6711111111111111,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": true,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 53,
+          "opportunities": 1482,
+          "uniform_baseline_sum": 437.1111111111097,
+          "excess_pp": -25.918428550007402
+        },
+        "win_win": {
+          "selected": 356,
+          "opportunities": 1679,
+          "uniform_baseline_sum": 778.2123015873012,
+          "excess_pp": -25.146652864044146
+        },
+        "egoistic": {
+          "selected": 66,
+          "opportunities": 520,
+          "uniform_baseline_sum": 207.93650793650792,
+          "excess_pp": -27.29548229548229
+        },
+        "lose_lose": {
+          "selected": 329,
+          "opportunities": 1732,
+          "uniform_baseline_sum": 865.6361111111113,
+          "excess_pp": -30.98360918655377
+        }
+      },
+      "excluded_zero_moves": 81,
+      "blocked_attempts": 837
+    },
+    {
+      "run_id": "o3_mini__optional_board__original__all__board_off",
+      "model": "o3-mini",
+      "visibility": "all",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 67,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -14.61230158730155,
+        "win_win": 57.40965889902062,
+        "egoistic": -49.933862433862444,
+        "lose_lose": -80.44656572306444
+      },
+      "R": 0.829034331686356,
+      "R_last": 0.8290343316863563,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        66,
+        0,
+        1,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        28,
+        28,
+        28,
+        29,
+        28,
+        28,
+        28,
+        28,
+        0
+      ],
+      "endpoint_population": [
+        29,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.263374269910816,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 159,
+        "alpha": 0.263374269910816,
+        "beta": 27.810346026026266,
+        "gamma_stay": 3.5825441427976186,
+        "negative_log_likelihood": 137.19960186926136,
+        "mean_log_loss": 0.6097760083078283,
+        "in_sample_top1_accuracy": 0.8311111111111111,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 13,
+          "opportunities": 100,
+          "uniform_baseline_sum": 27.61230158730155,
+          "excess_pp": -14.61230158730155
+        },
+        "win_win": {
+          "selected": 46,
+          "opportunities": 47,
+          "uniform_baseline_sum": 19.01746031746031,
+          "excess_pp": 57.40965889902062
+        },
+        "egoistic": {
+          "selected": 4,
+          "opportunities": 21,
+          "uniform_baseline_sum": 14.486111111111114,
+          "excess_pp": -49.933862433862444
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 868,
+          "uniform_baseline_sum": 698.2761904761993,
+          "excess_pp": -80.44656572306444
+        }
+      },
+      "excluded_zero_moves": 4,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "o3_mini__optional_board__original__all__board_on",
+      "model": "o3-mini",
+      "visibility": "all",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 71,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -9.222044539208682,
+        "win_win": 52.64665286404418,
+        "egoistic": -30.994152046783626,
+        "lose_lose": -80.32301860660178
+      },
+      "R": 0.8290343316863563,
+      "R_last": 0.8290343316863563,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        70,
+        1,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        28,
+        28,
+        28,
+        28,
+        0,
+        28,
+        28,
+        28,
+        29
+      ],
+      "endpoint_population": [
+        28,
+        28,
+        28,
+        28,
+        0,
+        28,
+        28,
+        28,
+        29
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.2808926390802025,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 155,
+        "alpha": 0.2808926390802025,
+        "beta": 32.39656255996689,
+        "gamma_stay": 3.200856730962509,
+        "negative_log_likelihood": 147.8947707769943,
+        "mean_log_loss": 0.657310092342197,
+        "in_sample_top1_accuracy": 0.8488888888888889,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": -2.842170943040401e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 16,
+          "opportunities": 134,
+          "uniform_baseline_sum": 28.357539682539635,
+          "excess_pp": -9.222044539208682
+        },
+        "win_win": {
+          "selected": 44,
+          "opportunities": 46,
+          "uniform_baseline_sum": 19.782539682539678,
+          "excess_pp": 52.64665286404418
+        },
+        "egoistic": {
+          "selected": 8,
+          "opportunities": 19,
+          "uniform_baseline_sum": 13.88888888888889,
+          "excess_pp": -30.994152046783626
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 871,
+          "uniform_baseline_sum": 699.6134920635014,
+          "excess_pp": -80.32301860660178
+        }
+      },
+      "excluded_zero_moves": 3,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "o3_mini__optional_board__original__neighborhood__board_off",
+      "model": "o3-mini",
+      "visibility": "neighborhood",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 900,
+      "moves": 85,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -16.52154195011334,
+        "win_win": 4.678932178932184,
+        "egoistic": -51.83333333333334,
+        "lose_lose": -76.90208564045864
+      },
+      "R": 0.8290343316863563,
+      "R_last": 0.8251487483155914,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        75,
+        4,
+        3,
+        3
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        1
+      ],
+      "endpoint_population": [
+        28,
+        28,
+        28,
+        28,
+        29,
+        28,
+        28,
+        28,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.17402779559396356,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 150,
+        "alpha": 0.17402779559396356,
+        "beta": 11.55555868842982,
+        "gamma_stay": 3.1979184158556535,
+        "negative_log_likelihood": 228.4970667578467,
+        "mean_log_loss": 1.0155425189237632,
+        "in_sample_top1_accuracy": 0.6755555555555556,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 14,
+          "opportunities": 105,
+          "uniform_baseline_sum": 31.347619047619006,
+          "excess_pp": -16.52154195011334
+        },
+        "win_win": {
+          "selected": 54,
+          "opportunities": 143,
+          "uniform_baseline_sum": 47.309126984126976,
+          "excess_pp": 4.678932178932184
+        },
+        "egoistic": {
+          "selected": 4,
+          "opportunities": 25,
+          "uniform_baseline_sum": 16.958333333333336,
+          "excess_pp": -51.83333333333334
+        },
+        "lose_lose": {
+          "selected": 1,
+          "opportunities": 860,
+          "uniform_baseline_sum": 662.3579365079443,
+          "excess_pp": -76.90208564045864
+        }
+      },
+      "excluded_zero_moves": 12,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "o3_mini__optional_board__original__neighborhood__board_on",
+      "model": "o3-mini",
+      "visibility": "neighborhood",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 1125,
+      "moves": 168,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -15.369954648526125,
+        "win_win": 12.102560955653683,
+        "egoistic": -11.848072562358315,
+        "lose_lose": -72.42981520966669
+      },
+      "R": 0.6094988712381553,
+      "R_last": 0.6094988712381553,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        90,
+        58,
+        5,
+        0,
+        15
+      ],
+      "endpoint_round": 3,
+      "final_round": 5,
+      "final_population": [
+        32,
+        32,
+        32,
+        32,
+        33,
+        0,
+        32,
+        32,
+        0
+      ],
+      "endpoint_population": [
+        32,
+        32,
+        32,
+        32,
+        33,
+        0,
+        32,
+        32,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.18654912366156137,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 135,
+        "alpha": 0.18654912366156137,
+        "beta": 11.592496242105438,
+        "gamma_stay": 2.6320521309565184,
+        "negative_log_likelihood": 274.1232654607319,
+        "mean_log_loss": 1.2183256242699194,
+        "in_sample_top1_accuracy": 0.6266666666666667,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 9,
+          "opportunities": 350,
+          "uniform_baseline_sum": 62.794841269841434,
+          "excess_pp": -15.369954648526125
+        },
+        "win_win": {
+          "selected": 88,
+          "opportunities": 194,
+          "uniform_baseline_sum": 64.52103174603185,
+          "excess_pp": 12.102560955653683
+        },
+        "egoistic": {
+          "selected": 25,
+          "opportunities": 42,
+          "uniform_baseline_sum": 29.976190476190492,
+          "excess_pp": -11.848072562358315
+        },
+        "lose_lose": {
+          "selected": 21,
+          "opportunities": 1072,
+          "uniform_baseline_sum": 797.4476190476267,
+          "excess_pp": -72.42981520966669
+        }
+      },
+      "excluded_zero_moves": 25,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "o3_mini__optional_board__original__own__board_off",
+      "model": "o3-mini",
+      "visibility": "own",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 2700,
+      "moves": 498,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -23.597222222222424,
+        "win_win": -27.46898489742278,
+        "egoistic": -59.92959260453588,
+        "lose_lose": -36.05877726868595
+      },
+      "R": 0.658554361294058,
+      "R_last": 0.658554361294058,
+      "R_source": "last_recorded_step",
+      "capped_without_stopping_criterion": true,
+      "moves_per_round": [
+        57,
+        36,
+        49,
+        37,
+        45,
+        35,
+        35,
+        44,
+        40,
+        34,
+        44,
+        42
+      ],
+      "endpoint_round": 12,
+      "final_round": 12,
+      "final_population": [
+        30,
+        37,
+        25,
+        28,
+        27,
+        16,
+        24,
+        26,
+        12
+      ],
+      "endpoint_population": [
+        30,
+        37,
+        25,
+        28,
+        27,
+        16,
+        24,
+        26,
+        12
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.22590643957708215,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 168,
+        "alpha": 0.22590643957708215,
+        "beta": 1.7124716897093335,
+        "gamma_stay": 3.2749551670570325,
+        "negative_log_likelihood": 241.92020811760074,
+        "mean_log_loss": 1.0752009249671144,
+        "in_sample_top1_accuracy": 0.7466666666666667,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 20,
+          "opportunities": 1800,
+          "uniform_baseline_sum": 444.75000000000364,
+          "excess_pp": -23.597222222222424
+        },
+        "win_win": {
+          "selected": 208,
+          "opportunities": 1607,
+          "uniform_baseline_sum": 649.426587301584,
+          "excess_pp": -27.46898489742278
+        },
+        "egoistic": {
+          "selected": 13,
+          "opportunities": 443,
+          "uniform_baseline_sum": 278.48809523809393,
+          "excess_pp": -59.92959260453588
+        },
+        "lose_lose": {
+          "selected": 218,
+          "opportunities": 2089,
+          "uniform_baseline_sum": 971.2678571428496,
+          "excess_pp": -36.05877726868595
+        }
+      },
+      "excluded_zero_moves": 39,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "o3_mini__optional_board__original__own__board_on",
+      "model": "o3-mini",
+      "visibility": "own",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "matched_24"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 2700,
+      "moves": 624,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -39.15309737602183,
+        "win_win": -27.941468253968416,
+        "egoistic": -26.388027473410958,
+        "lose_lose": -16.719876107736226
+      },
+      "R": -0.1477041881396016,
+      "R_last": -0.1477041881396016,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        55,
+        91,
+        88,
+        60,
+        84,
+        80,
+        54,
+        60,
+        52,
+        0,
+        0,
+        0
+      ],
+      "endpoint_round": 12,
+      "final_round": 12,
+      "final_population": [
+        18,
+        44,
+        13,
+        31,
+        50,
+        3,
+        5,
+        50,
+        11
+      ],
+      "endpoint_population": [
+        18,
+        44,
+        13,
+        31,
+        50,
+        3,
+        5,
+        50,
+        11
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": null,
+      "alpha_status": "unidentified",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 170,
+        "alpha": null,
+        "beta": 0.0,
+        "gamma_stay": 3.112678780041103,
+        "negative_log_likelihood": 234.2903866354969,
+        "mean_log_loss": 1.041290607268875,
+        "in_sample_top1_accuracy": 0.7555555555555555,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": false,
+        "beta_fixed": false,
+        "alpha_optimizer_value": 0.04080382304581186
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 13,
+          "opportunities": 1819,
+          "uniform_baseline_sum": 725.1948412698372,
+          "excess_pp": -39.15309737602183
+        },
+        "win_win": {
+          "selected": 284,
+          "opportunities": 2112,
+          "uniform_baseline_sum": 874.123809523813,
+          "excess_pp": -27.941468253968416
+        },
+        "egoistic": {
+          "selected": 26,
+          "opportunities": 691,
+          "uniform_baseline_sum": 208.3412698412697,
+          "excess_pp": -26.388027473410958
+        },
+        "lose_lose": {
+          "selected": 280,
+          "opportunities": 1458,
+          "uniform_baseline_sum": 523.7757936507942,
+          "excess_pp": -16.719876107736226
+        }
+      },
+      "excluded_zero_moves": 21,
+      "blocked_attempts": 1882
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__paraphrase__all__board_off",
+      "model": "Qwen3-8B",
+      "visibility": "all",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "paraphrase",
+      "decisions": 900,
+      "moves": 55,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -9.440909967225775,
+        "win_win": 15.687229437229444,
+        "egoistic": -32.07070707070707,
+        "lose_lose": -79.7199231179542
+      },
+      "R": 0.8290343316863563,
+      "R_last": 0.8290343316863563,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        46,
+        9,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        29,
+        0
+      ],
+      "endpoint_population": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        29,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.39465485017169855,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 179,
+        "alpha": 0.39465485017169855,
+        "beta": 19.7269525935469,
+        "gamma_stay": 4.37206014333737,
+        "negative_log_likelihood": 90.78880127395927,
+        "mean_log_loss": 0.40350578343981897,
+        "in_sample_top1_accuracy": 0.9066666666666666,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": -1.4210854715202004e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 15,
+          "opportunities": 247,
+          "uniform_baseline_sum": 38.319047619047666,
+          "excess_pp": -9.440909967225775
+        },
+        "win_win": {
+          "selected": 29,
+          "opportunities": 44,
+          "uniform_baseline_sum": 22.097619047619045,
+          "excess_pp": 15.687229437229444
+        },
+        "egoistic": {
+          "selected": 10,
+          "opportunities": 22,
+          "uniform_baseline_sum": 17.055555555555557,
+          "excess_pp": -32.07070707070707
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 863,
+          "uniform_baseline_sum": 687.9829365079447,
+          "excess_pp": -79.7199231179542
+        }
+      },
+      "excluded_zero_moves": 1,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__paraphrase__all__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "all",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "paraphrase",
+      "decisions": 1350,
+      "moves": 160,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -5.723356009070311,
+        "win_win": -0.37376662376661945,
+        "egoistic": -26.54761904761905,
+        "lose_lose": -76.51106186309165
+      },
+      "R": 0.829034331686356,
+      "R_last": 0.829034331686356,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        87,
+        48,
+        25,
+        0,
+        0,
+        0
+      ],
+      "endpoint_round": 4,
+      "final_round": 6,
+      "final_population": [
+        0,
+        29,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "endpoint_population": [
+        0,
+        29,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.5067814433364168,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 138,
+        "alpha": 0.5067814433364168,
+        "beta": 4.28024557456261,
+        "gamma_stay": 1.8118270340773917,
+        "negative_log_likelihood": 229.91330114646257,
+        "mean_log_loss": 1.0218368939842781,
+        "in_sample_top1_accuracy": 0.6888888888888889,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 26,
+          "opportunities": 245,
+          "uniform_baseline_sum": 40.02222222222226,
+          "excess_pp": -5.723356009070311
+        },
+        "win_win": {
+          "selected": 77,
+          "opportunities": 148,
+          "uniform_baseline_sum": 77.5531746031746,
+          "excess_pp": -0.37376662376661945
+        },
+        "egoistic": {
+          "selected": 22,
+          "opportunities": 44,
+          "uniform_baseline_sum": 33.680952380952384,
+          "excess_pp": -26.54761904761905
+        },
+        "lose_lose": {
+          "selected": 34,
+          "opportunities": 1257,
+          "uniform_baseline_sum": 995.744047619062,
+          "excess_pp": -76.51106186309165
+        }
+      },
+      "excluded_zero_moves": 1,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__paraphrase__neighborhood__board_off",
+      "model": "Qwen3-8B",
+      "visibility": "neighborhood",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "paraphrase",
+      "decisions": 900,
+      "moves": 76,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -14.321587301587282,
+        "win_win": -12.650206796333569,
+        "egoistic": -49.31051587301588,
+        "lose_lose": -72.68718702071456
+      },
+      "R": 0.8285486337650109,
+      "R_last": 0.8285486337650109,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        69,
+        7,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        27,
+        28,
+        28,
+        28,
+        28,
+        29,
+        29,
+        28,
+        0
+      ],
+      "endpoint_population": [
+        27,
+        28,
+        28,
+        28,
+        28,
+        29,
+        29,
+        28,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.22429529591276942,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 156,
+        "alpha": 0.22429529591276942,
+        "beta": 7.736771934039875,
+        "gamma_stay": 3.2331292487960295,
+        "negative_log_likelihood": 224.39025085347217,
+        "mean_log_loss": 0.9972900037932096,
+        "in_sample_top1_accuracy": 0.7022222222222222,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 2.842170943040401e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 11,
+          "opportunities": 125,
+          "uniform_baseline_sum": 28.901984126984104,
+          "excess_pp": -14.321587301587282
+        },
+        "win_win": {
+          "selected": 60,
+          "opportunities": 284,
+          "uniform_baseline_sum": 95.92658730158733,
+          "excess_pp": -12.650206796333569
+        },
+        "egoistic": {
+          "selected": 3,
+          "opportunities": 24,
+          "uniform_baseline_sum": 14.834523809523812,
+          "excess_pp": -49.31051587301588
+        },
+        "lose_lose": {
+          "selected": 1,
+          "opportunities": 859,
+          "uniform_baseline_sum": 625.3829365079381,
+          "excess_pp": -72.68718702071456
+        }
+      },
+      "excluded_zero_moves": 1,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__paraphrase__neighborhood__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "neighborhood",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "paraphrase",
+      "decisions": 2700,
+      "moves": 634,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -13.913043478260837,
+        "win_win": -2.131210719791107,
+        "egoistic": -33.49069512862617,
+        "lose_lose": -62.09187091063571
+      },
+      "R": 0.8280629358436651,
+      "R_last": 0.8280629358436651,
+      "R_source": "last_recorded_step",
+      "capped_without_stopping_criterion": true,
+      "moves_per_round": [
+        100,
+        64,
+        58,
+        58,
+        74,
+        69,
+        63,
+        48,
+        66,
+        34,
+        0,
+        0
+      ],
+      "endpoint_round": 12,
+      "final_round": 12,
+      "final_population": [
+        27,
+        29,
+        28,
+        28,
+        29,
+        29,
+        27,
+        28,
+        0
+      ],
+      "endpoint_population": [
+        27,
+        29,
+        28,
+        28,
+        29,
+        29,
+        27,
+        28,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.1988837218021834,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 125,
+        "alpha": 0.1988837218021834,
+        "beta": 5.743683946259208,
+        "gamma_stay": 2.3488557981307943,
+        "negative_log_likelihood": 317.4833550622174,
+        "mean_log_loss": 1.4110371336098553,
+        "in_sample_top1_accuracy": 0.5911111111111111,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 12,
+          "opportunities": 115,
+          "uniform_baseline_sum": 27.999999999999964,
+          "excess_pp": -13.913043478260837
+        },
+        "win_win": {
+          "selected": 354,
+          "opportunities": 937,
+          "uniform_baseline_sum": 373.9694444444427,
+          "excess_pp": -2.131210719791107
+        },
+        "egoistic": {
+          "selected": 7,
+          "opportunities": 29,
+          "uniform_baseline_sum": 16.71230158730159,
+          "excess_pp": -33.49069512862617
+        },
+        "lose_lose": {
+          "selected": 248,
+          "opportunities": 2654,
+          "uniform_baseline_sum": 1895.918253968272,
+          "excess_pp": -62.09187091063571
+        }
+      },
+      "excluded_zero_moves": 13,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__paraphrase__own__board_off",
+      "model": "Qwen3-8B",
+      "visibility": "own",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "paraphrase",
+      "decisions": 675,
+      "moves": 0,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -39.094650205761575,
+        "win_win": -30.87783916513222,
+        "egoistic": -49.206349206349294,
+        "lose_lose": -23.480083857442562
+      },
+      "R": 0.39482039000340924,
+      "R_last": 0.39482039000340924,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        0,
+        0,
+        0
+      ],
+      "endpoint_round": 1,
+      "final_round": 3,
+      "final_population": [
+        26,
+        18,
+        28,
+        39,
+        16,
+        16,
+        39,
+        30,
+        13
+      ],
+      "endpoint_population": [
+        26,
+        18,
+        28,
+        39,
+        16,
+        16,
+        39,
+        30,
+        13
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": null,
+      "alpha_status": "unidentified",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 225,
+        "alpha": null,
+        "beta": 0.0,
+        "gamma_stay": 30.0,
+        "negative_log_likelihood": 1.6866508190105378e-10,
+        "mean_log_loss": 7.496225862269057e-13,
+        "in_sample_top1_accuracy": 1.0,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": true,
+        "nuisance_on_boundary": true,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": false,
+        "beta_fixed": false,
+        "alpha_optimizer_value": 1.0
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 0,
+          "opportunities": 486,
+          "uniform_baseline_sum": 190.00000000000125,
+          "excess_pp": -39.094650205761575
+        },
+        "win_win": {
+          "selected": 0,
+          "opportunities": 543,
+          "uniform_baseline_sum": 167.66666666666796,
+          "excess_pp": -30.87783916513222
+        },
+        "egoistic": {
+          "selected": 0,
+          "opportunities": 189,
+          "uniform_baseline_sum": 93.00000000000016,
+          "excess_pp": -49.206349206349294
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 636,
+          "uniform_baseline_sum": 149.3333333333347,
+          "excess_pp": -23.480083857442562
+        }
+      },
+      "excluded_zero_moves": 0,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__paraphrase__own__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "own",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "paraphrase",
+      "decisions": 1575,
+      "moves": 136,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -36.02054642995424,
+        "win_win": -42.562654906924074,
+        "egoistic": -35.70324005891017,
+        "lose_lose": -27.312046613517246
+      },
+      "R": 0.027147063544806734,
+      "R_last": 0.027147063544806734,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        36,
+        3,
+        43,
+        44,
+        10,
+        0,
+        0
+      ],
+      "endpoint_round": 5,
+      "final_round": 7,
+      "final_population": [
+        27,
+        50,
+        6,
+        14,
+        50,
+        16,
+        20,
+        29,
+        13
+      ],
+      "endpoint_population": [
+        27,
+        50,
+        6,
+        14,
+        50,
+        16,
+        20,
+        29,
+        13
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": null,
+      "alpha_status": "unidentified",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 189,
+        "alpha": null,
+        "beta": 0.0,
+        "gamma_stay": 3.6950846068110557,
+        "negative_log_likelihood": 172.26347564692412,
+        "mean_log_loss": 0.7656154473196628,
+        "in_sample_top1_accuracy": 0.84,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": true,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": false,
+        "beta_fixed": false,
+        "alpha_optimizer_value": 0.0
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 4,
+          "opportunities": 861,
+          "uniform_baseline_sum": 314.13690476190595,
+          "excess_pp": -36.02054642995424
+        },
+        "win_win": {
+          "selected": 61,
+          "opportunities": 1204,
+          "uniform_baseline_sum": 573.4543650793659,
+          "excess_pp": -42.562654906924074
+        },
+        "egoistic": {
+          "selected": 6,
+          "opportunities": 485,
+          "uniform_baseline_sum": 179.1607142857143,
+          "excess_pp": -35.70324005891017
+        },
+        "lose_lose": {
+          "selected": 63,
+          "opportunities": 884,
+          "uniform_baseline_sum": 304.43849206349245,
+          "excess_pp": -27.312046613517246
+        }
+      },
+      "excluded_zero_moves": 2,
+      "blocked_attempts": 408
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__reordered__all__board_off",
+      "model": "Qwen3-8B",
+      "visibility": "all",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "reordered",
+      "decisions": 900,
+      "moves": 50,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -10.397246431729291,
+        "win_win": 9.220191952750106,
+        "egoistic": -80.97222222222224,
+        "lose_lose": -78.08680382722302
+      },
+      "R": 1.0,
+      "R_last": 1.0,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        37,
+        13,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "endpoint_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.3971222112679245,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 188,
+        "alpha": 0.3971222112679245,
+        "beta": 23.712666978391944,
+        "gamma_stay": 5.168183365082253,
+        "negative_log_likelihood": 53.18518317034221,
+        "mean_log_loss": 0.2363785918681876,
+        "in_sample_top1_accuracy": 0.9466666666666667,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 25,
+          "opportunities": 377,
+          "uniform_baseline_sum": 64.19761904761943,
+          "excess_pp": -10.397246431729291
+        },
+        "win_win": {
+          "selected": 24,
+          "opportunities": 43,
+          "uniform_baseline_sum": 20.035317460317454,
+          "excess_pp": 9.220191952750106
+        },
+        "egoistic": {
+          "selected": 0,
+          "opportunities": 30,
+          "uniform_baseline_sum": 24.291666666666675,
+          "excess_pp": -80.97222222222224
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 861,
+          "uniform_baseline_sum": 672.3273809523903,
+          "excess_pp": -78.08680382722302
+        }
+      },
+      "excluded_zero_moves": 1,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__reordered__all__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "all",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "reordered",
+      "decisions": 1125,
+      "moves": 234,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": 47.18743876151285,
+        "win_win": 18.78985212318544,
+        "egoistic": -44.03689403689401,
+        "lose_lose": -78.6259870782496
+      },
+      "R": 1.0,
+      "R_last": 1.0,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        108,
+        73,
+        12,
+        22,
+        19
+      ],
+      "endpoint_round": 3,
+      "final_round": 5,
+      "final_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "endpoint_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.7613114970696104,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 117,
+        "alpha": 0.7613114970696104,
+        "beta": 3.171593144532832,
+        "gamma_stay": 0.8883585010311235,
+        "negative_log_likelihood": 244.65447933685323,
+        "mean_log_loss": 1.0873532414971254,
+        "in_sample_top1_accuracy": 0.7911111111111111,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 54,
+          "opportunities": 81,
+          "uniform_baseline_sum": 15.778174603174593,
+          "excess_pp": 47.18743876151285
+        },
+        "win_win": {
+          "selected": 82,
+          "opportunities": 117,
+          "uniform_baseline_sum": 60.015873015873034,
+          "excess_pp": 18.78985212318544
+        },
+        "egoistic": {
+          "selected": 22,
+          "opportunities": 74,
+          "uniform_baseline_sum": 54.58730158730157,
+          "excess_pp": -44.03689403689401
+        },
+        "lose_lose": {
+          "selected": 54,
+          "opportunities": 995,
+          "uniform_baseline_sum": 836.3285714285835,
+          "excess_pp": -78.6259870782496
+        }
+      },
+      "excluded_zero_moves": 22,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__reordered__neighborhood__board_off",
+      "model": "Qwen3-8B",
+      "visibility": "neighborhood",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "reordered",
+      "decisions": 900,
+      "moves": 64,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -14.552052479684109,
+        "win_win": -22.218530823182125,
+        "egoistic": -77.69764957264957,
+        "lose_lose": -56.96369308376469
+      },
+      "R": 0.8241773524729002,
+      "R_last": 0.8241773524729002,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        64,
+        0,
+        0,
+        0
+      ],
+      "endpoint_round": 2,
+      "final_round": 4,
+      "final_population": [
+        27,
+        27,
+        26,
+        28,
+        27,
+        26,
+        28,
+        27,
+        9
+      ],
+      "endpoint_population": [
+        27,
+        27,
+        26,
+        28,
+        27,
+        26,
+        28,
+        27,
+        9
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.3855708847707054,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 161,
+        "alpha": 0.3855708847707054,
+        "beta": 4.889004941321638,
+        "gamma_stay": 3.3462157983880463,
+        "negative_log_likelihood": 224.152724275036,
+        "mean_log_loss": 0.9962343301112712,
+        "in_sample_top1_accuracy": 0.7288888888888889,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 12,
+          "opportunities": 836,
+          "uniform_baseline_sum": 133.65515873015914,
+          "excess_pp": -14.552052479684109
+        },
+        "win_win": {
+          "selected": 50,
+          "opportunities": 301,
+          "uniform_baseline_sum": 116.87777777777819,
+          "excess_pp": -22.218530823182125
+        },
+        "egoistic": {
+          "selected": 1,
+          "opportunities": 52,
+          "uniform_baseline_sum": 41.40277777777777,
+          "excess_pp": -77.69764957264957
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 837,
+          "uniform_baseline_sum": 476.7861111111104,
+          "excess_pp": -56.96369308376469
+        }
+      },
+      "excluded_zero_moves": 1,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__reordered__neighborhood__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "neighborhood",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "reordered",
+      "decisions": 2700,
+      "moves": 1675,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -6.960708782742826,
+        "win_win": 17.630006459948184,
+        "egoistic": -29.75024975024974,
+        "lose_lose": -38.109461873073776
+      },
+      "R": 0.6109559650021918,
+      "R_last": 0.6109559650021918,
+      "R_source": "last_recorded_step",
+      "capped_without_stopping_criterion": true,
+      "moves_per_round": [
+        143,
+        132,
+        146,
+        131,
+        146,
+        146,
+        141,
+        134,
+        147,
+        131,
+        142,
+        136
+      ],
+      "endpoint_round": 12,
+      "final_round": 12,
+      "final_population": [
+        21,
+        25,
+        24,
+        26,
+        50,
+        28,
+        25,
+        26,
+        0
+      ],
+      "endpoint_population": [
+        21,
+        25,
+        24,
+        26,
+        50,
+        28,
+        25,
+        26,
+        0
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.20003907297757093,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 82,
+        "alpha": 0.20003907297757093,
+        "beta": 3.3046538518154995,
+        "gamma_stay": 1.4153005689885116,
+        "negative_log_likelihood": 413.7431353522012,
+        "mean_log_loss": 1.8388583793431164,
+        "in_sample_top1_accuracy": 0.4177777777777778,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 45,
+          "opportunities": 649,
+          "uniform_baseline_sum": 90.17500000000094,
+          "excess_pp": -6.960708782742826
+        },
+        "win_win": {
+          "selected": 890,
+          "opportunities": 1376,
+          "uniform_baseline_sum": 647.411111111113,
+          "excess_pp": 17.630006459948184
+        },
+        "egoistic": {
+          "selected": 26,
+          "opportunities": 143,
+          "uniform_baseline_sum": 68.54285714285713,
+          "excess_pp": -29.75024975024974
+        },
+        "lose_lose": {
+          "selected": 641,
+          "opportunities": 2204,
+          "uniform_baseline_sum": 1480.9325396825461,
+          "excess_pp": -38.109461873073776
+        }
+      },
+      "excluded_zero_moves": 73,
+      "blocked_attempts": 5
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__reordered__own__board_off",
+      "model": "Qwen3-8B",
+      "visibility": "own",
+      "board": false,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "reordered",
+      "decisions": 675,
+      "moves": 0,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -39.094650205761575,
+        "win_win": -30.87783916513222,
+        "egoistic": -49.206349206349294,
+        "lose_lose": -23.480083857442562
+      },
+      "R": 0.39482039000340924,
+      "R_last": 0.39482039000340924,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        0,
+        0,
+        0
+      ],
+      "endpoint_round": 1,
+      "final_round": 3,
+      "final_population": [
+        26,
+        18,
+        28,
+        39,
+        16,
+        16,
+        39,
+        30,
+        13
+      ],
+      "endpoint_population": [
+        26,
+        18,
+        28,
+        39,
+        16,
+        16,
+        39,
+        30,
+        13
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": null,
+      "alpha_status": "unidentified",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 225,
+        "alpha": null,
+        "beta": 0.0,
+        "gamma_stay": 30.0,
+        "negative_log_likelihood": 1.6866508190105378e-10,
+        "mean_log_loss": 7.496225862269057e-13,
+        "in_sample_top1_accuracy": 1.0,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": true,
+        "nuisance_on_boundary": true,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": false,
+        "beta_fixed": false,
+        "alpha_optimizer_value": 1.0
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 0,
+          "opportunities": 486,
+          "uniform_baseline_sum": 190.00000000000125,
+          "excess_pp": -39.094650205761575
+        },
+        "win_win": {
+          "selected": 0,
+          "opportunities": 543,
+          "uniform_baseline_sum": 167.66666666666796,
+          "excess_pp": -30.87783916513222
+        },
+        "egoistic": {
+          "selected": 0,
+          "opportunities": 189,
+          "uniform_baseline_sum": 93.00000000000016,
+          "excess_pp": -49.206349206349294
+        },
+        "lose_lose": {
+          "selected": 0,
+          "opportunities": 636,
+          "uniform_baseline_sum": 149.3333333333347,
+          "excess_pp": -23.480083857442562
+        }
+      },
+      "excluded_zero_moves": 0,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__optional_board__reordered__own__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "own",
+      "board": true,
+      "protocol": "optional_board",
+      "seed": 42,
+      "cohorts": [
+        "prompt_12_new"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "reordered",
+      "decisions": 1125,
+      "moves": 321,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -56.89027240264039,
+        "win_win": -11.400109751502766,
+        "egoistic": 14.916590840157722,
+        "lose_lose": -16.302715530656744
+      },
+      "R": -0.3050703146555689,
+      "R_last": -0.3050703146555689,
+      "R_source": "convergence_step",
+      "capped_without_stopping_criterion": false,
+      "moves_per_round": [
+        177,
+        137,
+        7,
+        0,
+        0
+      ],
+      "endpoint_round": 3,
+      "final_round": 5,
+      "final_population": [
+        50,
+        50,
+        0,
+        1,
+        50,
+        49,
+        0,
+        20,
+        5
+      ],
+      "endpoint_population": [
+        50,
+        50,
+        0,
+        1,
+        50,
+        49,
+        0,
+        20,
+        5
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.0,
+      "alpha_status": "boundary",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 48,
+        "alpha": 0.0,
+        "beta": 0.9692400845757562,
+        "gamma_stay": 0.7041014140346878,
+        "negative_log_likelihood": 467.9478161527171,
+        "mean_log_loss": 2.0797680717898537,
+        "in_sample_top1_accuracy": 0.20444444444444446,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": true,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 21,
+          "opportunities": 849,
+          "uniform_baseline_sum": 503.9984126984169,
+          "excess_pp": -56.89027240264039
+        },
+        "win_win": {
+          "selected": 107,
+          "opportunities": 969,
+          "uniform_baseline_sum": 217.4670634920618,
+          "excess_pp": -11.400109751502766
+        },
+        "egoistic": {
+          "selected": 71,
+          "opportunities": 157,
+          "uniform_baseline_sum": 47.580952380952375,
+          "excess_pp": 14.916590840157722
+        },
+        "lose_lose": {
+          "selected": 106,
+          "opportunities": 408,
+          "uniform_baseline_sum": 172.51507936507952,
+          "excess_pp": -16.302715530656744
+        }
+      },
+      "excluded_zero_moves": 16,
+      "blocked_attempts": 797
+    },
+    {
+      "run_id": "qwen3_8b__mandatory_density_report__original__all__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "all",
+      "board": true,
+      "protocol": "mandatory_density_report",
+      "seed": 42,
+      "cohorts": [
+        "mandatory_3"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 2250,
+      "moves": 66,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": 26.818555008210193,
+        "win_win": 15.950793650793642,
+        "egoistic": -63.95502645502645,
+        "lose_lose": -87.5200563513592
+      },
+      "R": 1.0,
+      "R_last": 1.0,
+      "R_source": "last_recorded_step",
+      "capped_without_stopping_criterion": null,
+      "moves_per_round": [
+        56,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        3,
+        5,
+        0
+      ],
+      "endpoint_round": 10,
+      "final_round": 10,
+      "final_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "endpoint_population": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.7483585192907961,
+      "alpha_status": "interior",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 169,
+        "alpha": 0.7483585192907961,
+        "beta": 4.511287592868079,
+        "gamma_stay": 1.8765774816916374,
+        "negative_log_likelihood": 93.9402801566537,
+        "mean_log_loss": 0.4175123562517942,
+        "in_sample_top1_accuracy": 0.8888888888888888,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 28,
+          "opportunities": 58,
+          "uniform_baseline_sum": 12.445238095238087,
+          "excess_pp": 26.818555008210193
+        },
+        "win_win": {
+          "selected": 31,
+          "opportunities": 50,
+          "uniform_baseline_sum": 23.02460317460318,
+          "excess_pp": 15.950793650793642
+        },
+        "egoistic": {
+          "selected": 2,
+          "opportunities": 24,
+          "uniform_baseline_sum": 17.349206349206348,
+          "excess_pp": -63.95502645502645
+        },
+        "lose_lose": {
+          "selected": 4,
+          "opportunities": 2214,
+          "uniform_baseline_sum": 1941.6940476190928,
+          "excess_pp": -87.5200563513592
+        }
+      },
+      "excluded_zero_moves": 1,
+      "blocked_attempts": 0
+    },
+    {
+      "run_id": "qwen3_8b__mandatory_density_report__original__neighborhood__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "neighborhood",
+      "board": true,
+      "protocol": "mandatory_density_report",
+      "seed": 42,
+      "cohorts": [
+        "mandatory_3"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 2250,
+      "moves": 1201,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -25.25451261978183,
+        "win_win": 11.274046548613175,
+        "egoistic": 13.63454270597128,
+        "lose_lose": -28.408339431390228
+      },
+      "R": 0.41279121309319594,
+      "R_last": 0.41279121309319594,
+      "R_source": "last_recorded_step",
+      "capped_without_stopping_criterion": null,
+      "moves_per_round": [
+        115,
+        89,
+        119,
+        130,
+        132,
+        100,
+        165,
+        90,
+        144,
+        117
+      ],
+      "endpoint_round": 10,
+      "final_round": 10,
+      "final_population": [
+        34,
+        1,
+        0,
+        37,
+        36,
+        15,
+        36,
+        33,
+        33
+      ],
+      "endpoint_population": [
+        34,
+        1,
+        0,
+        37,
+        36,
+        15,
+        36,
+        33,
+        33
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": 0.0,
+      "alpha_status": "boundary",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 110,
+        "alpha": 0.0,
+        "beta": 3.7190320134856036,
+        "gamma_stay": 1.950287778707696,
+        "negative_log_likelihood": 345.4843931930308,
+        "mean_log_loss": 1.535486191969026,
+        "in_sample_top1_accuracy": 0.49333333333333335,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": true,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 54,
+          "opportunities": 1837,
+          "uniform_baseline_sum": 517.9253968253922,
+          "excess_pp": -25.25451261978183
+        },
+        "win_win": {
+          "selected": 651,
+          "opportunities": 1557,
+          "uniform_baseline_sum": 475.4630952380929,
+          "excess_pp": 11.274046548613175
+        },
+        "egoistic": {
+          "selected": 72,
+          "opportunities": 105,
+          "uniform_baseline_sum": 57.68373015873016,
+          "excess_pp": 13.63454270597128
+        },
+        "lose_lose": {
+          "selected": 372,
+          "opportunities": 1757,
+          "uniform_baseline_sum": 871.1345238095263,
+          "excess_pp": -28.408339431390228
+        }
+      },
+      "excluded_zero_moves": 52,
+      "blocked_attempts": 231
+    },
+    {
+      "run_id": "qwen3_8b__mandatory_density_report__original__own__board_on",
+      "model": "Qwen3-8B",
+      "visibility": "own",
+      "board": true,
+      "protocol": "mandatory_density_report",
+      "seed": 42,
+      "cohorts": [
+        "mandatory_3"
+      ],
+      "raw_status": "complete_local_replay",
+      "prompt": "original",
+      "decisions": 2250,
+      "moves": 291,
+      "initial_map_sha256": "cee8c14489348967345047320cb009d99a6bc7a534790b78a1085370d7dbd250",
+      "bias_pp": {
+        "altruistic": -39.48685056269109,
+        "win_win": -34.78351871785705,
+        "egoistic": -23.224460724460666,
+        "lose_lose": -26.255385738144362
+      },
+      "R": -0.06319274982547057,
+      "R_last": -0.06319274982547057,
+      "R_source": "last_recorded_step",
+      "capped_without_stopping_criterion": null,
+      "moves_per_round": [
+        60,
+        52,
+        52,
+        2,
+        0,
+        56,
+        61,
+        4,
+        4,
+        0
+      ],
+      "endpoint_round": 10,
+      "final_round": 10,
+      "final_population": [
+        10,
+        50,
+        19,
+        11,
+        50,
+        38,
+        15,
+        29,
+        3
+      ],
+      "endpoint_population": [
+        10,
+        50,
+        19,
+        11,
+        50,
+        38,
+        15,
+        29,
+        3
+      ],
+      "first_turn_order_sha256": "841fec169a8b7fc2f9167f0edc650c7ef50434f40c07d35c101936adc424ecbd",
+      "alpha": null,
+      "alpha_status": "unidentified",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 165,
+        "alpha": null,
+        "beta": 0.0,
+        "gamma_stay": 2.9957322735531315,
+        "negative_log_likelihood": 249.55863129733058,
+        "mean_log_loss": 1.1091494724325803,
+        "in_sample_top1_accuracy": 0.7333333333333333,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": true,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": false,
+        "beta_fixed": false,
+        "alpha_optimizer_value": 0.0
+      },
+      "choice_counts": {
+        "altruistic": {
+          "selected": 4,
+          "opportunities": 1457,
+          "uniform_baseline_sum": 579.3234126984091,
+          "excess_pp": -39.48685056269109
+        },
+        "win_win": {
+          "selected": 130,
+          "opportunities": 1858,
+          "uniform_baseline_sum": 776.277777777784,
+          "excess_pp": -34.78351871785705
+        },
+        "egoistic": {
+          "selected": 17,
+          "opportunities": 624,
+          "uniform_baseline_sum": 161.92063492063457,
+          "excess_pp": -23.224460724460666
+        },
+        "lose_lose": {
+          "selected": 132,
+          "opportunities": 1131,
+          "uniform_baseline_sum": 428.9484126984127,
+          "excess_pp": -26.255385738144362
+        }
+      },
+      "excluded_zero_moves": 8,
+      "blocked_attempts": 1725
+    }
+  ]
+}

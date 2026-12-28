@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "input_records": "Code_modification/social_choice_export/gsd1_multiseed/alpha_results.json",
+  "source_archive": "zihong/GSD0_GSD1.zip",
+  "score": "beta * delta_self + theta_others * (delta_system - delta_self) + gamma * is_stay",
+  "constraints": {
+    "own_coefficient": [
+      0,
+      10000
+    ],
+    "others_coefficient": [
+      0,
+      null
+    ],
+    "stay_intercept": [
+      -30,
+      30
+    ]
+  },
+  "weak_identification": {
+    "criterion": "Best total NLL with own coefficient fixed to zero differs from the unrestricted numerical optimum by at most the stated tolerance, or the fitted own coefficient is numerically zero.",
+    "total_nll_tolerance": 1e-06,
+    "interpretation": "Numerical finite-ratio identification check. This is not a calibrated confidence interval. A missing run alpha also leaves its complete-model mean and SD unavailable."
+  },
+  "n_runs": 200,
+  "n_decisions": 45000,
+  "original_cap_hits": 3,
+  "unbounded_finite_runs": 199,
+  "max_saved_nll_gap": 1.7195134205394424e-12,
+  "max_unbounded_kkt_error": 9.523579900496929e-09,
+  "nll_improvement": 0.2614984546818171,
+  "weak_runs": [
+    {
+      "model": "Gemini-2.5-Pro",
+      "model_key": "gemini-2.5-pro",
+      "seed": 45,
+      "condition": "Present",
+      "status": "no reliably identified finite alpha"
+    }
+  ],
+  "model_summary": [
+    {
+      "model": "Claude-Opus-4.6",
+      "model_key": "claude-opus-4-6",
+      "condition": "Absent",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.2311015160912727,
+      "bounded_alpha_sd": 0.03406217174838328,
+      "unbounded_alpha_mean": 0.2311015160880708,
+      "unbounded_alpha_sd": 0.034062171740124644,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 1.1368683772161603e-13
+    },
+    {
+      "model": "Claude-Opus-4.6",
+      "model_key": "claude-opus-4-6",
+      "condition": "Present",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.3397568005873155,
+      "bounded_alpha_sd": 0.07055607072550928,
+      "unbounded_alpha_mean": 0.33975680058859364,
+      "unbounded_alpha_sd": 0.07055607072184772,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 7.105427357601002e-14
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "model_key": "claude-sonnet-4-6",
+      "condition": "Absent",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.21593954939279508,
+      "bounded_alpha_sd": 0.039869940207682156,
+      "unbounded_alpha_mean": 0.21593954940942983,
+      "unbounded_alpha_sd": 0.03986994019663897,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 2.1316282072803006e-13
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "model_key": "claude-sonnet-4-6",
+      "condition": "Present",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.25560472672927675,
+      "bounded_alpha_sd": 0.06791779630761513,
+      "unbounded_alpha_mean": 0.2556047267349342,
+      "unbounded_alpha_sd": 0.06791779630044811,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 0.0
+    },
+    {
+      "model": "DeepSeek-Reasoner",
+      "model_key": "deepseek-reasoner",
+      "condition": "Absent",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.38981965295700133,
+      "bounded_alpha_sd": 0.0753414837839941,
+      "unbounded_alpha_mean": 0.3898196529599526,
+      "unbounded_alpha_sd": 0.07534148378726074,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 7.105427357601002e-14
+    },
+    {
+      "model": "DeepSeek-Reasoner",
+      "model_key": "deepseek-reasoner",
+      "condition": "Present",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.48762385712193274,
+      "bounded_alpha_sd": 0.10494028983685948,
+      "unbounded_alpha_mean": 0.48762385710606826,
+      "unbounded_alpha_sd": 0.10494028984249147,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 0.0
+    },
+    {
+      "model": "Gemini-2.5-Pro",
+      "model_key": "gemini-2.5-pro",
+      "condition": "Absent",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.4481242713882077,
+      "bounded_alpha_sd": 0.08128672706357162,
+      "unbounded_alpha_mean": 0.44812427133342947,
+      "unbounded_alpha_sd": 0.08128672698354537,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 1.1368683772161603e-13
+    },
+    {
+      "model": "Gemini-2.5-Pro",
+      "model_key": "gemini-2.5-pro",
+      "condition": "Present",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.6216581805873209,
+      "bounded_alpha_sd": 0.15116116096630036,
+      "unbounded_alpha_mean": null,
+      "unbounded_alpha_sd": null,
+      "unbounded_finite_runs": 9,
+      "original_cap_hits": 1,
+      "weak_alpha_runs": 1,
+      "nll_improvement": 0.0012807150895071118
+    },
+    {
+      "model": "GLM-4.7",
+      "model_key": "glm-4.7",
+      "condition": "Absent",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.3041825081202476,
+      "bounded_alpha_sd": 0.12384869536539335,
+      "unbounded_alpha_mean": 0.3041825081381106,
+      "unbounded_alpha_sd": 0.12384869536750659,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 9.947598300641403e-14
+    },
+    {
+      "model": "GLM-4.7",
+      "model_key": "glm-4.7",
+      "condition": "Present",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.37631470784186716,
+      "bounded_alpha_sd": 0.11239260514370336,
+      "unbounded_alpha_mean": 0.3763147078116851,
+      "unbounded_alpha_sd": 0.11239260514866653,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 0.0
+    },
+    {
+      "model": "GPT-5.6-Luna",
+      "model_key": "gpt-5.6-luna",
+      "condition": "Absent",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.2030860806325737,
+      "bounded_alpha_sd": 0.04158254650268446,
+      "unbounded_alpha_mean": 0.20308608061708244,
+      "unbounded_alpha_sd": 0.04158254650441004,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 2.842170943040401e-14
+    },
+    {
+      "model": "GPT-5.6-Luna",
+      "model_key": "gpt-5.6-luna",
+      "condition": "Present",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.21767309297244725,
+      "bounded_alpha_sd": 0.0330986185516487,
+      "unbounded_alpha_mean": 0.21767309297592088,
+      "unbounded_alpha_sd": 0.033098618544647206,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 9.947598300641403e-14
+    },
+    {
+      "model": "GPT-5.6-Terra",
+      "model_key": "gpt-5.6-terra",
+      "condition": "Absent",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.26508024368673516,
+      "bounded_alpha_sd": 0.04798573066591905,
+      "unbounded_alpha_mean": 0.2650802436757557,
+      "unbounded_alpha_sd": 0.0479857306448776,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 5.684341886080802e-14
+    },
+    {
+      "model": "GPT-5.6-Terra",
+      "model_key": "gpt-5.6-terra",
+      "condition": "Present",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.3390932040568104,
+      "bounded_alpha_sd": 0.11539348386985694,
+      "unbounded_alpha_mean": 0.33909320405203774,
+      "unbounded_alpha_sd": 0.11539348386757273,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 8.526512829121202e-14
+    },
+    {
+      "model": "o3-mini",
+      "model_key": "o3-mini",
+      "condition": "Absent",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.23053283401081492,
+      "bounded_alpha_sd": 0.026367266940369588,
+      "unbounded_alpha_mean": 0.23053283402260358,
+      "unbounded_alpha_sd": 0.026367266951432582,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 5.684341886080802e-14
+    },
+    {
+      "model": "o3-mini",
+      "model_key": "o3-mini",
+      "condition": "Present",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.28269181818804195,
+      "bounded_alpha_sd": 0.05426035082379842,
+      "unbounded_alpha_mean": 0.28269181818903616,
+      "unbounded_alpha_sd": 0.05426035082369254,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 5.684341886080802e-14
+    },
+    {
+      "model": "Qwen3-32B",
+      "model_key": "qwen3-32b",
+      "condition": "Absent",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.24026043168583178,
+      "bounded_alpha_sd": 0.04651364136896357,
+      "unbounded_alpha_mean": 0.24026043171781525,
+      "unbounded_alpha_sd": 0.04651364135776353,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 1.1368683772161603e-13
+    },
+    {
+      "model": "Qwen3-32B",
+      "model_key": "qwen3-32b",
+      "condition": "Present",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.4001639494453157,
+      "bounded_alpha_sd": 0.1625291927170757,
+      "unbounded_alpha_mean": 0.40016394944485817,
+      "unbounded_alpha_sd": 0.1625291927211252,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 0,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 8.526512829121202e-14
+    },
+    {
+      "model": "Qwen3-8B",
+      "model_key": "qwen3-8b",
+      "condition": "Absent",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.7500422207294153,
+      "bounded_alpha_sd": 0.14050631334801564,
+      "unbounded_alpha_mean": 0.7573850936995616,
+      "unbounded_alpha_sd": 0.15607654166150486,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 1,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 0.0384504394613856
+    },
+    {
+      "model": "Qwen3-8B",
+      "model_key": "qwen3-8b",
+      "condition": "Present",
+      "n_runs": 10,
+      "bounded_alpha_mean": 0.723448118047559,
+      "bounded_alpha_sd": 0.17304622742055603,
+      "unbounded_alpha_mean": 0.7412490365235593,
+      "unbounded_alpha_sd": 0.20988914121449956,
+      "unbounded_finite_runs": 10,
+      "original_cap_hits": 1,
+      "weak_alpha_runs": 0,
+      "nll_improvement": 0.22176730012965962
+    }
+  ],
+  "no_board_rank": [
+    {
+      "model": "Qwen3-8B",
+      "model_key": "qwen3-8b",
+      "bounded_rank": 1,
+      "unbounded_rank": 1
+    },
+    {
+      "model": "Gemini-2.5-Pro",
+      "model_key": "gemini-2.5-pro",
+      "bounded_rank": 2,
+      "unbounded_rank": 2
+    },
+    {
+      "model": "DeepSeek-Reasoner",
+      "model_key": "deepseek-reasoner",
+      "bounded_rank": 3,
+      "unbounded_rank": 3
+    },
+    {
+      "model": "GLM-4.7",
+      "model_key": "glm-4.7",
+      "bounded_rank": 4,
+      "unbounded_rank": 4
+    },
+    {
+      "model": "GPT-5.6-Terra",
+      "model_key": "gpt-5.6-terra",
+      "bounded_rank": 5,
+      "unbounded_rank": 5
+    },
+    {
+      "model": "Qwen3-32B",
+      "model_key": "qwen3-32b",
+      "bounded_rank": 6,
+      "unbounded_rank": 6
+    },
+    {
+      "model": "Claude-Opus-4.6",
+      "model_key": "claude-opus-4-6",
+      "bounded_rank": 7,
+      "unbounded_rank": 7
+    },
+    {
+      "model": "o3-mini",
+      "model_key": "o3-mini",
+      "bounded_rank": 8,
+      "unbounded_rank": 8
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "model_key": "claude-sonnet-4-6",
+      "bounded_rank": 9,
+      "unbounded_rank": 9
+    },
+    {
+      "model": "GPT-5.6-Luna",
+      "model_key": "gpt-5.6-luna",
+      "bounded_rank": 10,
+      "unbounded_rank": 10
+    }
+  ],
+  "no_board_rank_unchanged": true
+}

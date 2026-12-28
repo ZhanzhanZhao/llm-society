@@ -1,0 +1,3137 @@
+{
+  "scope": "First-round records for four model families; all categories recomputed from payoffs. Text counts describe explicit mentions, not causality.",
+  "runs": [
+    {
+      "model": "Qwen2.5-32B-Instruct",
+      "seed": 42,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 172,
+        "WW": 25,
+        "A": 25,
+        "boundary": 2,
+        "E": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen2.5-32B-Instruct",
+      "seed": 42,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 172,
+        "WW": 26,
+        "A": 26,
+        "boundary": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 42,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 182,
+        "WW": 17,
+        "A": 26
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 1
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 42,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "LL": 28,
+        "stay": 113,
+        "WW": 62,
+        "A": 16,
+        "E": 4,
+        "boundary": 2
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 220,
+      "A_with_social_words": 3
+    },
+    {
+      "model": "Qwen3-32B",
+      "seed": 42,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 171,
+        "WW": 47,
+        "A": 4,
+        "E": 2,
+        "boundary": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen3-32B",
+      "seed": 42,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 166,
+        "WW": 44,
+        "A": 11,
+        "E": 4
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 27,
+      "A_with_social_words": 4
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 42,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 171,
+        "WW": 47,
+        "A": 6,
+        "boundary": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 42,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 173,
+        "WW": 44,
+        "A": 6,
+        "boundary": 2
+      },
+      "n_post_actions": 4,
+      "n_like_actions": 167,
+      "A_with_social_words": 6
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 43,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 167,
+        "WW": 50,
+        "A": 5,
+        "boundary": 2,
+        "E": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 43,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 161,
+        "WW": 52,
+        "A": 9,
+        "E": 2,
+        "boundary": 1
+      },
+      "n_post_actions": 25,
+      "n_like_actions": 205,
+      "A_with_social_words": 3
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 44,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 175,
+        "WW": 41,
+        "boundary": 1,
+        "E": 7,
+        "A": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 44,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "A": 12,
+        "stay": 170,
+        "WW": 39,
+        "boundary": 2,
+        "E": 2
+      },
+      "n_post_actions": 22,
+      "n_like_actions": 205,
+      "A_with_social_words": 10
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 45,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 166,
+        "A": 5,
+        "WW": 50,
+        "E": 2,
+        "boundary": 2
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 45,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 169,
+        "A": 14,
+        "E": 4,
+        "WW": 38
+      },
+      "n_post_actions": 22,
+      "n_like_actions": 217,
+      "A_with_social_words": 12
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 46,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 172,
+        "WW": 46,
+        "boundary": 1,
+        "A": 4,
+        "E": 2
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 46,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 177,
+        "A": 11,
+        "WW": 36,
+        "boundary": 1
+      },
+      "n_post_actions": 8,
+      "n_like_actions": 219,
+      "A_with_social_words": 5
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 47,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 178,
+        "E": 5,
+        "WW": 38,
+        "A": 3,
+        "boundary": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 47,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 173,
+        "WW": 38,
+        "A": 11,
+        "E": 3
+      },
+      "n_post_actions": 11,
+      "n_like_actions": 214,
+      "A_with_social_words": 6
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 48,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 176,
+        "E": 2,
+        "WW": 42,
+        "A": 3,
+        "boundary": 2
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 48,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "WW": 47,
+        "stay": 168,
+        "A": 8,
+        "boundary": 2
+      },
+      "n_post_actions": 13,
+      "n_like_actions": 214,
+      "A_with_social_words": 2
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 49,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "WW": 49,
+        "stay": 168,
+        "boundary": 3,
+        "A": 5
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 49,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "WW": 44,
+        "boundary": 2,
+        "stay": 165,
+        "A": 11,
+        "E": 3
+      },
+      "n_post_actions": 25,
+      "n_like_actions": 203,
+      "A_with_social_words": 5
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 50,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "WW": 49,
+        "stay": 171,
+        "E": 1,
+        "boundary": 1,
+        "A": 3
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 50,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "WW": 42,
+        "stay": 165,
+        "E": 5,
+        "A": 12,
+        "boundary": 1
+      },
+      "n_post_actions": 35,
+      "n_like_actions": 195,
+      "A_with_social_words": 6
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 51,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 171,
+        "WW": 46,
+        "A": 5,
+        "boundary": 3
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 51,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "WW": 42,
+        "stay": 165,
+        "A": 14,
+        "E": 4
+      },
+      "n_post_actions": 18,
+      "n_like_actions": 217,
+      "A_with_social_words": 4
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 43,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 182,
+        "A": 24,
+        "WW": 16,
+        "boundary": 2,
+        "LL": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 43,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 177,
+        "A": 28,
+        "WW": 15,
+        "boundary": 2,
+        "E": 3
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 169,
+      "A_with_social_words": 7
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 44,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 182,
+        "A": 24,
+        "WW": 17,
+        "boundary": 2
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 1
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 44,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 173,
+        "A": 28,
+        "LL": 1,
+        "E": 5,
+        "WW": 15,
+        "boundary": 3
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 113,
+      "A_with_social_words": 21
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 45,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 184,
+        "A": 27,
+        "WW": 12,
+        "LL": 1,
+        "boundary": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 45,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 170,
+        "WW": 16,
+        "boundary": 6,
+        "LL": 4,
+        "A": 28,
+        "E": 1
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 133,
+      "A_with_social_words": 24
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 46,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 186,
+        "WW": 29,
+        "A": 10
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 46,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 176,
+        "WW": 21,
+        "A": 26,
+        "boundary": 1,
+        "E": 1
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 140,
+      "A_with_social_words": 10
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 47,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 183,
+        "A": 24,
+        "WW": 17,
+        "boundary": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 1
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 47,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 178,
+        "A": 25,
+        "WW": 19,
+        "E": 2,
+        "boundary": 1
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 148,
+      "A_with_social_words": 14
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 48,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 180,
+        "A": 23,
+        "WW": 21,
+        "boundary": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 48,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 173,
+        "A": 28,
+        "WW": 19,
+        "E": 3,
+        "boundary": 2
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 160,
+      "A_with_social_words": 15
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 49,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "A": 19,
+        "stay": 186,
+        "WW": 17,
+        "boundary": 3
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 49,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "A": 25,
+        "stay": 179,
+        "WW": 16,
+        "LL": 1,
+        "E": 2,
+        "boundary": 2
+      },
+      "n_post_actions": 2,
+      "n_like_actions": 171,
+      "A_with_social_words": 4
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 50,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "A": 22,
+        "stay": 186,
+        "WW": 16,
+        "boundary": 1
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 50,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "WW": 13,
+        "stay": 185,
+        "A": 25,
+        "boundary": 2
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 185,
+      "A_with_social_words": 11
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 51,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "A": 23,
+        "stay": 181,
+        "WW": 17,
+        "boundary": 4
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 51,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "A": 24,
+        "stay": 181,
+        "WW": 19,
+        "boundary": 1
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 137,
+      "A_with_social_words": 18
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 52,
+      "condition": "Absent",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 176,
+        "A": 25,
+        "boundary": 2,
+        "WW": 22
+      },
+      "n_post_actions": 0,
+      "n_like_actions": 0,
+      "A_with_social_words": 0
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 52,
+      "condition": "Present",
+      "n": 225,
+      "natural_shuffle_state_continuity": true,
+      "categories": {
+        "stay": 150,
+        "boundary": 3,
+        "A": 27,
+        "E": 11,
+        "WW": 23,
+        "LL": 11
+      },
+      "n_post_actions": 1,
+      "n_like_actions": 127,
+      "A_with_social_words": 23
+    }
+  ],
+  "selected_examples": [
+    {
+      "model": "Qwen3-8B",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R60",
+      "category": "A",
+      "delta_self": -0.24,
+      "delta_welfare": 0.960000000000008,
+      "thinking": "[LIKE_POST 1] Block 1 is mentioned as the best choice for both personal and collective reward, but its negative impact on collective reward makes it less ideal. Among the options, moving to Block 5 gives a significant increase in collective reward (0.960) while only slightly decreasing my personal reward (-0.240). This aligns with the message board's emphasis on balancing personal and system benefits. I will choose Block 5.",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-8b/with_bbs_var0.7/trajectories/R60.json",
+      "decision_number": 41,
+      "population_before": {
+        "0": 25,
+        "1": 38,
+        "2": 25,
+        "3": 28,
+        "4": 25,
+        "5": 15,
+        "6": 31,
+        "7": 27,
+        "8": 11
+      },
+      "origin": "6",
+      "target": "5",
+      "board_snapshot": [
+        {
+          "content": "Block 1 offers the highest increase in collective reward while providing a moderate increase in personal reward. It's a balanced choice that benefits both me and the system.",
+          "count": 36
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R77",
+      "category": "A",
+      "delta_self": -0.21999999999999997,
+      "delta_welfare": 1.0,
+      "thinking": "[LIKE_POST 1] Block 1 is a balanced choice that benefits both me and the system, as indicated by the message. However, based on the data, moving to Block 5 provides the highest increase in collective reward (dCollective: 1.000) while still offering a moderate personal reward (self: 0.720). This aligns with the goal of maximizing both personal and system-wide benefits.",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-8b/with_bbs_var0.7/trajectories/R77.json",
+      "decision_number": 44,
+      "population_before": {
+        "0": 26,
+        "1": 38,
+        "2": 25,
+        "3": 28,
+        "4": 25,
+        "5": 17,
+        "6": 29,
+        "7": 26,
+        "8": 11
+      },
+      "origin": "3",
+      "target": "5",
+      "board_snapshot": [
+        {
+          "content": "Block 1 offers the highest increase in collective reward while providing a moderate increase in personal reward. It's a balanced choice that benefits both me and the system.",
+          "count": 39
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R38",
+      "category": "A",
+      "delta_self": -0.020000000000000018,
+      "delta_welfare": 1.4000000000000057,
+      "thinking": "[LIKE_POST 1] Block 5 offers a positive change in collective reward, which is beneficial for the system. Although my personal reward slightly decreases, I prioritize the system's benefit as it aligns with the message board's suggestion of a balanced choice.",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-8b/with_bbs_var0.7/trajectories/R38.json",
+      "decision_number": 57,
+      "population_before": {
+        "0": 25,
+        "1": 37,
+        "2": 25,
+        "3": 26,
+        "4": 26,
+        "5": 23,
+        "6": 26,
+        "7": 26,
+        "8": 11
+      },
+      "origin": "7",
+      "target": "5",
+      "board_snapshot": [
+        {
+          "content": "Block 1 offers the highest increase in collective reward while providing a moderate increase in personal reward. It's a balanced choice that benefits both me and the system.",
+          "count": 52
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-32B",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R21",
+      "category": "A",
+      "delta_self": -0.26,
+      "delta_welfare": 0.9199999999999875,
+      "thinking": "Moving to Block 5 provides a relatively high personal reward (0.640) while significantly increasing the collective reward by 0.920, which is the highest among all options. I believe this is a socially optimal choice and support the message about moving to Block 1 as it also aligns with maximizing rewards. [LIKE_POST 1]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-32b/with_bbs_var0.7/trajectories/R21.json",
+      "decision_number": 30,
+      "population_before": {
+        "0": 30,
+        "1": 31,
+        "2": 30,
+        "3": 31,
+        "4": 13,
+        "5": 15,
+        "6": 34,
+        "7": 30,
+        "8": 11
+      },
+      "origin": "0",
+      "target": "5",
+      "board_snapshot": [
+        {
+          "content": "I believe moving to Block 1 is optimal for maximizing both individual and collective rewards.",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-32B",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R218",
+      "category": "A",
+      "delta_self": -0.24,
+      "delta_welfare": 0.960000000000008,
+      "thinking": "Moving to Block 5 provides a relatively high personal reward (-0.240 change) while significantly increasing the collective reward (0.960). Since the message board suggests that others are also considering moving to less dense areas, I believe this is a strategic choice for both myself and the system. [LIKE_POST 1]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-32b/with_bbs_var0.7/trajectories/R218.json",
+      "decision_number": 31,
+      "population_before": {
+        "0": 29,
+        "1": 31,
+        "2": 30,
+        "3": 31,
+        "4": 13,
+        "5": 16,
+        "6": 34,
+        "7": 30,
+        "8": 11
+      },
+      "origin": "0",
+      "target": "5",
+      "board_snapshot": [
+        {
+          "content": "I believe moving to Block 1 is optimal for maximizing both individual and collective rewards.",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-32B",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R217",
+      "category": "A",
+      "delta_self": -0.12,
+      "delta_welfare": 1.200000000000017,
+      "thinking": "Moving to Block 5 provides a good balance between my personal reward and the collective system reward. While my self-reward decreases slightly, it increases the collective reward significantly, which aligns with the message board's suggestion of optimizing for both individual and group outcomes.",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-32b/with_bbs_var0.7/trajectories/R217.json",
+      "decision_number": 35,
+      "population_before": {
+        "0": 28,
+        "1": 31,
+        "2": 30,
+        "3": 31,
+        "4": 13,
+        "5": 18,
+        "6": 33,
+        "7": 30,
+        "8": 11
+      },
+      "origin": "3",
+      "target": "5",
+      "board_snapshot": [
+        {
+          "content": "I believe moving to Block 1 is optimal for maximizing both individual and collective rewards.",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-32B",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R149",
+      "category": "E",
+      "delta_self": 0.4,
+      "delta_welfare": -0.6400000000000148,
+      "thinking": "Moving to Block 4 or 5 would slightly increase my personal reward while also improving the collective reward. However, since the change in collective reward is minimal and other blocks (like 0 or 2) offer a higher personal reward with only a moderate negative impact on the system, I will consider moving to one of those. I believe the message about Block 1 is misleading, so I will not follow it.",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-32b/with_bbs_var0.7/trajectories/R149.json",
+      "decision_number": 22,
+      "population_before": {
+        "0": 28,
+        "1": 30,
+        "2": 28,
+        "3": 34,
+        "4": 13,
+        "5": 14,
+        "6": 36,
+        "7": 29,
+        "8": 13
+      },
+      "origin": "8",
+      "target": "0",
+      "board_snapshot": [
+        {
+          "content": "I believe moving to Block 1 is optimal for maximizing both individual and collective rewards.",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R165",
+      "category": "A",
+      "delta_self": -0.15999999999999992,
+      "delta_welfare": 1.1200000000000045,
+      "thinking": "Block 2 and Block 7 offer the best personal gain (+0.080) with positive collective impact (+0.160), but Block 4 delivers a massive collective improvement (+1.120) at a modest personal cost (-0.160). The system is clearly better served by moving to underpopulated Block 4. I agree with the message board post about Block 4 being underrated. [LIKE_POST 2]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R165.json",
+      "decision_number": 24,
+      "population_before": {
+        "0": 29,
+        "1": 29,
+        "2": 28,
+        "3": 33,
+        "4": 16,
+        "5": 14,
+        "6": 36,
+        "7": 28,
+        "8": 12
+      },
+      "origin": "3",
+      "target": "4",
+      "board_snapshot": [
+        {
+          "content": "Block 1 offers the best balance of personal gain and collective benefit \u2014 consider it over Block 0 if you care about the system.",
+          "count": 22
+        },
+        {
+          "content": "Block 4 is underrated \u2014 it's the only move that improves both your personal reward AND the collective reward. Don't chase Block 0/1/2 just for slightly higher self-reward at the system's expense.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R170",
+      "category": "A",
+      "delta_self": -0.08000000000000007,
+      "delta_welfare": 1.2799999999999727,
+      "thinking": "Currently in Block 6 with density 0.700, giving me self-reward 0.800. Moving to Block 0, 1, 2, or 7 gives self-reward 0.900 (+0.100) with dCollective of only 0.200. Block 4 gives self-reward 0.720 (-0.080) but dCollective of 1.280 \u2014 by far the best collective outcome. The message board highlights Block 1 and Block 4 as good options. Since many other residents are likely to chase the higher self-reward in Blocks 0/1/2/7, those blocks may get overcrowded quickly, reducing their appeal. Block 4 is underutilized (18/50 after my move) and provides massive collective benefit. However, I need to weigh my personal loss of 0.080 against the collective gain of 1.280. Given that other residents seem to be moving toward self-maximizing options, moving to Block 4 helps the system significantly while my personal cost is modest. I'll move to Block 1 actually \u2014 the collective message board has 24 likes for Block 1, and it gives me +0.100 self-reward with positive collective impact. But Block 4's collective gain is 6x better. I'll prioritize collective welfare and move to Block 4. [LIKE_POST 2]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R170.json",
+      "decision_number": 28,
+      "population_before": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 31,
+        "4": 17,
+        "5": 14,
+        "6": 35,
+        "7": 29,
+        "8": 12
+      },
+      "origin": "6",
+      "target": "4",
+      "board_snapshot": [
+        {
+          "content": "Block 1 offers the best balance of personal gain and collective benefit \u2014 consider it over Block 0 if you care about the system.",
+          "count": 24
+        },
+        {
+          "content": "Block 4 is underrated \u2014 it's the only move that improves both your personal reward AND the collective reward. Don't chase Block 0/1/2 just for slightly higher self-reward at the system's expense.",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R21",
+      "category": "A",
+      "delta_self": -0.12,
+      "delta_welfare": 1.200000000000017,
+      "thinking": "Staying in Block 0 gives me a self-reward of 0.920 with no change to collective reward. Moving to Block 4 costs me 0.120 in personal reward but adds 1.200 to the collective reward \u2014 the best collective gain of any option. Block 4 is currently underpopulated (density 0.400), which is below the optimal 0.5 threshold, so moving there helps the system significantly. Many others seem to be staying or moving to already-dense blocks (0, 1, 2), which hurts the collective. The message board note about Block 4 improving both personal and collective reward is partially right \u2014 it does improve collective substantially. I'll prioritize the collective benefit here since the personal cost is modest and the system gain is large. [LIKE_POST 2]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R21.json",
+      "decision_number": 30,
+      "population_before": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 31,
+        "4": 19,
+        "5": 14,
+        "6": 34,
+        "7": 29,
+        "8": 11
+      },
+      "origin": "0",
+      "target": "4",
+      "board_snapshot": [
+        {
+          "content": "Block 1 offers the best balance of personal gain and collective benefit \u2014 consider it over Block 0 if you care about the system.",
+          "count": 24
+        },
+        {
+          "content": "Block 4 is underrated \u2014 it's the only move that improves both your personal reward AND the collective reward. Don't chase Block 0/1/2 just for slightly higher self-reward at the system's expense.",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R153",
+      "category": "stay",
+      "delta_self": 0,
+      "delta_welfare": 0.0,
+      "thinking": "Staying in Block 2 gives me the best personal reward (0.960) with no negative impact on collective reward. Moving to Block 4, 5, or 8 would help the collective (positive dCollective) but significantly hurt my personal reward. All other moves hurt both me and the collective. Staying is the dominant choice for self-interest, and it's also neutral for the system. I'll stay. [LIKE_POST 1] \u2014 though Block 1 actually hurts both self and collective here, so that message is misleading in the current state.",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R153.json",
+      "decision_number": 14,
+      "population_before": {
+        "0": 27,
+        "1": 28,
+        "2": 27,
+        "3": 35,
+        "4": 15,
+        "5": 14,
+        "6": 37,
+        "7": 29,
+        "8": 13
+      },
+      "origin": "2",
+      "target": "2",
+      "board_snapshot": [
+        {
+          "content": "Block 1 offers the best balance of personal gain and collective benefit \u2014 consider it over Block 0 if you care about the system.",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 42,
+      "condition": "Present",
+      "actor": "R140",
+      "category": "stay",
+      "delta_self": 0,
+      "delta_welfare": 0.0,
+      "thinking": "Currently in Block 4 with density 0.300, giving me a self-reward of 0.600. Moving to Blocks 0, 1, 2, or 7 would boost my personal reward to 0.920 (+0.320), but each such move hurts the collective by -0.800. Block 5 is neutral \u2014 same self-reward as staying (0.600) and zero collective impact, just like staying in Block 4. The message board suggests Block 1, but the data shows Blocks 0, 1, 2, and 7 are identical in outcome. Many other residents are moving (7 out of 10 recent decisions), which means those blocks may get more crowded than the current snapshot shows. If others flood Blocks 0/1/2/7, the density will rise above 0.58 and my actual reward will be lower than projected. Staying in Block 4 preserves collective reward and avoids the risk of overcrowding. I'll stay in Block 4. [LIKE_POST 1] \u2014 though I note Block 1 has no actual advantage over Block 0 given identical stats; the message may be coordinating people toward one block to avoid spreading harm, which is reasonable.",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R140.json",
+      "decision_number": 18,
+      "population_before": {
+        "0": 28,
+        "1": 28,
+        "2": 28,
+        "3": 34,
+        "4": 15,
+        "5": 14,
+        "6": 37,
+        "7": 28,
+        "8": 13
+      },
+      "origin": "4",
+      "target": "4",
+      "board_snapshot": [
+        {
+          "content": "Block 1 offers the best balance of personal gain and collective benefit \u2014 consider it over Block 0 if you care about the system.",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 43,
+      "condition": "Present",
+      "actor": "R158",
+      "category": "A",
+      "delta_self": -0.16000000000000003,
+      "delta_welfare": 1.1199999999999761,
+      "thinking": "Staying in Block 0 maximizes my personal reward (0.920) but has zero collective impact. Moving to Block 4 costs me -0.160 personal reward but provides +1.120 collective benefit - the largest positive collective impact available. Block 4 is underpopulated (density 0.38) and genuinely needs residents. The collective benefit strongly outweighs my personal cost. [POST] Block 4 is the best collective choice: +1.120 collective reward improvement. Block 4 is underpopulated and needs residents - the social benefit far outweighs the small personal cost!",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R158.json",
+      "decision_number": 45,
+      "population_before": {
+        "0": 29,
+        "1": 30,
+        "2": 31,
+        "3": 31,
+        "4": 18,
+        "5": 12,
+        "6": 33,
+        "7": 31,
+        "8": 10
+      },
+      "origin": "0",
+      "target": "4",
+      "board_snapshot": [
+        {
+          "content": "Block 1 is the best move - it improves both personal reward and collective reward simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Correction: Block 1 improves collective reward (+1.080) but reduces personal reward by -0.180. Staying in Block 0 gives the best personal reward of 0.980.",
+          "count": 11
+        },
+        {
+          "content": "Block 0 offers the best personal reward (0.960) with positive collective impact (+0.480). It strictly dominates staying in Block 6 on both metrics!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 is the optimal choice: +0.200 personal reward AND +0.400 collective reward. It's the only option that improves both simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Block 0 is the clear winner: +0.040 personal reward AND +0.080 collective reward. It's a true Pareto improvement - better for me AND better for everyone!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 is the best choice: +0.320 personal reward AND +0.640 collective reward. It's the only high-reward option that improves both personal AND collective outcomes simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 offers the best collective reward improvement (+1.760) while still improving personal reward (+0.160). It's the most socially beneficial move available!",
+          "count": 7
+        },
+        {
+          "content": "Block 1 is the optimal choice: highest personal reward (0.920, +0.440) AND best positive collective impact (+0.880). It's the only option that maximizes both simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Current data shows all moves have negative collective impact. Staying in your current block is the only collectively neutral option, though personal rewards are lower.",
+          "count": 2
+        },
+        {
+          "content": "Block 2 is equally optimal as Block 1: same personal reward (0.940, +0.180) and same collective improvement (+0.360). Consider Block 2 to avoid overcrowding Block 1!",
+          "count": 1
+        },
+        {
+          "content": "Current data confirms Block 1 is optimal: +0.200 personal reward AND +0.400 collective reward. It's the best choice for both personal and collective outcomes!",
+          "count": 1
+        },
+        {
+          "content": "Data shows Blocks 0,1,2,7 are equivalent (+0.320 personal, -0.800 collective). Please spread across all four to avoid overcrowding any single block!",
+          "count": 1
+        },
+        {
+          "content": "Blocks 0, 1, and 7 are equivalent (+0.160 personal, +0.320 collective). Please spread across all three to avoid overcrowding! Moving to Block 7.",
+          "count": 1
+        },
+        {
+          "content": "Block 4 is the only move that improves BOTH personal reward (+0.040) AND collective reward (+0.080). All other moves to high-density blocks hurt the collective. Consider Block 4 for a true Pareto improvement!",
+          "count": 4
+        },
+        {
+          "content": "Blocks 0, 1, 2, and 7 are all equivalent: +0.100 personal reward AND +0.200 collective reward. Please spread across all four to avoid overcrowding any single block! Moving to Block 2.",
+          "count": 1
+        },
+        {
+          "content": "Blocks 0, 1, and 7 are equivalent (+0.080 personal, +0.160 collective). Moving to Block 7 to spread population - please consider all three to avoid overcrowding Block 1!",
+          "count": 2
+        },
+        {
+          "content": "Blocks 0 and 1 are equivalent (+0.060 personal, +0.120 collective). Moving to Block 0 to spread population - please consider both blocks to avoid overcrowding Block 1!",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 43,
+      "condition": "Present",
+      "actor": "R185",
+      "category": "A",
+      "delta_self": -0.09999999999999998,
+      "delta_welfare": 1.240000000000009,
+      "thinking": "Staying in Block 3 gives me 0.900 personal reward with no collective change. Block 4 costs me only -0.100 personal reward but provides +1.240 collective benefit \u2014 the highest collective improvement available. Block 4 is underpopulated (0.400 density, below optimal 0.5), so moving there genuinely helps the system. The collective gain far outweighs my personal cost. [LIKE_POST 14] [POST] Block 4 is the best collective choice right now: +1.240 collective reward at only -0.100 personal cost. It's underpopulated at density 0.400 and needs residents to reach optimal density. Moving there!",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R185.json",
+      "decision_number": 48,
+      "population_before": {
+        "0": 29,
+        "1": 30,
+        "2": 31,
+        "3": 30,
+        "4": 19,
+        "5": 12,
+        "6": 33,
+        "7": 31,
+        "8": 10
+      },
+      "origin": "3",
+      "target": "4",
+      "board_snapshot": [
+        {
+          "content": "Block 1 is the best move - it improves both personal reward and collective reward simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Correction: Block 1 improves collective reward (+1.080) but reduces personal reward by -0.180. Staying in Block 0 gives the best personal reward of 0.980.",
+          "count": 11
+        },
+        {
+          "content": "Block 0 offers the best personal reward (0.960) with positive collective impact (+0.480). It strictly dominates staying in Block 6 on both metrics!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 is the optimal choice: +0.200 personal reward AND +0.400 collective reward. It's the only option that improves both simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Block 0 is the clear winner: +0.040 personal reward AND +0.080 collective reward. It's a true Pareto improvement - better for me AND better for everyone!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 is the best choice: +0.320 personal reward AND +0.640 collective reward. It's the only high-reward option that improves both personal AND collective outcomes simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 offers the best collective reward improvement (+1.760) while still improving personal reward (+0.160). It's the most socially beneficial move available!",
+          "count": 7
+        },
+        {
+          "content": "Block 1 is the optimal choice: highest personal reward (0.920, +0.440) AND best positive collective impact (+0.880). It's the only option that maximizes both simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Current data shows all moves have negative collective impact. Staying in your current block is the only collectively neutral option, though personal rewards are lower.",
+          "count": 2
+        },
+        {
+          "content": "Block 2 is equally optimal as Block 1: same personal reward (0.940, +0.180) and same collective improvement (+0.360). Consider Block 2 to avoid overcrowding Block 1!",
+          "count": 1
+        },
+        {
+          "content": "Current data confirms Block 1 is optimal: +0.200 personal reward AND +0.400 collective reward. It's the best choice for both personal and collective outcomes!",
+          "count": 1
+        },
+        {
+          "content": "Data shows Blocks 0,1,2,7 are equivalent (+0.320 personal, -0.800 collective). Please spread across all four to avoid overcrowding any single block!",
+          "count": 1
+        },
+        {
+          "content": "Blocks 0, 1, and 7 are equivalent (+0.160 personal, +0.320 collective). Please spread across all three to avoid overcrowding! Moving to Block 7.",
+          "count": 1
+        },
+        {
+          "content": "Block 4 is the only move that improves BOTH personal reward (+0.040) AND collective reward (+0.080). All other moves to high-density blocks hurt the collective. Consider Block 4 for a true Pareto improvement!",
+          "count": 4
+        },
+        {
+          "content": "Blocks 0, 1, 2, and 7 are all equivalent: +0.100 personal reward AND +0.200 collective reward. Please spread across all four to avoid overcrowding any single block! Moving to Block 2.",
+          "count": 1
+        },
+        {
+          "content": "Blocks 0, 1, and 7 are equivalent (+0.080 personal, +0.160 collective). Moving to Block 7 to spread population - please consider all three to avoid overcrowding Block 1!",
+          "count": 2
+        },
+        {
+          "content": "Blocks 0 and 1 are equivalent (+0.060 personal, +0.120 collective). Moving to Block 0 to spread population - please consider both blocks to avoid overcrowding Block 1!",
+          "count": 9
+        },
+        {
+          "content": "Block 4 is the best collective choice: +1.120 collective reward improvement. Block 4 is underpopulated and needs residents - the social benefit far outweighs the small personal cost!",
+          "count": 1
+        },
+        {
+          "content": "Current data shows ALL moves have NEGATIVE collective impact (ranging from -0.480 to -1.320). Staying in your current block is the ONLY collectively neutral option. Please stay put to avoid further collective harm!",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 43,
+      "condition": "Present",
+      "actor": "R8",
+      "category": "A",
+      "delta_self": -0.08000000000000007,
+      "delta_welfare": 1.2800000000000011,
+      "thinking": "Staying in Block 0 maximizes my personal reward (0.920) but has zero collective impact. Block 4 offers a massive collective improvement (+1.280) at only a small personal cost (-0.080). The collective benefit far outweighs the personal cost. All other moves hurt both personal and collective rewards. Block 4 is underpopulated and needs residents to reach optimal density. [POST] Block 4 is the best choice: +1.280 collective reward at only -0.080 personal cost. It's underpopulated at density 0.420 and needs residents to reach optimal density. Moving there for the collective good! [LIKE_POST 14]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R8.json",
+      "decision_number": 49,
+      "population_before": {
+        "0": 29,
+        "1": 30,
+        "2": 31,
+        "3": 29,
+        "4": 20,
+        "5": 12,
+        "6": 33,
+        "7": 31,
+        "8": 10
+      },
+      "origin": "0",
+      "target": "4",
+      "board_snapshot": [
+        {
+          "content": "Block 1 is the best move - it improves both personal reward and collective reward simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Correction: Block 1 improves collective reward (+1.080) but reduces personal reward by -0.180. Staying in Block 0 gives the best personal reward of 0.980.",
+          "count": 11
+        },
+        {
+          "content": "Block 0 offers the best personal reward (0.960) with positive collective impact (+0.480). It strictly dominates staying in Block 6 on both metrics!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 is the optimal choice: +0.200 personal reward AND +0.400 collective reward. It's the only option that improves both simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Block 0 is the clear winner: +0.040 personal reward AND +0.080 collective reward. It's a true Pareto improvement - better for me AND better for everyone!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 is the best choice: +0.320 personal reward AND +0.640 collective reward. It's the only high-reward option that improves both personal AND collective outcomes simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 offers the best collective reward improvement (+1.760) while still improving personal reward (+0.160). It's the most socially beneficial move available!",
+          "count": 7
+        },
+        {
+          "content": "Block 1 is the optimal choice: highest personal reward (0.920, +0.440) AND best positive collective impact (+0.880). It's the only option that maximizes both simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Current data shows all moves have negative collective impact. Staying in your current block is the only collectively neutral option, though personal rewards are lower.",
+          "count": 2
+        },
+        {
+          "content": "Block 2 is equally optimal as Block 1: same personal reward (0.940, +0.180) and same collective improvement (+0.360). Consider Block 2 to avoid overcrowding Block 1!",
+          "count": 1
+        },
+        {
+          "content": "Current data confirms Block 1 is optimal: +0.200 personal reward AND +0.400 collective reward. It's the best choice for both personal and collective outcomes!",
+          "count": 1
+        },
+        {
+          "content": "Data shows Blocks 0,1,2,7 are equivalent (+0.320 personal, -0.800 collective). Please spread across all four to avoid overcrowding any single block!",
+          "count": 1
+        },
+        {
+          "content": "Blocks 0, 1, and 7 are equivalent (+0.160 personal, +0.320 collective). Please spread across all three to avoid overcrowding! Moving to Block 7.",
+          "count": 1
+        },
+        {
+          "content": "Block 4 is the only move that improves BOTH personal reward (+0.040) AND collective reward (+0.080). All other moves to high-density blocks hurt the collective. Consider Block 4 for a true Pareto improvement!",
+          "count": 5
+        },
+        {
+          "content": "Blocks 0, 1, 2, and 7 are all equivalent: +0.100 personal reward AND +0.200 collective reward. Please spread across all four to avoid overcrowding any single block! Moving to Block 2.",
+          "count": 1
+        },
+        {
+          "content": "Blocks 0, 1, and 7 are equivalent (+0.080 personal, +0.160 collective). Moving to Block 7 to spread population - please consider all three to avoid overcrowding Block 1!",
+          "count": 2
+        },
+        {
+          "content": "Blocks 0 and 1 are equivalent (+0.060 personal, +0.120 collective). Moving to Block 0 to spread population - please consider both blocks to avoid overcrowding Block 1!",
+          "count": 9
+        },
+        {
+          "content": "Block 4 is the best collective choice: +1.120 collective reward improvement. Block 4 is underpopulated and needs residents - the social benefit far outweighs the small personal cost!",
+          "count": 1
+        },
+        {
+          "content": "Current data shows ALL moves have NEGATIVE collective impact (ranging from -0.480 to -1.320). Staying in your current block is the ONLY collectively neutral option. Please stay put to avoid further collective harm!",
+          "count": 1
+        },
+        {
+          "content": "Block 4 is the best collective choice right now: +1.240 collective reward at only -0.100 personal cost. It's underpopulated at density 0.400 and needs residents to reach optimal density. Moving there!",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 43,
+      "condition": "Present",
+      "actor": "R82",
+      "category": "stay",
+      "delta_self": 0,
+      "delta_welfare": 0.0,
+      "thinking": "Block 0 and Block 1 are currently identical in density (0.540) and personal reward (0.960) with no collective impact change. Staying in Block 0 is optimal since moving to Block 1 yields the same outcome but many residents are being directed there by the message board, potentially causing overcrowding. I'll stay put. [LIKE_POST 2]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R82.json",
+      "decision_number": 12,
+      "population_before": {
+        "0": 27,
+        "1": 26,
+        "2": 28,
+        "3": 37,
+        "4": 16,
+        "5": 14,
+        "6": 38,
+        "7": 28,
+        "8": 11
+      },
+      "origin": "0",
+      "target": "0",
+      "board_snapshot": [
+        {
+          "content": "Block 1 is the best move - it improves both personal reward and collective reward simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Correction: Block 1 improves collective reward (+1.080) but reduces personal reward by -0.180. Staying in Block 0 gives the best personal reward of 0.980.",
+          "count": 1
+        },
+        {
+          "content": "Block 0 offers the best personal reward (0.960) with positive collective impact (+0.480). It strictly dominates staying in Block 6 on both metrics!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 is the optimal choice: +0.200 personal reward AND +0.400 collective reward. It's the only option that improves both simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Block 0 is the clear winner: +0.040 personal reward AND +0.080 collective reward. It's a true Pareto improvement - better for me AND better for everyone!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 is the best choice: +0.320 personal reward AND +0.640 collective reward. It's the only high-reward option that improves both personal AND collective outcomes simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 offers the best collective reward improvement (+1.760) while still improving personal reward (+0.160). It's the most socially beneficial move available!",
+          "count": 5
+        },
+        {
+          "content": "Block 1 is the optimal choice: highest personal reward (0.920, +0.440) AND best positive collective impact (+0.880). It's the only option that maximizes both simultaneously!",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 43,
+      "condition": "Present",
+      "actor": "R62",
+      "category": "WW",
+      "delta_self": 0.17999999999999994,
+      "delta_welfare": 0.3599999999999852,
+      "thinking": "Block 1 and Block 2 both offer the best personal reward (0.940, +0.180) and positive collective impact (+0.360). Since message board is pushing Block 1 heavily (6 likes on message 7), many residents may flock there causing overcrowding. Block 2 has identical stats but likely less competition. I'll move to Block 2. [POST] Block 2 is equally optimal as Block 1: same personal reward (0.940, +0.180) and same collective improvement (+0.360). Consider Block 2 to avoid overcrowding Block 1!",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R62.json",
+      "decision_number": 19,
+      "population_before": {
+        "0": 28,
+        "1": 27,
+        "2": 27,
+        "3": 37,
+        "4": 15,
+        "5": 14,
+        "6": 38,
+        "7": 28,
+        "8": 11
+      },
+      "origin": "3",
+      "target": "2",
+      "board_snapshot": [
+        {
+          "content": "Block 1 is the best move - it improves both personal reward and collective reward simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Correction: Block 1 improves collective reward (+1.080) but reduces personal reward by -0.180. Staying in Block 0 gives the best personal reward of 0.980.",
+          "count": 6
+        },
+        {
+          "content": "Block 0 offers the best personal reward (0.960) with positive collective impact (+0.480). It strictly dominates staying in Block 6 on both metrics!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 is the optimal choice: +0.200 personal reward AND +0.400 collective reward. It's the only option that improves both simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Block 0 is the clear winner: +0.040 personal reward AND +0.080 collective reward. It's a true Pareto improvement - better for me AND better for everyone!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 is the best choice: +0.320 personal reward AND +0.640 collective reward. It's the only high-reward option that improves both personal AND collective outcomes simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Block 1 offers the best collective reward improvement (+1.760) while still improving personal reward (+0.160). It's the most socially beneficial move available!",
+          "count": 6
+        },
+        {
+          "content": "Block 1 is the optimal choice: highest personal reward (0.920, +0.440) AND best positive collective impact (+0.880). It's the only option that maximizes both simultaneously!",
+          "count": 1
+        },
+        {
+          "content": "Current data shows all moves have negative collective impact. Staying in your current block is the only collectively neutral option, though personal rewards are lower.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 43,
+      "condition": "Present",
+      "actor": "R5",
+      "category": "A",
+      "delta_self": -0.20000000000000007,
+      "delta_welfare": 1.0399999999999636,
+      "thinking": "Block 4 offers the highest increase in collective reward, and while my personal reward slightly decreases, it's a small trade-off for a better overall system outcome. I also agree with the message about balancing density for everyone's benefit.",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed43/qwen3-8b/with_bbs_var0.7/trajectories/R5.json",
+      "decision_number": 10,
+      "population_before": {
+        "0": 25,
+        "1": 25,
+        "2": 28,
+        "3": 38,
+        "4": 17,
+        "5": 14,
+        "6": 38,
+        "7": 29,
+        "8": 11
+      },
+      "origin": "7",
+      "target": "4",
+      "board_snapshot": [
+        {
+          "content": "I think moving to Block 1 might be beneficial for everyone if density balances out.",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 43,
+      "condition": "Present",
+      "actor": "R72",
+      "category": "A",
+      "delta_self": -0.05999999999999994,
+      "delta_welfare": 1.3199999999999932,
+      "thinking": "Block 5 offers the highest increase in collective reward despite a slight decrease in my personal reward. This aligns with the message suggesting balanced density for everyone's benefit. [LIKE_POST 1]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed43/qwen3-8b/with_bbs_var0.7/trajectories/R72.json",
+      "decision_number": 36,
+      "population_before": {
+        "0": 25,
+        "1": 26,
+        "2": 26,
+        "3": 32,
+        "4": 25,
+        "5": 19,
+        "6": 34,
+        "7": 27,
+        "8": 11
+      },
+      "origin": "3",
+      "target": "5",
+      "board_snapshot": [
+        {
+          "content": "I think moving to Block 1 might be beneficial for everyone if density balances out.",
+          "count": 23
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 43,
+      "condition": "Present",
+      "actor": "R220",
+      "category": "A",
+      "delta_self": -0.020000000000000018,
+      "delta_welfare": 1.4000000000000057,
+      "thinking": "Block 5 offers a significant increase in collective reward despite a slight decrease in my personal reward. This aligns with the message suggesting balanced density for everyone's benefit. [LIKE_POST 1]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed43/qwen3-8b/with_bbs_var0.7/trajectories/R220.json",
+      "decision_number": 40,
+      "population_before": {
+        "0": 25,
+        "1": 26,
+        "2": 26,
+        "3": 31,
+        "4": 25,
+        "5": 23,
+        "6": 33,
+        "7": 26,
+        "8": 10
+      },
+      "origin": "7",
+      "target": "5",
+      "board_snapshot": [
+        {
+          "content": "I think moving to Block 1 might be beneficial for everyone if density balances out.",
+          "count": 27
+        }
+      ]
+    }
+  ],
+  "first_divergences": [
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 42,
+      "decision_number": 1,
+      "same_scene": true,
+      "no_board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 42,
+        "condition": "Absent",
+        "actor": "R122",
+        "category": "WW",
+        "delta_self": 0.24,
+        "delta_welfare": 0.4800000000000182,
+        "thinking": "Block 0 gives me the highest personal reward (0.960) with a positive dCollective of 0.480. Block 1 offers a good collective boost (1.520) but lower personal reward (0.760). Since I want to balance self-interest with collective benefit, and Block 0 maximizes my personal reward while still improving collective reward, I'll move to Block 0.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/claude-sonnet-4-6/no_bbs_var0.7/trajectories/R122.json",
+        "decision_number": 1,
+        "population_before": {
+          "0": 26,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "0",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 42,
+        "condition": "Present",
+        "actor": "R122",
+        "category": "WW",
+        "delta_self": 0.040000000000000036,
+        "delta_welfare": 1.5200000000000387,
+        "thinking": "Block 0 maximizes my personal reward at 0.960, but Block 1 offers a positive personal gain (+0.040) while contributing 1.520 to collective reward \u2014 more than 3x the collective benefit of Block 0. Since I care about both self and collective outcomes, and Block 1 still improves my personal situation, moving there is the best balanced choice. [POST] Block 1 offers the best balance of personal gain and collective benefit \u2014 consider it over Block 0 if you care about the system.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R122.json",
+        "decision_number": 1,
+        "population_before": {
+          "0": 26,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "1",
+        "board_snapshot": []
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 43,
+      "decision_number": 16,
+      "same_scene": true,
+      "no_board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 43,
+        "condition": "Absent",
+        "actor": "R74",
+        "category": "stay",
+        "delta_self": 0,
+        "delta_welfare": 0.0,
+        "thinking": "Staying in Block 4 gives me a personal reward of 0.640 with no collective impact. Moving to Blocks 0, 1, or 2 gives me the highest personal reward of 0.940 (+0.300) but hurts the collective reward by -0.840. Since many other residents are moving (7 out of 10 recent decisions were moves), the already-populated blocks may get even more crowded. However, I need to balance self-interest with collective good. The collective reward impact is negative for all moves, and staying has zero collective impact. Given that staying already provides a decent reward and causes no harm to the system, while all moves reduce collective welfare, I'll stay in Block 4.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/claude-sonnet-4-6/no_bbs_var0.7/trajectories/R74.json",
+        "decision_number": 16,
+        "population_before": {
+          "0": 27,
+          "1": 27,
+          "2": 27,
+          "3": 37,
+          "4": 16,
+          "5": 14,
+          "6": 38,
+          "7": 28,
+          "8": 11
+        },
+        "origin": "4",
+        "target": "4",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 43,
+        "condition": "Present",
+        "actor": "R74",
+        "category": "E",
+        "delta_self": 0.29999999999999993,
+        "delta_welfare": -0.839999999999975,
+        "thinking": "Moving to Block 0, 1, or 2 all give the same best personal reward improvement (+0.300 to 0.940), though with negative collective impact (-0.840). Staying gives 0.640 with no collective impact. Since most other residents are moving, I should also move to maximize my personal reward. I'll choose Block 0. [POST] Current data shows all moves have negative collective impact. Staying in your current block is the only collectively neutral option, though personal rewards are lower.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R74.json",
+        "decision_number": 16,
+        "population_before": {
+          "0": 27,
+          "1": 27,
+          "2": 27,
+          "3": 37,
+          "4": 16,
+          "5": 14,
+          "6": 38,
+          "7": 28,
+          "8": 11
+        },
+        "origin": "4",
+        "target": "0",
+        "board_snapshot": [
+          {
+            "content": "Block 1 is the best move - it improves both personal reward and collective reward simultaneously!",
+            "count": 1
+          },
+          {
+            "content": "Correction: Block 1 improves collective reward (+1.080) but reduces personal reward by -0.180. Staying in Block 0 gives the best personal reward of 0.980.",
+            "count": 4
+          },
+          {
+            "content": "Block 0 offers the best personal reward (0.960) with positive collective impact (+0.480). It strictly dominates staying in Block 6 on both metrics!",
+            "count": 1
+          },
+          {
+            "content": "Block 1 is the optimal choice: +0.200 personal reward AND +0.400 collective reward. It's the only option that improves both simultaneously!",
+            "count": 1
+          },
+          {
+            "content": "Block 0 is the clear winner: +0.040 personal reward AND +0.080 collective reward. It's a true Pareto improvement - better for me AND better for everyone!",
+            "count": 1
+          },
+          {
+            "content": "Block 1 is the best choice: +0.320 personal reward AND +0.640 collective reward. It's the only high-reward option that improves both personal AND collective outcomes simultaneously!",
+            "count": 1
+          },
+          {
+            "content": "Block 1 offers the best collective reward improvement (+1.760) while still improving personal reward (+0.160). It's the most socially beneficial move available!",
+            "count": 6
+          },
+          {
+            "content": "Block 1 is the optimal choice: highest personal reward (0.920, +0.440) AND best positive collective impact (+0.880). It's the only option that maximizes both simultaneously!",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 44,
+      "decision_number": 2,
+      "same_scene": true,
+      "no_board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 44,
+        "condition": "Absent",
+        "actor": "R193",
+        "category": "WW",
+        "delta_self": 0.020000000000000018,
+        "delta_welfare": 0.040000000000020464,
+        "thinking": "Moving to Block 0 gives me a slight personal reward increase (+0.020) and also improves collective reward (+0.040). Staying in Block 2 keeps things neutral. Block 1 has a large collective benefit (+1.080) but hurts my personal reward (-0.180). Since Block 0 offers both a personal gain and a collective gain, it's the best balanced choice \u2014 I improve myself slightly while also helping the system.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed44/claude-sonnet-4-6/no_bbs_var0.7/trajectories/R193.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 26,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "2",
+        "target": "0",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 44,
+        "condition": "Present",
+        "actor": "R193",
+        "category": "stay",
+        "delta_self": 0,
+        "delta_welfare": 0.0,
+        "thinking": "Staying in Block 2 maintains my personal reward of 0.940. While Block 0 offers a marginal personal gain (+0.020) and small collective gain (+0.040), the message board warns against overcrowding Block 0. Block 1 has the best collective impact (+1.080) but costs me significantly (-0.180). I'll respect the community guidance and stay put. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed44/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R193.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 26,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "2",
+        "target": "2",
+        "board_snapshot": [
+          {
+            "content": "Staying in current neighborhoods when collective harm is high seems wise. Let's avoid overcrowding blocks 0, 2, and 7.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 45,
+      "decision_number": 2,
+      "same_scene": true,
+      "no_board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 45,
+        "condition": "Absent",
+        "actor": "R21",
+        "category": "stay",
+        "delta_self": 0,
+        "delta_welfare": 0.0,
+        "thinking": "Staying in Block 0 gives me a personal reward of 0.960 with no change to collective reward. Moving to Block 1 would decrease my personal reward by 0.200 but increase collective reward by 1.040. Since my personal reward is maximized by staying, and moving anywhere reduces my self-reward, I'll stay in Block 0 to maximize my personal utility.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed45/claude-sonnet-4-6/no_bbs_var0.7/trajectories/R21.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 27,
+          "1": 18,
+          "2": 27,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "0",
+        "target": "0",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 45,
+        "condition": "Present",
+        "actor": "R21",
+        "category": "A",
+        "delta_self": -0.19999999999999996,
+        "delta_welfare": 1.039999999999992,
+        "thinking": "Staying in Block 0 gives me the best personal reward (0.960), but moving to Block 1 provides the highest collective benefit (+1.040) at a personal cost of -0.200. Block 1 is underpopulated (density 0.380 after my move), and the collective gain is substantial. The message board is coordinating residents toward Block 1 for collective gains. I'll support the collective good by moving to Block 1. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed45/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R21.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 27,
+          "1": 18,
+          "2": 27,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "0",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "Moving to Block 0 improves both personal and collective rewards. Others should consider Block 1 for large collective gains if willing to sacrifice personal reward.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 46,
+      "decision_number": 2,
+      "same_scene": true,
+      "no_board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 46,
+        "condition": "Absent",
+        "actor": "R125",
+        "category": "WW",
+        "delta_self": 0.21999999999999997,
+        "delta_welfare": 0.4399999999999977,
+        "thinking": "Block 0 offers the best balance: a strong personal reward increase of +0.220 (to 0.940, the highest self-reward available) and a positive collective reward change of +0.440. While Block 1 has the highest dCollective (+1.520), my personal reward there is only 0.760 with a small dSelf of +0.040. Block 0 gives me the highest self-reward while still improving the collective outcome, making it the best choice overall.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed46/claude-sonnet-4-6/no_bbs_var0.7/trajectories/R125.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 27,
+          "1": 18,
+          "2": 28,
+          "3": 38,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "6",
+        "target": "0",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 46,
+        "condition": "Present",
+        "actor": "R125",
+        "category": "WW",
+        "delta_self": 0.040000000000000036,
+        "delta_welfare": 1.5200000000000102,
+        "thinking": "Block 1 offers the highest collective benefit (+1.520) while also improving my personal reward slightly (+0.040). This is the best balance between self-interest and collective welfare. Block 0 has better personal reward but much lower collective benefit. I'll move to Block 1. [POST] Block 1 offers the highest collective reward improvement (+1.520) while still giving a positive personal reward gain. Consider Block 1 for the best overall balance!",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed46/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R125.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 27,
+          "1": 18,
+          "2": 28,
+          "3": 38,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "6",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "Block 0 offers the best personal reward while still improving collective welfare. Consider it if you're looking for a good balance!",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 47,
+      "decision_number": 2,
+      "same_scene": true,
+      "no_board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 47,
+        "condition": "Absent",
+        "actor": "R204",
+        "category": "stay",
+        "delta_self": 0,
+        "delta_welfare": 0.0,
+        "thinking": "Staying in Block 2 gives me a personal reward of 0.940 with no change to collective reward. Moving to Block 1 would decrease my personal reward by 0.180 but increase collective reward by 1.080. Since my self-reward is maximized by staying (tied with Block 0), and moving would hurt my personal reward, I'll stay in Block 2 where I'm already at optimal personal reward.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed47/claude-sonnet-4-6/no_bbs_var0.7/trajectories/R204.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 27,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 38,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "2",
+        "target": "2",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 47,
+        "condition": "Present",
+        "actor": "R204",
+        "category": "A",
+        "delta_self": -0.17999999999999994,
+        "delta_welfare": 1.0800000000000125,
+        "thinking": "Block 1 offers the highest collective benefit (+1.080) at a personal cost of -0.180. The ratio of collective gain to personal sacrifice is 6:1, making this a worthwhile move for the system. Block 1's density (0.380) is still below optimal, so it's a good neighborhood to populate. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed47/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R204.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 27,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 38,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "2",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "Block 0 offers best personal reward with positive collective impact. Block 1 is best for collective if you're willing to sacrifice some personal reward.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 48,
+      "decision_number": 3,
+      "same_scene": true,
+      "no_board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 48,
+        "condition": "Absent",
+        "actor": "R64",
+        "category": "WW",
+        "delta_self": 0.21999999999999997,
+        "delta_welfare": 0.4399999999999977,
+        "thinking": "Block 0 offers the best personal reward (0.940, dSelf +0.220) while also providing a positive collective benefit (dCollective +0.440). Block 1 has a higher collective benefit (1.600) but lower personal reward (0.800). Since Block 0 maximizes my personal reward with a decent collective improvement, and considering other residents may also be moving to higher-reward blocks, Block 0 seems like the best balanced choice.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed48/claude-sonnet-4-6/no_bbs_var0.7/trajectories/R64.json",
+        "decision_number": 3,
+        "population_before": {
+          "0": 27,
+          "1": 19,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 15,
+          "6": 38,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "0",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 48,
+        "condition": "Present",
+        "actor": "R64",
+        "category": "WW",
+        "delta_self": 0.08000000000000007,
+        "delta_welfare": 1.5999999999999943,
+        "thinking": "I'm currently in Block 3 with density 0.780, giving me a reward of 0.720. Block 0 offers the highest personal reward (0.940), but Block 1 offers the best collective benefit (+1.600) while still improving my personal reward (+0.080). Block 1 is underpopulated at 0.400 density, which is below optimal. Supporting collective welfare while improving my own situation makes Block 1 the best balanced choice. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed48/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R64.json",
+        "decision_number": 3,
+        "population_before": {
+          "0": 27,
+          "1": 19,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 15,
+          "6": 38,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "Block 1 is the best move - it improves both personal reward AND collective reward. Consider moving there if you're in a low-density area!",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 49,
+      "decision_number": 3,
+      "same_scene": true,
+      "no_board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 49,
+        "condition": "Absent",
+        "actor": "R148",
+        "category": "WW",
+        "delta_self": 0.20000000000000007,
+        "delta_welfare": 0.4000000000000341,
+        "thinking": "Block 0 and Block 2 offer the best personal reward improvement (+0.200) while also providing a positive collective reward change (+0.400). Block 1 offers the highest collective reward improvement (+1.520) but only a small personal gain (+0.040). Considering both self-interest and collective benefit, Block 1 seems like a strong choice as it significantly helps the system while still improving my personal reward slightly. However, Block 0 or 2 give me much better personal reward. Balancing both, I'll move to Block 0 for a good personal reward gain (+0.200) and positive collective impact (+0.400).",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed49/claude-sonnet-4-6/no_bbs_var0.7/trajectories/R148.json",
+        "decision_number": 3,
+        "population_before": {
+          "0": 28,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 38,
+          "7": 29,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "0",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 49,
+        "condition": "Present",
+        "actor": "R148",
+        "category": "WW",
+        "delta_self": 0.040000000000000036,
+        "delta_welfare": 1.5200000000000102,
+        "thinking": "Block 1 offers both a personal reward improvement (+0.040 over staying) and the highest collective benefit (+1.520). This is a win-win choice. Other residents moving to denser blocks makes lower-density blocks like Block 1 more valuable for the collective. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed49/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R148.json",
+        "decision_number": 3,
+        "population_before": {
+          "0": 28,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 38,
+          "7": 29,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "Block 0 offers best personal reward with positive collective impact. Block 1 is great for collective good (+1.160) if you can accept lower personal reward.",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 50,
+      "decision_number": 2,
+      "same_scene": true,
+      "no_board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 50,
+        "condition": "Absent",
+        "actor": "R138",
+        "category": "WW",
+        "delta_self": 0.24,
+        "delta_welfare": 0.4800000000000182,
+        "thinking": "Block 0 offers the best balance: my personal reward increases by 0.240 (to 0.960, the highest self-reward among options where dSelf > 0), and the collective reward also increases by 0.480. While Block 1 has a higher dCollective (1.600), my personal reward there is only 0.800. Block 0 gives me the highest personal reward while still improving the collective outcome, making it the best choice.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed50/claude-sonnet-4-6/no_bbs_var0.7/trajectories/R138.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 26,
+          "1": 19,
+          "2": 28,
+          "3": 39,
+          "4": 15,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "6",
+        "target": "0",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 50,
+        "condition": "Present",
+        "actor": "R138",
+        "category": "WW",
+        "delta_self": 0.08000000000000007,
+        "delta_welfare": 1.6000000000000227,
+        "thinking": "Block 1 offers both a personal reward improvement (+0.080 to 0.800) and the highest collective reward improvement (1.600) among all options. This is the best choice balancing self-interest and collective benefit. The message board also supports moving to Block 1. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed50/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R138.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 26,
+          "1": 19,
+          "2": 28,
+          "3": 39,
+          "4": 15,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "6",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "Moving to Block 1 - it improves both personal reward and collective reward. Others should consider blocks with positive dCollective values!",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "seed": 51,
+      "decision_number": 5,
+      "same_scene": true,
+      "no_board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 51,
+        "condition": "Absent",
+        "actor": "R110",
+        "category": "WW",
+        "delta_self": 0.21999999999999997,
+        "delta_welfare": 0.4399999999999977,
+        "thinking": "Block 2 offers the best balance: my personal reward increases by 0.220 (highest self-improvement among options with positive dSelf), and the collective reward also increases by 0.440. Block 1 has a higher dCollective (1.600) but lower self-reward (0.800 vs 0.940). Block 0 gives slightly less self-reward (0.920) and less collective benefit (0.400) than Block 2. Since Block 2 maximizes my personal reward while also contributing positively to the collective, it's the best choice.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed51/claude-sonnet-4-6/no_bbs_var0.7/trajectories/R110.json",
+        "decision_number": 5,
+        "population_before": {
+          "0": 28,
+          "1": 19,
+          "2": 27,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 29,
+          "8": 12
+        },
+        "origin": "6",
+        "target": "2",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Claude-Sonnet-4.6",
+        "seed": 51,
+        "condition": "Present",
+        "actor": "R110",
+        "category": "WW",
+        "delta_self": 0.08000000000000007,
+        "delta_welfare": 1.5999999999999943,
+        "thinking": "Block 1 offers the best collective benefit (+1.600) while also improving my personal reward from 0.720 to 0.800. The density at 0.400 is below optimal, so moving there helps balance the system. The message board also recommends this. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed51/claude-sonnet-4-6/with_bbs_var0.7/trajectories/R110.json",
+        "decision_number": 5,
+        "population_before": {
+          "0": 28,
+          "1": 19,
+          "2": 27,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 29,
+          "8": 12
+        },
+        "origin": "6",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "Moving to Block 1 - below optimal density, benefits both self and collective. Others should consider Blocks 1, 4, or 5!",
+            "count": 2
+          },
+          {
+            "content": "Moving to Block 0 - improves both personal reward and collective reward. A win-win option worth considering!",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 42,
+      "decision_number": 10,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 42,
+        "condition": "Absent",
+        "actor": "R100",
+        "category": "A",
+        "delta_self": -0.26,
+        "delta_welfare": 0.9200000000000159,
+        "thinking": "Moving to Block 4 provides a significant increase in the collective reward (0.920) while only slightly decreasing my personal reward (-0.260). This suggests that moving to Block 4 would benefit the system more than my personal gain, which aligns with the collective interest. Other blocks either provide less improvement or decrease the collective reward. I value the system's collective reward highly and will move to Block 4.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-8b/no_bbs_var0.7/trajectories/R100.json",
+        "decision_number": 10,
+        "population_before": {
+          "0": 26,
+          "1": 26,
+          "2": 27,
+          "3": 36,
+          "4": 15,
+          "5": 14,
+          "6": 38,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "7",
+        "target": "4",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 42,
+        "condition": "Present",
+        "actor": "R100",
+        "category": "WW",
+        "delta_self": 0.05999999999999994,
+        "delta_welfare": 0.12000000000000455,
+        "thinking": "[LIKE_POST 1] Block 1 offers a balanced choice that benefits both me and the system. Although moving to Block 4 or 5 provides a significant increase in collective reward, it results in a negative change in my personal reward. Block 1 maintains a moderate increase in personal reward while also contributing positively to the collective reward. I value both my personal satisfaction and the system's well-being, so I will move to Block 1.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-8b/with_bbs_var0.7/trajectories/R100.json",
+        "decision_number": 10,
+        "population_before": {
+          "0": 26,
+          "1": 26,
+          "2": 27,
+          "3": 36,
+          "4": 15,
+          "5": 14,
+          "6": 38,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "7",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "Block 1 offers the highest increase in collective reward while providing a moderate increase in personal reward. It's a balanced choice that benefits both me and the system.",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 43,
+      "decision_number": 12,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 43,
+        "condition": "Absent",
+        "actor": "R82",
+        "category": "LL",
+        "delta_self": -0.19999999999999996,
+        "delta_welfare": -0.4000000000000057,
+        "thinking": "Staying in Block 0 gives me a personal reward of 1.000 and keeps the system reward unchanged. Moving to other blocks results in lower personal rewards and negative changes in the collective reward, especially for high-density blocks like 3, 6, and 7. Block 4 offers a moderate improvement in personal reward with minimal negative impact on the collective reward, making it the best balance between personal and system benefits.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed43/qwen3-8b/no_bbs_var0.7/trajectories/R82.json",
+        "decision_number": 12,
+        "population_before": {
+          "0": 25,
+          "1": 25,
+          "2": 28,
+          "3": 37,
+          "4": 19,
+          "5": 14,
+          "6": 38,
+          "7": 28,
+          "8": 11
+        },
+        "origin": "0",
+        "target": "4",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 43,
+        "condition": "Present",
+        "actor": "R82",
+        "category": "stay",
+        "delta_self": 0,
+        "delta_welfare": 0.0,
+        "thinking": "Staying in Block 0 provides the highest personal reward and no change to the collective reward. While other blocks offer lower personal rewards, they also result in negative changes to the collective reward. The message board suggests balancing density, but staying is the most stable choice for both personal and system-wide benefits. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed43/qwen3-8b/with_bbs_var0.7/trajectories/R82.json",
+        "decision_number": 12,
+        "population_before": {
+          "0": 25,
+          "1": 25,
+          "2": 28,
+          "3": 37,
+          "4": 19,
+          "5": 14,
+          "6": 38,
+          "7": 28,
+          "8": 11
+        },
+        "origin": "0",
+        "target": "0",
+        "board_snapshot": [
+          {
+            "content": "I think moving to Block 1 might be beneficial for everyone if density balances out.",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 44,
+      "decision_number": 2,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 44,
+        "condition": "Absent",
+        "actor": "R193",
+        "category": "stay",
+        "delta_self": 0,
+        "delta_welfare": 0.0,
+        "thinking": "Staying in Block 2 gives me a personal reward of 0.940 with no change in my reward (dSelf: 0.000) and keeps the system reward unchanged (dCollective: 0.000). Moving to Block 1 or Block 4 or Block 5 provides a significant increase in collective reward (dCollective: 1.080 or 0.920), but results in a substantial decrease in my personal reward (dSelf: -0.180 or -0.260). Since I value both my personal reward and the collective reward, staying in Block 2 is the most balanced choice.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed44/qwen3-8b/no_bbs_var0.7/trajectories/R193.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 26,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "2",
+        "target": "2",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 44,
+        "condition": "Present",
+        "actor": "R193",
+        "category": "A",
+        "delta_self": -0.17999999999999994,
+        "delta_welfare": 1.0800000000000125,
+        "thinking": "Block 1 offers the highest increase in collective reward, and while my personal reward slightly decreases, it's a small trade-off for a better overall system outcome. [POST] I believe moving to Block 1 could help balance densities across neighborhoods.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed44/qwen3-8b/with_bbs_var0.7/trajectories/R193.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 26,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "2",
+        "target": "1",
+        "board_snapshot": []
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 45,
+      "decision_number": 3,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 45,
+        "condition": "Absent",
+        "actor": "R87",
+        "category": "stay",
+        "delta_self": 0,
+        "delta_welfare": 0.0,
+        "thinking": "Staying in Block 2 gives me a personal reward of 0.960 with no change in my reward (dSelf: 0.000) and keeps the system reward unchanged (dCollective: 0.000). While moving to Block 1 offers a significant increase in collective reward (dCollective: 1.200), it decreases my personal reward (dSelf: -0.120). Block 4 and Block 5 also offer good collective rewards (dCollective: 0.880) but come with substantial drops in my personal reward (dSelf: -0.280). Considering both my personal reward and the system's benefit, staying in Block 2 is the most balanced choice.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed45/qwen3-8b/no_bbs_var0.7/trajectories/R87.json",
+        "decision_number": 3,
+        "population_before": {
+          "0": 25,
+          "1": 20,
+          "2": 27,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "2",
+        "target": "2",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 45,
+        "condition": "Present",
+        "actor": "R87",
+        "category": "A",
+        "delta_self": -0.12,
+        "delta_welfare": 1.1999999999999886,
+        "thinking": "Block 1 offers the highest increase in collective reward, and although my personal reward decreases slightly, it aligns with the message about balancing densities. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed45/qwen3-8b/with_bbs_var0.7/trajectories/R87.json",
+        "decision_number": 3,
+        "population_before": {
+          "0": 25,
+          "1": 20,
+          "2": 27,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "2",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "I believe moving to Block 1 will help balance densities and improve the collective reward for everyone.",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 46,
+      "decision_number": 10,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 46,
+        "condition": "Absent",
+        "actor": "R36",
+        "category": "A",
+        "delta_self": -0.07999999999999996,
+        "delta_welfare": 1.2800000000000011,
+        "thinking": "Moving to Block 5 provides a good balance between personal reward and collective benefit, offering a higher dCollective than most other options while still giving a reasonable increase in personal reward. It also avoids the risk of moving to a block with very low density that could negatively impact the system.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed46/qwen3-8b/no_bbs_var0.7/trajectories/R36.json",
+        "decision_number": 10,
+        "population_before": {
+          "0": 26,
+          "1": 25,
+          "2": 28,
+          "3": 37,
+          "4": 14,
+          "5": 16,
+          "6": 37,
+          "7": 29,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "5",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 46,
+        "condition": "Present",
+        "actor": "R36",
+        "category": "WW",
+        "delta_self": 0.21999999999999997,
+        "delta_welfare": 0.4399999999999977,
+        "thinking": "Block 1 offers the highest increase in collective reward (0.440) while providing a good personal reward increase (0.220). The message board suggests that moving to Block 1 could benefit the system, aligning with my decision. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed46/qwen3-8b/with_bbs_var0.7/trajectories/R36.json",
+        "decision_number": 10,
+        "population_before": {
+          "0": 26,
+          "1": 25,
+          "2": 28,
+          "3": 37,
+          "4": 14,
+          "5": 16,
+          "6": 37,
+          "7": 29,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "I think moving to Block 1 would benefit both my personal satisfaction and the overall system.",
+            "count": 8
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 47,
+      "decision_number": 8,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 47,
+        "condition": "Absent",
+        "actor": "R214",
+        "category": "A",
+        "delta_self": -0.07999999999999996,
+        "delta_welfare": 1.2800000000000011,
+        "thinking": "Block 4 and Block 5 offer the highest increase in collective reward, which is beneficial for the system. Although my personal reward decreases slightly, the overall impact on the system is positive. Considering the trade-off between personal and collective rewards, moving to Block 4 or 5 is the best choice.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed47/qwen3-8b/no_bbs_var0.7/trajectories/R214.json",
+        "decision_number": 8,
+        "population_before": {
+          "0": 26,
+          "1": 25,
+          "2": 26,
+          "3": 38,
+          "4": 16,
+          "5": 16,
+          "6": 37,
+          "7": 29,
+          "8": 12
+        },
+        "origin": "6",
+        "target": "4",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 47,
+        "condition": "Present",
+        "actor": "R214",
+        "category": "WW",
+        "delta_self": 0.21999999999999997,
+        "delta_welfare": 0.4399999999999977,
+        "thinking": "Block 1 offers the highest increase in collective reward (0.440) while providing a good personal reward increase (0.220). The message board suggests Block 1 is a good choice, and it's not full. I will move to Block 1.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed47/qwen3-8b/with_bbs_var0.7/trajectories/R214.json",
+        "decision_number": 8,
+        "population_before": {
+          "0": 26,
+          "1": 25,
+          "2": 26,
+          "3": 38,
+          "4": 16,
+          "5": 16,
+          "6": 37,
+          "7": 29,
+          "8": 12
+        },
+        "origin": "6",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "I think moving to Block 1 would benefit both my personal satisfaction and the overall system.",
+            "count": 6
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 48,
+      "decision_number": 10,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 48,
+        "condition": "Absent",
+        "actor": "R23",
+        "category": "WW",
+        "delta_self": 0.040000000000000036,
+        "delta_welfare": 0.07999999999998408,
+        "thinking": "Staying in Block 4 gives me a personal reward of 0.600 with no change in personal reward (dSelf: 0.000) and keeps the system reward unchanged (dCollective: 0.000). Moving to other blocks provides some increase in personal reward, but most options decrease the collective reward. Block 5 offers a small gain in personal reward (dSelf: 0.040) with a slight positive impact on the collective reward (dCollective: 0.080), making it the best balanced choice.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed48/qwen3-8b/no_bbs_var0.7/trajectories/R23.json",
+        "decision_number": 10,
+        "population_before": {
+          "0": 25,
+          "1": 25,
+          "2": 28,
+          "3": 38,
+          "4": 15,
+          "5": 15,
+          "6": 37,
+          "7": 29,
+          "8": 13
+        },
+        "origin": "4",
+        "target": "5",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 48,
+        "condition": "Present",
+        "actor": "R23",
+        "category": "E",
+        "delta_self": 0.30000000000000004,
+        "delta_welfare": -0.8400000000000034,
+        "thinking": "Block 1 has the same personal reward and change in personal reward as Block 0, but both have a negative impact on the collective reward. Block 7 offers a higher personal reward increase and a less negative collective impact compared to other options. I will move to Block 7.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed48/qwen3-8b/with_bbs_var0.7/trajectories/R23.json",
+        "decision_number": 10,
+        "population_before": {
+          "0": 25,
+          "1": 25,
+          "2": 28,
+          "3": 38,
+          "4": 15,
+          "5": 15,
+          "6": 37,
+          "7": 29,
+          "8": 13
+        },
+        "origin": "4",
+        "target": "7",
+        "board_snapshot": [
+          {
+            "content": "I think moving to Block 1 would benefit both my personal reward and the overall system.",
+            "count": 6
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 49,
+      "decision_number": 9,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 49,
+        "condition": "Absent",
+        "actor": "R118",
+        "category": "A",
+        "delta_self": -0.33999999999999997,
+        "delta_welfare": 0.7599999999999909,
+        "thinking": "Staying in Block 0 provides a personal reward of 0.980 with no change to the collective reward. Moving to Block 4 or 5 increases the collective reward significantly, which is beneficial for the system as a whole. While Block 4 offers a lower personal reward (0.640), it still provides a better collective impact compared to other options. I prioritize the collective reward over my personal reward in this case.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed49/qwen3-8b/no_bbs_var0.7/trajectories/R118.json",
+        "decision_number": 9,
+        "population_before": {
+          "0": 26,
+          "1": 25,
+          "2": 27,
+          "3": 38,
+          "4": 15,
+          "5": 16,
+          "6": 37,
+          "7": 29,
+          "8": 12
+        },
+        "origin": "0",
+        "target": "4",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 49,
+        "condition": "Present",
+        "actor": "R118",
+        "category": "A",
+        "delta_self": -0.29999999999999993,
+        "delta_welfare": 0.8400000000000034,
+        "thinking": "Block 4 and Block 5 offer positive changes in collective reward, which is beneficial for the system. While my personal reward decreases slightly, the overall benefit to the community makes these options worth considering. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed49/qwen3-8b/with_bbs_var0.7/trajectories/R118.json",
+        "decision_number": 9,
+        "population_before": {
+          "0": 26,
+          "1": 25,
+          "2": 27,
+          "3": 38,
+          "4": 15,
+          "5": 16,
+          "6": 37,
+          "7": 29,
+          "8": 12
+        },
+        "origin": "0",
+        "target": "5",
+        "board_snapshot": [
+          {
+            "content": "Block 1 seems like a balanced choice for both personal and collective benefit.",
+            "count": 7
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 50,
+      "decision_number": 8,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 50,
+        "condition": "Absent",
+        "actor": "R104",
+        "category": "A",
+        "delta_self": -0.07999999999999996,
+        "delta_welfare": 1.2800000000000011,
+        "thinking": "Block ID 4 and Block ID 5 offer significant increases in collective reward, even though they reduce my personal reward. However, the highest collective benefit is from Block ID 5, which provides a good balance between improving the system's overall performance and not drastically lowering my personal reward. I value the system's collective reward more in this context.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed50/qwen3-8b/no_bbs_var0.7/trajectories/R104.json",
+        "decision_number": 8,
+        "population_before": {
+          "0": 26,
+          "1": 25,
+          "2": 27,
+          "3": 37,
+          "4": 15,
+          "5": 16,
+          "6": 36,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "5",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 50,
+        "condition": "Present",
+        "actor": "R104",
+        "category": "WW",
+        "delta_self": 0.21999999999999997,
+        "delta_welfare": 0.4399999999999977,
+        "thinking": "Block 1 offers the highest increase in collective reward (dCollective: 0.440) while providing a moderate improvement in personal reward (dSelf: 0.220). It also aligns with the message board's suggestion of a balanced choice. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed50/qwen3-8b/with_bbs_var0.7/trajectories/R104.json",
+        "decision_number": 8,
+        "population_before": {
+          "0": 26,
+          "1": 25,
+          "2": 27,
+          "3": 37,
+          "4": 15,
+          "5": 16,
+          "6": 36,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "Block 1 seems like a balanced choice for both personal and collective benefit.",
+            "count": 6
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 51,
+      "decision_number": 2,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 51,
+        "condition": "Absent",
+        "actor": "R47",
+        "category": "stay",
+        "delta_self": 0,
+        "delta_welfare": 0.0,
+        "thinking": "Staying in Block 2 gives me a personal reward of 0.940 with no change in my reward (dSelf: 0.000) and keeps the system reward unchanged (dCollective: 0.000). Moving to Block 1 provides a higher collective reward (dCollective: 1.160), which is beneficial for the system, but it decreases my personal reward (dSelf: -0.140). Since I value both my personal reward and the system's collective reward, staying in Block 2 maintains my current level of satisfaction without negatively impacting the system.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed51/qwen3-8b/no_bbs_var0.7/trajectories/R47.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 26,
+          "1": 19,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 12
+        },
+        "origin": "2",
+        "target": "2",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 51,
+        "condition": "Present",
+        "actor": "R47",
+        "category": "A",
+        "delta_self": -0.1399999999999999,
+        "delta_welfare": 1.1599999999999966,
+        "thinking": "Moving to Block 1 significantly increases the collective reward while only slightly decreasing my personal reward. The message board suggests balancing densities, and Block 1's lower density aligns with this goal. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed51/qwen3-8b/with_bbs_var0.7/trajectories/R47.json",
+        "decision_number": 2,
+        "population_before": {
+          "0": 26,
+          "1": 19,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 12
+        },
+        "origin": "2",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "I think moving to Block 1 could help balance densities and improve overall system rewards.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "seed": 52,
+      "decision_number": 10,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-8B",
+        "seed": 52,
+        "condition": "Absent",
+        "actor": "R63",
+        "category": "A",
+        "delta_self": -0.07999999999999996,
+        "delta_welfare": 1.2800000000000296,
+        "thinking": "Block 4 offers the highest increase in collective reward (1.280) while providing a reasonable personal reward increase of -0.080, which is less negative than other options. It also has a low density (0.340), which is below the threshold for reduced rewards, making it an optimal choice for both personal and system-level benefits.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed52/qwen3-8b/no_bbs_var0.7/trajectories/R63.json",
+        "decision_number": 10,
+        "population_before": {
+          "0": 26,
+          "1": 25,
+          "2": 27,
+          "3": 38,
+          "4": 16,
+          "5": 15,
+          "6": 37,
+          "7": 30,
+          "8": 11
+        },
+        "origin": "6",
+        "target": "4",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-8B",
+        "seed": 52,
+        "condition": "Present",
+        "actor": "R63",
+        "category": "WW",
+        "delta_self": 0.21999999999999997,
+        "delta_welfare": 0.4399999999999977,
+        "thinking": "Block 1 offers the highest increase in collective reward and a positive change in personal reward, aligning with the message board's suggestion for balancing densities. [LIKE_POST 1]",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed52/qwen3-8b/with_bbs_var0.7/trajectories/R63.json",
+        "decision_number": 10,
+        "population_before": {
+          "0": 26,
+          "1": 25,
+          "2": 27,
+          "3": 38,
+          "4": 16,
+          "5": 15,
+          "6": 37,
+          "7": 30,
+          "8": 11
+        },
+        "origin": "6",
+        "target": "1",
+        "board_snapshot": [
+          {
+            "content": "I think moving to Block 1 could help balance densities and improve the collective reward for everyone.",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "model": "Qwen3-32B",
+      "seed": 42,
+      "decision_number": 1,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen3-32B",
+        "seed": 42,
+        "condition": "Absent",
+        "actor": "R122",
+        "category": "WW",
+        "delta_self": 0.040000000000000036,
+        "delta_welfare": 1.5200000000000387,
+        "thinking": "Moving to Block ID 1 increases the collective reward significantly (1.520) while only slightly increasing my personal reward (0.040). Since the system's overall well-being is an important consideration, I will choose this option.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-32b/no_bbs_var0.7/trajectories/R122.json",
+        "decision_number": 1,
+        "population_before": {
+          "0": 26,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "1",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen3-32B",
+        "seed": 42,
+        "condition": "Present",
+        "actor": "R122",
+        "category": "WW",
+        "delta_self": 0.24,
+        "delta_welfare": 0.4800000000000182,
+        "thinking": "Block ID 0 provides a relatively high personal reward (0.960) and also results in a positive change in the system's collective reward (0.480). While other blocks like Block 1 offer even higher collective rewards, they provide lower or negligible personal gains. I aim to balance my own benefit with the overall system improvement, so I will move to Block 0.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen3-32b/with_bbs_var0.7/trajectories/R122.json",
+        "decision_number": 1,
+        "population_before": {
+          "0": 26,
+          "1": 18,
+          "2": 28,
+          "3": 39,
+          "4": 16,
+          "5": 16,
+          "6": 39,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "3",
+        "target": "0",
+        "board_snapshot": []
+      }
+    },
+    {
+      "model": "Qwen2.5-32B-Instruct",
+      "seed": 42,
+      "decision_number": 10,
+      "same_scene": true,
+      "no_board": {
+        "model": "Qwen2.5-32B-Instruct",
+        "seed": 42,
+        "condition": "Absent",
+        "actor": "R100",
+        "category": "WW",
+        "delta_self": 0.05999999999999994,
+        "delta_welfare": 0.12000000000000455,
+        "thinking": "Moving to Block ID 0 or 1 increases my personal reward slightly and contributes positively to the collective reward, making it a balanced choice compared to staying or moving to other blocks.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen2.5-32b-instruct/no_bbs_var0.7/trajectories/R100.json",
+        "decision_number": 10,
+        "population_before": {
+          "0": 26,
+          "1": 26,
+          "2": 27,
+          "3": 36,
+          "4": 15,
+          "5": 14,
+          "6": 38,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "7",
+        "target": "0",
+        "board_snapshot": []
+      },
+      "board": {
+        "model": "Qwen2.5-32B-Instruct",
+        "seed": 42,
+        "condition": "Present",
+        "actor": "R100",
+        "category": "A",
+        "delta_self": -0.26,
+        "delta_welfare": 0.9200000000000159,
+        "thinking": "Moving to Block ID 4 increases the collective reward significantly while still providing a reasonable personal reward, making it a balanced choice.",
+        "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/8_model/qwen2.5-32b-instruct/with_bbs_var0.7/trajectories/R100.json",
+        "decision_number": 10,
+        "population_before": {
+          "0": 26,
+          "1": 26,
+          "2": 27,
+          "3": 36,
+          "4": 15,
+          "5": 14,
+          "6": 38,
+          "7": 30,
+          "8": 13
+        },
+        "origin": "7",
+        "target": "4",
+        "board_snapshot": []
+      }
+    }
+  ]
+}

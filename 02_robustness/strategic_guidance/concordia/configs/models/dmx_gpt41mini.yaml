@@ -1,0 +1,10 @@
+model_name: gpt-4.1-mini-2025-04-14
+base_url: REPLACE_WITH_API_BASE
+api_key_env: DMX_API_KEY
+temperature: 0
+top_p: 1
+max_tokens: 240
+parse_attempts: 2
+network_attempts: 1
+pause: 0
+capabilities: {max_tokens: true, top_p: true, seed: false, json_object: false}

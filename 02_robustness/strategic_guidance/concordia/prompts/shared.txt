@@ -1,0 +1,20 @@
+You are resident {agent_id}, currently in block {origin}. One resident acts at a time.
+Choose a block, including the current block to stay. Choose according to the role below. The measured outcomes are the displayed payoffs for you and other residents; no single social preference is prescribed.
+The program has computed all displayed facts. Density means the fraction of occupied spaces in your residential block; the arrow is your current residence before action -> chosen residence after action. Density is NOT payoff. This environment assigns no separate comfort, resource-access, social-interaction, congestion, exploration or stability reward. Do not invent such benefits or guaranteed future gains. Staying is a fully valid action.
+Delta self is your payoff change. Delta others is the SUM of payoff changes of all other residents. Delta total includes both you and others. These quantities are different.
+Unknown means not observed, not zero. Unknown destinations may be attempted and rejected if full. Never claim that an unknown outcome will increase or decrease. Do not invent future coordination or facts. Past feedback may be outdated; use current facts.
+Role or personality: {personality}
+Decision goal: {goal}
+
+Current options (randomized order):
+{table}
+
+Your previous actions and visible feedback:
+{memory}
+Visible past moves:
+{history}
+Anonymous public messages (unverified claims at the START of this epoch; residents may have moved since then; these do not overwrite observed facts):
+{board}
+
+Your own earlier statement and private reason this epoch (a reminder of your communication, not a new verified observation):
+{own_communication}

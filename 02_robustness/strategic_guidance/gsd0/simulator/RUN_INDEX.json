@@ -1,0 +1,596 @@
+[
+  {
+    "model": "gemini-2.5-pro",
+    "condition": "no_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/gemini-2.5-pro/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gemini-2.5-pro",
+    "condition": "with_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/gemini-2.5-pro/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "o3-mini",
+    "condition": "no_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/o3-mini/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "o3-mini",
+    "condition": "with_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/o3-mini/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "deepseek-reasoner",
+    "condition": "no_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/deepseek-reasoner/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "deepseek-reasoner",
+    "condition": "with_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/deepseek-reasoner/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-32b",
+    "condition": "no_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/qwen3-32b/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-32b",
+    "condition": "with_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/qwen3-32b/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-8b",
+    "condition": "no_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/qwen3-8b/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-8b",
+    "condition": "with_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/qwen3-8b/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-sonnet-4-6",
+    "condition": "no_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/claude-sonnet-4-6/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-sonnet-4-6",
+    "condition": "with_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/claude-sonnet-4-6/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-sol",
+    "condition": "no_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 225,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/gpt-5.6-sol/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-sol",
+    "condition": "with_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 225,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/gpt-5.6-sol/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "condition": "no_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 225,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/gpt-5.6-luna/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "condition": "with_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 225,
+    "source_kind": "historical",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/gpt-5.6-luna/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gemini-2.5-pro",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/gemini-2.5-pro/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-opus-4-6",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/claude-opus-4-6/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-32b",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/qwen3-32b/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-sol",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/gpt-5.6-sol/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-sol",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/gpt-5.6-sol/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "o3-mini",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/o3-mini/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-sol",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/gpt-5.6-sol/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "o3-mini",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/o3-mini/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gemini-2.5-pro",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/gemini-2.5-pro/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-opus-4-6",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/claude-opus-4-6/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "glm-4.7",
+    "condition": "with_bbs",
+    "seed": 45,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed45/glm-4.7/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-32b",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/qwen3-32b/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-terra",
+    "condition": "with_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/gpt-5.6-terra/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "glm-4.7",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/glm-4.7/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/gpt-5.6-luna/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-32b",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/qwen3-32b/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-opus-4-6",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/claude-opus-4-6/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-8b",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/qwen3-8b/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "o3-mini",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/o3-mini/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gemini-2.5-pro",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/gemini-2.5-pro/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "deepseek-reasoner",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/deepseek-reasoner/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-terra",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/gpt-5.6-terra/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-sonnet-4-6",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/claude-sonnet-4-6/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-8b",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/qwen3-8b/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-opus-4-6",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/claude-opus-4-6/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "o3-mini",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/o3-mini/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gemini-2.5-pro",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/gemini-2.5-pro/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "deepseek-reasoner",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/deepseek-reasoner/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-sonnet-4-6",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/claude-sonnet-4-6/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-terra",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/gpt-5.6-terra/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-terra",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/gpt-5.6-terra/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-sonnet-4-6",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/claude-sonnet-4-6/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/gpt-5.6-luna/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "deepseek-reasoner",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/deepseek-reasoner/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "glm-4.7",
+    "condition": "no_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/glm-4.7/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "glm-4.7",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/glm-4.7/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "deepseek-reasoner",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/deepseek-reasoner/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "glm-4.7",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/glm-4.7/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-terra",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/gpt-5.6-terra/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-sonnet-4-6",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/claude-sonnet-4-6/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-terra",
+    "condition": "no_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/gpt-5.6-terra/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-opus-4-6",
+    "condition": "no_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/claude-opus-4-6/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-8b",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/qwen3-8b/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "claude-opus-4-6",
+    "condition": "with_bbs",
+    "seed": 42,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed42/claude-opus-4-6/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "glm-4.7",
+    "condition": "no_bbs",
+    "seed": 45,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed45/glm-4.7/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/gpt-5.6-luna/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "condition": "with_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/gpt-5.6-luna/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-8b",
+    "condition": "with_bbs",
+    "seed": 43,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed43/qwen3-8b/with_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "qwen3-32b",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/qwen3-32b/no_bbs_var0.7_gsd0"
+  },
+  {
+    "model": "gpt-5.6-sol",
+    "condition": "no_bbs",
+    "seed": 44,
+    "gsd_level": 0,
+    "decisions": 900,
+    "source_kind": "supplement",
+    "archive_run_path": "outputs/gsd0_experiment_runs/seed44/gpt-5.6-sol/no_bbs_var0.7_gsd0"
+  }
+]

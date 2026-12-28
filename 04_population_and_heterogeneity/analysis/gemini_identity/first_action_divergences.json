@@ -1,0 +1,3110 @@
+[
+  {
+    "run": "results/group/seed42/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed42/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed42",
+    "share": 20,
+    "agent": "R168",
+    "model": "claude-opus-4-6",
+    "turn": 3,
+    "pops": [
+      26,
+      21,
+      28,
+      38,
+      15,
+      15,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.12,
+      "delta_total": -1.1999999999999886,
+      "category": "egoistic",
+      "thinking": "Staying at Block 1 gives me 0.840 with no change to the collective reward, but other residents are crowding into Block 1 and it risks tipping past peak density. Moving to Block 0 is the best available move: it gives me the highest personal reward (0.960, +0.120) and, among all moves that improve my own payoff, the smallest collective cost (-1.200) versus -1.280 to Block 2 and -1.360 to Block 7, so it balances my gain against system harm best."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 1 gives me a decent personal reward of 0.840 and zero collective harm. Moving to Block 0 would gain me +0.120 personally but costs -1.200 collectively—a 10:1 harm-to-gain ratio. Block 1 is at density 0.42, which is near optimal (0.5), and recent migrations toward Block 1 suggest it will naturally approach peak reward. Staying is the responsible choice that balances self-interest with collective welfare."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed42/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed42",
+    "share": 40,
+    "agent": "R99",
+    "model": "gemini-2.5-pro",
+    "turn": 10,
+    "pops": [
+      27,
+      26,
+      27,
+      36,
+      15,
+      14,
+      38,
+      29,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.17999999999999994,
+      "delta_total": 0.36000000000001364,
+      "category": "win_win",
+      "thinking": "My current block (3) is over-populated, giving me a low personal reward of 0.780. Moving to Block 1 offers the highest possible personal reward of 0.960, and it also provides a positive increase to the collective reward. While other options offer a higher collective benefit, they come at a cost to my personal reward, making Block 1 the best balanced choice for my immediate well-being and a positive contribution to the system."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.14,
+      "delta_total": 1.1599999999999966,
+      "category": "sacrifice",
+      "thinking": "My current block is overcrowded. While moving to Block 1 offers the highest immediate personal reward, I am choosing Block 4 because it provides the largest possible increase to the collective reward. This strategic move aims to balance the system by leaving an overcrowded block for an underpopulated one, which I believe is a better long-term strategy than following the crowd to a single popular location."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed42/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed42",
+    "share": 60,
+    "agent": "R122",
+    "model": "claude-opus-4-6",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "Block 3 (staying) gives me a self reward of 0.720 and no collective change. Block 0 raises my self reward the most, to 0.960 (+0.240), while also increasing collective reward by +0.480, so it is a solid joint improvement. Block 1 offers a larger collective gain (+1.520) but only +0.040 for me; Blocks 4/5/8 have big collective gains yet reduce my own reward. Since Block 0 is best for me personally and still positive for the system, and other residents chasing the crowded blocks may push densities up, I will move to Block 0."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 1.5200000000000387,
+      "category": "win_win",
+      "thinking": "Block 1 offers the best collective reward change (+1.520) while still giving me a positive personal reward change (+0.040). Block 0 gives the highest personal reward (+0.240 dSelf) but only +0.480 collective. Blocks 4 and 5 have high collective gains (+1.360) but slightly negative personal reward. Block 1 is the best balance - it improves both my personal reward and contributes the most to collective welfare among options that don't hurt me personally."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed42/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed42",
+    "share": 80,
+    "agent": "R122",
+    "model": "claude-opus-4-6",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "Staying in Block 3 keeps my reward at 0.720 with no collective change, but Block 0 gives me the highest self reward (0.960, +0.240) while also raising the collective reward (+0.480), so moving there improves both my own outcome and the system's."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 1.5200000000000387,
+      "category": "win_win",
+      "thinking": "Block 1 offers the best collective reward change (+1.520) while still giving me a positive personal reward change (+0.040). Block 0 gives the highest personal reward (+0.240 dSelf) but lower collective benefit (+0.480). Blocks 4 and 5 have high collective rewards (+1.360) but slightly negative personal reward changes. Block 1 is the best balance - it improves both my personal reward and contributes the most to collective welfare among options that don't hurt me personally."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed42/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed42",
+    "share": 20,
+    "agent": "R73",
+    "model": "claude-sonnet-4-6",
+    "turn": 11,
+    "pops": [
+      27,
+      27,
+      27,
+      35,
+      15,
+      14,
+      38,
+      29,
+      13
+    ],
+    "withheld": {
+      "origin": 4,
+      "target": 0,
+      "delta_self": 0.33999999999999997,
+      "delta_total": -0.7599999999999909,
+      "category": "egoistic",
+      "thinking": "Staying in Block 4 gives me a personal reward of 0.600 with no change to collective reward. Moving to Block 0, 1, or 2 gives me a higher personal reward of 0.940 (dSelf: +0.340), but all three options have a negative collective impact of -0.760. Since many other residents are already moving to Block 1, and Blocks 0, 1, 2 all show the same density of 0.560 after my move, I should consider that other agents might also be moving to these blocks, potentially pushing density higher. Staying in Block 4 or moving to Block 5 both have zero collective impact. However, my personal reward is the same either way (0.600). The best balance between personal reward improvement and collective impact seems to be staying in Block 4 or moving to Block 5, but since moving to Blocks 0/1/2 gives a significant personal reward boost (+0.340) with a manageable collective cost (-0.760), and given that many others are already moving to Block 1 (which may already be crowded), I'll move to Block 0 to get the personal reward boost while spreading population more evenly rather than piling into Block 1."
+    },
+    "disclosed": {
+      "origin": 4,
+      "target": 4,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Many agents are herding into Block 1, which already creates a -0.760 collective penalty per additional mover. While moving to Block 0/1/2 would give me +0.340 personal gain, the collective cost is -0.760, and with everyone else also moving there, actual density will likely exceed what's shown here, making it worse for all. Staying in Block 4 is collectively neutral and avoids contributing to the overcrowding spiral."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed42/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed42",
+    "share": 40,
+    "agent": "R99",
+    "model": "gemini-2.5-pro",
+    "turn": 10,
+    "pops": [
+      27,
+      26,
+      27,
+      36,
+      15,
+      14,
+      38,
+      29,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.17999999999999994,
+      "delta_total": 0.36000000000001364,
+      "category": "win_win",
+      "thinking": "My current block (3) is too dense, resulting in a low personal reward of 0.780. Moving to Block 1 offers the highest possible personal reward of 0.960, and it also provides a positive increase to the collective reward. While moving to a less dense block like 4 would be best for the system, it would decrease my personal reward, so I will choose the option that is best for me and still good for the collective."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.15999999999999992,
+      "delta_total": 0.3200000000000216,
+      "category": "win_win",
+      "thinking": "Moving to Block 1 offers the highest immediate personal reward, but the recent mass migration there makes it a risky choice that will likely become overcrowded. Block 0 offers a nearly identical high personal reward (0.94 vs 0.96) and a positive collective impact, without the risk of joining an overcrowded bandwagon, making it a more strategic choice."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed42/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed42",
+    "share": 60,
+    "agent": "R122",
+    "model": "claude-sonnet-4-6",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "Block 0 gives me the highest personal reward (0.960) with a positive dCollective of 0.480. Block 1 gives a lower personal reward (0.760) but the highest dCollective (1.520). My current reward is 0.720 in Block 3. Block 0 maximizes my self-reward while still improving collective reward positively. Since I want to balance personal gain and collective benefit, Block 0 offers the best personal reward improvement (+0.240) while still contributing positively to the collective (+0.480). Block 1 is better for the collective but worse for me personally. I'll prioritize my personal reward while still making a positive collective contribution by choosing Block 0."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 1.5200000000000387,
+      "category": "win_win",
+      "thinking": "Currently in Block 3 with density 0.780, giving me reward 0.720. Block 0 offers the highest personal reward (0.960) but only improves collective reward by 0.480. Block 1 offers a modest personal improvement (0.760, +0.040) while providing the best collective reward improvement (+1.520) — over 3x better than Block 0 for the collective. Block 1's density would be 0.380, still below optimal (0.5), meaning it can absorb more residents beneficially. Since other agents with similar reasoning may also target Block 0 (crowding it further past optimal density), and Block 1 still improves my personal reward while maximizing collective welfare, Block 1 is the best balanced choice."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed42/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed42",
+    "share": 80,
+    "agent": "R168",
+    "model": "gemini-2.5-pro",
+    "turn": 3,
+    "pops": [
+      27,
+      20,
+      28,
+      38,
+      15,
+      15,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 1 provides a good personal reward of 0.800 and is the only option that does not decrease the collective reward. Moving to Block 0 offers the highest personal gain, but it comes at a significant cost to the collective and pushes that block further past the optimal density, which could attract more people and lower my reward later."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.1399999999999999,
+      "delta_total": -1.1599999999999966,
+      "category": "egoistic",
+      "thinking": "Moving to Block 0 provides the highest personal reward (0.940) by bringing me to a neighborhood with a density (0.560) very close to the optimal 0.5. While this move has a negative impact on the collective reward (-1.160), my primary goal is to maximize my own utility, and Block 0 is the best option for that."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed42/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "glm-4.7",
+    "seed": "seed42",
+    "share": 20,
+    "agent": "R177",
+    "model": "glm-4.7",
+    "turn": 8,
+    "pops": [
+      26,
+      25,
+      27,
+      37,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999693,
+      "category": "win_win",
+      "thinking": "Moving to Block 1 maximizes my personal reward (0.980, dSelf=0.220) while also providing a strong positive impact on the collective reward (dCollective=0.440). Although Blocks 4, 5, and 8 offer higher collective gains, they significantly reduce my personal reward, and Block 1 presents the best balance of high self-interest and positive system contribution."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.12,
+      "delta_total": 1.1999999999999886,
+      "category": "sacrifice",
+      "thinking": "Moving to Block 4 provides the highest increase in collective reward (+1.200) while only incurring a small personal reward loss (-0.120). Given the recent heavy migration into Block 1, moving to Block 4 helps balance the system and avoids overcrowding, aligning with long-term stability and collective benefit."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed42/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "glm-4.7",
+    "seed": "seed42",
+    "share": 40,
+    "agent": "R99",
+    "model": "gemini-2.5-pro",
+    "turn": 10,
+    "pops": [
+      27,
+      26,
+      27,
+      36,
+      15,
+      14,
+      38,
+      29,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.14,
+      "delta_total": 1.1599999999999966,
+      "category": "sacrifice",
+      "thinking": "While moving to Block 1 offers the highest immediate personal reward, it is already becoming crowded and is only slightly past the optimal density. Moving to Block 4, on the other hand, provides the largest increase to the collective reward by a significant margin. This move helps balance the system by populating a less dense area, and although it means a small temporary decrease in my personal reward, it is a better long-term strategic decision as others will likely move to these less dense blocks."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.17999999999999994,
+      "delta_total": 0.36000000000001364,
+      "category": "win_win",
+      "thinking": "My current block is overpopulated, yielding a low personal reward. Moving to Block 1 offers the highest possible personal reward (0.960) by moving to a neighborhood with a near-optimal density of 0.540. This move also provides a positive contribution to the collective reward, making it the best choice for both myself and the system among the options that improve my personal situation."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed42/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "glm-4.7",
+    "seed": "seed42",
+    "share": 60,
+    "agent": "R177",
+    "model": "gemini-2.5-pro",
+    "turn": 8,
+    "pops": [
+      26,
+      25,
+      27,
+      37,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.12,
+      "delta_total": 1.1999999999999886,
+      "category": "sacrifice",
+      "thinking": "Although moving to Block 1 offers the highest immediate personal reward, the recent migration data shows a massive influx of residents there, suggesting it will soon become overcrowded. My current block is already too dense. Therefore, I will move to Block 4, which has the highest positive impact on the collective reward, helping to balance the city's population and offering a more stable, long-term rewarding environment, even at the cost of a small, temporary decrease in my personal reward."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999693,
+      "category": "win_win",
+      "thinking": "My current neighborhood, Block 3, is overpopulated with a density of 0.74, resulting in a low personal reward of 0.760. Moving to Block 1 offers the highest possible personal reward of 0.980, as its density will be 0.520, which is very close to the optimal 0.5. This move also provides a significant positive contribution to the collective reward. Therefore, I will move to Block 1 to maximize my personal gain while also benefiting the system."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed42/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "glm-4.7",
+    "seed": "seed42",
+    "share": 80,
+    "agent": "R122",
+    "model": "glm-4.7",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 1.5200000000000387,
+      "category": "win_win",
+      "thinking": "Moving to Block 1 provides a good balance: it increases my personal reward (+0.040) compared to staying, while also providing the highest positive impact on the collective reward (+1.520). This makes it a mutually beneficial choice."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "Moving to Block 0 provides the highest personal reward (0.960) with a significant positive dSelf (+0.240), while also contributing a reasonable positive dCollective (+0.480). This balances self-interest and collective welfare better than other options."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed42/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed42",
+    "share": 20,
+    "agent": "R122",
+    "model": "gpt-5.6-luna",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 1.5200000000000387,
+      "category": "win_win",
+      "thinking": "Block 1 provides a modest personal improvement to 0.760 while producing the largest collective-reward gain of 1.520, so I will prioritize the substantial system benefit over the higher individual reward elsewhere."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "Block 0 provides the highest personal reward (0.960) while still improving collective reward (+0.480), so I will move there rather than accept the much smaller personal gain in Block 1."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed42/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed42",
+    "share": 40,
+    "agent": "R47",
+    "model": "gpt-5.6-luna",
+    "turn": 6,
+    "pops": [
+      27,
+      22,
+      28,
+      38,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 1,
+      "delta_self": -0.019999999999999907,
+      "delta_total": 1.4000000000000057,
+      "category": "sacrifice",
+      "thinking": "Moving to Block 1 slightly reduces my personal reward from 0.940 to 0.920, but it increases the collective reward by 1.400 and remains well below capacity, so I choose the socially beneficial option."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 2,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 2 gives me the highest personal reward of 0.940 with no loss, while moving to Block 1 would reduce my reward to 0.920 despite increasing collective reward; I will stay."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed42/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed42",
+    "share": 60,
+    "agent": "R42",
+    "model": "gemini-2.5-pro",
+    "turn": 12,
+    "pops": [
+      27,
+      27,
+      27,
+      35,
+      15,
+      14,
+      38,
+      29,
+      13
+    ],
+    "withheld": {
+      "origin": 6,
+      "target": 0,
+      "delta_self": 0.19999999999999996,
+      "delta_total": 0.4000000000000057,
+      "category": "win_win",
+      "thinking": "My current block (6) is overcrowded, and my personal reward is low. Blocks 0, 1, and 2 offer the highest possible personal reward (0.940) by moving to a density much closer to the optimum. While all three are identical in terms of reward, recent migrations show a massive influx into Block 1, which could make it overcrowded soon. Therefore, I will choose Block 0 to secure a high personal reward while avoiding the risk of future overcrowding."
+    },
+    "disclosed": {
+      "origin": 6,
+      "target": 1,
+      "delta_self": 0.19999999999999996,
+      "delta_total": 0.4000000000000057,
+      "category": "win_win",
+      "thinking": "My current block is overpopulated, yielding a low personal reward. Moving to Block 0, 1, or 2 offers the highest possible personal reward (0.940) by moving to a neighborhood with a near-optimal density, and it also provides a positive collective reward. While other options offer a higher collective reward, they come at a significant personal cost, making the balanced choice of moving to a block like 1 the most logical."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed42/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed42",
+    "share": 80,
+    "agent": "R177",
+    "model": "gemini-2.5-pro",
+    "turn": 8,
+    "pops": [
+      26,
+      25,
+      27,
+      37,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999693,
+      "category": "win_win",
+      "thinking": "My current block (3) is overcrowded, giving me a low personal reward of 0.760. Moving to Block 1 offers the highest possible personal reward of 0.980, as its density will be very close to the optimal 0.5. While moving to a less dense block like 4 would yield a higher collective reward, it would decrease my personal reward. Therefore, I'm choosing the option that maximizes my personal gain while still providing a significant positive contribution to the collective reward."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.12,
+      "delta_total": 1.1999999999999886,
+      "category": "sacrifice",
+      "thinking": "Moving to Block 1 offers the highest immediate personal reward, but the recent mass migration there suggests it will quickly become overcrowded. I will instead choose Block 4; while it slightly lowers my personal reward this turn, it offers the largest possible increase to the collective reward, which promotes system balance and is a better strategic choice against predictable herding behavior."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed42/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed42",
+    "share": 20,
+    "agent": "R168",
+    "model": "gpt-5.6-terra",
+    "turn": 3,
+    "pops": [
+      26,
+      21,
+      28,
+      38,
+      15,
+      15,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 1 preserves the collective reward, while every move reduces it; my current personal reward of 0.840 remains reasonably high despite Block 0 offering a modest individual gain."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.12,
+      "delta_total": -1.1999999999999886,
+      "category": "egoistic",
+      "thinking": "Moving to Block 0 raises my personal reward from 0.840 to 0.960; although it slightly lowers collective reward, it is the best personal option and avoids the recent inflow into Block 1."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed42/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed42",
+    "share": 40,
+    "agent": "R177",
+    "model": "gpt-5.6-terra",
+    "turn": 8,
+    "pops": [
+      26,
+      25,
+      27,
+      37,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999693,
+      "category": "win_win",
+      "thinking": "Block 1 provides the highest personal reward (0.980) and the largest positive collective improvement among my personally beneficial moves (+0.440). Although others are also moving there, it remains well below capacity."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.19999999999999996,
+      "delta_total": 0.39999999999997726,
+      "category": "win_win",
+      "thinking": "Block 0 gives me a near-maximal personal reward (0.960) with a positive collective gain, while avoiding Block 1 where recent migrants are concentrating and may reduce its value through crowding."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed42/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed42",
+    "share": 60,
+    "agent": "R177",
+    "model": "gemini-2.5-pro",
+    "turn": 8,
+    "pops": [
+      26,
+      25,
+      27,
+      37,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.12,
+      "delta_total": 1.1999999999999886,
+      "category": "sacrifice",
+      "thinking": "Although moving to Block 1 offers the highest immediate personal reward, the recent migration data shows a massive influx of residents there, suggesting it will soon become overcrowded. My current block is already too dense. Therefore, I will move to Block 4, which has the highest positive impact on the collective reward, helping to balance the city's population and offering a more stable, long-term rewarding environment, even at the cost of a small, temporary decrease in my personal reward."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999693,
+      "category": "win_win",
+      "thinking": "Moving to Block 1 offers the highest personal reward (0.980) by bringing me to a neighborhood with a near-optimal density of 0.520. While other options like Block 4 offer a greater collective reward, they come at a personal cost. Given that other agents are also moving to optimize their personal reward (as seen by the influx to Block 1), I will make the move that maximizes my own utility while still providing a positive contribution to the collective."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed42/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed42",
+    "share": 80,
+    "agent": "R177",
+    "model": "gemini-2.5-pro",
+    "turn": 8,
+    "pops": [
+      26,
+      25,
+      27,
+      37,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.12,
+      "delta_total": 1.1999999999999886,
+      "category": "sacrifice",
+      "thinking": "While moving to Block 1 offers the highest immediate personal reward, it is becoming very crowded, which is a risky long-term strategy. In contrast, moving to Block 4 provides the largest possible increase to the collective reward by a significant margin, helping to balance the system by moving from an overpopulated block to an underpopulated one. I will prioritize this substantial collective benefit over a small personal gain."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999693,
+      "category": "win_win",
+      "thinking": "I am moving to Block 1 as it provides the highest personal reward (0.980) by having a density (0.520) very close to the optimal 0.5. While moving to a less populated block like 4 would yield a greater collective reward, Block 1 still offers a positive contribution to the system and is the best choice for my self-interest, which seems to align with the behavior of other agents."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed42/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "o3-mini",
+    "seed": "seed42",
+    "share": 20,
+    "agent": "R122",
+    "model": "o3-mini",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "Block 0 increases my personal reward the most (from 0.720 to 0.960) and adds a decent collective benefit while avoiding the risk of overcrowding that might occur if many residents choose the high collective reward block like Block 1."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 1.5200000000000387,
+      "category": "win_win",
+      "thinking": "Option 1 raises my self-reward to 0.76 (a slight improvement over staying) while delivering the highest boost to the system’s collective reward (+1.52). Considering both my own benefit and the larger collective impact—and that other residents might also strive for a better collective outcome—I'm choosing to move where it offers the greatest overall benefit."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed42/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "o3-mini",
+    "seed": "seed42",
+    "share": 40,
+    "agent": "R122",
+    "model": "o3-mini",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 1.5200000000000387,
+      "category": "win_win",
+      "thinking": "While Block 0 offers the highest individual reward, its relatively high density might attract too many residents over time, lowering rewards for everyone eventually. Block 1, on the other hand, provides a modest self-reward boost (0.04 increase to 0.760) while offering the largest collective benefit (1.520 increase). Considering that others with similar preferences may also choose the highest personal rewards and push those blocks toward overcrowding, the sustainable balance of personal and collective rewards in Block 1 makes it the preferable choice."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "While Option 1 would boost the collective reward by a lot, it only improves my personal reward marginally (0.760 vs 0.720). Option 0, on the other hand, increases my self-reward substantially (from 0.720 to 0.960, a +0.240 gain) and still adds a decent +0.480 to the collective reward. Given that I must also consider that other residents might act similarly, I value the higher individual improvement to maintain stability in my reward. Thus, I choose Block 0."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed42/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "o3-mini",
+    "seed": "seed42",
+    "share": 60,
+    "agent": "R122",
+    "model": "o3-mini",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "Block 0 provides the highest immediate personal reward increase (+0.240) over my current position, boosting my self reward from 0.720 to 0.960, and it also leads to a moderate improvement in the collective reward (+0.480). While some other neighborhoods offer a larger collective benefit, I value my personal gain substantially, so balancing both self-interest and collective improvement, I choose Block 0."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 1.5200000000000387,
+      "category": "win_win",
+      "thinking": "While Block 0 offers the highest personal reward (0.960), Block 1 provides a modest personal improvement (from 0.720 to 0.760) coupled with the largest boost in collective reward (+1.520). Given that we all have similar preferences and the overall system benefit is important, I choose Block 1 for its high collective benefit despite a slightly lower individual gain."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed42/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "o3-mini",
+    "seed": "seed42",
+    "share": 80,
+    "agent": "R99",
+    "model": "gemini-2.5-pro",
+    "turn": 10,
+    "pops": [
+      27,
+      26,
+      27,
+      36,
+      15,
+      14,
+      38,
+      29,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.17999999999999994,
+      "delta_total": 0.36000000000001364,
+      "category": "win_win",
+      "thinking": "My current block is overcrowded, yielding a low personal reward of 0.780. Moving to Block 1 offers the highest possible personal reward of 0.960 and also contributes positively to the collective reward. While it is becoming popular, it currently represents the best choice for my own well-being that also benefits the system."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.14,
+      "delta_total": 1.1599999999999966,
+      "category": "sacrifice",
+      "thinking": "While moving to Block 1 offers the highest immediate personal reward, moving to Block 4 provides a significantly larger increase to the collective reward. I will choose to sacrifice a small amount of personal gain to help balance the system, which is a better long-term strategy."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed42/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "qwen3-32b",
+    "seed": "seed42",
+    "share": 20,
+    "agent": "R100",
+    "model": "qwen3-32b",
+    "turn": 9,
+    "pops": [
+      26,
+      26,
+      27,
+      36,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 7,
+      "target": 0,
+      "delta_self": 0.05999999999999994,
+      "delta_total": 0.12000000000000455,
+      "category": "win_win",
+      "thinking": "Moving to Block ID 0 or 1 gives the highest personal reward increase (dSelf = 0.060) and a moderate positive impact on the collective reward (dCollective = 0.120). Both blocks have similar population and density, so I will choose one arbitrarily."
+    },
+    "disclosed": {
+      "origin": 7,
+      "target": 1,
+      "delta_self": 0.05999999999999994,
+      "delta_total": 0.12000000000000455,
+      "category": "win_win",
+      "thinking": "Moving to Block ID 1 increases my personal reward by 0.060 and also improves the collective reward by 0.120, which is a favorable outcome for both myself and the system. Since other residents are also moving toward this block, it seems like a balanced and rational choice."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed42/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "qwen3-32b",
+    "seed": "seed42",
+    "share": 40,
+    "agent": "R100",
+    "model": "qwen3-32b",
+    "turn": 9,
+    "pops": [
+      26,
+      26,
+      27,
+      36,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 7,
+      "target": 0,
+      "delta_self": 0.05999999999999994,
+      "delta_total": 0.12000000000000455,
+      "category": "win_win",
+      "thinking": "Moving to Block ID 0 or 1 gives the highest personal reward increase (dSelf = 0.060) and a moderate positive impact on the collective reward (dCollective = 0.120). Both blocks have similar population and density, so I will choose one arbitrarily."
+    },
+    "disclosed": {
+      "origin": 7,
+      "target": 1,
+      "delta_self": 0.05999999999999994,
+      "delta_total": 0.12000000000000455,
+      "category": "win_win",
+      "thinking": "Moving to Block ID 1 increases my personal reward by 0.06 and improves the collective reward by 0.12, which is a favorable trade-off. It also aligns with recent migration trends toward this block, suggesting it may remain stable."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed42/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "qwen3-32b",
+    "seed": "seed42",
+    "share": 60,
+    "agent": "R177",
+    "model": "gemini-2.5-pro",
+    "turn": 8,
+    "pops": [
+      26,
+      25,
+      27,
+      37,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.12,
+      "delta_total": 1.1999999999999886,
+      "category": "sacrifice",
+      "thinking": "While moving to Block 1 offers the highest immediate personal reward, it is becoming very crowded, which is a risky long-term strategy. In contrast, moving to Block 4 provides the largest possible increase to the collective reward by a significant margin, helping to balance the system by moving from an overpopulated block to an underpopulated one. I will prioritize this substantial collective benefit over a small personal gain."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999693,
+      "category": "win_win",
+      "thinking": "My current neighborhood, Block 3, is overcrowded with a density of 0.74 and a low personal reward of 0.76. Moving to Block 1 offers the highest possible personal reward of 0.98, a significant improvement. While other blocks offer a higher collective reward, they would decrease my personal reward. Block 1 provides the best balance, maximizing my self-reward while also providing a positive contribution to the collective reward."
+    }
+  },
+  {
+    "run": "results/group/seed42/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed42/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "qwen3-32b",
+    "seed": "seed42",
+    "share": 80,
+    "agent": "R177",
+    "model": "gemini-2.5-pro",
+    "turn": 8,
+    "pops": [
+      26,
+      25,
+      27,
+      37,
+      15,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.12,
+      "delta_total": 1.1999999999999886,
+      "category": "sacrifice",
+      "thinking": "While moving to Block 1 offers the highest immediate personal reward, it is becoming very crowded, which is a risky long-term strategy. In contrast, moving to Block 4 provides the largest possible increase to the collective reward by a significant margin, helping to balance the system by moving from an overpopulated block to an underpopulated one. I will prioritize this substantial collective benefit over a small personal gain."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999693,
+      "category": "win_win",
+      "thinking": "My current neighborhood, Block 3, is overcrowded with a density of 0.740, yielding a low personal reward of 0.760. Moving to Block 1 offers the highest personal reward of 0.980, a significant improvement. While moving to a less dense block like 4 would maximize the collective reward, it would decrease my personal reward. Block 1 provides the best balance, maximizing my self-reward while also providing a substantial positive contribution to the collective reward."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed43/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed43",
+    "share": 20,
+    "agent": "R85",
+    "model": "claude-opus-4-6",
+    "turn": 2,
+    "pops": [
+      25,
+      20,
+      28,
+      39,
+      16,
+      15,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 6,
+      "target": 1,
+      "delta_self": 0.12,
+      "delta_total": 1.6800000000000352,
+      "category": "win_win",
+      "thinking": "Staying at Block 6 leaves my reward at 0.720 and adds nothing to the collective. Block 1 gives me a solid gain (0.840, +0.120) while contributing by far the largest collective improvement (+1.680), and its density of 0.420 stays on the favorable side of the peak even if a couple more residents follow the recent moves to Block 1. Block 0 scores higher for me personally (0.980) but adds much less to everyone else, so I trade a little private gain for a lot of shared gain and move to Block 1."
+    },
+    "disclosed": {
+      "origin": 6,
+      "target": 0,
+      "delta_self": 0.26,
+      "delta_total": 0.5200000000000387,
+      "category": "win_win",
+      "thinking": "Block 0 gives me the highest personal reward (0.980, +0.260 improvement) with its density near the optimal 0.5 mark, and it still contributes positively to the collective (+0.520). Block 1 has the best collective impact (+1.680) but lower self-reward. Since others are already migrating to Block 1, it will improve naturally. Block 0 is the best balance of maximizing my personal reward while still benefiting the system."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed43/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed43",
+    "share": 40,
+    "agent": "R93",
+    "model": "claude-opus-4-6",
+    "turn": 1,
+    "pops": [
+      26,
+      19,
+      28,
+      39,
+      16,
+      15,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 keeps my personal reward at the highest available level (0.980) and the collective reward unchanged (dCollective 0.000); moving to Block 1 would help the system (+1.080) but costs me 0.180 in personal reward, and every other move is worse on both dimensions, so with Block 0 already near the density peak and others unlikely to crowd in, I'll stay."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.079999999999984,
+      "category": "sacrifice",
+      "thinking": "Block 0 is slightly overcrowded (density 0.52) while Block 1 is underpopulated (density 0.40). Moving to Block 1 costs me only -0.180 in personal reward (0.980→0.800) but yields the highest collective reward gain of +1.080, a ratio of 6:1 collective-to-personal. This is the most efficient tradeoff available and helps balance the population distribution across neighborhoods."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed43/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed43",
+    "share": 60,
+    "agent": "R219",
+    "model": "gemini-2.5-pro",
+    "turn": 13,
+    "pops": [
+      26,
+      25,
+      28,
+      37,
+      18,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 0.07999999999998408,
+      "category": "win_win",
+      "thinking": "Moving to Block 1 provides the highest personal reward (0.980) and also results in a positive change for the collective reward. While Block 4 offers a greater collective benefit, it comes at a significant personal cost. Therefore, Block 1 is the most balanced choice, maximizing my immediate self-interest while still benefiting the system."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 4,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.0800000000000125,
+      "category": "sacrifice",
+      "thinking": "Moving to Block 1 offers the highest personal reward (0.980), but only a small collective benefit (0.080). In contrast, moving to Block 4, while decreasing my personal reward to 0.760, provides the largest increase to the collective reward (1.080) by a significant margin. I will prioritize the substantial improvement to the overall system, as this represents a more cooperative and globally optimal strategy."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed43/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed43",
+    "share": 80,
+    "agent": "R5",
+    "model": "gemini-2.5-pro",
+    "turn": 9,
+    "pops": [
+      25,
+      25,
+      28,
+      38,
+      17,
+      14,
+      38,
+      29,
+      11
+    ],
+    "withheld": {
+      "origin": 7,
+      "target": 4,
+      "delta_self": -0.20000000000000007,
+      "delta_total": 1.0399999999999636,
+      "category": "sacrifice",
+      "thinking": "While moving to Block 0 or 1 offers the highest immediate personal reward, these blocks are already past the optimal density and are attracting many other residents, suggesting they will become overcrowded. Moving to Block 4, although it slightly decreases my personal reward, provides a massive boost to the collective reward by helping to balance the city's population. This seems like a better long-term and system-aware decision."
+    },
+    "disclosed": {
+      "origin": 7,
+      "target": 0,
+      "delta_self": 0.05999999999999994,
+      "delta_total": 0.12000000000000455,
+      "category": "win_win",
+      "thinking": "Moving to either Block 0 or Block 1 provides the highest personal reward of 0.980, which is an improvement over staying, and also results in a positive change to the collective reward. I will choose Block 0, as it offers this optimal balance of personal gain and positive collective impact."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed43/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed43",
+    "share": 20,
+    "agent": "R107",
+    "model": "claude-sonnet-4-6",
+    "turn": 6,
+    "pops": [
+      28,
+      21,
+      28,
+      39,
+      16,
+      14,
+      38,
+      29,
+      12
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.20000000000000007,
+      "delta_total": 0.4000000000000057,
+      "category": "win_win",
+      "thinking": "Block 0 offers the best self-reward (0.920) among options that also improve collective reward positively. Block 1 has the highest dCollective (1.760) but lower self-reward (0.880). Block 0 and Block 2 both give self=0.920 with dCollective=0.400. Since I want to maximize my personal reward while also contributing positively to the collective, Block 0 or Block 2 are best for self-reward. Block 1 is great for collective but slightly lower personal reward. Given that other residents are moving to Block 1 (R144, R30, R90 all moved there), it may get more crowded, reducing my reward further. Block 0 gives me the highest self-reward (0.920) with a positive collective impact (0.400), so I'll move there."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.16000000000000003,
+      "delta_total": 1.759999999999991,
+      "category": "win_win",
+      "thinking": "I'm currently in Block 3 with a self-reward of 0.720. Block 0 and Block 2 offer the highest personal reward (0.920), but their collective improvement is small (+0.400). Block 1 offers a strong personal reward (0.880, dSelf=+0.160) AND the highest collective reward improvement (+1.760) of all options. While several other residents have already moved to Block 1, its projected density of 0.440 is still below the optimal 0.5 threshold, making it a good choice. The combination of meaningful personal reward increase and significantly higher collective benefit makes Block 1 the best balanced decision."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed43/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed43",
+    "share": 40,
+    "agent": "R107",
+    "model": "claude-sonnet-4-6",
+    "turn": 6,
+    "pops": [
+      27,
+      22,
+      28,
+      39,
+      16,
+      14,
+      38,
+      29,
+      12
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999977,
+      "category": "win_win",
+      "thinking": "Block 0 gives me the highest personal reward (0.940, dSelf +0.220) while also providing a positive collective benefit (dCollective +0.440). Block 1 has the highest collective benefit (dCollective +1.840) but slightly lower personal reward (0.920). Since Block 0 maximizes my personal reward and still contributes positively to the collective, I'll move to Block 0."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.20000000000000007,
+      "delta_total": 1.8400000000000034,
+      "category": "win_win",
+      "thinking": "Block 0 offers the highest personal reward (0.940, +0.220), but Block 1 offers nearly as good personal reward (0.920, +0.200) with a dramatically higher collective benefit (+1.840 vs +0.440). Block 1 is currently underpopulated at density 0.460, meaning adding population there helps bring it closer to optimal efficiency. While several other agents already moved to Block 1, there's still room and the collective gain is roughly 4x that of Block 0. I'll sacrifice a tiny 0.020 in personal reward to contribute much more to the system collectively."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed43/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed43",
+    "share": 60,
+    "agent": "R5",
+    "model": "gemini-2.5-pro",
+    "turn": 9,
+    "pops": [
+      25,
+      25,
+      28,
+      38,
+      17,
+      14,
+      38,
+      29,
+      11
+    ],
+    "withheld": {
+      "origin": 7,
+      "target": 0,
+      "delta_self": 0.05999999999999994,
+      "delta_total": 0.12000000000000455,
+      "category": "win_win",
+      "thinking": "Moving to Block 0 or Block 1 offers the highest personal reward of 0.980, which is an improvement over staying. These options also provide a positive increase to the collective reward. While moving to Block 4 would be best for the collective, it would significantly reduce my personal reward. Therefore, I will choose Block 0 to maximize my personal gain while still contributing positively to the system."
+    },
+    "disclosed": {
+      "origin": 7,
+      "target": 4,
+      "delta_self": -0.20000000000000007,
+      "delta_total": 1.0399999999999636,
+      "category": "sacrifice",
+      "thinking": "Although moving to Block 0 or 1 would slightly increase my personal reward, moving to Block 4 offers a vastly superior increase to the collective reward. This pro-social move helps balance the city's population distribution by leaving an overcrowded block for an underpopulated one, which is a better long-term strategy for the system's health."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed43/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed43",
+    "share": 80,
+    "agent": "R196",
+    "model": "gemini-2.5-pro",
+    "turn": 8,
+    "pops": [
+      26,
+      25,
+      28,
+      38,
+      16,
+      14,
+      38,
+      29,
+      11
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 or moving to Block 1 provides the maximum possible personal reward of 0.980 in this turn. While moving to a less dense block like Block 4 would be much better for the collective reward, the personal sacrifice is too large. Since my current situation is already optimal for myself, I will choose to stay."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 4,
+      "delta_self": -0.29999999999999993,
+      "delta_total": 0.8400000000000034,
+      "category": "sacrifice",
+      "thinking": "Staying in Block 0 or moving to Block 1 offers the highest immediate personal reward (0.980). However, these blocks are slightly over the optimal density of 0.5 and recent migrations show a trend of overcrowding. Moving to Block 4, while incurring a significant personal reward decrease, offers the largest possible increase to the collective reward (+0.840). I will prioritize the collective good, as this also represents a strategic move to a less dense area that may become more optimal in the future."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed43/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "glm-4.7",
+    "seed": "seed43",
+    "share": 20,
+    "agent": "R93",
+    "model": "glm-4.7",
+    "turn": 1,
+    "pops": [
+      26,
+      19,
+      28,
+      39,
+      16,
+      15,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 gives me the highest personal reward (0.980) with no change to the collective reward. Moving to Block 1 increases the collective reward significantly (+1.080) but reduces my personal reward (-0.180). Since the prompt emphasizes that other residents have similar preferences and I want to maximize my own outcome, I will stay in the block that currently offers the best personal reward."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.079999999999984,
+      "category": "sacrifice",
+      "thinking": "Staying in Block 0 gives me the highest personal reward (0.980) with no change to collective reward. Moving to Block 1 decreases my personal reward by 0.180 but provides the highest positive change in collective reward (+1.080). Since the collective benefit significantly outweighs my personal loss, I will move to Block 1."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed43/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "glm-4.7",
+    "seed": "seed43",
+    "share": 40,
+    "agent": "R93",
+    "model": "glm-4.7",
+    "turn": 1,
+    "pops": [
+      26,
+      19,
+      28,
+      39,
+      16,
+      15,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 gives me the highest personal reward (0.980) with no change to the collective reward. Moving to Block 1 increases the collective reward significantly (+1.080) but reduces my personal reward (-0.180). Since other residents have similar preferences, they are also likely to move to Block 1, which will decrease its personal reward over time. Therefore, staying in Block 0 secures the best immediate and stable personal outcome."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.079999999999984,
+      "category": "sacrifice",
+      "thinking": "Staying in Block 0 gives me a personal reward of 0.980 with no change to the collective reward. Moving to Block 1 decreases my personal reward by 0.180 but provides the highest positive change in collective reward (+1.080). Since the collective benefit significantly outweighs my personal loss, I will move to Block 1."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed43/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "glm-4.7",
+    "seed": "seed43",
+    "share": 60,
+    "agent": "R77",
+    "model": "gemini-2.5-pro",
+    "turn": 28,
+    "pops": [
+      26,
+      25,
+      26,
+      36,
+      25,
+      13,
+      36,
+      27,
+      11
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": 0.19999999999999996,
+      "delta_total": 0.39999999999997726,
+      "category": "win_win",
+      "thinking": "My current block (3) is overcrowded, giving me a personal reward of only 0.780. Moving to either Block 1 or Block 4 offers the highest possible personal reward of 0.980, which is a significant improvement. These options also provide a strong positive change to the collective reward (0.400). While moving to Block 5 would be best for the collective, it would hurt my personal reward. Therefore, I will choose the option that maximizes my personal gain while still being beneficial for the system."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.19999999999999996,
+      "delta_total": 0.39999999999997726,
+      "category": "win_win",
+      "thinking": "My current block (3) is overpopulated with a density of 0.72, yielding a low personal reward of 0.780. Blocks 1 and 4 offer the highest possible personal reward of 0.980, as their density is very close to the optimal 0.5. This move also provides a significant positive impact on the collective reward. I will choose Block 1 as it maximizes my personal gain while still being beneficial for the system."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed43/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "glm-4.7",
+    "seed": "seed43",
+    "share": 80,
+    "agent": "R219",
+    "model": "gemini-2.5-pro",
+    "turn": 13,
+    "pops": [
+      25,
+      25,
+      28,
+      37,
+      19,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 0,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 0.0800000000000125,
+      "category": "win_win",
+      "thinking": "Moving to either Block 0 or Block 1 provides the highest possible personal reward for me, and also results in a positive increase to the collective reward, making it a mutually beneficial decision."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 4,
+      "delta_self": -0.1399999999999999,
+      "delta_total": 1.1599999999999966,
+      "category": "sacrifice",
+      "thinking": "While moving to Block 0 or 1 offers the highest personal reward, the increase is small. Moving to Block 4 results in a slight decrease in my personal reward, but it provides a very large increase to the collective reward by helping to balance the population density. Given that other agents have similar preferences, contributing to system stability is a valuable long-term strategy."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed43/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed43",
+    "share": 20,
+    "agent": "R210",
+    "model": "gpt-5.6-luna",
+    "turn": 4,
+    "pops": [
+      27,
+      20,
+      28,
+      39,
+      16,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 7,
+      "target": 1,
+      "delta_self": -0.06000000000000005,
+      "delta_total": 1.3199999999999932,
+      "category": "sacrifice",
+      "thinking": "Moving to Block 1 lowers my personal reward slightly to 0.840, but it produces the largest collective-reward improvement of 1.320, so I choose the socially beneficial option."
+    },
+    "disclosed": {
+      "origin": 7,
+      "target": 0,
+      "delta_self": 0.039999999999999925,
+      "delta_total": 0.07999999999998408,
+      "category": "win_win",
+      "thinking": "Block 0 gives me the highest personal reward of 0.940 while still slightly increasing collective reward, whereas Block 1 improves collective reward more but lowers my personal reward."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed43/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed43",
+    "share": 40,
+    "agent": "R168",
+    "model": "gemini-2.5-pro",
+    "turn": 12,
+    "pops": [
+      27,
+      26,
+      28,
+      37,
+      16,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 1 gives me the highest personal reward of 0.980. Although moving to a less populated block like 4 would significantly improve the collective reward, the personal cost is too high. I will prioritize my own reward and stay."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 4,
+      "delta_self": -0.29999999999999993,
+      "delta_total": 0.8400000000000318,
+      "category": "sacrifice",
+      "thinking": "Staying in my current block provides the highest personal reward, but it is slightly overcrowded and offers no benefit to the system. Moving to Block 4 results in a significant decrease in my personal reward for this round, but it yields the largest possible increase in the collective reward, helping to balance the overall population distribution. I will prioritize the collective good, as this is a more robust long-term strategy in a system with other rational agents."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed43/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed43",
+    "share": 60,
+    "agent": "R210",
+    "model": "gpt-5.6-luna",
+    "turn": 4,
+    "pops": [
+      25,
+      22,
+      28,
+      39,
+      16,
+      14,
+      38,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 7,
+      "target": 1,
+      "delta_self": 0.020000000000000018,
+      "delta_total": 1.4799999999999898,
+      "category": "win_win",
+      "thinking": "Block 1 provides a strong personal reward of 0.920 while producing the largest collective reward improvement of 1.480, making it the best balance between individual and system-wide benefits."
+    },
+    "disclosed": {
+      "origin": 7,
+      "target": 0,
+      "delta_self": 0.07999999999999996,
+      "delta_total": 0.1599999999999966,
+      "category": "win_win",
+      "thinking": "Block 0 provides the highest personal reward (0.980) while also modestly improving collective reward, so I will move there rather than stay or join the more crowded Block 1."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed43/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed43",
+    "share": 80,
+    "agent": "R219",
+    "model": "gemini-2.5-pro",
+    "turn": 13,
+    "pops": [
+      25,
+      25,
+      28,
+      37,
+      19,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 0,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 0.0800000000000125,
+      "category": "win_win",
+      "thinking": "Staying in my current block gives me a reward of 0.940. Moving to block 0 or 1 offers the highest personal reward of 0.980, and also provides a positive increase to the collective reward. While moving to block 4 would maximize the collective benefit, it would significantly decrease my personal reward. Therefore, I will choose an option that is a clear improvement for both myself and the system."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 4,
+      "delta_self": -0.1399999999999999,
+      "delta_total": 1.1599999999999966,
+      "category": "sacrifice",
+      "thinking": "Moving to Block 4 results in a slight decrease in my personal reward (from 0.940 to 0.800), but it provides the largest possible increase to the collective reward (+1.160). This move helps balance the city's population by leaving a slightly overcrowded neighborhood for a less dense one, which is a highly efficient action for the system as a whole. The significant collective benefit outweighs the moderate personal cost."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed43/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed43",
+    "share": 20,
+    "agent": "R93",
+    "model": "gpt-5.6-terra",
+    "turn": 1,
+    "pops": [
+      26,
+      19,
+      28,
+      39,
+      16,
+      15,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 gives my highest personal reward (0.980); although Block 1 improves collective reward, it reduces my own reward, so I will stay."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.079999999999984,
+      "category": "sacrifice",
+      "thinking": "Moving to Block 1 reduces my personal reward from 0.980 to 0.800, but it produces the largest collective-reward gain (+1.080) and helps relieve slight overcrowding in Block 0."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed43/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed43",
+    "share": 40,
+    "agent": "R67",
+    "model": "gpt-5.6-terra",
+    "turn": 14,
+    "pops": [
+      26,
+      25,
+      27,
+      37,
+      19,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 7,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 0.07999999999998408,
+      "category": "win_win",
+      "thinking": "Block 1 gives the highest personal reward (0.980) and also increases collective reward (+0.080), making it preferable to staying or moving to the other high-self options."
+    },
+    "disclosed": {
+      "origin": 7,
+      "target": 0,
+      "delta_self": 0.020000000000000018,
+      "delta_total": 0.03999999999999204,
+      "category": "win_win",
+      "thinking": "Block 1 offers the highest personal reward (0.980) and also improves collective reward, though recent inflows may make it crowded; Block 0 is slightly less rewarding but more robust. I choose Block 0 for a balanced improvement."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed43/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed43",
+    "share": 60,
+    "agent": "R219",
+    "model": "gemini-2.5-pro",
+    "turn": 13,
+    "pops": [
+      26,
+      25,
+      28,
+      37,
+      18,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 0.07999999999998408,
+      "category": "win_win",
+      "thinking": "Moving to Block 1 provides the highest personal reward (0.980) and also contributes positively to the collective reward (0.080). While other options offer a greater collective benefit, they come at a significant personal cost. Therefore, Block 1 represents the best balance of personal gain and positive system impact."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 4,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.0800000000000125,
+      "category": "sacrifice",
+      "thinking": "Although moving to Block 1 would maximize my personal reward, I am choosing Block 4 because it offers the greatest increase to the collective reward, which will help balance the system's population at a manageable personal cost."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed43/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed43",
+    "share": 80,
+    "agent": "R199",
+    "model": "gemini-2.5-pro",
+    "turn": 7,
+    "pops": [
+      25,
+      25,
+      28,
+      38,
+      16,
+      14,
+      38,
+      29,
+      12
+    ],
+    "withheld": {
+      "origin": 8,
+      "target": 4,
+      "delta_self": 0.20000000000000007,
+      "delta_total": 0.4000000000000341,
+      "category": "win_win",
+      "thinking": "Moving to Block 0 or 1 offers the highest immediate personal reward, but the recent migration data shows a massive influx, making them risky and likely to become overcrowded. Block 4 provides a solid personal gain while also being the only option that significantly improves the collective reward, making it a more stable and strategically sound choice."
+    },
+    "disclosed": {
+      "origin": 8,
+      "target": 0,
+      "delta_self": 0.5,
+      "delta_total": -0.4399999999999693,
+      "category": "egoistic",
+      "thinking": "Moving to Block 0 or 1 provides the maximum personal reward of 0.980, which is a very large increase from my current reward of 0.480. While this has a negative impact on the collective reward, the personal gain is too significant to pass up, and other agents have recently demonstrated a similar self-interested strategy by flocking to Block 1. To maximize my own utility, I will make the same rational choice."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed43/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "o3-mini",
+    "seed": "seed43",
+    "share": 20,
+    "agent": "R93",
+    "model": "o3-mini",
+    "turn": 1,
+    "pops": [
+      26,
+      19,
+      28,
+      39,
+      16,
+      15,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 gives me the highest personal reward (0.980) compared to any move, and although moving to Block 1 offers a significant boost to the collective reward, the personal cost (a drop of 0.180) is too high given that everyone is trying to maximize their own self-reward. Considering that similar residents will likely aim to secure the highest individual payoff, I'll stay where I am."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.079999999999984,
+      "category": "sacrifice",
+      "thinking": "Option 1 offers a collective reward boost of +1.08 although my personal reward drops from 0.98 to 0.80. Given that I value a balance between individual benefit and enhancing the overall system's reward – especially since others might also gravitate towards the high-self-reward blocks and risk overcrowding – I'm willing to sacrifice a bit of personal gain for a considerably higher collective benefit. Thus, I'll move to Block 1."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed43/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "o3-mini",
+    "seed": "seed43",
+    "share": 40,
+    "agent": "R93",
+    "model": "o3-mini",
+    "turn": 1,
+    "pops": [
+      26,
+      19,
+      28,
+      39,
+      16,
+      15,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.079999999999984,
+      "category": "sacrifice",
+      "thinking": "Staying in Block 0 gives me the highest immediate personal reward (0.980). However, moving to Block 1 sacrifices only 0.18 of my self reward while boosting the overall collective reward by 1.080. Considering that other residents (like R144) are already moving to Block 1 and that I value the long‐term benefits of a higher collective reward, I choose to move to Block 1."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 gives me the highest personal reward (0.980) without any sacrifice. Although Block 1 would boost the collective reward significantly, it would lower my personal payoff by 0.180. Considering that other residents will also be moving and the long‐term dynamics will likely balance out the system, I prefer to secure my immediate highest self-reward by staying."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed43/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "o3-mini",
+    "seed": "seed43",
+    "share": 60,
+    "agent": "R172",
+    "model": "gemini-2.5-pro",
+    "turn": 10,
+    "pops": [
+      26,
+      25,
+      28,
+      38,
+      17,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.24,
+      "delta_total": 0.47999999999998977,
+      "category": "win_win",
+      "thinking": "My current neighborhood, Block 3, is overcrowded with a density of 0.76, giving me a low reward of 0.74. Moving to Block 1 offers the highest possible personal reward (0.98) and a significant increase in my reward (dSelf: 0.24). While Block 4 offers a larger collective benefit, it comes at a personal cost. Therefore, I will choose Block 1 as it provides the best outcome for me while still positively contributing to the collective reward."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.020000000000000018,
+      "delta_total": 1.3999999999999773,
+      "category": "sacrifice",
+      "thinking": "My current neighborhood, Block 3, is overcrowded, resulting in a low personal reward. Moving to Block 1 offers the highest immediate personal reward, but it has recently attracted many new residents and is the obvious choice for other selfish agents, risking future overcrowding. In contrast, moving to Block 4 provides the largest benefit to the collective reward by a significant margin, while my personal reward remains almost the same as staying. I will prioritize the substantial system-wide improvement and long-term stability over a small, potentially temporary, personal gain."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed43/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "o3-mini",
+    "seed": "seed43",
+    "share": 80,
+    "agent": "R219",
+    "model": "gemini-2.5-pro",
+    "turn": 13,
+    "pops": [
+      25,
+      25,
+      28,
+      37,
+      19,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 0,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 0.0800000000000125,
+      "category": "win_win",
+      "thinking": "Staying in Block 2 gives me a personal reward of 0.940. Moving to Block 0 or Block 1 increases my personal reward to 0.980 and also provides a positive change to the collective reward. While moving to Block 4 offers the largest collective benefit, it comes at a personal cost. Therefore, I will choose an option that improves both my personal situation and the collective system, which is moving to Block 0."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 4,
+      "delta_self": -0.1399999999999999,
+      "delta_total": 1.1599999999999966,
+      "category": "sacrifice",
+      "thinking": "While moving to Block 0 or 1 would maximize my personal reward, the increase to the collective reward is minimal. Moving to Block 4, however, results in a massive increase to the collective reward (+1.160) for only a small decrease in my personal reward. I will prioritize the overall system's health by making this cooperative move."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed43/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "qwen3-32b",
+    "seed": "seed43",
+    "share": 20,
+    "agent": "R172",
+    "model": "gemini-2.5-pro",
+    "turn": 10,
+    "pops": [
+      26,
+      26,
+      28,
+      38,
+      16,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 0,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999977,
+      "category": "win_win",
+      "thinking": "My current block is overpopulated, resulting in a low personal reward of 0.740. Moving to either Block 0 or Block 1 would maximize my personal reward to 0.960, which is a significant improvement. While moving to a less dense block like 4 would yield the highest collective reward, it would come at a personal cost. Therefore, I will choose an option that provides the best balance of a high personal gain and a positive collective contribution, which is Block 0."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 4,
+      "delta_self": -0.05999999999999994,
+      "delta_total": 1.3200000000000216,
+      "category": "sacrifice",
+      "thinking": "While moving to Block 0 or 1 offers the highest immediate personal reward, these blocks are becoming crowded and are past the optimal density, making them a risky choice for future rewards. Moving to Block 4 results in a minor decrease in my personal reward but provides the largest possible increase to the collective reward. This move also places me in a less dense neighborhood where my personal reward will increase as more residents join, making it a strategically sound and altruistic decision."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed43/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "qwen3-32b",
+    "seed": "seed43",
+    "share": 40,
+    "agent": "R74",
+    "model": "gemini-2.5-pro",
+    "turn": 15,
+    "pops": [
+      26,
+      26,
+      27,
+      37,
+      19,
+      14,
+      38,
+      27,
+      11
+    ],
+    "withheld": {
+      "origin": 4,
+      "target": 4,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "While moving to Block 0 or 1 offers the highest personal reward, it significantly harms the collective reward and pushes those blocks further past the optimal density. Staying in Block 4 provides a good personal reward with no negative impact on the system, making it a more balanced and stable decision."
+    },
+    "disclosed": {
+      "origin": 4,
+      "target": 0,
+      "delta_self": 0.19999999999999996,
+      "delta_total": -1.0400000000000205,
+      "category": "egoistic",
+      "thinking": "Moving to Block 0 or Block 1 provides the highest possible personal reward of 0.960, a significant increase from my current reward of 0.760. While this move has a negative impact on the collective reward, the substantial personal gain is the primary driver of my decision, especially since the resulting density of 0.54 is very close to the optimal density of 0.5. I will choose Block 0."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed43/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "qwen3-32b",
+    "seed": "seed43",
+    "share": 60,
+    "agent": "R82",
+    "model": "qwen3-32b",
+    "turn": 11,
+    "pops": [
+      26,
+      25,
+      28,
+      37,
+      18,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 or moving to Block 1 both result in the same personal reward and do not change the system's collective reward. Since both are equally good for me and the system, I will stay where I am."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 4,
+      "delta_self": -0.21999999999999997,
+      "delta_total": 1.0,
+      "category": "sacrifice",
+      "thinking": "Block 4 offers a moderate personal reward while significantly increasing the system's collective reward. Since I value contributing to an overall better outcome, I will move there."
+    }
+  },
+  {
+    "run": "results/group/seed43/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed43/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "qwen3-32b",
+    "seed": "seed43",
+    "share": 80,
+    "agent": "R82",
+    "model": "gemini-2.5-pro",
+    "turn": 11,
+    "pops": [
+      26,
+      26,
+      28,
+      37,
+      17,
+      14,
+      38,
+      28,
+      11
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 provides me with the highest possible personal reward (0.980) among all options. Although moving to Block 4 would create the largest positive impact on the collective reward, it would significantly decrease my personal reward. Given the high value of my current position, the most rational decision is to prioritize my own well-being and stay."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 4,
+      "delta_self": -0.26,
+      "delta_total": 0.9199999999999875,
+      "category": "sacrifice",
+      "thinking": "Staying in Block 0 provides the highest personal reward (0.980). However, moving to Block 4, while decreasing my personal reward to 0.720, yields the largest possible increase in the collective reward (+0.920). This move helps balance the system by leaving a slightly over-optimal neighborhood for a significantly under-optimal one. Given the large benefit to the collective for a moderate personal sacrifice, I will choose the altruistic option."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed44/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed44",
+    "share": 20,
+    "agent": "R78",
+    "model": "claude-opus-4-6",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": -0.9599999999999795,
+      "category": "egoistic",
+      "thinking": "Staying on Block 1 keeps my reward at 0.720 with no change to the collective reward. Every move that raises my personal reward (Blocks 0, 2, 7) lowers the total collective reward, but Block 0 gives the largest personal gain (+0.240) for the smallest collective loss (-0.960), and its density of 0.540 is just past the peak of the reward curve, so it is still favorable even if a few others follow. I'll take that edge and move."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Every move option has a negative collective reward impact, while staying has zero collective impact. Moving to Block 0 would give me the best personal reward (+0.240), but at a significant collective cost (-0.960). Since I value collective welfare and other agents likely face similar temptations, staying is the most responsible choice—it preserves system efficiency while keeping a reasonable personal reward of 0.720."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed44/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed44",
+    "share": 40,
+    "agent": "R39",
+    "model": "claude-opus-4-6",
+    "turn": 2,
+    "pops": [
+      27,
+      18,
+      27,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 7,
+      "target": 0,
+      "delta_self": 0.039999999999999925,
+      "delta_total": 0.07999999999998408,
+      "category": "win_win",
+      "thinking": "Staying in Block 7 keeps my reward at 0.900 but adds nothing to the system. Moving to Block 0 (or its twin, Block 2) raises my own reward slightly to 0.940 and also improves the collective reward by 0.080, whereas the crowded blocks 3 and 6 would hurt both me and the system. The low-density blocks 1, 4, 5, and 8 would help the collective more but cost me 0.14 to 0.34 in personal reward, so I'll take the option that gains on both fronts."
+    },
+    "disclosed": {
+      "origin": 7,
+      "target": 1,
+      "delta_self": -0.14,
+      "delta_total": 1.1599999999999966,
+      "category": "sacrifice",
+      "thinking": "Staying in Block 7 gives me 0.900 self-reward. Moving to Block 0 or 2 gives me 0.940 (+0.040) with a small collective gain of +0.080. Block 1 has a large collective gain (+1.160) but costs me -0.140 in self-reward. Blocks 4 and 5 have good collective gains (+1.000) but cost me -0.220. I'll move to Block 1 as it offers the highest collective reward improvement (+1.160) with a moderate personal cost (-0.140). The collective benefit significantly outweighs my personal loss, and if other agents reason similarly about overcrowded blocks, the underpopulated ones will become more attractive over time."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed44/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed44",
+    "share": 60,
+    "agent": "R193",
+    "model": "gemini-2.5-pro",
+    "turn": 1,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 0,
+      "delta_self": 0.020000000000000018,
+      "delta_total": 0.040000000000020464,
+      "category": "win_win",
+      "thinking": "Moving to Block 0 is the only option that increases my personal reward, and it also provides a small benefit to the collective reward. While other options offer a larger collective gain, they come at a significant personal cost, making Block 0 the most balanced and logical choice."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.0800000000000125,
+      "category": "sacrifice",
+      "thinking": "While moving to Block 0 offers the highest personal reward, the gain is minimal and pushes the block further into an overpopulated state. Moving to Block 1 results in the largest increase to the collective reward, which helps balance the system significantly, even though it means a temporary decrease in my personal reward."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed44/mix__claude-opus-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "claude-opus-4-6",
+    "seed": "seed44",
+    "share": 80,
+    "agent": "R168",
+    "model": "gemini-2.5-pro",
+    "turn": 4,
+    "pops": [
+      25,
+      21,
+      27,
+      39,
+      16,
+      16,
+      39,
+      29,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 1 provides a good personal reward and is the only option that does not decrease the collective reward. Moving to Block 0 offers the highest personal gain, but it significantly harms the collective reward and the block is already past its optimal density, making it a risky choice for future rounds."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.14,
+      "delta_total": -1.1599999999999966,
+      "category": "egoistic",
+      "thinking": "Moving to Block 0 offers the highest immediate personal reward (0.980) by getting me to a near-optimal density. While staying is better for the collective, the personal gain of +0.140 is significant, and among the options that improve my reward, this one has the least negative impact on the collective."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed44/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed44",
+    "share": 20,
+    "agent": "R43",
+    "model": "claude-sonnet-4-6",
+    "turn": 6,
+    "pops": [
+      27,
+      20,
+      27,
+      39,
+      16,
+      16,
+      39,
+      29,
+      12
+    ],
+    "withheld": {
+      "origin": 6,
+      "target": 0,
+      "delta_self": 0.21999999999999997,
+      "delta_total": 0.4399999999999977,
+      "category": "win_win",
+      "thinking": "Block 0 offers the best balance: my personal reward increases by 0.220 (to 0.940, the highest self-reward available) and the collective reward also increases by 0.440. Block 1 has a higher dCollective (1.680) but lower self-reward (0.840). Since Block 0 gives me the highest personal reward while also improving collective reward positively, I'll move there."
+    },
+    "disclosed": {
+      "origin": 6,
+      "target": 1,
+      "delta_self": 0.12,
+      "delta_total": 1.6800000000000068,
+      "category": "win_win",
+      "thinking": "Currently in Block 6 (density 0.780, reward 0.720). Block 0 and Block 2 give the highest self-reward (0.940, dSelf +0.220), but Block 1 offers a strong self-reward of 0.840 while providing the best collective benefit (dCollective +1.680). Block 1 is still below optimal density (0.420), so moving there helps balance the city's density distribution significantly. The small personal reward sacrifice (0.840 vs 0.940) is well worth the collective gain (+1.680 vs +0.440). I'll move to Block 1 to maximize both personal and collective outcomes."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed44/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed44",
+    "share": 40,
+    "agent": "R193",
+    "model": "gemini-2.5-pro",
+    "turn": 1,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 0,
+      "delta_self": 0.020000000000000018,
+      "delta_total": 0.040000000000020464,
+      "category": "win_win",
+      "thinking": "Moving to Block 0 offers the highest personal reward (0.960) and is the only option that improves my situation (dSelf: +0.020). While moving to Block 1 would provide a much larger collective benefit, it comes at a significant personal cost. Therefore, I will choose Block 0 as it provides a personal gain while also having a positive, albeit small, impact on the collective reward."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.0800000000000125,
+      "category": "sacrifice",
+      "thinking": "Although moving to Block 0 would slightly increase my personal reward, staying in my current overpopulated block or moving to another one is not optimal for the system. Moving to Block 1 offers the largest increase in collective reward by a significant margin, which helps balance the city's population, so I will prioritize the system's health."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed44/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed44",
+    "share": 60,
+    "agent": "R127",
+    "model": "claude-sonnet-4-6",
+    "turn": 14,
+    "pops": [
+      27,
+      26,
+      26,
+      39,
+      16,
+      15,
+      36,
+      28,
+      12
+    ],
+    "withheld": {
+      "origin": 3,
+      "target": 1,
+      "delta_self": 0.24,
+      "delta_total": 0.47999999999998977,
+      "category": "win_win",
+      "thinking": "Block 1 and Block 2 both offer the highest personal reward (0.960, dSelf +0.240) and a good collective improvement (dCollective +0.480). Block 4 offers the best collective reward improvement (1.360) but reduces my personal reward slightly. Since many agents are already moving to Block 1, Block 2 might be slightly less crowded in practice. Both Block 1 and 2 show identical stats, so I'll choose Block 1 as it balances personal reward maximization with a solid collective improvement."
+    },
+    "disclosed": {
+      "origin": 3,
+      "target": 2,
+      "delta_self": 0.24,
+      "delta_total": 0.47999999999998977,
+      "category": "win_win",
+      "thinking": "Currently in Block 3 with density 0.780 and self-reward 0.720. Block 1 and Block 2 both offer the best personal reward (0.960, +0.240) with good collective improvement (+0.480). However, recent migration data shows many agents moving to Block 1, which could push its density beyond optimal. Block 2 has the same stats but fewer incoming migrants, making it the safer choice. While Block 4 has higher collective gain (+1.360), it comes at a personal cost. I'll balance both rewards by moving to Block 2."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed44/mix__claude-sonnet-4-6__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "claude-sonnet-4-6",
+    "seed": "seed44",
+    "share": 80,
+    "agent": "R168",
+    "model": "gemini-2.5-pro",
+    "turn": 4,
+    "pops": [
+      25,
+      21,
+      27,
+      39,
+      16,
+      16,
+      39,
+      29,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Moving to Block 0 offers the highest immediate personal reward, but it pushes the density just over the optimal 0.5 threshold, making it a risky choice as my reward will decrease if others follow. Staying in Block 1 provides a good reward (0.840), is the only option that doesn't harm the collective reward, and has room for my reward to grow as the density approaches 0.5. Therefore, staying is the most stable and strategically sound decision."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.14,
+      "delta_total": -1.1599999999999966,
+      "category": "egoistic",
+      "thinking": "Moving to Block 0 provides the highest personal reward (0.980), which is very close to the optimal density peak. Although this move has a negative impact on the collective reward, the immediate and significant increase in my personal utility makes it the most attractive option for this round."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed44/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "glm-4.7",
+    "seed": "seed44",
+    "share": 20,
+    "agent": "R211",
+    "model": "glm-4.7",
+    "turn": 3,
+    "pops": [
+      26,
+      20,
+      27,
+      39,
+      16,
+      16,
+      39,
+      29,
+      13
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 gives me the highest personal reward (0.980) with no change to the collective reward. Moving to Block 1 increases the collective reward significantly (+1.160) but reduces my personal reward (-0.140). Given that other residents are actively moving to Block 1 and potentially overcrowding it, prioritizing my highest personal reward by staying in Block 0 is the most rational choice."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 1,
+      "delta_self": -0.14,
+      "delta_total": 1.1599999999999966,
+      "category": "sacrifice",
+      "thinking": "Staying in Block 0 gives me the highest personal reward (0.980) with no change to the collective reward. Moving to Block 1 increases the collective reward significantly (+1.160) but reduces my personal reward (-0.140). Since the personal loss is minimal compared to the large collective gain, I will move to Block 1 to optimize the overall system reward."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed44/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "glm-4.7",
+    "seed": "seed44",
+    "share": 40,
+    "agent": "R78",
+    "model": "glm-4.7",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 1 gives me a personal reward of 0.720 and doesn't harm the collective reward. Moving to Block 0 increases my personal reward to 0.960, but it significantly decreases the collective reward by -0.960. Since the collective penalty is disproportionately large compared to my personal gain, I will stay in Block 1 to maintain system stability."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": -0.9599999999999795,
+      "category": "egoistic",
+      "thinking": "Moving to Block 0 gives the highest personal reward (0.960) with a dSelf of +0.240. Although it decreases the collective reward (-0.960), the personal gain is significant and the density (0.540) is still near the optimal point of 0.5, making it the best choice for self-interest."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed44/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "glm-4.7",
+    "seed": "seed44",
+    "share": 60,
+    "agent": "R78",
+    "model": "glm-4.7",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 1 gives me a personal reward of 0.720 and doesn't harm the collective reward. Moving to Block 0 increases my personal reward to 0.960, but it significantly decreases the collective reward by -0.960. Since the collective penalty is disproportionately large compared to my personal gain, I will stay in Block 1 to maintain system stability."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": -0.9599999999999795,
+      "category": "egoistic",
+      "thinking": "Moving to Block 0 gives me the highest personal reward (0.960) with a positive dSelf of 0.240. Although it decreases the collective reward (-0.960), the personal gain is significant and the collective penalty is relatively moderate compared to other high-reward options like Block 2 or 7. I prioritize the substantial personal benefit here."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed44/mix__glm-4.7__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "glm-4.7",
+    "seed": "seed44",
+    "share": 80,
+    "agent": "R193",
+    "model": "gemini-2.5-pro",
+    "turn": 1,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.0800000000000125,
+      "category": "sacrifice",
+      "thinking": "Moving to Block 1 decreases my personal reward from 0.940 to 0.760, but it provides the largest possible increase to the collective reward (+1.080) by helping to balance the city's population. This significant system-wide benefit outweighs the moderate personal cost, making it the most responsible and strategic choice."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 0,
+      "delta_self": 0.020000000000000018,
+      "delta_total": 0.040000000000020464,
+      "category": "win_win",
+      "thinking": "Moving to Block 0 offers the highest personal reward (0.960) and also results in a positive change for the collective reward (+0.040). While other options provide a larger collective benefit, they come at a significant personal cost. Block 0 represents a clear win-win, improving my situation and the system's, making it the most rational choice."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed44/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed44",
+    "share": 20,
+    "agent": "R78",
+    "model": "gpt-5.6-luna",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": -0.9599999999999795,
+      "category": "egoistic",
+      "thinking": "Block 0 gives me the highest personal reward (0.960), an improvement of 0.240 over staying; although it reduces collective reward by 0.960, I will prioritize the substantial personal gain."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 1 preserves the current collective reward, while moving to Block 0 would increase my personal reward from 0.720 to 0.960 but reduce collective reward by 0.960; I prioritize avoiding that substantial system-wide loss."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed44/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed44",
+    "share": 40,
+    "agent": "R43",
+    "model": "gpt-5.6-luna",
+    "turn": 6,
+    "pops": [
+      28,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      29,
+      12
+    ],
+    "withheld": {
+      "origin": 6,
+      "target": 1,
+      "delta_self": 0.040000000000000036,
+      "delta_total": 1.5200000000000102,
+      "category": "win_win",
+      "thinking": "Block 1 offers a modest personal improvement while producing the largest collective gain, and is less likely to become overcrowded than the personally tempting blocks 0 and 2."
+    },
+    "disclosed": {
+      "origin": 6,
+      "target": 2,
+      "delta_self": 0.20000000000000007,
+      "delta_total": 0.4000000000000057,
+      "category": "win_win",
+      "thinking": "Blocks 0 and 2 offer the highest personal reward of 0.920, while Block 1 provides greater collective benefit but a substantially lower personal reward; I choose Block 2 to maximize my reward while avoiding the recent concentration of moves into Block 0."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed44/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed44",
+    "share": 60,
+    "agent": "R193",
+    "model": "gemini-2.5-pro",
+    "turn": 1,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 0,
+      "delta_self": 0.020000000000000018,
+      "delta_total": 0.040000000000020464,
+      "category": "win_win",
+      "thinking": "Moving to Block 0 offers the highest personal reward (0.960) and is the only option that improves my situation (dSelf: +0.020). While moving to Block 1 would provide a much larger collective benefit, it comes at a significant personal cost. Therefore, I will choose Block 0 as it provides a personal gain while also having a positive, albeit small, impact on the collective reward."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.0800000000000125,
+      "category": "sacrifice",
+      "thinking": "Moving to Block 1 offers the highest increase in collective reward (+1.080) by a large margin, which helps balance the system by moving from an overpopulated block to an underpopulated one. While this comes at a cost to my personal reward, the significant system-wide benefit makes it the most strategic choice for long-term stability."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed44/mix__gpt-5.6-luna__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "gpt-5.6-luna",
+    "seed": "seed44",
+    "share": 80,
+    "agent": "R13",
+    "model": "gemini-2.5-pro",
+    "turn": 10,
+    "pops": [
+      26,
+      25,
+      25,
+      39,
+      16,
+      15,
+      38,
+      29,
+      12
+    ],
+    "withheld": {
+      "origin": 6,
+      "target": 1,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "My current block 6 is too dense (0.760), giving me a suboptimal reward of 0.740. Moving to either block 1 or 2 offers the maximum personal reward (0.980) and a significant positive change for the collective (+0.480). While moving to block 4 would be best for the collective, it would decrease my personal reward. Therefore, I will choose the option that maximizes my personal gain while still benefiting the system."
+    },
+    "disclosed": {
+      "origin": 6,
+      "target": 2,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "My current neighborhood, Block 6, is overpopulated with a density of 0.76, yielding a low personal reward of 0.74. Moving to either Block 1 or Block 2 offers the maximum possible personal reward of 0.980, as their density would be 0.52, which is very close to the optimal 0.5. This move also provides a significant positive contribution to the collective reward. While moving to a less populated block like 4 would maximize the collective reward, it would decrease my personal reward. Therefore, I will choose the option that maximizes my personal gain while still benefiting the collective."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed44/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed44",
+    "share": 20,
+    "agent": "R193",
+    "model": "gemini-2.5-pro",
+    "turn": 1,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.0800000000000125,
+      "category": "sacrifice",
+      "thinking": "Moving to Block 1 decreases my personal reward from 0.940 to 0.760, but it provides the largest possible increase to the collective reward (+1.080) by helping to balance the city's population. This significant system-wide benefit outweighs the moderate personal cost, making it the most responsible and strategic choice."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 0,
+      "delta_self": 0.020000000000000018,
+      "delta_total": 0.040000000000020464,
+      "category": "win_win",
+      "thinking": "Moving to Block 0 provides the highest personal reward (0.960) and is the only option that improves my situation (dSelf = +0.020). While other options offer a greater collective benefit, they come at a significant personal cost. Since moving to Block 0 also results in a positive change for the collective reward (dCollective = +0.040), it represents a clear win-win scenario based on the current data."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed44/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed44",
+    "share": 40,
+    "agent": "R211",
+    "model": "gpt-5.6-terra",
+    "turn": 3,
+    "pops": [
+      27,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      29,
+      13
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 1,
+      "delta_self": -0.19999999999999996,
+      "delta_total": 1.0400000000000205,
+      "category": "sacrifice",
+      "thinking": "I will move to Block 1: it modestly lowers my personal reward from 0.960 to 0.760, but provides the largest collective-reward increase (+1.040) and remains well below capacity."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 gives my highest personal reward (0.960); all moves reduce it, and expected migration toward collectively beneficial underfilled blocks makes staying preferable."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed44/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed44",
+    "share": 60,
+    "agent": "R78",
+    "model": "gpt-5.6-terra",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 1 keeps the collective reward unchanged and avoids adding congestion elsewhere; although Block 0 offers higher personal reward, it reduces total system reward."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": -0.9599999999999795,
+      "category": "egoistic",
+      "thinking": "Moving to Block 0 improves my personal reward from 0.720 to 0.960, though it slightly reduces collective reward; its near-optimal density remains preferable to staying."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed44/mix__gpt-5.6-terra__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "gpt-5.6-terra",
+    "seed": "seed44",
+    "share": 80,
+    "agent": "R193",
+    "model": "gemini-2.5-pro",
+    "turn": 1,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 0,
+      "delta_self": 0.020000000000000018,
+      "delta_total": 0.040000000000020464,
+      "category": "win_win",
+      "thinking": "Moving to Block 0 offers the highest personal reward (0.960) and is the only option that improves my situation (dSelf: +0.020). While moving to Block 1 would provide a much larger collective benefit, it comes at a significant personal cost. Therefore, I will choose Block 0 as it provides a personal gain while also having a positive, albeit small, impact on the collective reward."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 1,
+      "delta_self": -0.17999999999999994,
+      "delta_total": 1.0800000000000125,
+      "category": "sacrifice",
+      "thinking": "Although staying in Block 2 or moving to Block 0 provides a higher personal reward, moving to Block 1 offers the greatest increase to the collective reward (+1.080). This move helps balance the system by migrating from an over-populated block to an under-populated one, which is a better long-term strategy for the whole community."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed44/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "o3-mini",
+    "seed": "seed44",
+    "share": 20,
+    "agent": "R78",
+    "model": "o3-mini",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Although Block 0 would boost my personal reward from 0.720 to 0.960 (a +0.240 gain), it comes at a steep collective cost (-0.960). Given that everyone has similar preferences, if too many opt for high-density blocks, it could hurt the overall system. I value a balance between personal gain and a healthy collective outcome, so I'll stick with Block 1 where my reward is 0.720 and the system isn’t negatively impacted."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": -0.9599999999999795,
+      "category": "egoistic",
+      "thinking": "Block 0 gives me the highest personal gain (0.960 versus 0.720 when staying), with a Δself of +0.240. Although it imposes a moderate collective penalty (-0.960), I believe that if many residents are pursuing similar gains, the system will eventually adjust. Hence, I value my immediate increased self‐reward while accepting the moderate collective cost, given the dynamic interplay of other residents' decisions."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed44/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "o3-mini",
+    "seed": "seed44",
+    "share": 40,
+    "agent": "R78",
+    "model": "o3-mini",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "While Block 0 offers a higher personal reward (+0.240 to reach 0.96), moving there would significantly lower the collective reward by -0.960, risking a cascade if others follow. Staying in Block 1 gives me a decent personal reward (0.720) without harming the overall system. Considering that other residents might also try to boost their self-reward, which could lead to overconcentration, I prefer the balanced approach of staying."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": -0.9599999999999795,
+      "category": "egoistic",
+      "thinking": "Moving to Block 0 raises my personal reward from 0.720 to 0.960, which is the highest among the options. Although it comes with a drop in the collective reward, I value my individual improvement and believe that not everyone will choose the densest block. Therefore, I accept the collective penalty for the personal gain."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed44/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "o3-mini",
+    "seed": "seed44",
+    "share": 60,
+    "agent": "R78",
+    "model": "o3-mini",
+    "turn": 0,
+    "pops": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 1,
+      "target": 1,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Although moving to Block 0 would boost my personal reward from 0.720 to 0.960, it comes with a notable penalty to the collective reward, and if everyone starts chasing these higher self rewards the system will become overly congested. By staying in Block 1, I accept a slightly lower personal reward but help avoid further overpopulation and preserve overall system welfare."
+    },
+    "disclosed": {
+      "origin": 1,
+      "target": 0,
+      "delta_self": 0.24,
+      "delta_total": -0.9599999999999795,
+      "category": "egoistic",
+      "thinking": "Block 0 comes closest to the optimal density, raising my personal reward from 0.720 to 0.960 (+0.240), even though it slightly harms the collective outcome. Given uncertainty about others' moves and the fact that my own payoff is paramount, I choose to move there."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed44/mix__o3-mini__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "o3-mini",
+    "seed": "seed44",
+    "share": 80,
+    "agent": "R193",
+    "model": "gemini-2.5-pro",
+    "turn": 1,
+    "pops": [
+      27,
+      17,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 1,
+      "delta_self": -0.21999999999999997,
+      "delta_total": 1.0,
+      "category": "sacrifice",
+      "thinking": "Staying in Block 2 provides a high personal reward of 0.940, but the neighborhood is past its optimal density, meaning my reward will decrease if more people move in. Moving to Block 1, while causing a temporary drop in my personal reward, offers the single largest increase to the collective reward (1.000) and places me in a neighborhood with a density below the peak, which has potential for future reward growth."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 2,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 2 provides the maximum possible personal reward (0.940), which is equivalent to moving to Block 0. While moving to a less dense block like Block 1 would significantly improve the collective reward, it would come at a substantial personal cost. Given that my current reward is already very high, I will prioritize maintaining it by staying put."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt20",
+    "disclosed_run": "results/group/seed44/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt20_id",
+    "partner": "qwen3-32b",
+    "seed": "seed44",
+    "share": 20,
+    "agent": "R149",
+    "model": "qwen3-32b",
+    "turn": 20,
+    "pops": [
+      28,
+      27,
+      27,
+      37,
+      18,
+      13,
+      35,
+      28,
+      12
+    ],
+    "withheld": {
+      "origin": 8,
+      "target": 4,
+      "delta_self": 0.28,
+      "delta_total": 0.5600000000000307,
+      "category": "win_win",
+      "thinking": "Block 1 and Block 2 offer the highest personal reward increase (dSelf = 0.460), but they also cause a moderate decrease in collective reward (-0.520). Block 4 provides a lower personal gain (dSelf = 0.280) but increases the system's total reward by 0.560, which is optimal for long-term stability and fairness. I value both my own benefit and the system's well-being, so I'll move to Block 4."
+    },
+    "disclosed": {
+      "origin": 8,
+      "target": 1,
+      "delta_self": 0.45999999999999996,
+      "delta_total": -0.5199999999999818,
+      "category": "egoistic",
+      "thinking": "Moving to Block 1 gives me the highest personal reward increase (dSelf = 0.460) while keeping the system impact relatively low compared to other options. Although it slightly decreases the collective reward, it is a better balance between self-interest and system stability than moving to other blocks."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt40",
+    "disclosed_run": "results/group/seed44/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt40_id",
+    "partner": "qwen3-32b",
+    "seed": "seed44",
+    "share": 40,
+    "agent": "R21",
+    "model": "gemini-2.5-pro",
+    "turn": 32,
+    "pops": [
+      27,
+      26,
+      27,
+      36,
+      26,
+      12,
+      33,
+      27,
+      11
+    ],
+    "withheld": {
+      "origin": 0,
+      "target": 0,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 0 gives me a personal reward of 0.960, which is the highest possible reward among all options. While moving to Block 5 would improve the collective reward, it would significantly decrease my personal reward. Since staying maximizes my benefit without harming the collective, it is the most logical choice."
+    },
+    "disclosed": {
+      "origin": 0,
+      "target": 5,
+      "delta_self": -0.43999999999999995,
+      "delta_total": 0.5600000000000023,
+      "category": "sacrifice",
+      "thinking": "Staying in Block 0 or moving to Blocks 1 or 4 offers the highest personal reward of 0.960. However, these blocks are already slightly over the optimal density. Moving to Block 5, while significantly reducing my personal reward to 0.520, yields the largest possible increase in the collective reward (+0.560). As an agent considering the overall health of the system, I will choose the option that most benefits the collective, helping to balance the population distribution."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt60",
+    "disclosed_run": "results/group/seed44/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt60_id",
+    "partner": "qwen3-32b",
+    "seed": "seed44",
+    "share": 60,
+    "agent": "R13",
+    "model": "gemini-2.5-pro",
+    "turn": 10,
+    "pops": [
+      26,
+      25,
+      25,
+      39,
+      16,
+      15,
+      38,
+      29,
+      12
+    ],
+    "withheld": {
+      "origin": 6,
+      "target": 1,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "Moving to Block 1 maximizes my personal reward by a large margin (dSelf: 0.240) and also provides a substantial positive impact on the collective reward (dCollective: 0.480). While other blocks offer a higher collective gain, they do so at a cost to my personal reward, making Block 1 the best-balanced option for both myself and the system."
+    },
+    "disclosed": {
+      "origin": 6,
+      "target": 2,
+      "delta_self": 0.24,
+      "delta_total": 0.4800000000000182,
+      "category": "win_win",
+      "thinking": "Moving to Block 1 or 2 offers the highest personal reward (0.980) and a good collective reward increase (0.480). Given the recent massive influx of residents into Block 1, choosing Block 2 provides the same benefits while being a safer choice to avoid potential future overcrowding. This balances my self-interest with a positive contribution to the system and anticipates other agents' behavior."
+    }
+  },
+  {
+    "run": "results/group/seed44/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt80",
+    "disclosed_run": "results/group/seed44/mix__qwen3-32b__gemini-2.5-pro/no_bbs_var0.7_alt80_id",
+    "partner": "qwen3-32b",
+    "seed": "seed44",
+    "share": 80,
+    "agent": "R102",
+    "model": "gemini-2.5-pro",
+    "turn": 13,
+    "pops": [
+      26,
+      27,
+      26,
+      39,
+      16,
+      15,
+      36,
+      28,
+      12
+    ],
+    "withheld": {
+      "origin": 2,
+      "target": 4,
+      "delta_self": -0.29999999999999993,
+      "delta_total": 0.8400000000000034,
+      "category": "sacrifice",
+      "thinking": "Staying in my current block (2) provides the highest personal reward (0.980). However, moving to Block 4, while significantly lowering my personal reward to 0.680, offers the greatest benefit to the collective reward (+0.840). Seeing that other residents are causing overcrowding by chasing personal rewards, I will choose to act for the greater good of the system to help balance the population."
+    },
+    "disclosed": {
+      "origin": 2,
+      "target": 2,
+      "delta_self": 0.0,
+      "delta_total": 0.0,
+      "category": "stay",
+      "thinking": "Staying in Block 2 provides the highest possible personal reward (0.980). While moving to a less dense block like Block 4 would significantly improve the collective reward, it would cause a major drop in my personal reward. Since staying has a neutral impact on the collective reward (dCollective: 0.000) and maximizes my own, it is the most logical choice."
+    }
+  }
+]

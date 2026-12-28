@@ -1,0 +1,1691 @@
+{
+  "schema_version": 1,
+  "statistic": "mean and sample SD",
+  "metric_order": [
+    "choice_bias",
+    "alpha",
+    "R"
+  ],
+  "Fig2": {
+    "primary": [
+      {
+        "population": "DeepSeek-Reasoner",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.38981965295700133,
+        "sd": 0.0753414837839941,
+        "y_position": 0.16
+      },
+      {
+        "population": "DeepSeek-Reasoner",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.48762385712193274,
+        "sd": 0.10494028983685948,
+        "y_position": -0.16
+      },
+      {
+        "population": "Gemini-2.5-Pro",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.4481242713882077,
+        "sd": 0.08128672706357162,
+        "y_position": 1.16
+      },
+      {
+        "population": "Gemini-2.5-Pro",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.6216581805873209,
+        "sd": 0.15116116096630036,
+        "y_position": 0.84
+      },
+      {
+        "population": "Qwen3-8B",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.7500422207294153,
+        "sd": 0.14050631334801564,
+        "y_position": 2.16
+      },
+      {
+        "population": "Qwen3-8B",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.723448118047559,
+        "sd": 0.17304622742055603,
+        "y_position": 1.84
+      },
+      {
+        "population": "GLM-4.7",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.3041825081202476,
+        "sd": 0.12384869536539335,
+        "y_position": 3.16
+      },
+      {
+        "population": "GLM-4.7",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.37631470784186716,
+        "sd": 0.11239260514370336,
+        "y_position": 2.84
+      },
+      {
+        "population": "GPT-5.6-Terra",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.26508024368673516,
+        "sd": 0.04798573066591905,
+        "y_position": 4.16
+      },
+      {
+        "population": "GPT-5.6-Terra",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.3390932040568104,
+        "sd": 0.11539348386985694,
+        "y_position": 3.84
+      },
+      {
+        "population": "o3-mini",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.23053283401081492,
+        "sd": 0.026367266940369588,
+        "y_position": 5.16
+      },
+      {
+        "population": "o3-mini",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.28269181818804195,
+        "sd": 0.05426035082379842,
+        "y_position": 4.84
+      },
+      {
+        "population": "Qwen3-32B",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.24026043168583178,
+        "sd": 0.04651364136896357,
+        "y_position": 6.16
+      },
+      {
+        "population": "Qwen3-32B",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.4001639494453157,
+        "sd": 0.1625291927170757,
+        "y_position": 5.84
+      },
+      {
+        "population": "Claude-Opus-4.6",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.2311015160912727,
+        "sd": 0.03406217174838328,
+        "y_position": 7.16
+      },
+      {
+        "population": "Claude-Opus-4.6",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.3397568005873155,
+        "sd": 0.07055607072550928,
+        "y_position": 6.84
+      },
+      {
+        "population": "Claude-Sonnet-4.6",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.21593954939279508,
+        "sd": 0.039869940207682156,
+        "y_position": 8.16
+      },
+      {
+        "population": "Claude-Sonnet-4.6",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.25560472672927675,
+        "sd": 0.06791779630761513,
+        "y_position": 7.84
+      },
+      {
+        "population": "GPT-5.6-Luna",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.2030860806325737,
+        "sd": 0.04158254650268446,
+        "y_position": 9.16
+      },
+      {
+        "population": "GPT-5.6-Luna",
+        "kind": "LLM",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.21767309297244725,
+        "sd": 0.0330986185516487,
+        "y_position": 8.84
+      },
+      {
+        "population": "Human",
+        "kind": "Human",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 1,
+        "mean": 0.2615549631630207,
+        "sd": null,
+        "y_position": 11.16
+      },
+      {
+        "population": "Human",
+        "kind": "Human",
+        "metric": "alpha",
+        "condition": "Present",
+        "n": 1,
+        "mean": 0.9097071043444918,
+        "sd": null,
+        "y_position": 10.84
+      },
+      {
+        "population": "RL (MARL)",
+        "kind": "RL",
+        "metric": "alpha",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.1264132643469392,
+        "sd": 0.030126513459437634,
+        "y_position": 12
+      },
+      {
+        "population": "DeepSeek-Reasoner",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.9137886189611598,
+        "sd": 0.09090073013457205,
+        "y_position": 0.16
+      },
+      {
+        "population": "DeepSeek-Reasoner",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Present",
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "y_position": -0.16
+      },
+      {
+        "population": "Gemini-2.5-Pro",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "y_position": 1.16
+      },
+      {
+        "population": "Gemini-2.5-Pro",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Present",
+        "n": 10,
+        "mean": 1.0,
+        "sd": 0.0,
+        "y_position": 0.84
+      },
+      {
+        "population": "Qwen3-8B",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.9817863279495407,
+        "sd": 0.05759668823480026,
+        "y_position": 2.16
+      },
+      {
+        "population": "Qwen3-8B",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.9387049223261881,
+        "sd": 0.08383626991472612,
+        "y_position": 1.84
+      },
+      {
+        "population": "GLM-4.7",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.7923155688326309,
+        "sd": 0.1725125358155071,
+        "y_position": 3.16
+      },
+      {
+        "population": "GLM-4.7",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.9316137326745426,
+        "sd": 0.08828629148692826,
+        "y_position": 2.84
+      },
+      {
+        "population": "GPT-5.6-Terra",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.8290343316863565,
+        "sd": 0.0,
+        "y_position": 4.16
+      },
+      {
+        "population": "GPT-5.6-Terra",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.9145171658431781,
+        "sd": 0.09010681892733192,
+        "y_position": 3.84
+      },
+      {
+        "population": "o3-mini",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.7412201475070759,
+        "sd": 0.1133676242957149,
+        "y_position": 5.16
+      },
+      {
+        "population": "o3-mini",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.8241773524729008,
+        "sd": 0.09260980009656716,
+        "y_position": 4.84
+      },
+      {
+        "population": "Qwen3-32B",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.7755104207540738,
+        "sd": 0.0879567213686762,
+        "y_position": 6.16
+      },
+      {
+        "population": "Qwen3-32B",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.948710299505907,
+        "sd": 0.08258426367323563,
+        "y_position": 5.84
+      },
+      {
+        "population": "Claude-Opus-4.6",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.6973130554174357,
+        "sd": 0.1133676242957149,
+        "y_position": 7.16
+      },
+      {
+        "population": "Claude-Opus-4.6",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.8454023516357024,
+        "sd": 0.054368308811535836,
+        "y_position": 6.84
+      },
+      {
+        "population": "Claude-Sonnet-4.6",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.7910527542371323,
+        "sd": 0.0815718054989384,
+        "y_position": 8.16
+      },
+      {
+        "population": "Claude-Sonnet-4.6",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.8283057848043383,
+        "sd": 0.002303867529392045,
+        "y_position": 7.84
+      },
+      {
+        "population": "GPT-5.6-Luna",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.6314524172829752,
+        "sd": 0.06942320821901266,
+        "y_position": 9.16
+      },
+      {
+        "population": "GPT-5.6-Luna",
+        "kind": "LLM",
+        "metric": "R",
+        "condition": "Present",
+        "n": 10,
+        "mean": 0.763173693551896,
+        "sd": 0.10604570221676865,
+        "y_position": 8.84
+      },
+      {
+        "population": "Human",
+        "kind": "Human",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 1,
+        "mean": 0.8494737847069489,
+        "sd": null,
+        "y_position": 11.16
+      },
+      {
+        "population": "Human",
+        "kind": "Human",
+        "metric": "R",
+        "condition": "Present",
+        "n": 1,
+        "mean": 1.0,
+        "sd": null,
+        "y_position": 10.84
+      },
+      {
+        "population": "RL (MARL)",
+        "kind": "RL",
+        "metric": "R",
+        "condition": "Absent",
+        "n": 10,
+        "mean": 0.41673861256304096,
+        "sd": 0.11892649162931214,
+        "y_position": 12
+      }
+    ],
+    "choice": {
+      "categories": [
+        "altruistic",
+        "win_win",
+        "egoistic"
+      ],
+      "x_limits_pp": {
+        "altruistic": [
+          -45,
+          55
+        ],
+        "win_win": [
+          -20,
+          65
+        ],
+        "egoistic": [
+          -80,
+          30
+        ]
+      },
+      "facet_width_in": 0.9000000000000001,
+      "x_ticks_pp": {
+        "altruistic": [
+          -45,
+          0,
+          55
+        ],
+        "win_win": [
+          -20,
+          0,
+          20,
+          40,
+          65
+        ],
+        "egoistic": [
+          -80,
+          -40,
+          0,
+          30
+        ]
+      },
+      "overflow_indicators": [],
+      "reference_guides": [
+        {
+          "reference": "Human without board",
+          "population": "Human",
+          "condition": "Absent",
+          "metric": "altruistic",
+          "x_position": 3.11281179138323,
+          "units": "percentage points",
+          "color": "#D55E00",
+          "linestyle": [
+            0,
+            [
+              4,
+              2
+            ]
+          ],
+          "linewidth_pt": 0.75,
+          "alpha": 0.7,
+          "zorder": 1.2
+        },
+        {
+          "reference": "Human with board",
+          "population": "Human",
+          "condition": "Present",
+          "metric": "altruistic",
+          "x_position": 34.23423423423424,
+          "units": "percentage points",
+          "color": "#009E73",
+          "linestyle": [
+            0,
+            [
+              2,
+              2
+            ]
+          ],
+          "linewidth_pt": 0.75,
+          "alpha": 0.7,
+          "zorder": 1.2
+        },
+        {
+          "reference": "MARL without board",
+          "population": "RL (MARL)",
+          "condition": "Absent",
+          "metric": "altruistic",
+          "x_position": -33.162604804574364,
+          "units": "percentage points",
+          "color": "#CC79A7",
+          "linestyle": [
+            0,
+            [
+              5,
+              2,
+              1,
+              2
+            ]
+          ],
+          "linewidth_pt": 0.75,
+          "alpha": 0.7,
+          "zorder": 1.2
+        },
+        {
+          "reference": "Human without board",
+          "population": "Human",
+          "condition": "Absent",
+          "metric": "win_win",
+          "x_position": 38.98913951545531,
+          "units": "percentage points",
+          "color": "#D55E00",
+          "linestyle": [
+            0,
+            [
+              4,
+              2
+            ]
+          ],
+          "linewidth_pt": 0.75,
+          "alpha": 0.7,
+          "zorder": 1.2
+        },
+        {
+          "reference": "Human with board",
+          "population": "Human",
+          "condition": "Present",
+          "metric": "win_win",
+          "x_position": 12.942908346134152,
+          "units": "percentage points",
+          "color": "#009E73",
+          "linestyle": [
+            0,
+            [
+              2,
+              2
+            ]
+          ],
+          "linewidth_pt": 0.75,
+          "alpha": 0.7,
+          "zorder": 1.2
+        },
+        {
+          "reference": "MARL without board",
+          "population": "RL (MARL)",
+          "condition": "Absent",
+          "metric": "win_win",
+          "x_position": 22.044557914969914,
+          "units": "percentage points",
+          "color": "#CC79A7",
+          "linestyle": [
+            0,
+            [
+              5,
+              2,
+              1,
+              2
+            ]
+          ],
+          "linewidth_pt": 0.75,
+          "alpha": 0.7,
+          "zorder": 1.2
+        },
+        {
+          "reference": "Human without board",
+          "population": "Human",
+          "condition": "Absent",
+          "metric": "egoistic",
+          "x_position": -11.419753086419748,
+          "units": "percentage points",
+          "color": "#D55E00",
+          "linestyle": [
+            0,
+            [
+              4,
+              2
+            ]
+          ],
+          "linewidth_pt": 0.75,
+          "alpha": 0.7,
+          "zorder": 1.2
+        },
+        {
+          "reference": "Human with board",
+          "population": "Human",
+          "condition": "Present",
+          "metric": "egoistic",
+          "x_position": -22.36714975845413,
+          "units": "percentage points",
+          "color": "#009E73",
+          "linestyle": [
+            0,
+            [
+              2,
+              2
+            ]
+          ],
+          "linewidth_pt": 0.75,
+          "alpha": 0.7,
+          "zorder": 1.2
+        },
+        {
+          "reference": "MARL without board",
+          "population": "RL (MARL)",
+          "condition": "Absent",
+          "metric": "egoistic",
+          "x_position": 21.928529485778046,
+          "units": "percentage points",
+          "color": "#CC79A7",
+          "linestyle": [
+            0,
+            [
+              5,
+              2,
+              1,
+              2
+            ]
+          ],
+          "linewidth_pt": 0.75,
+          "alpha": 0.7,
+          "zorder": 1.2
+        }
+      ],
+      "conditions": [
+        "Absent",
+        "Present"
+      ],
+      "display_units": "percentage points",
+      "statistic": "mean and sample SD",
+      "drawing_function": "plot_conditions",
+      "records": [
+        {
+          "population": "DeepSeek-Reasoner",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 5.149420534172286,
+          "sd": 16.63739879719746,
+          "y_position": 0.16
+        },
+        {
+          "population": "DeepSeek-Reasoner",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": 24.963881021344932,
+          "sd": 9.533138966535533,
+          "y_position": -0.16
+        },
+        {
+          "population": "Gemini-2.5-Pro",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 26.198130274508124,
+          "sd": 3.516763746377743,
+          "y_position": 1.16
+        },
+        {
+          "population": "Gemini-2.5-Pro",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": 38.22374259988058,
+          "sd": 5.645132430039775,
+          "y_position": 0.84
+        },
+        {
+          "population": "Qwen3-8B",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 33.78025547681308,
+          "sd": 16.973078626161737,
+          "y_position": 2.16
+        },
+        {
+          "population": "Qwen3-8B",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": 26.67792812316872,
+          "sd": 21.36774886080988,
+          "y_position": 1.84
+        },
+        {
+          "population": "GLM-4.7",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -5.381070907280951,
+          "sd": 21.414964870235174,
+          "y_position": 3.16
+        },
+        {
+          "population": "GLM-4.7",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": 9.576675353528682,
+          "sd": 22.511174577339283,
+          "y_position": 2.84
+        },
+        {
+          "population": "GPT-5.6-Terra",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -10.977098328183994,
+          "sd": 1.6754519613364771,
+          "y_position": 4.16
+        },
+        {
+          "population": "GPT-5.6-Terra",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -0.3409963610332997,
+          "sd": 13.5287495093441,
+          "y_position": 3.84
+        },
+        {
+          "population": "o3-mini",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -13.936982848532228,
+          "sd": 4.728149690309729,
+          "y_position": 5.16
+        },
+        {
+          "population": "o3-mini",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -7.4144400035270825,
+          "sd": 10.51954085587441,
+          "y_position": 4.84
+        },
+        {
+          "population": "Qwen3-32B",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -17.01659121485175,
+          "sd": 2.952654432140464,
+          "y_position": 6.16
+        },
+        {
+          "population": "Qwen3-32B",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": 9.490726804819491,
+          "sd": 17.93778191090619,
+          "y_position": 5.84
+        },
+        {
+          "population": "Claude-Opus-4.6",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -18.152801677685396,
+          "sd": 4.037745294276327,
+          "y_position": 7.16
+        },
+        {
+          "population": "Claude-Opus-4.6",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -7.665623793826875,
+          "sd": 8.48569648729981,
+          "y_position": 6.84
+        },
+        {
+          "population": "Claude-Sonnet-4.6",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -20.68203584531992,
+          "sd": 3.5177272256686885,
+          "y_position": 8.16
+        },
+        {
+          "population": "Claude-Sonnet-4.6",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -16.33633507032385,
+          "sd": 4.010255067267584,
+          "y_position": 7.84
+        },
+        {
+          "population": "GPT-5.6-Luna",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -21.513607577505976,
+          "sd": 4.0204949884026435,
+          "y_position": 9.16
+        },
+        {
+          "population": "GPT-5.6-Luna",
+          "kind": "LLM",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -14.843934303939513,
+          "sd": 5.352380436211406,
+          "y_position": 8.84
+        },
+        {
+          "population": "Human",
+          "kind": "Human",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 1,
+          "mean": 3.11281179138323,
+          "sd": null,
+          "y_position": 11.16
+        },
+        {
+          "population": "Human",
+          "kind": "Human",
+          "metric": "altruistic",
+          "condition": "Present",
+          "n": 1,
+          "mean": 34.23423423423424,
+          "sd": null,
+          "y_position": 10.84
+        },
+        {
+          "population": "RL (MARL)",
+          "kind": "RL",
+          "metric": "altruistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -33.162604804574364,
+          "sd": 9.804805798124095,
+          "y_position": 12
+        },
+        {
+          "population": "DeepSeek-Reasoner",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 32.712583786598756,
+          "sd": 11.962427518521373,
+          "y_position": 0.16
+        },
+        {
+          "population": "DeepSeek-Reasoner",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 10,
+          "mean": 25.987279969067522,
+          "sd": 10.192417561066206,
+          "y_position": -0.16
+        },
+        {
+          "population": "Gemini-2.5-Pro",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 33.62727323435573,
+          "sd": 8.796884356528999,
+          "y_position": 1.16
+        },
+        {
+          "population": "Gemini-2.5-Pro",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 10,
+          "mean": 8.547098847303673,
+          "sd": 13.31628316313554,
+          "y_position": 0.84
+        },
+        {
+          "population": "Qwen3-8B",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -4.903483686696434,
+          "sd": 11.292920867378124,
+          "y_position": 2.16
+        },
+        {
+          "population": "Qwen3-8B",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 10,
+          "mean": 0.6881709655695661,
+          "sd": 13.717342938674884,
+          "y_position": 1.84
+        },
+        {
+          "population": "GLM-4.7",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 43.48536933139812,
+          "sd": 15.643048626703926,
+          "y_position": 3.16
+        },
+        {
+          "population": "GLM-4.7",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 10,
+          "mean": 33.226930010118416,
+          "sd": 19.36073830595698,
+          "y_position": 2.84
+        },
+        {
+          "population": "GPT-5.6-Terra",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 44.205785355031196,
+          "sd": 7.255684252036586,
+          "y_position": 4.16
+        },
+        {
+          "population": "GPT-5.6-Terra",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 10,
+          "mean": 42.93967969393764,
+          "sd": 10.905362481479406,
+          "y_position": 3.84
+        },
+        {
+          "population": "o3-mini",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 51.38658724245098,
+          "sd": 4.672141430358771,
+          "y_position": 5.16
+        },
+        {
+          "population": "o3-mini",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 10,
+          "mean": 46.68142643541533,
+          "sd": 6.467893569740172,
+          "y_position": 4.84
+        },
+        {
+          "population": "Qwen3-32B",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 54.04247803134231,
+          "sd": 5.3720121249754405,
+          "y_position": 6.16
+        },
+        {
+          "population": "Qwen3-32B",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 10,
+          "mean": 39.787558512078775,
+          "sd": 13.331296332300024,
+          "y_position": 5.84
+        },
+        {
+          "population": "Claude-Opus-4.6",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 53.60903561436171,
+          "sd": 5.636037541716927,
+          "y_position": 7.16
+        },
+        {
+          "population": "Claude-Opus-4.6",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 10,
+          "mean": 36.10518583880657,
+          "sd": 7.996722698194284,
+          "y_position": 6.84
+        },
+        {
+          "population": "Claude-Sonnet-4.6",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 59.26673261789798,
+          "sd": 2.9128798093773756,
+          "y_position": 8.16
+        },
+        {
+          "population": "Claude-Sonnet-4.6",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 10,
+          "mean": 51.23428192207091,
+          "sd": 7.60041251635763,
+          "y_position": 7.84
+        },
+        {
+          "population": "GPT-5.6-Luna",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 52.78979256189803,
+          "sd": 7.845887674250863,
+          "y_position": 9.16
+        },
+        {
+          "population": "GPT-5.6-Luna",
+          "kind": "LLM",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 10,
+          "mean": 52.32702196928061,
+          "sd": 6.2229255414406115,
+          "y_position": 8.84
+        },
+        {
+          "population": "Human",
+          "kind": "Human",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 1,
+          "mean": 38.98913951545531,
+          "sd": null,
+          "y_position": 11.16
+        },
+        {
+          "population": "Human",
+          "kind": "Human",
+          "metric": "win_win",
+          "condition": "Present",
+          "n": 1,
+          "mean": 12.942908346134152,
+          "sd": null,
+          "y_position": 10.84
+        },
+        {
+          "population": "RL (MARL)",
+          "kind": "RL",
+          "metric": "win_win",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 22.044557914969914,
+          "sd": 11.459691228419434,
+          "y_position": 12
+        },
+        {
+          "population": "DeepSeek-Reasoner",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -28.92685857555583,
+          "sd": 19.165061977687674,
+          "y_position": 0.16
+        },
+        {
+          "population": "DeepSeek-Reasoner",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -48.80863773572107,
+          "sd": 8.497782107428657,
+          "y_position": -0.16
+        },
+        {
+          "population": "Gemini-2.5-Pro",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -38.11826869118535,
+          "sd": 12.591311773062003,
+          "y_position": 1.16
+        },
+        {
+          "population": "Gemini-2.5-Pro",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -60.09564663731331,
+          "sd": 10.6190119657448,
+          "y_position": 0.84
+        },
+        {
+          "population": "Qwen3-8B",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -64.747002997003,
+          "sd": 8.059440074039733,
+          "y_position": 2.16
+        },
+        {
+          "population": "Qwen3-8B",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -40.65445125861792,
+          "sd": 22.889354590210058,
+          "y_position": 1.84
+        },
+        {
+          "population": "GLM-4.7",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -33.27462118169741,
+          "sd": 20.431420957575778,
+          "y_position": 3.16
+        },
+        {
+          "population": "GLM-4.7",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -30.768670982072134,
+          "sd": 12.01440740272742,
+          "y_position": 2.84
+        },
+        {
+          "population": "GPT-5.6-Terra",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -35.01829191715673,
+          "sd": 9.415088190244724,
+          "y_position": 4.16
+        },
+        {
+          "population": "GPT-5.6-Terra",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -46.69489596052097,
+          "sd": 11.490172179090873,
+          "y_position": 3.84
+        },
+        {
+          "population": "o3-mini",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -22.45750544434133,
+          "sd": 15.988427136424582,
+          "y_position": 5.16
+        },
+        {
+          "population": "o3-mini",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -34.93561524007917,
+          "sd": 19.01891369684523,
+          "y_position": 4.84
+        },
+        {
+          "population": "Qwen3-32B",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -46.4961221257756,
+          "sd": 16.691496900288236,
+          "y_position": 6.16
+        },
+        {
+          "population": "Qwen3-32B",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -47.34141414141415,
+          "sd": 13.410438978732813,
+          "y_position": 5.84
+        },
+        {
+          "population": "Claude-Opus-4.6",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -27.701756184891877,
+          "sd": 19.59952805954489,
+          "y_position": 7.16
+        },
+        {
+          "population": "Claude-Opus-4.6",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -45.225409955648935,
+          "sd": 9.22461481625885,
+          "y_position": 6.84
+        },
+        {
+          "population": "Claude-Sonnet-4.6",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -63.85557551907508,
+          "sd": 12.178034298808466,
+          "y_position": 8.16
+        },
+        {
+          "population": "Claude-Sonnet-4.6",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -57.795977726556444,
+          "sd": 12.550234021671441,
+          "y_position": 7.84
+        },
+        {
+          "population": "GPT-5.6-Luna",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": -14.971191836528352,
+          "sd": 12.937907309661668,
+          "y_position": 9.16
+        },
+        {
+          "population": "GPT-5.6-Luna",
+          "kind": "LLM",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 10,
+          "mean": -21.34057883741838,
+          "sd": 13.533045486259212,
+          "y_position": 8.84
+        },
+        {
+          "population": "Human",
+          "kind": "Human",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 1,
+          "mean": -11.419753086419748,
+          "sd": null,
+          "y_position": 11.16
+        },
+        {
+          "population": "Human",
+          "kind": "Human",
+          "metric": "egoistic",
+          "condition": "Present",
+          "n": 1,
+          "mean": -22.36714975845413,
+          "sd": null,
+          "y_position": 10.84
+        },
+        {
+          "population": "RL (MARL)",
+          "kind": "RL",
+          "metric": "egoistic",
+          "condition": "Absent",
+          "n": 10,
+          "mean": 21.928529485778046,
+          "sd": 5.975370778073176,
+          "y_position": 12
+        }
+      ]
+    },
+    "reference_guides": [
+      {
+        "reference": "Human without board",
+        "population": "Human",
+        "condition": "Absent",
+        "metric": "alpha",
+        "x_position": 0.2615549631630207,
+        "units": "dimensionless",
+        "color": "#D55E00",
+        "linestyle": [
+          0,
+          [
+            4,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "Human with board",
+        "population": "Human",
+        "condition": "Present",
+        "metric": "alpha",
+        "x_position": 0.9097071043444918,
+        "units": "dimensionless",
+        "color": "#009E73",
+        "linestyle": [
+          0,
+          [
+            2,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "MARL without board",
+        "population": "RL (MARL)",
+        "condition": "Absent",
+        "metric": "alpha",
+        "x_position": 0.1264132643469392,
+        "units": "dimensionless",
+        "color": "#CC79A7",
+        "linestyle": [
+          0,
+          [
+            5,
+            2,
+            1,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "Human without board",
+        "population": "Human",
+        "condition": "Absent",
+        "metric": "R",
+        "x_position": 0.8494737847069489,
+        "units": "dimensionless",
+        "color": "#D55E00",
+        "linestyle": [
+          0,
+          [
+            4,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "Human with board",
+        "population": "Human",
+        "condition": "Present",
+        "metric": "R",
+        "x_position": 1.0,
+        "units": "dimensionless",
+        "color": "#009E73",
+        "linestyle": [
+          0,
+          [
+            2,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "MARL without board",
+        "population": "RL (MARL)",
+        "condition": "Absent",
+        "metric": "R",
+        "x_position": 0.41673861256304096,
+        "units": "dimensionless",
+        "color": "#CC79A7",
+        "linestyle": [
+          0,
+          [
+            5,
+            2,
+            1,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "Human without board",
+        "population": "Human",
+        "condition": "Absent",
+        "metric": "altruistic",
+        "x_position": 3.11281179138323,
+        "units": "percentage points",
+        "color": "#D55E00",
+        "linestyle": [
+          0,
+          [
+            4,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "Human with board",
+        "population": "Human",
+        "condition": "Present",
+        "metric": "altruistic",
+        "x_position": 34.23423423423424,
+        "units": "percentage points",
+        "color": "#009E73",
+        "linestyle": [
+          0,
+          [
+            2,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "MARL without board",
+        "population": "RL (MARL)",
+        "condition": "Absent",
+        "metric": "altruistic",
+        "x_position": -33.162604804574364,
+        "units": "percentage points",
+        "color": "#CC79A7",
+        "linestyle": [
+          0,
+          [
+            5,
+            2,
+            1,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "Human without board",
+        "population": "Human",
+        "condition": "Absent",
+        "metric": "win_win",
+        "x_position": 38.98913951545531,
+        "units": "percentage points",
+        "color": "#D55E00",
+        "linestyle": [
+          0,
+          [
+            4,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "Human with board",
+        "population": "Human",
+        "condition": "Present",
+        "metric": "win_win",
+        "x_position": 12.942908346134152,
+        "units": "percentage points",
+        "color": "#009E73",
+        "linestyle": [
+          0,
+          [
+            2,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "MARL without board",
+        "population": "RL (MARL)",
+        "condition": "Absent",
+        "metric": "win_win",
+        "x_position": 22.044557914969914,
+        "units": "percentage points",
+        "color": "#CC79A7",
+        "linestyle": [
+          0,
+          [
+            5,
+            2,
+            1,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "Human without board",
+        "population": "Human",
+        "condition": "Absent",
+        "metric": "egoistic",
+        "x_position": -11.419753086419748,
+        "units": "percentage points",
+        "color": "#D55E00",
+        "linestyle": [
+          0,
+          [
+            4,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "Human with board",
+        "population": "Human",
+        "condition": "Present",
+        "metric": "egoistic",
+        "x_position": -22.36714975845413,
+        "units": "percentage points",
+        "color": "#009E73",
+        "linestyle": [
+          0,
+          [
+            2,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      },
+      {
+        "reference": "MARL without board",
+        "population": "RL (MARL)",
+        "condition": "Absent",
+        "metric": "egoistic",
+        "x_position": 21.928529485778046,
+        "units": "percentage points",
+        "color": "#CC79A7",
+        "linestyle": [
+          0,
+          [
+            5,
+            2,
+            1,
+            2
+          ]
+        ],
+        "linewidth_pt": 0.75,
+        "alpha": 0.7,
+        "zorder": 1.2
+      }
+    ]
+  }
+}

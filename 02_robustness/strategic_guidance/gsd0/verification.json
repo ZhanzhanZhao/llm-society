@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "method": "Independent standard-library raw reconstruction; no producer functions imported.",
+  "checks": 133678,
+  "n_runs": 66,
+  "summary_rows": 22,
+  "models": 11,
+  "runs_per_model_board": 3,
+  "historical_runs": 16,
+  "new_validated_runs": 50,
+  "identified_alpha_fits": 66,
+  "recorded_decisions": 56700,
+  "behavioral_decisions": 56596,
+  "excluded_zero_decisions": 104,
+  "verified": [
+    "Every run state and trajectory source SHA-256 and canonical alpha-trajectory SHA-256.",
+    "Raw per-decision classifications, strict-zero exclusions, opportunity counts, selections and menu baselines.",
+    "All six per-run conditional rates, uniform baselines and excess-choice differences.",
+    "Macro endpoint populations, welfare, Gini and the existing R transform.",
+    "First-round 225-agent full-menu softmax likelihood, bounds, contrast rank and identification.",
+    "All 22 rows: replication/provenance counts and mean/sample-SD for R, alpha and all six excess categories.",
+    "16 historical imports and 50 new completion/state metadata records."
+  ],
+  "limits": "Checks fitted likelihood arithmetic and identification, not an independent re-optimization of alpha. Historical seed and temperature metadata remain incomplete."
+}

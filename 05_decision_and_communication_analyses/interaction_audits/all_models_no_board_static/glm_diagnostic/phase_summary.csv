@@ -1,0 +1,7 @@
+index_start,index_end_exclusive,decisions,matched_decisions,eligible_A_exposures,matched_A_exposures,dynamic_A,static_A,dynamic_A_uptake,static_A_uptake,static_A_not_dynamic_A,static_A_to_dynamic_stay,static_A_to_dynamic_WW,missed_with_WW_option,stay_instead_of_static_A_with_WW_option,missed_static_A_cost_le_point02,missed_static_A_cost_le_point04,missed_static_A_cost_le_point10,missed_static_A_cost_le_point20,missed_A_full_menu_unreachable,missed_A_base_threshold_le_fitted_dynamic_alpha,missed_A_dynamic_stay_adjusted_threshold_le_fitted_alpha
+0,1,5,5,3,3,1,0,0.3333333333333333,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+1,10,45,45,29,29,3,9,0.10344827586206896,0.3103448275862069,6,5,1,1,0,0,0,2,4,0,5,0
+10,50,200,196,163,160,5,86,0.03125,0.5375,81,61,20,20,0,4,5,24,48,0,40,4
+50,100,250,250,208,208,2,110,0.009615384615384616,0.5288461538461539,109,106,3,4,1,4,12,46,90,0,90,0
+100,150,250,250,221,221,5,60,0.02262443438914027,0.27149321266968324,55,55,0,0,0,1,2,2,2,0,2,0
+150,225,375,375,296,296,12,67,0.04054054054054054,0.22635135135135134,56,55,1,1,0,0,13,14,22,0,24,0

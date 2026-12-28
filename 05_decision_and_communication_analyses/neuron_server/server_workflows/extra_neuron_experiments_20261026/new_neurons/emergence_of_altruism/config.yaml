@@ -1,0 +1,39 @@
+schelling_model:
+  num_blocks: 9
+  block_capacity: 50
+  initial_density: 0.5
+
+simulation:
+# 42 100 512
+  random_seed: 42
+  max_steps: 5
+  # 停止条件: 'convergence' 或 'fixed_steps'
+  stop_condition: 'convergence' 
+  max_workers: 5
+  # [新增] 实验文件夹后缀，留空则不加
+  experiment_suffix: '_prompt_calc'
+  # experiment_suffix: ''
+
+  # [新增] 是否使用预计算好数值的 Prompt
+  use_explicit_calculation: true
+  # Prompt variants: default or alpha_sweep_style.
+  prompt_variant: default
+  # Local Qwen tool-use (protocol-based)
+  enable_tools: False
+  allowed_tools: ["compute_self_utility", "compute_collective_utility", "evaluate_move_option", "pythonREPL"]
+  prefer_structured_tools: true
+  tool_max_calls_per_turn: 20
+  pythonrepl_timeout_ms: 1500
+  pythonrepl_max_code_chars: 1500
+  pythonrepl_max_output_chars: 1200
+  # 收敛判定参数
+  convergence:
+    window_size: 3
+    # 连续3步如果不移动的Agent比例超过90%，则视为收敛
+    threshold: 0.90
+  # 一轮结束后若所有 block 人口均为 capacity/2，则提前结束
+  early_stop_uniform_density: false
+
+analysis:
+  llm_judge_model: 'gemini-2.5-pro'
+  judge_platform: 'shubiaobiao'

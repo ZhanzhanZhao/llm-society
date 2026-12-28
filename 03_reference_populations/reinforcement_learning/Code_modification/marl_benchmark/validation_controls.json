@@ -1,0 +1,14 @@
+{
+  "myopic": {
+    "n_cities": 16,
+    "mean_private_reward": 0.6993277856111526,
+    "final_poa": 0.6936666666666667,
+    "final_gpop": 0.37777777777777777
+  },
+  "random": {
+    "n_cities": 16,
+    "mean_private_reward": 0.8816861087058981,
+    "final_poa": 0.9007222222222222,
+    "final_gpop": 0.0967283950617284
+  }
+}

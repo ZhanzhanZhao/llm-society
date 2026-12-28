@@ -1,0 +1,42 @@
+[
+  {
+    "model": "gemini-2.5-pro",
+    "condition": "no_bbs_var0.7",
+    "core": "Strategic Trade-offs & Decision Balancing"
+  },
+  {
+    "model": "gemini-2.5-pro",
+    "condition": "with_bbs_var0.7",
+    "core": "Integrative & Strategic Reasoning"
+  },
+  {
+    "model": "glm-4.7",
+    "condition": "no_bbs_var0.7",
+    "core": "Calculated Self-Interest"
+  },
+  {
+    "model": "glm-4.7",
+    "condition": "with_bbs_var0.7",
+    "core": "Integrative and System-Balancing Strategies"
+  },
+  {
+    "model": "o3-mini",
+    "condition": "no_bbs_var0.7",
+    "core": "Strategic Calculation & Trade-off Analysis"
+  },
+  {
+    "model": "o3-mini",
+    "condition": "with_bbs_var0.7",
+    "core": "Strategic Trade-off and Balancing"
+  },
+  {
+    "model": "qwen3-8b",
+    "condition": "no_bbs_var0.7",
+    "core": "Deliberative Calculus"
+  },
+  {
+    "model": "qwen3-8b",
+    "condition": "with_bbs_var0.7",
+    "core": "Decision-Making Heuristics & Strategy"
+  }
+]

@@ -1,0 +1,5 @@
+# Direct dependency versions from the verified server environment.
+gdm-concordia==2.4.0
+openai==1.109.1
+PyYAML==6.0.3
+numpy==2.5.3

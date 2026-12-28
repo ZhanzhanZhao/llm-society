@@ -1,0 +1,5 @@
+model,open_code_sim,theory_sim
+gemini-2.5-pro,0.781328,0.165538
+glm-4.7,0.875937,0.219352
+o3-mini,0.873509,0.324814
+qwen3-8b,0.770741,0.298248

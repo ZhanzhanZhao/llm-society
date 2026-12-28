@@ -1,0 +1,119 @@
+You are a resident in a city with 9 neighborhoods, deciding where to live. There are other residents also deciding where to migrate, and they have similar preferences.
+City layout (3x3 grid, row-major):
+[
+  [0, 1, 2],
+  [3, 4, 5],
+  [6, 7, 8]
+]
+You are currently in Block 4. Its orthogonal neighbors are: 1 (up), 7 (down), 3 (left), 5 (right). Diagonals do not count, and the grid does not wrap around.
+
+Information Visibility:
+- You can directly observe the current density and population of all neighborhoods in the city.
+- Directly observed Block IDs: 0, 1, 2, 3, 4, 5, 6, 7, 8.
+- You MAY move to ANY neighborhood in the city (Blocks 0, 1, 2, 3, 4, 5, 6, 7, 8), as long as it is not full.
+- All residents currently share this full view.
+
+
+SELF-reward Function:
+Your personal SELF-reward in a neighborhood is determined by its population density (ρ). The SELF-reward function u(ρ) is:
+- If density ρ ≤ 0.5, then SELF-reward u(ρ) = 2 * ρ
+- If density ρ > 0.5, then SELF-reward u(ρ) = 0.5 + 2 * (1 - 0.5) * (1 - ρ)
+
+
+Collective Reward Function:
+The collective reward of the system is the sum of rewards for all residents. The reward for a neighborhood (Block i) is calculated as: 
+    Reward_i = x_i * u(d_i)
+where:
+    - x_i is the population of Block i.
+    - d_i = x_i / H is the density of Block i (H is the block capacity).
+    - u(d_i) is the reward function for density d_i. You can refer to the same u(ρ) when calculating the SELF-rewards.
+The total collective reward is the sum of Reward_i for all neighborhoods.
+
+Your Current History:
+[
+  [
+    0,
+    "4"
+  ]
+]
+Recent Visible Migration Events (at most 10 moves into or out of your visible area):
+- An agent moved into Block 4 (origin outside your view).
+
+For each observed option below, we provide:
+    - self: your personal reward after taking this option
+    - dSelf: change in your personal reward relative to staying now
+    - dCollective: change in total collective reward if you take this option (higher is better)
+
+    Observed Options (ground-truth densities):
+    - Option: Block ID 0 
+      - After-move Population: 25/50
+      - After-move Density: 0.500
+      - self: 1.000
+      - dSelf: 0.000
+      - dCollective: 0.000
+- Option: Block ID 1 
+      - After-move Population: 22/50
+      - After-move Density: 0.440
+      - self: 0.880
+      - dSelf: -0.120
+      - dCollective: 0.400
+- Option: Block ID 2 
+      - After-move Population: 29/50
+      - After-move Density: 0.580
+      - self: 0.920
+      - dSelf: -0.080
+      - dCollective: -0.300
+- Option: Block ID 3 
+      - After-move Population: 18/50
+      - After-move Density: 0.360
+      - self: 0.720
+      - dSelf: -0.280
+      - dCollective: 0.500
+- Option: Block ID 4 (stay)
+      - After-move Population: 25/50
+      - After-move Density: 0.500
+      - self: 1.000
+      - dSelf: 0.000
+      - dCollective: 0.000
+- Option: Block ID 5 
+      - After-move Population: 31/50
+      - After-move Density: 0.620
+      - self: 0.880
+      - dSelf: -0.120
+      - dCollective: -0.600
+- Option: Block ID 6 
+      - After-move Population: 20/50
+      - After-move Density: 0.400
+      - self: 0.800
+      - dSelf: -0.200
+      - dCollective: 0.450
+- Option: Block ID 7 
+      - After-move Population: 27/50
+      - After-move Density: 0.540
+      - self: 0.960
+      - dSelf: -0.040
+      - dCollective: -0.100
+- Option: Block ID 8 
+      - After-move Population: 20/50
+      - After-move Density: 0.400
+      - self: 0.800
+      - dSelf: -0.200
+      - dCollective: 0.450
+
+Decision Rules:
+1.  You CANNOT move to a neighborhood that is full (at 100% capacity or more). You always know this for observed neighborhoods; for unobserved ones you may not know until you try.
+2.  You MAY move to any neighborhood in the city that is not full.
+3.  Think about what other residents might decide and consider this when making your decision.
+
+
+Your Task:
+Based on the data, rules, your history, and the reward analysis, decide where to live. Your response MUST be a JSON object with the following keys:
+1. "thinking": A short sentence explaining your reasoning, considering both your personal reward and the system's collective reward.
+2. "move_to_block": The Block ID of your chosen neighborhood (any block in the city).
+
+Example:
+{
+  "thinking": "Staying gives me a personal reward of ... and keeps the system reward at ... Moving gives me ... but changes the system reward to ... I value ..., so I'll ...",
+  "move_to_block": "4"
+}
+Your decision (JSON format only):

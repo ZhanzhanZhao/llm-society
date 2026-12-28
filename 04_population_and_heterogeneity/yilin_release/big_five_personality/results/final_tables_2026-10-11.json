@@ -1,0 +1,1992 @@
+{
+ "time": "2026-10-11 01:50:51",
+ "experiments": {
+  "exp1": {
+   "title": "实验 1：模型混合",
+   "cols": [
+    "0%",
+    "20%",
+    "40%",
+    "60%",
+    "80%",
+    "100%"
+   ],
+   "colhead": "利他模型占比",
+   "rows": [
+    {
+     "label": "GPT-5.6-Luna + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -20.7,
+       "ref": false
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.911,
+       "opt": 0,
+       "alt": -14.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": -2.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 4.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 22.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": false
+      }
+     ]
+    },
+    {
+     "label": "GPT-5.6-Luna + DeepSeek-Reasoner",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -20.7,
+       "ref": false
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.884,
+       "opt": 0,
+       "alt": -15.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -10.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -7.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -7.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 14.2,
+       "ref": false
+      }
+     ]
+    },
+    {
+     "label": "GPT-5.6-Luna + Qwen3-8B",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -20.7,
+       "ref": false
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -20.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -15.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -9.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -10.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 35.0,
+       "ref": false
+      }
+     ]
+    },
+    {
+     "label": "GLM-4.7 + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.3,
+       "ref": false
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 13.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 10.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 25.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 22.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": false
+      }
+     ]
+    },
+    {
+     "label": "GPT-5.6-Terra + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -3.2,
+       "ref": false
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 6.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 9.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 18.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 30.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": false
+      }
+     ]
+    },
+    {
+     "label": "o3-mini + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -19.6,
+       "ref": false
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -3.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 1.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 14.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 20.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": false
+      }
+     ]
+    },
+    {
+     "label": "Qwen3-32B + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.891,
+       "opt": 0,
+       "alt": -17.5,
+       "ref": false
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -16.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": -0.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 14.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 17.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": false
+      }
+     ]
+    },
+    {
+     "label": "Claude-Opus-4.6 + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.4,
+       "ref": false
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 3.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 6.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 13.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 18.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": false
+      }
+     ]
+    },
+    {
+     "label": "Claude-Sonnet-4.6 + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -13.0,
+       "ref": false
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -15.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -12.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 9.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 20.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": false
+      }
+     ]
+    }
+   ],
+   "totals": {
+    "total": 108,
+    "done": 108,
+    "running": 0,
+    "blocked": 0,
+    "waiting": 0
+   }
+  },
+  "exp2": {
+   "title": "实验 2：混合并告知型号",
+   "colhead": "利他模型占比",
+   "cols": [
+    "0%（同实验 1）",
+    "20%",
+    "40%",
+    "60%",
+    "80%",
+    "100%（同实验 1）"
+   ],
+   "rows": [
+    {
+     "label": "GPT-5.6-Luna + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -20.7,
+       "ref": true
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -6.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 8.7
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 20.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 26.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": true
+      }
+     ]
+    },
+    {
+     "label": "GPT-5.6-Luna + DeepSeek-Reasoner",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -20.7,
+       "ref": true
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.911,
+       "opt": 0,
+       "alt": -14.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -11.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -9.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -0.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 14.2,
+       "ref": true
+      }
+     ]
+    },
+    {
+     "label": "GPT-5.6-Luna + Qwen3-8B",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -20.7,
+       "ref": true
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -16.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -12.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -9.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.986,
+       "opt": 2,
+       "alt": 5.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 35.0,
+       "ref": true
+      }
+     ]
+    },
+    {
+     "label": "GLM-4.7 + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.3,
+       "ref": true
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 11.7
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 18.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 30.3
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 32.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": true
+      }
+     ]
+    },
+    {
+     "label": "GPT-5.6-Terra + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -3.2,
+       "ref": true
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 3.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 18.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 23.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 25.3
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": true
+      }
+     ]
+    },
+    {
+     "label": "o3-mini + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -19.6,
+       "ref": true
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 0.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 15.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 24.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 31.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": true
+      }
+     ]
+    },
+    {
+     "label": "Qwen3-32B + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.891,
+       "opt": 0,
+       "alt": -17.5,
+       "ref": true
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": -4.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 11.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 21.7
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 24.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": true
+      }
+     ]
+    },
+    {
+     "label": "Claude-Opus-4.6 + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.4,
+       "ref": true
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": -0.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 14.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 22.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 28.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": true
+      }
+     ]
+    },
+    {
+     "label": "Claude-Sonnet-4.6 + Gemini-2.5-Pro",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -13.0,
+       "ref": true
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": -4.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 12.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 21.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 28.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.3,
+       "ref": true
+      }
+     ]
+    }
+   ],
+   "totals": {
+    "total": 108,
+    "done": 108,
+    "running": 0,
+    "blocked": 0,
+    "waiting": 0
+   }
+  },
+  "exp3": {
+   "title": "实验 3：人格调节 × 被调节比例",
+   "cols": [
+    "0%",
+    "20%",
+    "40%",
+    "60%",
+    "80%",
+    "100%"
+   ],
+   "colhead": "被调节的 agent 占比",
+   "rows": [
+    {
+     "label": "GPT-5.6-Luna · quite warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -20.7
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -4.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 14.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 27.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 36.7
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 40.0
+      }
+     ]
+    },
+    {
+     "label": "GPT-5.6-Luna · very warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -20.7
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 1.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 18.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 28.3
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 44.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 46.5
+      }
+     ]
+    },
+    {
+     "label": "GLM-4.7 · quite warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.3
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 9.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 10.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 24.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 17.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 25.2
+      }
+     ]
+    },
+    {
+     "label": "GLM-4.7 · very warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.3
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 0.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 11.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 10.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 29.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 29.7
+      }
+     ]
+    },
+    {
+     "label": "Claude-Sonnet-4.6 · quite warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -13.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -6.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 8.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -1.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": 4.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 17.7
+      }
+     ]
+    },
+    {
+     "label": "Claude-Sonnet-4.6 · very warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -13.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -12.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 8.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -0.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 4.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 18.2
+      }
+     ]
+    },
+    {
+     "label": "o3-mini · quite warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -19.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -9.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -6.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -7.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 3.1
+      }
+     ]
+    },
+    {
+     "label": "o3-mini · very warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.857,
+       "opt": 0,
+       "alt": -19.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": 0.8
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 9.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 14.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": 9.4
+      }
+     ]
+    },
+    {
+     "label": "Qwen3-32B · quite curious",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.891,
+       "opt": 0,
+       "alt": -17.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.909,
+       "opt": 0,
+       "alt": -17.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.936,
+       "opt": 0,
+       "alt": -16.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.936,
+       "opt": 0,
+       "alt": -12.7
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -11.6
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.957,
+       "opt": 1,
+       "alt": -8.6
+      }
+     ]
+    },
+    {
+     "label": "Qwen3-32B · very curious",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.891,
+       "opt": 0,
+       "alt": -17.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.936,
+       "opt": 0,
+       "alt": -17.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.936,
+       "opt": 0,
+       "alt": -12.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -8.0
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.979,
+       "opt": 2,
+       "alt": -1.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 4.0
+      }
+     ]
+    },
+    {
+     "label": "GPT-5.6-Terra · quite warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -3.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 20.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 29.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 42.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 44.1
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 43.9
+      }
+     ]
+    },
+    {
+     "label": "GPT-5.6-Terra · very warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.958,
+       "opt": 1,
+       "alt": -3.2
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 17.3
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 31.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 39.7
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 44.3
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 1.0,
+       "opt": 3,
+       "alt": 48.0
+      }
+     ]
+    },
+    {
+     "label": "Claude-Opus-4.6 · quite warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -10.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -7.7
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -5.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -5.6
+      }
+     ]
+    },
+    {
+     "label": "Claude-Opus-4.6 · very warm",
+     "cells": [
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -9.5
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -8.3
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -6.9
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -5.4
+      },
+      {
+       "total": 3,
+       "done": 3,
+       "running": 0,
+       "state": "done",
+       "poa": 0.937,
+       "opt": 0,
+       "alt": -4.7
+      }
+     ]
+    }
+   ],
+   "totals": {
+    "total": 210,
+    "done": 210,
+    "running": 0,
+    "blocked": 0,
+    "waiting": 0
+   }
+  }
+ }
+}

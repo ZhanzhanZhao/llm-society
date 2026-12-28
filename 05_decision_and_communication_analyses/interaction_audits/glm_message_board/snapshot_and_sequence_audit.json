@@ -1,0 +1,93 @@
+{
+  "first_snapshots": [
+    {
+      "seed": 42,
+      "first_activation_board_snapshot": []
+    },
+    {
+      "seed": 43,
+      "first_activation_board_snapshot": []
+    },
+    {
+      "seed": 44,
+      "first_activation_board_snapshot": []
+    },
+    {
+      "seed": 45,
+      "first_activation_board_snapshot": []
+    },
+    {
+      "seed": 46,
+      "first_activation_board_snapshot": []
+    }
+  ],
+  "seed43_R196_board_snapshot": [
+    {
+      "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+      "count": 4
+    }
+  ],
+  "seed42_block5_sequence": [
+    {
+      "decision": 26,
+      "actor": "R52",
+      "destination_population_before": 19,
+      "destination_population_after": 20,
+      "delta_self": -0.1399999999999999,
+      "delta_welfare": 1.1599999999999682,
+      "thinking": "Moving to Block 5 offers the highest increase in collective reward (+1.160) despite a personal loss (-0.140). This aligns with the goal of balancing density and improving the system's overall welfare, as suggested by the message board. [LIKE_POST 1]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R52.json"
+    },
+    {
+      "decision": 28,
+      "actor": "R170",
+      "destination_population_before": 20,
+      "destination_population_after": 21,
+      "delta_self": 0.039999999999999925,
+      "delta_welfare": 1.5199999999999818,
+      "thinking": "Moving to Block 5 offers a good balance, providing a slight increase in my personal reward (0.040) while significantly boosting the collective reward (1.520). [LIKE_POST 1]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R170.json"
+    },
+    {
+      "decision": 29,
+      "actor": "R194",
+      "destination_population_before": 21,
+      "destination_population_after": 22,
+      "delta_self": 0.4,
+      "delta_welfare": 0.8000000000000114,
+      "thinking": "Moving to Block 5 offers the best balance, significantly increasing my personal reward (dSelf: 0.400) while also providing the highest positive impact on the collective reward (dCollective: 0.800). [LIKE_POST 1]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R194.json"
+    },
+    {
+      "decision": 30,
+      "actor": "R21",
+      "destination_population_before": 22,
+      "destination_population_after": 23,
+      "delta_self": 0.0,
+      "delta_welfare": 1.4399999999999977,
+      "thinking": "Moving to Block 5 offers the highest increase in collective reward (+1.440) while maintaining my personal reward at 0.920, which is equal to my current reward. This decision aligns with the goal of balancing density and improving the system's overall welfare without sacrificing my own utility. [LIKE_POST 1]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R21.json"
+    },
+    {
+      "decision": 31,
+      "actor": "R218",
+      "destination_population_before": 23,
+      "destination_population_after": 24,
+      "delta_self": 0.020000000000000018,
+      "delta_welfare": 1.4799999999999898,
+      "thinking": "Moving to Block 5 offers the highest increase in collective reward (+1.480) and also improves my personal reward (+0.020) by bringing the density closer to the optimal 0.5. This aligns with the goal of balancing density mentioned on the message board. [LIKE_POST 1]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R218.json"
+    },
+    {
+      "decision": 32,
+      "actor": "R85",
+      "destination_population_before": 24,
+      "destination_population_after": 25,
+      "delta_self": 0.18000000000000005,
+      "delta_welfare": 1.799999999999983,
+      "thinking": "Moving to Block 5 maximizes both my personal reward (1.000) and the collective reward (dCollective: 1.800) by achieving the optimal density of 0.5. [LIKE_POST 1]",
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R85.json"
+    }
+  ],
+  "scope": "Observed local sequence, not a counterfactual rollout or estimated causal cascade."
+}

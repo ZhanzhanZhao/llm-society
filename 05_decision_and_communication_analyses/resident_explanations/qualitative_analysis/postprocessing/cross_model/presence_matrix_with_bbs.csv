@@ -1,0 +1,5 @@
+model,condition,Personal_Utility,Risk_Avoidance,Collective_Welfare,Social_Conformity,Public_Coordination
+gemini-2.5-pro,with_bbs,1,1,1,1,1
+glm-4.7,with_bbs,1,1,1,1,1
+o3-mini,with_bbs,1,1,1,1,1
+qwen3-8b,with_bbs,1,1,1,1,1

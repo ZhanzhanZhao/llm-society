@@ -1,0 +1,250 @@
+{
+  "training_seed": 46,
+  "evaluation_seed": 48,
+  "suite": "matched_greedy",
+  "policy_mode": "greedy",
+  "source_initialization": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed48/qwen3-8b/no_bbs_var0.7",
+  "source_initialization_sha256": "ac3534d1ed852c9b8ae7a59437b60d5af2b74af6e137d48bd2a649e0dfd38da5",
+  "raw_trajectory": "results/seed46/evaluation/matched_greedy/case48.jsonl.gz",
+  "raw_sha256": "6871a435d31f69b9e748e89b4628c1343815f9482799f08f0ae07b17830e946a",
+  "decisions": 900,
+  "behavioral_decisions": 861,
+  "excluded_zero_decisions": 39,
+  "excluded_categories": {
+    "Futile Move": 39
+  },
+  "chosen_categories": {
+    "Selfish Gain": 42,
+    "Win-Win": 17,
+    "Altruistic Sacrifice": 2,
+    "Stay": 800,
+    "Futile Move": 39
+  },
+  "categories": {
+    "altruistic": {
+      "opportunities": 481,
+      "selected": 2,
+      "uniform_baseline_sum": 217.94007936507938,
+      "conditional_rate": 0.004158004158004158,
+      "uniform_baseline_mean": 0.45309787809787816,
+      "excess_rate": -0.448939873939874
+    },
+    "win_win": {
+      "opportunities": 45,
+      "selected": 17,
+      "uniform_baseline_sum": 12.033333333333324,
+      "conditional_rate": 0.37777777777777777,
+      "uniform_baseline_mean": 0.2674074074074072,
+      "excess_rate": 0.11037037037037056
+    },
+    "pro_social": {
+      "opportunities": 511,
+      "selected": 19,
+      "uniform_baseline_sum": 229.97341269841277,
+      "conditional_rate": 0.03718199608610567,
+      "uniform_baseline_mean": 0.4500458174137236,
+      "excess_rate": -0.41286382132761795
+    },
+    "egoistic": {
+      "opportunities": 47,
+      "selected": 42,
+      "uniform_baseline_sum": 32.22023809523811,
+      "conditional_rate": 0.8936170212765957,
+      "uniform_baseline_mean": 0.685536980749747,
+      "excess_rate": 0.2080800405268487
+    },
+    "lose_lose": {
+      "opportunities": 826,
+      "selected": 0,
+      "uniform_baseline_sum": 464.01547619047125,
+      "conditional_rate": 0.0,
+      "uniform_baseline_mean": 0.5617620777124349,
+      "excess_rate": -0.5617620777124349
+    },
+    "anti_social": {
+      "opportunities": 854,
+      "selected": 42,
+      "uniform_baseline_sum": 496.23571428570847,
+      "conditional_rate": 0.04918032786885246,
+      "uniform_baseline_mean": 0.5810722649715556,
+      "excess_rate": -0.5318919371027031
+    }
+  },
+  "alpha_fit": {
+    "n_decisions": 225,
+    "n_stays": 125,
+    "alpha": 0.13403551259816698,
+    "beta": 2069.4901314898407,
+    "gamma_stay": 0.044283984611813654,
+    "negative_log_likelihood": 114.75860904011076,
+    "mean_log_loss": 0.5100382624004922,
+    "in_sample_top1_accuracy": 0.8133333333333334,
+    "optimizer_success": true,
+    "alpha_allowed_range": [
+      0,
+      1.0
+    ],
+    "alpha_on_boundary": false,
+    "nuisance_on_boundary": false,
+    "all_candidates_and_stays_included": true,
+    "independent_check_success": true,
+    "independent_nll_difference": -1.7053025658242404e-13,
+    "contrast_rank": 3,
+    "identified": true,
+    "beta_fixed": false
+  },
+  "initial_macro": {
+    "poa": 0.7784888888888889,
+    "gpop": 0.20839506172839506,
+    "welfare": 175.16,
+    "optimal_welfare": 225.0,
+    "populations": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ]
+  },
+  "macro": {
+    "poa": 0.7498666666666667,
+    "gpop": 0.3377777777777778,
+    "welfare": 168.72,
+    "optimal_welfare": 225.0,
+    "populations": [
+      38,
+      38,
+      38,
+      37,
+      0,
+      0,
+      37,
+      37,
+      0
+    ]
+  },
+  "final_macro": {
+    "poa": 0.7498666666666667,
+    "gpop": 0.3377777777777778,
+    "welfare": 168.72,
+    "optimal_welfare": 225.0,
+    "populations": [
+      38,
+      38,
+      38,
+      37,
+      0,
+      0,
+      37,
+      37,
+      0
+    ]
+  },
+  "round_history": [
+    {
+      "round": 0,
+      "stay_count": 125,
+      "poa": 0.7498666666666667,
+      "gpop": 0.3377777777777778,
+      "welfare": 168.72,
+      "optimal_welfare": 225.0,
+      "populations": [
+        38,
+        38,
+        38,
+        37,
+        0,
+        0,
+        37,
+        37,
+        0
+      ]
+    },
+    {
+      "round": 1,
+      "stay_count": 225,
+      "poa": 0.7498666666666667,
+      "gpop": 0.3377777777777778,
+      "welfare": 168.72,
+      "optimal_welfare": 225.0,
+      "populations": [
+        38,
+        38,
+        38,
+        37,
+        0,
+        0,
+        37,
+        37,
+        0
+      ]
+    },
+    {
+      "round": 2,
+      "stay_count": 225,
+      "poa": 0.7498666666666667,
+      "gpop": 0.3377777777777778,
+      "welfare": 168.72,
+      "optimal_welfare": 225.0,
+      "populations": [
+        38,
+        38,
+        38,
+        37,
+        0,
+        0,
+        37,
+        37,
+        0
+      ]
+    },
+    {
+      "round": 3,
+      "stay_count": 225,
+      "poa": 0.7498666666666667,
+      "gpop": 0.3377777777777778,
+      "welfare": 168.72,
+      "optimal_welfare": 225.0,
+      "populations": [
+        38,
+        38,
+        38,
+        37,
+        0,
+        0,
+        37,
+        37,
+        0
+      ]
+    }
+  ],
+  "convergence_step": 1,
+  "macro_evaluation_step": 1,
+  "converged": true,
+  "recorded_rounds": 4,
+  "mean_private_reward": 0.7679111111111108,
+  "displacement_count": 0,
+  "zero_policy": "Exclude moves with either utility change within 1e-9 of zero, including decisions selecting them; retain stay.",
+  "alpha_specification": {
+    "model": "softmax(beta * (delta_self + alpha * delta_others) + gamma * is_stay)",
+    "window": "first recorded round",
+    "alpha_bounds": [
+      0,
+      1
+    ],
+    "beta_bounds": [
+      0,
+      10000
+    ],
+    "gamma_bounds": [
+      -30,
+      30
+    ],
+    "menu": "All original feasible options and stay, including zero utility changes.",
+    "aggregation": "Unweighted per-run mean and sample SD; not a confidence interval."
+  }
+}

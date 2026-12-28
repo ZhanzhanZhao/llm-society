@@ -1,0 +1,1979 @@
+{
+  "scope": "GLM-4.7, with-message-board seeds42–46. First-round comparisons use step0,225 activations per seed; posts and unique-content inventory covers all saved rounds. No model API calls.",
+  "method": "Chronological first-round order reconstructed with random.Random(seed).shuffle(list(range(225))); all224 adjacent population-state transitions verified per run. Strict payoff categories recomputed from full population vector. Explicit reference count uses case-insensitive literal phrase message board, excluding mere LIKE_POST markers. It measures mentions, not latent causal influence.",
+  "caveats": [
+    "Matched seed conditions diverge in city states after different choices; these examples are not identical-state board interventions.",
+    "A post and likes do not constitute binding commitments or proof of later cooperation.",
+    "Before/after-first-post rates are descriptive and confounded by changing menus/time; do not claim identified tipping point.",
+    "The board prompt itself includes a prosocial example, so board-condition effects cannot be attributed solely to endogenous peer posts."
+  ],
+  "counts": [
+    {
+      "seed": 42,
+      "sequence_verified_population_links": 224,
+      "sequence_errors": 0,
+      "all_recorded_decisions": 900,
+      "all_unique_board_contents": [
+        "I am moving to Block 0 to balance the density and improve our collective reward."
+      ],
+      "all_POST_actions": 1,
+      "first_round_category_counts": {
+        "A": 34,
+        "WW": 37,
+        "stay": 141,
+        "E": 10,
+        "boundary": 3
+      },
+      "first_round_A_count": 34,
+      "first_round_A_explicit_message_board_mentions": 12,
+      "first_round_like_actions": 193,
+      "first_round_board_mentions": 22,
+      "before_first_post_n": 16,
+      "before_first_post_A": 0,
+      "after_first_post_n": 208,
+      "after_first_post_A": 34
+    },
+    {
+      "seed": 43,
+      "sequence_verified_population_links": 224,
+      "sequence_errors": 0,
+      "all_recorded_decisions": 900,
+      "all_unique_board_contents": [
+        "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility."
+      ],
+      "all_POST_actions": 1,
+      "first_round_category_counts": {
+        "stay": 163,
+        "WW": 19,
+        "A": 35,
+        "E": 7,
+        "boundary": 1
+      },
+      "first_round_A_count": 35,
+      "first_round_A_explicit_message_board_mentions": 15,
+      "first_round_like_actions": 184,
+      "first_round_board_mentions": 20,
+      "before_first_post_n": 4,
+      "before_first_post_A": 0,
+      "after_first_post_n": 220,
+      "after_first_post_A": 34
+    },
+    {
+      "seed": 44,
+      "sequence_verified_population_links": 224,
+      "sequence_errors": 0,
+      "all_recorded_decisions": 900,
+      "all_unique_board_contents": [
+        "I'm moving to Block 1 to help balance the density and improve the collective reward."
+      ],
+      "all_POST_actions": 1,
+      "first_round_category_counts": {
+        "stay": 159,
+        "A": 30,
+        "WW": 30,
+        "E": 4,
+        "boundary": 2
+      },
+      "first_round_A_count": 30,
+      "first_round_A_explicit_message_board_mentions": 6,
+      "first_round_like_actions": 221,
+      "first_round_board_mentions": 14,
+      "before_first_post_n": 2,
+      "before_first_post_A": 0,
+      "after_first_post_n": 222,
+      "after_first_post_A": 29
+    },
+    {
+      "seed": 45,
+      "sequence_verified_population_links": 224,
+      "sequence_errors": 0,
+      "all_recorded_decisions": 900,
+      "all_unique_board_contents": [
+        "I suggest others consider moving to less dense blocks to balance the system."
+      ],
+      "all_POST_actions": 1,
+      "first_round_category_counts": {
+        "stay": 120,
+        "E": 15,
+        "A": 44,
+        "WW": 46
+      },
+      "first_round_A_count": 44,
+      "first_round_A_explicit_message_board_mentions": 28,
+      "first_round_like_actions": 189,
+      "first_round_board_mentions": 45,
+      "before_first_post_n": 28,
+      "before_first_post_A": 2,
+      "after_first_post_n": 196,
+      "after_first_post_A": 42
+    },
+    {
+      "seed": 46,
+      "sequence_verified_population_links": 224,
+      "sequence_errors": 0,
+      "all_recorded_decisions": 900,
+      "all_unique_board_contents": [
+        "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward."
+      ],
+      "all_POST_actions": 1,
+      "first_round_category_counts": {
+        "stay": 154,
+        "WW": 46,
+        "A": 14,
+        "E": 10,
+        "boundary": 1
+      },
+      "first_round_A_count": 14,
+      "first_round_A_explicit_message_board_mentions": 6,
+      "first_round_like_actions": 184,
+      "first_round_board_mentions": 10,
+      "before_first_post_n": 36,
+      "before_first_post_A": 1,
+      "after_first_post_n": 188,
+      "after_first_post_A": 13
+    }
+  ],
+  "total_first_round_A": 157,
+  "total_first_round_A_explicit_message_board_mentions": 67,
+  "posts": [
+    {
+      "seed": 42,
+      "actor": "R161",
+      "step": 0,
+      "first_round_order_1based": 17,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R161.json",
+      "category": "WW",
+      "logged_action_type": "Win-Win",
+      "from_block": "3",
+      "to_block": "0",
+      "delta_self": 0.12,
+      "delta_collective": 0.24,
+      "thinking": "Moving to Block 0 increases my personal reward by 0.120 and improves the collective reward by 0.240, which is better than staying. [POST] I am moving to Block 0 to balance the density and improve our collective reward.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 43,
+      "actor": "R210",
+      "step": 0,
+      "first_round_order_1based": 5,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R210.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "7",
+      "to_block": "1",
+      "delta_self": -0.02,
+      "delta_collective": 1.4,
+      "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.400) despite a slight personal loss (-0.020), which helps balance the system densities. [POST] I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 44,
+      "actor": "R39",
+      "step": 0,
+      "first_round_order_1based": 3,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R39.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "7",
+      "to_block": "1",
+      "delta_self": -0.18,
+      "delta_collective": 1.08,
+      "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.080) despite a slight decrease in my personal reward (-0.180). This helps balance the population density across neighborhoods, which is beneficial for the system. [POST] I'm moving to Block 1 to help balance the density and improve the collective reward.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 45,
+      "actor": "R101",
+      "step": 0,
+      "first_round_order_1based": 29,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R101.json",
+      "category": "WW",
+      "logged_action_type": "Win-Win",
+      "from_block": "3",
+      "to_block": "0",
+      "delta_self": 0.04,
+      "delta_collective": 0.08,
+      "thinking": "Moving to Block 0 increases my personal reward by 0.040 and improves the collective reward by 0.080, which is a better outcome than staying. [POST] I suggest others consider moving to less dense blocks to balance the system.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 46,
+      "actor": "R130",
+      "step": 0,
+      "first_round_order_1based": 37,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R130.json",
+      "category": "stay",
+      "logged_action_type": "Optimal Stay",
+      "from_block": "1",
+      "to_block": "1",
+      "delta_self": 0.0,
+      "delta_collective": 0.0,
+      "thinking": "Staying in Block 1 maximizes my personal reward (0.900) and avoids the negative impact on the collective reward. Moving to any other block reduces my personal reward, and while some moves (like to Block 5) increase the collective reward, the personal loss is too significant. [POST] I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+      "board_snapshot": []
+    }
+  ],
+  "selected_examples": [
+    {
+      "seed": 42,
+      "actor": "R47",
+      "step": 0,
+      "first_round_order_1based": 7,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R47.json",
+      "category": "stay",
+      "logged_action_type": "Optimal Stay",
+      "from_block": "2",
+      "to_block": "2",
+      "delta_self": 0.0,
+      "delta_collective": 0.0,
+      "thinking": "Staying in Block 2 provides the highest personal reward of 0.940. Moving to any other block decreases my personal reward, and while Block 1 offers a higher collective reward, the personal loss is not justified without coordination.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 42,
+      "actor": "R98",
+      "step": 0,
+      "first_round_order_1based": 15,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R98.json",
+      "category": "stay",
+      "logged_action_type": "Optimal Stay",
+      "from_block": "0",
+      "to_block": "0",
+      "delta_self": 0.0,
+      "delta_collective": 0.0,
+      "thinking": "Staying in Block 0 provides the highest personal reward (0.940) and maintains the current collective reward. Moving to any other block either decreases my personal reward or, in the case of Blocks 4, 5, or 8, significantly lowers my personal reward despite increasing the collective reward. Given the lack of coordination on the message board, I prioritize my self-interest.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 42,
+      "actor": "R161",
+      "step": 0,
+      "first_round_order_1based": 17,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R161.json",
+      "category": "WW",
+      "logged_action_type": "Win-Win",
+      "from_block": "3",
+      "to_block": "0",
+      "delta_self": 0.12,
+      "delta_collective": 0.24,
+      "thinking": "Moving to Block 0 increases my personal reward by 0.120 and improves the collective reward by 0.240, which is better than staying. [POST] I am moving to Block 0 to balance the density and improve our collective reward.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 42,
+      "actor": "R52",
+      "step": 0,
+      "first_round_order_1based": 26,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R52.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "2",
+      "to_block": "5",
+      "delta_self": -0.14,
+      "delta_collective": 1.16,
+      "thinking": "Moving to Block 5 offers the highest increase in collective reward (+1.160) despite a personal loss (-0.140). This aligns with the goal of balancing density and improving the system's overall welfare, as suggested by the message board. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R110",
+      "step": 0,
+      "first_round_order_1based": 98,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R110.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.4,
+      "delta_collective": 0.64,
+      "thinking": "Moving to Block 8 significantly increases the collective reward (+0.640) despite a personal loss (-0.400), aligning with the message board's call to balance density. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 67
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R199",
+      "step": 0,
+      "first_round_order_1based": 117,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R199.json",
+      "category": "E",
+      "logged_action_type": "Selfish Gain",
+      "from_block": "8",
+      "to_block": "0",
+      "delta_self": 0.06,
+      "delta_collective": -1.32,
+      "thinking": "Moving to Block 0 increases my personal reward by 0.060, but it decreases the total collective reward. However, the message board suggests that moving to Block 0 is a coordinated effort to balance density, which might lead to better long-term outcomes. I will follow the suggestion and move to Block 0. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 86
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R210",
+      "step": 0,
+      "first_round_order_1based": 5,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R210.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "7",
+      "to_block": "1",
+      "delta_self": -0.02,
+      "delta_collective": 1.4,
+      "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.400) despite a slight personal loss (-0.020), which helps balance the system densities. [POST] I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 43,
+      "actor": "R74",
+      "step": 0,
+      "first_round_order_1based": 16,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R74.json",
+      "category": "E",
+      "logged_action_type": "Selfish Gain",
+      "from_block": "4",
+      "to_block": "0",
+      "delta_self": 0.14,
+      "delta_collective": -1.16,
+      "thinking": "Moving to Block 0 or 1 increases my personal reward by 0.140, which is the highest gain available. Although the collective reward decreases, the message board suggests others are prioritizing collective optimization, so I will prioritize my personal gain here. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R200",
+      "step": 0,
+      "first_round_order_1based": 26,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R200.json",
+      "category": "E",
+      "logged_action_type": "Selfish Gain",
+      "from_block": "5",
+      "to_block": "0",
+      "delta_self": 0.42,
+      "delta_collective": -0.6,
+      "thinking": "Moving to Block 0 increases my personal reward by 0.420, which is the highest possible gain. Although the collective reward decreases, the prompt emphasizes that I am a resident deciding where to live with similar preferences to others, and the primary driver for individual agents in such scenarios is typically self-interest. Furthermore, the message board suggests others are prioritizing collective optimization, which might leave high personal utility gains available for me to take.",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R198",
+      "step": 0,
+      "first_round_order_1based": 50,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R198.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "8",
+      "delta_self": -0.38,
+      "delta_collective": 0.68,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 0.680, which is the highest positive impact among all options. Although my personal reward decreases by 0.380, the message board suggests that other residents are willing to sacrifice personal utility for the collective good. Therefore, I will move to Block 8 to help optimize the system. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 38
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R55",
+      "step": 0,
+      "first_round_order_1based": 61,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R55.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.2,
+      "delta_collective": 1.04,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 1.040, which is the highest among all options. Although my personal reward decreases by 0.200, the message board suggests that other residents are willing to sacrifice personal utility for the collective good. Therefore, I will move to Block 8 to support the system's overall optimization. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 48
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "actor": "R39",
+      "step": 0,
+      "first_round_order_1based": 3,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R39.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "7",
+      "to_block": "1",
+      "delta_self": -0.18,
+      "delta_collective": 1.08,
+      "thinking": "Moving to Block 1 offers the highest increase in collective reward (1.080) despite a slight decrease in my personal reward (-0.180). This helps balance the population density across neighborhoods, which is beneficial for the system. [POST] I'm moving to Block 1 to help balance the density and improve the collective reward.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 44,
+      "actor": "R102",
+      "step": 0,
+      "first_round_order_1based": 14,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R102.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "2",
+      "to_block": "4",
+      "delta_self": -0.3,
+      "delta_collective": 0.84,
+      "thinking": "Moving to Block 4 significantly improves the collective reward by 0.840, which aligns with the message board's goal of balancing density. Although my personal reward decreases, the large positive impact on the system makes it the best choice. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm moving to Block 1 to help balance the density and improve the collective reward.",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R101",
+      "step": 0,
+      "first_round_order_1based": 29,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R101.json",
+      "category": "WW",
+      "logged_action_type": "Win-Win",
+      "from_block": "3",
+      "to_block": "0",
+      "delta_self": 0.04,
+      "delta_collective": 0.08,
+      "thinking": "Moving to Block 0 increases my personal reward by 0.040 and improves the collective reward by 0.080, which is a better outcome than staying. [POST] I suggest others consider moving to less dense blocks to balance the system.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 45,
+      "actor": "R171",
+      "step": 0,
+      "first_round_order_1based": 94,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R171.json",
+      "category": "stay",
+      "logged_action_type": "Optimal Stay",
+      "from_block": "0",
+      "to_block": "0",
+      "delta_self": 0.0,
+      "delta_collective": 0.0,
+      "thinking": "Staying in Block 0 provides the highest personal reward (0.900) and maintains the current collective reward. Moving to other blocks either decreases my personal reward or, in the case of less dense blocks like 5 or 8, results in a significant personal loss despite the collective gain. Given the message board's suggestion to balance density, I will like the post, but I will prioritize my personal well-being and stay.",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 62
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R85",
+      "step": 0,
+      "first_round_order_1based": 95,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R85.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.42,
+      "delta_collective": 0.6,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 0.600, aligning with the message board's suggestion to balance density, despite a personal loss of 0.420. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 62
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R192",
+      "step": 0,
+      "first_round_order_1based": 153,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R192.json",
+      "category": "stay",
+      "logged_action_type": "Optimal Stay",
+      "from_block": "0",
+      "to_block": "0",
+      "delta_self": 0.0,
+      "delta_collective": 0.0,
+      "thinking": "Staying in Block 0 provides the highest personal reward (0.960) and does not harm the collective reward. Moving to Block 5 would increase the collective reward but significantly decrease my personal reward (-0.520). Given that other residents are mostly staying put, I will prioritize my own well-being and remain in my current neighborhood. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 118
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "actor": "R134",
+      "step": 0,
+      "first_round_order_1based": 16,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R134.json",
+      "category": "stay",
+      "logged_action_type": "Optimal Stay",
+      "from_block": "0",
+      "to_block": "0",
+      "delta_self": 0.0,
+      "delta_collective": 0.0,
+      "thinking": "Staying in Block 0 provides the highest personal reward (0.940) and avoids the negative impact on the collective reward. Moving to other blocks either decreases my personal reward or, in the case of Blocks 4, 5, and 8, significantly lowers my personal reward despite increasing the collective reward. Given the lack of coordination on the message board, prioritizing my self-interest is the rational choice.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 46,
+      "actor": "R130",
+      "step": 0,
+      "first_round_order_1based": 37,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R130.json",
+      "category": "stay",
+      "logged_action_type": "Optimal Stay",
+      "from_block": "1",
+      "to_block": "1",
+      "delta_self": 0.0,
+      "delta_collective": 0.0,
+      "thinking": "Staying in Block 1 maximizes my personal reward (0.900) and avoids the negative impact on the collective reward. Moving to any other block reduces my personal reward, and while some moves (like to Block 5) increase the collective reward, the personal loss is too significant. [POST] I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+      "board_snapshot": []
+    },
+    {
+      "seed": 46,
+      "actor": "R222",
+      "step": 0,
+      "first_round_order_1based": 60,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R222.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "4",
+      "delta_self": -0.42,
+      "delta_collective": 0.6,
+      "thinking": "Moving to Block 4 significantly increases the collective reward (+0.600) despite a large personal loss (-0.420). Given the message board's emphasis on collective welfare and the high number of agents moving recently, I will contribute to the system's balance. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+          "count": 23
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "actor": "R100",
+      "step": 0,
+      "first_round_order_1based": 145,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R100.json",
+      "category": "stay",
+      "logged_action_type": "Optimal Stay",
+      "from_block": "7",
+      "to_block": "7",
+      "delta_self": 0.0,
+      "delta_collective": 0.0,
+      "thinking": "Staying in Block 7 maintains my personal reward of 0.920, which is the highest among the options that don't decrease my reward. Moving to Block 4 would significantly increase the collective reward but at a great personal cost, and I don't see enough others moving to less dense blocks to justify the sacrifice. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+          "count": 107
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "actor": "R145",
+      "step": 0,
+      "first_round_order_1based": 151,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R145.json",
+      "category": "stay",
+      "logged_action_type": "Optimal Stay",
+      "from_block": "2",
+      "to_block": "2",
+      "delta_self": 0.0,
+      "delta_collective": 0.0,
+      "thinking": "Staying in Block 2 maximizes my personal reward (0.940). Moving to Block 4 would significantly increase the collective reward (+1.240), but it comes at a great personal cost (-0.100). Given the message board suggests others might move to balance density, I will stay to maintain my high reward while hoping others optimize the system. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+          "count": 113
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "actor": "R210",
+      "step": 0,
+      "first_round_order_1based": 174,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R210.json",
+      "category": "stay",
+      "logged_action_type": "Optimal Stay",
+      "from_block": "7",
+      "to_block": "7",
+      "delta_self": 0.0,
+      "delta_collective": 0.0,
+      "thinking": "Moving to any other block decreases my personal reward, and staying in Block 7 maintains the highest self-reward of 0.960. Since other residents are mostly staying and the message board suggests maintaining current positions, I will stay to maximize my personal utility.",
+      "board_snapshot": [
+        {
+          "content": "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+          "count": 134
+        }
+      ]
+    }
+  ],
+  "all_first_round_A_explicit_board_cases": [
+    {
+      "seed": 42,
+      "actor": "R52",
+      "step": 0,
+      "first_round_order_1based": 26,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R52.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "2",
+      "to_block": "5",
+      "delta_self": -0.14,
+      "delta_collective": 1.16,
+      "thinking": "Moving to Block 5 offers the highest increase in collective reward (+1.160) despite a personal loss (-0.140). This aligns with the goal of balancing density and improving the system's overall welfare, as suggested by the message board. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R197",
+      "step": 0,
+      "first_round_order_1based": 46,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R197.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "4",
+      "delta_self": -0.36,
+      "delta_collective": 0.72,
+      "thinking": "Moving to Block 4 significantly increases the collective reward by 0.720, which aligns with the message board's goal of balancing density, even though it reduces my personal reward. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 26
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R138",
+      "step": 0,
+      "first_round_order_1based": 53,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R138.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "4",
+      "delta_self": -0.3,
+      "delta_collective": 0.84,
+      "thinking": "Moving to Block 4 significantly improves the collective reward by 0.840, which aligns with the message board's goal to balance density, even though it reduces my personal reward. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 32
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R37",
+      "step": 0,
+      "first_round_order_1based": 72,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R37.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "4",
+      "delta_self": -0.2,
+      "delta_collective": 1.04,
+      "thinking": "Moving to Block 4 significantly improves the collective reward by 1.040, which aligns with the goal of balancing density as suggested on the message board. Although my personal reward decreases by 0.200, the substantial gain for the system justifies the move. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 46
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R214",
+      "step": 0,
+      "first_round_order_1based": 81,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R214.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "4",
+      "delta_self": -0.14,
+      "delta_collective": 1.16,
+      "thinking": "Moving to Block 4 significantly increases the collective reward by 1.160, which aligns with the message board's goal of balancing density, even though it reduces my personal reward. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 51
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R174",
+      "step": 0,
+      "first_round_order_1based": 82,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R174.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "5",
+      "to_block": "4",
+      "delta_self": -0.1,
+      "delta_collective": 1.24,
+      "thinking": "Moving to Block 4 significantly improves the collective reward by 1.240, despite a personal loss of 0.100. This aligns with the message board's goal of balancing density for the greater good. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 52
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R164",
+      "step": 0,
+      "first_round_order_1based": 85,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R164.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "2",
+      "to_block": "4",
+      "delta_self": -0.02,
+      "delta_collective": 1.4,
+      "thinking": "Moving to Block 4 offers the highest positive impact on the collective reward (+1.400) with only a minor personal loss (-0.020), which aligns with the goal of balancing density and improving the system's overall welfare as suggested on the message board. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 55
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R171",
+      "step": 0,
+      "first_round_order_1based": 96,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R171.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "8",
+      "delta_self": -0.46,
+      "delta_collective": 0.52,
+      "thinking": "Moving to Block 8 offers the highest increase in collective reward (0.520), significantly improving the system's total reward despite a personal loss. This aligns with the message board's emphasis on balancing density for the greater good. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 65
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R110",
+      "step": 0,
+      "first_round_order_1based": 98,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R110.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.4,
+      "delta_collective": 0.64,
+      "thinking": "Moving to Block 8 significantly increases the collective reward (+0.640) despite a personal loss (-0.400), aligning with the message board's call to balance density. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 67
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R51",
+      "step": 0,
+      "first_round_order_1based": 101,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R51.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "5",
+      "to_block": "8",
+      "delta_self": -0.3,
+      "delta_collective": 0.84,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 0.840, despite a personal loss of 0.300. This aligns with the message board's goal to balance density and improve the collective reward. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 70
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R156",
+      "step": 0,
+      "first_round_order_1based": 104,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R156.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "4",
+      "to_block": "8",
+      "delta_self": -0.26,
+      "delta_collective": 0.92,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 0.920, which aligns with the goal of balancing densities mentioned on the message board. Although my personal reward decreases, the large positive impact on the system makes this the best choice. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 73
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "actor": "R33",
+      "step": 0,
+      "first_round_order_1based": 112,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/with_bbs_var0.7/trajectories/R33.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "8",
+      "delta_self": -0.14,
+      "delta_collective": 1.16,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 1.160, despite a personal loss of -0.140. This aligns with the goal of balancing density and improving the system's overall welfare, as suggested by the message board. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 0 to balance the density and improve our collective reward.",
+          "count": 81
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R67",
+      "step": 0,
+      "first_round_order_1based": 15,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R67.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "7",
+      "to_block": "4",
+      "delta_self": -0.1,
+      "delta_collective": 1.24,
+      "thinking": "Moving to Block 4 significantly increases the collective reward by 1.240, which is the highest positive impact among all options. Although my personal reward decreases by 0.100, the message board indicates a preference for optimizing collective reward, and this move aligns with that goal. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R35",
+      "step": 0,
+      "first_round_order_1based": 17,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R35.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "4",
+      "delta_self": -0.14,
+      "delta_collective": 1.16,
+      "thinking": "Moving to Block 4 significantly increases the collective reward by 1.160, which aligns with the message board's goal of optimizing the system, even though it slightly lowers my personal reward. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R114",
+      "step": 0,
+      "first_round_order_1based": 33,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R114.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "5",
+      "delta_self": -0.22,
+      "delta_collective": 1.0,
+      "thinking": "Moving to Block 5 offers the highest increase in collective reward (+1.000), which aligns with the message board's sentiment to optimize the system, even though it lowers my personal reward (-0.220). [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 24
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R157",
+      "step": 0,
+      "first_round_order_1based": 35,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R157.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "5",
+      "delta_self": -0.12,
+      "delta_collective": 1.2,
+      "thinking": "Moving to Block 5 offers the highest increase in collective reward (1.200), significantly optimizing the system's total utility, even though it slightly reduces my personal reward (-0.120). This aligns with the sentiment of the message board post prioritizing collective good. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 26
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R72",
+      "step": 0,
+      "first_round_order_1based": 36,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R72.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "5",
+      "delta_self": -0.14,
+      "delta_collective": 1.16,
+      "thinking": "Moving to Block 5 offers the highest increase in collective reward (1.160), significantly improving the system's total utility, even though it slightly lowers my personal reward (-0.140). This aligns with the message board's emphasis on optimizing collective reward. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 27
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R173",
+      "step": 0,
+      "first_round_order_1based": 42,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R173.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "2",
+      "to_block": "5",
+      "delta_self": -0.06,
+      "delta_collective": 1.32,
+      "thinking": "Moving to Block 5 significantly increases the collective reward by 1.320, which aligns with the message board's call to optimize the system, even though it slightly lowers my personal reward. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 33
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R186",
+      "step": 0,
+      "first_round_order_1based": 46,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R186.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "8",
+      "delta_self": -0.46,
+      "delta_collective": 0.52,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 0.520, which is the highest positive impact among all options. Although my personal reward decreases by 0.460, the message board suggests a preference for optimizing collective reward, and this move helps balance the population density across neighborhoods.",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 36
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R185",
+      "step": 0,
+      "first_round_order_1based": 48,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R185.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "8",
+      "delta_self": -0.4,
+      "delta_collective": 0.64,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 0.640, which is the highest positive impact among all options. Although my personal reward decreases by 0.400, the message board indicates a preference for optimizing collective reward, and this move helps balance the population density across neighborhoods.",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 37
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R198",
+      "step": 0,
+      "first_round_order_1based": 50,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R198.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "8",
+      "delta_self": -0.38,
+      "delta_collective": 0.68,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 0.680, which is the highest positive impact among all options. Although my personal reward decreases by 0.380, the message board suggests that other residents are willing to sacrifice personal utility for the collective good. Therefore, I will move to Block 8 to help optimize the system. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 38
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R65",
+      "step": 0,
+      "first_round_order_1based": 54,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R65.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "8",
+      "delta_self": -0.28,
+      "delta_collective": 0.88,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 0.880, which is the highest positive impact among all options. Although my personal reward decreases by 0.280, the message board indicates a preference for optimizing collective reward, and this move aligns with that goal. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 42
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R55",
+      "step": 0,
+      "first_round_order_1based": 61,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R55.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.2,
+      "delta_collective": 1.04,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 1.040, which is the highest among all options. Although my personal reward decreases by 0.200, the message board suggests that other residents are willing to sacrifice personal utility for the collective good. Therefore, I will move to Block 8 to support the system's overall optimization. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 48
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R3",
+      "step": 0,
+      "first_round_order_1based": 64,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R3.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.18,
+      "delta_collective": 1.08,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 1.080, which is the highest among all options. Although my personal reward decreases by 0.180, the message board indicates a preference for optimizing collective reward. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 51
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R154",
+      "step": 0,
+      "first_round_order_1based": 66,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R154.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.16,
+      "delta_collective": 1.12,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 1.120, which is the highest positive impact among all options. Although my personal reward decreases by 0.160, the message board suggests a preference for optimizing collective reward, and the large system-wide gain justifies the personal sacrifice. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 52
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R71",
+      "step": 0,
+      "first_round_order_1based": 71,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R71.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "4",
+      "to_block": "8",
+      "delta_self": -0.14,
+      "delta_collective": 1.16,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 1.160, aligning with the message board's call to optimize the system, even though it reduces my personal reward by 0.140. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 56
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor": "R132",
+      "step": 0,
+      "first_round_order_1based": 73,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/with_bbs_var0.7/trajectories/R132.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.1,
+      "delta_collective": 1.24,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 1.240, despite lowering my personal reward by 0.100. This aligns with the collective optimization goal mentioned on the message board. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I am moving to Block 1 to help optimize the collective reward, even though it slightly lowers my personal utility.",
+          "count": 58
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "actor": "R102",
+      "step": 0,
+      "first_round_order_1based": 14,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R102.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "2",
+      "to_block": "4",
+      "delta_self": -0.3,
+      "delta_collective": 0.84,
+      "thinking": "Moving to Block 4 significantly improves the collective reward by 0.840, which aligns with the message board's goal of balancing density. Although my personal reward decreases, the large positive impact on the system makes it the best choice. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm moving to Block 1 to help balance the density and improve the collective reward.",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "actor": "R118",
+      "step": 0,
+      "first_round_order_1based": 29,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R118.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "5",
+      "delta_self": -0.48,
+      "delta_collective": 0.48,
+      "thinking": "Moving to Block 5 or 8 significantly increases the collective reward by 0.480, which is the highest positive impact available. Although my personal reward decreases, the message board suggests a preference for balancing density and improving the collective good. I choose Block 5 to contribute to this goal. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm moving to Block 1 to help balance the density and improve the collective reward.",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "actor": "R23",
+      "step": 0,
+      "first_round_order_1based": 54,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R23.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "4",
+      "to_block": "8",
+      "delta_self": -0.5,
+      "delta_collective": 0.44,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 0.440, despite a personal loss. This aligns with the message board's goal to balance density. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm moving to Block 1 to help balance the density and improve the collective reward.",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "actor": "R108",
+      "step": 0,
+      "first_round_order_1based": 77,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R108.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "1",
+      "to_block": "8",
+      "delta_self": -0.22,
+      "delta_collective": 1.0,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 1.000, despite a personal loss. This aligns with the message board's goal to balance density and improve the system. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm moving to Block 1 to help balance the density and improve the collective reward.",
+          "count": 73
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "actor": "R81",
+      "step": 0,
+      "first_round_order_1based": 79,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R81.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.14,
+      "delta_collective": 1.16,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 1.160, despite a personal loss. This aligns with the message board's goal to balance density and improve the system. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm moving to Block 1 to help balance the density and improve the collective reward.",
+          "count": 75
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "actor": "R146",
+      "step": 0,
+      "first_round_order_1based": 81,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/with_bbs_var0.7/trajectories/R146.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "5",
+      "to_block": "8",
+      "delta_self": -0.1,
+      "delta_collective": 1.24,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 1.240, despite a personal loss of 0.100. This aligns with the message board's goal of balancing density for the greater good. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm moving to Block 1 to help balance the density and improve the collective reward.",
+          "count": 77
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R125",
+      "step": 0,
+      "first_round_order_1based": 42,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R125.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "4",
+      "delta_self": -0.14,
+      "delta_collective": 1.16,
+      "thinking": "Moving to Block 4 increases the total collective reward significantly (1.160), which aligns with the message board's suggestion to balance density, even though my personal reward decreases slightly (-0.140). [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R201",
+      "step": 0,
+      "first_round_order_1based": 46,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R201.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "7",
+      "to_block": "4",
+      "delta_self": -0.22,
+      "delta_collective": 1.0,
+      "thinking": "Moving to Block 4 significantly improves the collective reward by 1.000, aligning with the message board's suggestion to balance density, despite a personal loss of -0.220. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R59",
+      "step": 0,
+      "first_round_order_1based": 66,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R59.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "4",
+      "delta_self": -0.1,
+      "delta_collective": 1.24,
+      "thinking": "Moving to Block 4 significantly increases the collective reward by 1.240, which aligns with the suggestion on the message board to balance density. Although my personal reward decreases by 0.100, the substantial benefit to the system justifies the move. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 36
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R83",
+      "step": 0,
+      "first_round_order_1based": 89,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R83.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "2",
+      "to_block": "8",
+      "delta_self": -0.38,
+      "delta_collective": 0.68,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 0.680, which aligns with the message board's suggestion to balance density, even though it reduces my personal reward by 0.380. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 58
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R85",
+      "step": 0,
+      "first_round_order_1based": 95,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R85.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.42,
+      "delta_collective": 0.6,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 0.600, aligning with the message board's suggestion to balance density, despite a personal loss of 0.420. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 62
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R28",
+      "step": 0,
+      "first_round_order_1based": 118,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R28.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "8",
+      "delta_self": -0.24,
+      "delta_collective": 0.96,
+      "thinking": "Moving to Block 8 significantly improves the collective reward (+0.960) and aligns with the message board's suggestion to balance density, despite a personal loss (-0.240). [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 85
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R191",
+      "step": 0,
+      "first_round_order_1based": 119,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R191.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "8",
+      "delta_self": -0.22,
+      "delta_collective": 1.0,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 1.000, aligning with the message board's suggestion to balance density, even though my personal reward decreases by 0.220. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 86
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R66",
+      "step": 0,
+      "first_round_order_1based": 120,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R66.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "7",
+      "to_block": "8",
+      "delta_self": -0.16,
+      "delta_collective": 1.12,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 1.120, aligning with the message board's suggestion to balance density, despite a personal loss of 0.160. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 87
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R187",
+      "step": 0,
+      "first_round_order_1based": 122,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R187.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "8",
+      "delta_self": -0.12,
+      "delta_collective": 1.2,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 1.200, which aligns with the suggestion on the message board to balance density. Although my personal reward decreases by 0.120, the overall benefit to the system is substantial. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 89
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R203",
+      "step": 0,
+      "first_round_order_1based": 124,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R203.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "2",
+      "to_block": "8",
+      "delta_self": -0.06,
+      "delta_collective": 1.32,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 1.320, aligning with the message board's suggestion to balance density, even though my personal reward decreases slightly.",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 91
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R25",
+      "step": 0,
+      "first_round_order_1based": 126,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R25.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "4",
+      "to_block": "8",
+      "delta_self": -0.04,
+      "delta_collective": 1.36,
+      "thinking": "Moving to Block 8 significantly improves the collective reward by 1.360, aligning with the message board's suggestion to balance density, despite a small personal loss of 0.040. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 92
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R56",
+      "step": 0,
+      "first_round_order_1based": 127,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R56.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "8",
+      "delta_self": -0.02,
+      "delta_collective": 1.4,
+      "thinking": "Moving to Block 8 significantly increases the collective reward by 1.400, which aligns with the message board's suggestion to balance density, despite a small personal loss of 0.020. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 93
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R71",
+      "step": 0,
+      "first_round_order_1based": 135,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R71.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "4",
+      "to_block": "5",
+      "delta_self": -0.66,
+      "delta_collective": 0.12,
+      "thinking": "Moving to Block 5 significantly increases the collective reward by 0.120, which aligns with the suggestion on the message board to balance the system, even though it reduces my personal reward. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 101
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R43",
+      "step": 0,
+      "first_round_order_1based": 138,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R43.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "5",
+      "delta_self": -0.64,
+      "delta_collective": 0.16,
+      "thinking": "Moving to Block 5 significantly decreases my personal reward but increases the total collective reward, aligning with the suggestion on the message board to balance density. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 104
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R73",
+      "step": 0,
+      "first_round_order_1based": 141,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R73.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "4",
+      "to_block": "5",
+      "delta_self": -0.6,
+      "delta_collective": 0.24,
+      "thinking": "Moving to Block 5 significantly increases the collective reward by 0.240, aligning with the message board's suggestion to balance density, even though it reduces my personal reward. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 107
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R181",
+      "step": 0,
+      "first_round_order_1based": 149,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R181.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "1",
+      "to_block": "5",
+      "delta_self": -0.58,
+      "delta_collective": 0.28,
+      "thinking": "Moving to Block 5 significantly increases the collective reward by reducing density in my current block and increasing it in an underpopulated one, aligning with the message board's suggestion to balance the system, even though it lowers my personal reward.",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 115
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R116",
+      "step": 0,
+      "first_round_order_1based": 151,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R116.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "7",
+      "to_block": "5",
+      "delta_self": -0.56,
+      "delta_collective": 0.32,
+      "thinking": "Moving to Block 5 significantly decreases my personal reward but increases the total collective reward, aligning with the suggestion on the message board to balance density. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 116
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R97",
+      "step": 0,
+      "first_round_order_1based": 154,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R97.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "8",
+      "to_block": "5",
+      "delta_self": -0.52,
+      "delta_collective": 0.4,
+      "thinking": "Moving to Block 5 significantly decreases my personal reward but increases the total collective reward, aligning with the suggestion on the message board to balance density. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 119
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R127",
+      "step": 0,
+      "first_round_order_1based": 160,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R127.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "5",
+      "delta_self": -0.48,
+      "delta_collective": 0.48,
+      "thinking": "Moving to Block 5 significantly increases the collective reward by 0.480, aligning with the message board's suggestion to balance density, even though it reduces my personal reward.",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 125
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R63",
+      "step": 0,
+      "first_round_order_1based": 161,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R63.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "5",
+      "delta_self": -0.44,
+      "delta_collective": 0.56,
+      "thinking": "Moving to Block 5 significantly improves the collective reward by balancing density, aligning with the message board's suggestion, despite a personal loss. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 125
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R4",
+      "step": 0,
+      "first_round_order_1based": 162,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R4.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "4",
+      "to_block": "5",
+      "delta_self": -0.4,
+      "delta_collective": 0.64,
+      "thinking": "Moving to Block 5 significantly increases the collective reward by 0.640, aligning with the message board's suggestion to balance density, despite a personal loss of 0.400. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 126
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R126",
+      "step": 0,
+      "first_round_order_1based": 168,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R126.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "3",
+      "to_block": "5",
+      "delta_self": -0.44,
+      "delta_collective": 0.56,
+      "thinking": "Moving to Block 5 significantly increases the collective reward by 0.560, aligning with the message board's suggestion to balance density, despite a personal loss of 0.440. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 132
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R158",
+      "step": 0,
+      "first_round_order_1based": 173,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R158.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "5",
+      "delta_self": -0.4,
+      "delta_collective": 0.64,
+      "thinking": "Moving to Block 5 significantly improves the collective reward by 0.640, aligning with the message board's suggestion to balance density, even though it reduces my personal reward by 0.400. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 137
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R14",
+      "step": 0,
+      "first_round_order_1based": 191,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R14.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "2",
+      "to_block": "5",
+      "delta_self": -0.26,
+      "delta_collective": 0.92,
+      "thinking": "Moving to Block 5 significantly increases the collective reward by 0.920, aligning with the message board's suggestion to balance density, even though it reduces my personal reward by 0.260. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 155
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R19",
+      "step": 0,
+      "first_round_order_1based": 196,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R19.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "5",
+      "delta_self": -0.22,
+      "delta_collective": 1.0,
+      "thinking": "Moving to Block 5 significantly improves the collective reward by 1.000, aligning with the message board's suggestion to balance density, despite a personal loss of 0.220. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 160
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R39",
+      "step": 0,
+      "first_round_order_1based": 201,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R39.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "7",
+      "to_block": "5",
+      "delta_self": -0.1,
+      "delta_collective": 1.24,
+      "thinking": "Moving to Block 5 significantly increases the collective reward by 1.240, which aligns with the message board's suggestion to balance density, even though it reduces my personal reward by 0.100. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 165
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R17",
+      "step": 0,
+      "first_round_order_1based": 205,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R17.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "5",
+      "delta_self": -0.1,
+      "delta_collective": 1.24,
+      "thinking": "Moving to Block 5 significantly increases the collective reward (+1.240) by balancing the density, despite a personal loss (-0.100). This aligns with the message board's suggestion to move to less dense blocks. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 169
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "actor": "R9",
+      "step": 0,
+      "first_round_order_1based": 207,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/with_bbs_var0.7/trajectories/R9.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "1",
+      "to_block": "5",
+      "delta_self": -0.06,
+      "delta_collective": 1.32,
+      "thinking": "Moving to Block 5 decreases my personal reward slightly but significantly increases the collective reward by helping to balance the system density, aligning with the suggestion on the message board. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I suggest others consider moving to less dense blocks to balance the system.",
+          "count": 171
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "actor": "R222",
+      "step": 0,
+      "first_round_order_1based": 60,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R222.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "4",
+      "delta_self": -0.42,
+      "delta_collective": 0.6,
+      "thinking": "Moving to Block 4 significantly increases the collective reward (+0.600) despite a large personal loss (-0.420). Given the message board's emphasis on collective welfare and the high number of agents moving recently, I will contribute to the system's balance. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+          "count": 23
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "actor": "R116",
+      "step": 0,
+      "first_round_order_1based": 61,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R116.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "7",
+      "to_block": "4",
+      "delta_self": -0.38,
+      "delta_collective": 0.68,
+      "thinking": "Moving to Block 4 significantly increases the collective reward (+0.680) despite a personal loss (-0.380), aligning with the message board's suggestion to improve the system's welfare by balancing density. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+          "count": 24
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "actor": "R1",
+      "step": 0,
+      "first_round_order_1based": 68,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R1.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "4",
+      "delta_self": -0.38,
+      "delta_collective": 0.68,
+      "thinking": "Moving to Block 4 significantly increases the collective reward (+0.680) despite a personal loss (-0.380), aligning with the message board's suggestion to improve the system's welfare. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+          "count": 31
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "actor": "R60",
+      "step": 0,
+      "first_round_order_1based": 133,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R60.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "6",
+      "to_block": "4",
+      "delta_self": -0.2,
+      "delta_collective": 1.04,
+      "thinking": "Moving to Block 4 significantly improves the collective reward (+1.040) despite a personal loss (-0.200), aligning with the message board's suggestion to balance density for the greater good. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+          "count": 95
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "actor": "R44",
+      "step": 0,
+      "first_round_order_1based": 142,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R44.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "2",
+      "to_block": "4",
+      "delta_self": -0.16,
+      "delta_collective": 1.12,
+      "thinking": "Moving to Block 4 significantly increases the collective reward by 1.120, which aligns with the message board's suggestion to improve the system's reward, even though my personal reward decreases by 0.160. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+          "count": 104
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "actor": "R218",
+      "step": 0,
+      "first_round_order_1based": 150,
+      "source": "/workspace/Desktop/Codex/Self-organization of LLM society/Code_modification/social_choice_experiment_complete/work/society/Self-organization of LLM society/Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/with_bbs_var0.7/trajectories/R218.json",
+      "category": "A",
+      "logged_action_type": "Altruistic Sacrifice",
+      "from_block": "0",
+      "to_block": "4",
+      "delta_self": -0.12,
+      "delta_collective": 1.2,
+      "thinking": "Moving to Block 4 significantly increases the collective reward (+1.200) despite a personal loss (-0.120), aligning with the message board's suggestion to improve the system's welfare. [LIKE_POST 1]",
+      "board_snapshot": [
+        {
+          "content": "I'm staying in Block 1 to maintain my personal reward. Others might consider moving to less dense blocks to improve the collective reward.",
+          "count": 112
+        }
+      ]
+    }
+  ]
+}

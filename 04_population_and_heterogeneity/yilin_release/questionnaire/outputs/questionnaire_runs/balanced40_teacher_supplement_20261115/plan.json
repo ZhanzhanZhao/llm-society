@@ -1,0 +1,41 @@
+{
+  "runID": "balanced40_teacher_supplement_20261115",
+  "expectedResponses": 66,
+  "conditionCount": 10,
+  "skipValidFromRun": "balanced40_20261115",
+  "ordersPerCondition": 40,
+  "designSHA256": "103f26b5fa55656150cc5fc1b1853b2491e2056e6fc5f35d9489bb907f4e3663",
+  "runnerSHA256": "c525f0dbe93557735739756c7fef8ec66a9bf2619697ba10e9e6c0d6687c2199",
+  "routes": {
+    "claude-sonnet-4-6": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "claude-sonnet-4-6-ssvip",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "stream": false
+      },
+      "platform": "dmxapi"
+    },
+    "claude-opus-4-6": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "claude-opus-4-6-ssvip",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "stream": false
+      },
+      "platform": "dmxapi"
+    }
+  },
+  "maxAttempts": 3,
+  "concurrency": 14,
+  "platformLimits": {
+    "shubiaobiao": 8,
+    "dmxapi": 3,
+    "openrouter": 3,
+    "CUC": 1
+  },
+  "createdAtUTC": "2026-11-15T07:20:41.915Z",
+  "includedInFormalDataset": true
+}

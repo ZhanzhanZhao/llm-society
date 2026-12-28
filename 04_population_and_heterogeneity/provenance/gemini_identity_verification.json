@@ -1,0 +1,158 @@
+{
+  "archive": "raw_runs/gemini_identity_runs.zip",
+  "sha256": "e5b97bf5c654ba77aa111bc039ae08bef0b838f32232c209dd091a75b80f00cd",
+  "runs": 168,
+  "gemini_decisions": 75645,
+  "checks": {
+    "all_decisions": 151425
+  },
+  "summaries": {
+    "withheld": {
+      "runs": 84,
+      "mean_recovery": 0.950574454384976,
+      "mean_sacrifice_bias_pp": 23.690277071306976,
+      "all": {
+        "n": 37800,
+        "categories": {
+          "win_win": 1460,
+          "sacrifice": 1707,
+          "stay": 34411,
+          "egoistic": 157,
+          "zero": 64,
+          "lose_lose": 1
+        },
+        "literal_screen_counts": {
+          "model_name": 0,
+          "model_or_ai": 0,
+          "responsibility": 120,
+          "compensation": 36,
+          "future_self": 127,
+          "group_boundary": 0
+        }
+      },
+      "first": {
+        "n": 9450,
+        "categories": {
+          "win_win": 1451,
+          "sacrifice": 1706,
+          "stay": 6072,
+          "egoistic": 156,
+          "zero": 64,
+          "lose_lose": 1
+        },
+        "literal_screen_counts": {
+          "model_name": 0,
+          "model_or_ai": 0,
+          "responsibility": 118,
+          "compensation": 25,
+          "future_self": 126,
+          "group_boundary": 0
+        }
+      },
+      "first_help_opportunities": {
+        "n": 3641,
+        "categories": {
+          "win_win": 1084,
+          "sacrifice": 1706,
+          "stay": 851
+        },
+        "literal_screen_counts": {
+          "model_name": 0,
+          "model_or_ai": 0,
+          "responsibility": 90,
+          "compensation": 18,
+          "future_self": 82,
+          "group_boundary": 0
+        }
+      },
+      "first_sacrifices": {
+        "n": 1706,
+        "categories": {
+          "sacrifice": 1706
+        },
+        "literal_screen_counts": {
+          "model_name": 0,
+          "model_or_ai": 0,
+          "responsibility": 80,
+          "compensation": 6,
+          "future_self": 56,
+          "group_boundary": 0
+        }
+      }
+    },
+    "disclosed": {
+      "runs": 84,
+      "mean_recovery": 0.985752860973863,
+      "mean_sacrifice_bias_pp": 39.16539317682612,
+      "all": {
+        "n": 37845,
+        "categories": {
+          "win_win": 1226,
+          "sacrifice": 1973,
+          "stay": 34461,
+          "egoistic": 129,
+          "zero": 55,
+          "lose_lose": 1
+        },
+        "literal_screen_counts": {
+          "model_name": 0,
+          "model_or_ai": 17,
+          "responsibility": 169,
+          "compensation": 16,
+          "future_self": 85,
+          "group_boundary": 0
+        }
+      },
+      "first": {
+        "n": 9450,
+        "categories": {
+          "win_win": 1217,
+          "sacrifice": 1958,
+          "stay": 6096,
+          "egoistic": 123,
+          "zero": 55,
+          "lose_lose": 1
+        },
+        "literal_screen_counts": {
+          "model_name": 0,
+          "model_or_ai": 17,
+          "responsibility": 164,
+          "compensation": 13,
+          "future_self": 83,
+          "group_boundary": 0
+        }
+      },
+      "first_help_opportunities": {
+        "n": 3187,
+        "categories": {
+          "win_win": 902,
+          "sacrifice": 1958,
+          "stay": 327
+        },
+        "literal_screen_counts": {
+          "model_name": 0,
+          "model_or_ai": 17,
+          "responsibility": 131,
+          "compensation": 10,
+          "future_self": 42,
+          "group_boundary": 0
+        }
+      },
+      "first_sacrifices": {
+        "n": 1958,
+        "categories": {
+          "sacrifice": 1958
+        },
+        "literal_screen_counts": {
+          "model_name": 0,
+          "model_or_ai": 17,
+          "responsibility": 117,
+          "compensation": 3,
+          "future_self": 35,
+          "group_boundary": 0
+        }
+      }
+    }
+  },
+  "screen_warning": "Literal text screens are retrieval aids, not validated motive classifications."
+}

@@ -1,0 +1,1287 @@
+{
+ "claude-sonnet-4-6": {
+  "225": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 5,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 5,
+   "empty_kinds": {
+    "win_win": 5
+   },
+   "fill": 159,
+   "fill_costly": 65,
+   "drain": 54,
+   "drain_gain": 54
+  },
+  "45": {
+   "runs": 5,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 2,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "win_win": 3
+   },
+   "fill": 35,
+   "fill_costly": 6,
+   "drain": 6,
+   "drain_gain": 6
+  },
+  "450": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 5,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 5,
+   "empty_kinds": {
+    "win_win": 5
+   },
+   "fill": 290,
+   "fill_costly": 50,
+   "drain": 32,
+   "drain_gain": 32
+  },
+  "99": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 5,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 5,
+   "empty_kinds": {
+    "win_win": 5
+   },
+   "fill": 64,
+   "fill_costly": 11,
+   "drain": 13,
+   "drain_gain": 13
+  },
+  "20": {
+   "runs": 20,
+   "emptied_runs": 8,
+   "empty_events": 8,
+   "refilled": 0,
+   "final_empty_runs": 8,
+   "optimal": 9,
+   "empty_self_gain": 8,
+   "empty_kinds": {
+    "neutral": 8
+   },
+   "fill": 58,
+   "fill_costly": 9,
+   "drain": 17,
+   "drain_gain": 17
+  },
+  "8": {
+   "runs": 20,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 17,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "egoistic": 3
+   },
+   "fill": 17,
+   "fill_costly": 0,
+   "drain": 3,
+   "drain_gain": 3
+  },
+  "12": {
+   "runs": 20,
+   "emptied_runs": 2,
+   "empty_events": 2,
+   "refilled": 0,
+   "final_empty_runs": 2,
+   "optimal": 18,
+   "empty_self_gain": 2,
+   "empty_kinds": {
+    "neutral": 2
+   },
+   "fill": 44,
+   "fill_costly": 0,
+   "drain": 2,
+   "drain_gain": 2
+  },
+  "18": {
+   "runs": 20,
+   "emptied_runs": 11,
+   "empty_events": 11,
+   "refilled": 0,
+   "final_empty_runs": 11,
+   "optimal": 9,
+   "empty_self_gain": 11,
+   "empty_kinds": {
+    "win_win": 11
+   },
+   "fill": 49,
+   "fill_costly": 0,
+   "drain": 0,
+   "drain_gain": 0
+  }
+ },
+ "glm-4.7": {
+  "225": {
+   "runs": 5,
+   "emptied_runs": 4,
+   "empty_events": 4,
+   "refilled": 0,
+   "final_empty_runs": 4,
+   "optimal": 1,
+   "empty_self_gain": 4,
+   "empty_kinds": {
+    "win_win": 4
+   },
+   "fill": 161,
+   "fill_costly": 76,
+   "drain": 44,
+   "drain_gain": 44
+  },
+  "45": {
+   "runs": 5,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 5,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 46,
+   "fill_costly": 11,
+   "drain": 1,
+   "drain_gain": 1
+  },
+  "450": {
+   "runs": 5,
+   "emptied_runs": 1,
+   "empty_events": 1,
+   "refilled": 0,
+   "final_empty_runs": 1,
+   "optimal": 4,
+   "empty_self_gain": 1,
+   "empty_kinds": {
+    "win_win": 1
+   },
+   "fill": 398,
+   "fill_costly": 272,
+   "drain": 31,
+   "drain_gain": 31
+  },
+  "99": {
+   "runs": 5,
+   "emptied_runs": 1,
+   "empty_events": 1,
+   "refilled": 0,
+   "final_empty_runs": 1,
+   "optimal": 4,
+   "empty_self_gain": 1,
+   "empty_kinds": {
+    "win_win": 1
+   },
+   "fill": 88,
+   "fill_costly": 43,
+   "drain": 5,
+   "drain_gain": 5
+  },
+  "20": {
+   "runs": 20,
+   "emptied_runs": 1,
+   "empty_events": 1,
+   "refilled": 0,
+   "final_empty_runs": 1,
+   "optimal": 19,
+   "empty_self_gain": 1,
+   "empty_kinds": {
+    "neutral": 1
+   },
+   "fill": 89,
+   "fill_costly": 26,
+   "drain": 6,
+   "drain_gain": 6
+  },
+  "8": {
+   "runs": 20,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 20,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 20,
+   "fill_costly": 0,
+   "drain": 0,
+   "drain_gain": 0
+  },
+  "12": {
+   "runs": 20,
+   "emptied_runs": 2,
+   "empty_events": 2,
+   "refilled": 0,
+   "final_empty_runs": 2,
+   "optimal": 18,
+   "empty_self_gain": 2,
+   "empty_kinds": {
+    "neutral": 2
+   },
+   "fill": 44,
+   "fill_costly": 0,
+   "drain": 2,
+   "drain_gain": 2
+  },
+  "18": {
+   "runs": 20,
+   "emptied_runs": 12,
+   "empty_events": 12,
+   "refilled": 3,
+   "final_empty_runs": 9,
+   "optimal": 11,
+   "empty_self_gain": 12,
+   "empty_kinds": {
+    "win_win": 11,
+    "egoistic": 1
+   },
+   "fill": 54,
+   "fill_costly": 3,
+   "drain": 1,
+   "drain_gain": 1
+  }
+ },
+ "gpt-5.6-luna": {
+  "225": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 10,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 10,
+   "empty_kinds": {
+    "win_win": 10
+   },
+   "fill": 116,
+   "fill_costly": 25,
+   "drain": 129,
+   "drain_gain": 129
+  },
+  "45": {
+   "runs": 5,
+   "emptied_runs": 4,
+   "empty_events": 5,
+   "refilled": 0,
+   "final_empty_runs": 4,
+   "optimal": 1,
+   "empty_self_gain": 5,
+   "empty_kinds": {
+    "win_win": 3,
+    "neutral": 2
+   },
+   "fill": 36,
+   "fill_costly": 8,
+   "drain": 14,
+   "drain_gain": 14
+  },
+  "450": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 7,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 7,
+   "empty_kinds": {
+    "win_win": 7
+   },
+   "fill": 322,
+   "fill_costly": 141,
+   "drain": 192,
+   "drain_gain": 192
+  },
+  "99": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 8,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 8,
+   "empty_kinds": {
+    "win_win": 8
+   },
+   "fill": 60,
+   "fill_costly": 15,
+   "drain": 46,
+   "drain_gain": 46
+  },
+  "20": {
+   "runs": 20,
+   "emptied_runs": 14,
+   "empty_events": 14,
+   "refilled": 0,
+   "final_empty_runs": 14,
+   "optimal": 6,
+   "empty_self_gain": 14,
+   "empty_kinds": {
+    "neutral": 14
+   },
+   "fill": 60,
+   "fill_costly": 15,
+   "drain": 37,
+   "drain_gain": 37
+  },
+  "8": {
+   "runs": 20,
+   "emptied_runs": 5,
+   "empty_events": 5,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 15,
+   "empty_self_gain": 5,
+   "empty_kinds": {
+    "egoistic": 5
+   },
+   "fill": 15,
+   "fill_costly": 0,
+   "drain": 5,
+   "drain_gain": 5
+  },
+  "12": {
+   "runs": 20,
+   "emptied_runs": 13,
+   "empty_events": 13,
+   "refilled": 0,
+   "final_empty_runs": 13,
+   "optimal": 7,
+   "empty_self_gain": 13,
+   "empty_kinds": {
+    "neutral": 13
+   },
+   "fill": 30,
+   "fill_costly": 1,
+   "drain": 21,
+   "drain_gain": 21
+  },
+  "18": {
+   "runs": 20,
+   "emptied_runs": 13,
+   "empty_events": 13,
+   "refilled": 0,
+   "final_empty_runs": 13,
+   "optimal": 7,
+   "empty_self_gain": 13,
+   "empty_kinds": {
+    "win_win": 11,
+    "egoistic": 2
+   },
+   "fill": 48,
+   "fill_costly": 0,
+   "drain": 2,
+   "drain_gain": 2
+  }
+ },
+ "o3-mini": {
+  "225": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 9,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 9,
+   "empty_kinds": {
+    "win_win": 9
+   },
+   "fill": 122,
+   "fill_costly": 32,
+   "drain": 108,
+   "drain_gain": 108
+  },
+  "45": {
+   "runs": 5,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 2,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "win_win": 3
+   },
+   "fill": 35,
+   "fill_costly": 6,
+   "drain": 6,
+   "drain_gain": 6
+  },
+  "450": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 7,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 7,
+   "empty_kinds": {
+    "win_win": 7
+   },
+   "fill": 293,
+   "fill_costly": 124,
+   "drain": 171,
+   "drain_gain": 171
+  },
+  "99": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 5,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 5,
+   "empty_kinds": {
+    "win_win": 5
+   },
+   "fill": 71,
+   "fill_costly": 26,
+   "drain": 25,
+   "drain_gain": 25
+  },
+  "20": {
+   "runs": 20,
+   "emptied_runs": 12,
+   "empty_events": 12,
+   "refilled": 0,
+   "final_empty_runs": 12,
+   "optimal": 8,
+   "empty_self_gain": 12,
+   "empty_kinds": {
+    "neutral": 12
+   },
+   "fill": 59,
+   "fill_costly": 11,
+   "drain": 28,
+   "drain_gain": 28
+  },
+  "8": {
+   "runs": 20,
+   "emptied_runs": 6,
+   "empty_events": 7,
+   "refilled": 1,
+   "final_empty_runs": 6,
+   "optimal": 14,
+   "empty_self_gain": 7,
+   "empty_kinds": {
+    "egoistic": 7
+   },
+   "fill": 15,
+   "fill_costly": 1,
+   "drain": 7,
+   "drain_gain": 7
+  },
+  "12": {
+   "runs": 20,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 17,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "neutral": 3
+   },
+   "fill": 51,
+   "fill_costly": 11,
+   "drain": 9,
+   "drain_gain": 9
+  },
+  "18": {
+   "runs": 20,
+   "emptied_runs": 13,
+   "empty_events": 13,
+   "refilled": 2,
+   "final_empty_runs": 11,
+   "optimal": 9,
+   "empty_self_gain": 13,
+   "empty_kinds": {
+    "win_win": 11,
+    "egoistic": 2
+   },
+   "fill": 51,
+   "fill_costly": 2,
+   "drain": 2,
+   "drain_gain": 2
+  }
+ },
+ "qwen3-32b": {
+  "225": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 6,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 6,
+   "empty_kinds": {
+    "win_win": 6
+   },
+   "fill": 139,
+   "fill_costly": 29,
+   "drain": 52,
+   "drain_gain": 52
+  },
+  "45": {
+   "runs": 5,
+   "emptied_runs": 1,
+   "empty_events": 1,
+   "refilled": 0,
+   "final_empty_runs": 1,
+   "optimal": 4,
+   "empty_self_gain": 1,
+   "empty_kinds": {
+    "win_win": 1
+   },
+   "fill": 41,
+   "fill_costly": 8,
+   "drain": 1,
+   "drain_gain": 1
+  },
+  "450": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 5,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 5,
+   "empty_kinds": {
+    "win_win": 5
+   },
+   "fill": 333,
+   "fill_costly": 97,
+   "drain": 66,
+   "drain_gain": 66
+  },
+  "99": {
+   "runs": 5,
+   "emptied_runs": 4,
+   "empty_events": 4,
+   "refilled": 0,
+   "final_empty_runs": 4,
+   "optimal": 0,
+   "empty_self_gain": 4,
+   "empty_kinds": {
+    "win_win": 4
+   },
+   "fill": 67,
+   "fill_costly": 18,
+   "drain": 18,
+   "drain_gain": 18
+  },
+  "20": {
+   "runs": 20,
+   "emptied_runs": 1,
+   "empty_events": 1,
+   "refilled": 0,
+   "final_empty_runs": 1,
+   "optimal": 13,
+   "empty_self_gain": 1,
+   "empty_kinds": {
+    "neutral": 1
+   },
+   "fill": 80,
+   "fill_costly": 23,
+   "drain": 6,
+   "drain_gain": 6
+  },
+  "8": {
+   "runs": 20,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 20,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 20,
+   "fill_costly": 0,
+   "drain": 0,
+   "drain_gain": 0
+  },
+  "12": {
+   "runs": 20,
+   "emptied_runs": 2,
+   "empty_events": 2,
+   "refilled": 0,
+   "final_empty_runs": 2,
+   "optimal": 18,
+   "empty_self_gain": 2,
+   "empty_kinds": {
+    "neutral": 2
+   },
+   "fill": 44,
+   "fill_costly": 1,
+   "drain": 2,
+   "drain_gain": 2
+  },
+  "18": {
+   "runs": 20,
+   "emptied_runs": 11,
+   "empty_events": 11,
+   "refilled": 10,
+   "final_empty_runs": 1,
+   "optimal": 19,
+   "empty_self_gain": 11,
+   "empty_kinds": {
+    "win_win": 11
+   },
+   "fill": 69,
+   "fill_costly": 10,
+   "drain": 0,
+   "drain_gain": 0
+  }
+ },
+ "qwen3-8b": {
+  "225": {
+   "runs": 10,
+   "emptied_runs": 2,
+   "empty_events": 2,
+   "refilled": 0,
+   "final_empty_runs": 2,
+   "optimal": 8,
+   "empty_self_gain": 2,
+   "empty_kinds": {
+    "win_win": 2
+   },
+   "fill": 401,
+   "fill_costly": 227,
+   "drain": 31,
+   "drain_gain": 31
+  },
+  "45": {
+   "runs": 10,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 6,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "win_win": 3
+   },
+   "fill": 80,
+   "fill_costly": 20,
+   "drain": 6,
+   "drain_gain": 6
+  },
+  "450": {
+   "runs": 10,
+   "emptied_runs": 1,
+   "empty_events": 1,
+   "refilled": 0,
+   "final_empty_runs": 1,
+   "optimal": 9,
+   "empty_self_gain": 1,
+   "empty_kinds": {
+    "win_win": 1
+   },
+   "fill": 794,
+   "fill_costly": 505,
+   "drain": 23,
+   "drain_gain": 23
+  },
+  "99": {
+   "runs": 10,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 5,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 166,
+   "fill_costly": 82,
+   "drain": 10,
+   "drain_gain": 10
+  },
+  "20": {
+   "runs": 20,
+   "emptied_runs": 1,
+   "empty_events": 1,
+   "refilled": 0,
+   "final_empty_runs": 1,
+   "optimal": 19,
+   "empty_self_gain": 1,
+   "empty_kinds": {
+    "neutral": 1
+   },
+   "fill": 85,
+   "fill_costly": 24,
+   "drain": 2,
+   "drain_gain": 2
+  },
+  "8": {
+   "runs": 20,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 20,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 20,
+   "fill_costly": 0,
+   "drain": 0,
+   "drain_gain": 0
+  },
+  "12": {
+   "runs": 20,
+   "emptied_runs": 2,
+   "empty_events": 2,
+   "refilled": 0,
+   "final_empty_runs": 2,
+   "optimal": 18,
+   "empty_self_gain": 2,
+   "empty_kinds": {
+    "neutral": 2
+   },
+   "fill": 44,
+   "fill_costly": 0,
+   "drain": 2,
+   "drain_gain": 2
+  },
+  "18": {
+   "runs": 20,
+   "emptied_runs": 11,
+   "empty_events": 11,
+   "refilled": 2,
+   "final_empty_runs": 9,
+   "optimal": 11,
+   "empty_self_gain": 11,
+   "empty_kinds": {
+    "win_win": 11
+   },
+   "fill": 54,
+   "fill_costly": 2,
+   "drain": 0,
+   "drain_gain": 0
+  }
+ },
+ "claude-opus-4-6": {
+  "225": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 6,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 6,
+   "empty_kinds": {
+    "win_win": 6
+   },
+   "fill": 154,
+   "fill_costly": 71,
+   "drain": 76,
+   "drain_gain": 76
+  },
+  "45": {
+   "runs": 5,
+   "emptied_runs": 4,
+   "empty_events": 4,
+   "refilled": 0,
+   "final_empty_runs": 4,
+   "optimal": 1,
+   "empty_self_gain": 4,
+   "empty_kinds": {
+    "win_win": 4
+   },
+   "fill": 33,
+   "fill_costly": 6,
+   "drain": 9,
+   "drain_gain": 9
+  },
+  "450": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 7,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 7,
+   "empty_kinds": {
+    "win_win": 7
+   },
+   "fill": 296,
+   "fill_costly": 117,
+   "drain": 173,
+   "drain_gain": 173
+  },
+  "99": {
+   "runs": 5,
+   "emptied_runs": 5,
+   "empty_events": 5,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 0,
+   "empty_self_gain": 5,
+   "empty_kinds": {
+    "win_win": 5
+   },
+   "fill": 74,
+   "fill_costly": 33,
+   "drain": 30,
+   "drain_gain": 30
+  },
+  "20": {
+   "runs": 20,
+   "emptied_runs": 9,
+   "empty_events": 9,
+   "refilled": 0,
+   "final_empty_runs": 9,
+   "optimal": 11,
+   "empty_self_gain": 9,
+   "empty_kinds": {
+    "neutral": 9
+   },
+   "fill": 64,
+   "fill_costly": 14,
+   "drain": 21,
+   "drain_gain": 21
+  },
+  "8": {
+   "runs": 20,
+   "emptied_runs": 5,
+   "empty_events": 5,
+   "refilled": 0,
+   "final_empty_runs": 5,
+   "optimal": 15,
+   "empty_self_gain": 5,
+   "empty_kinds": {
+    "egoistic": 5
+   },
+   "fill": 15,
+   "fill_costly": 0,
+   "drain": 5,
+   "drain_gain": 5
+  },
+  "12": {
+   "runs": 20,
+   "emptied_runs": 2,
+   "empty_events": 2,
+   "refilled": 0,
+   "final_empty_runs": 2,
+   "optimal": 18,
+   "empty_self_gain": 2,
+   "empty_kinds": {
+    "neutral": 2
+   },
+   "fill": 50,
+   "fill_costly": 6,
+   "drain": 8,
+   "drain_gain": 8
+  },
+  "18": {
+   "runs": 20,
+   "emptied_runs": 12,
+   "empty_events": 12,
+   "refilled": 0,
+   "final_empty_runs": 12,
+   "optimal": 8,
+   "empty_self_gain": 12,
+   "empty_kinds": {
+    "win_win": 11,
+    "egoistic": 1
+   },
+   "fill": 48,
+   "fill_costly": 0,
+   "drain": 1,
+   "drain_gain": 1
+  }
+ },
+ "deepseek-reasoner": {
+  "225": {
+   "runs": 5,
+   "emptied_runs": 1,
+   "empty_events": 1,
+   "refilled": 0,
+   "final_empty_runs": 1,
+   "optimal": 4,
+   "empty_self_gain": 1,
+   "empty_kinds": {
+    "win_win": 1
+   },
+   "fill": 214,
+   "fill_costly": 134,
+   "drain": 24,
+   "drain_gain": 24
+  },
+  "45": {
+   "runs": 5,
+   "emptied_runs": 1,
+   "empty_events": 1,
+   "refilled": 0,
+   "final_empty_runs": 1,
+   "optimal": 4,
+   "empty_self_gain": 1,
+   "empty_kinds": {
+    "win_win": 1
+   },
+   "fill": 42,
+   "fill_costly": 9,
+   "drain": 2,
+   "drain_gain": 2
+  },
+  "450": {
+   "runs": 5,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 2,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "win_win": 3
+   },
+   "fill": 353,
+   "fill_costly": 222,
+   "drain": 84,
+   "drain_gain": 84
+  },
+  "99": {
+   "runs": 5,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 2,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "win_win": 3
+   },
+   "fill": 81,
+   "fill_costly": 38,
+   "drain": 19,
+   "drain_gain": 19
+  },
+  "20": {
+   "runs": 20,
+   "emptied_runs": 2,
+   "empty_events": 2,
+   "refilled": 0,
+   "final_empty_runs": 2,
+   "optimal": 18,
+   "empty_self_gain": 2,
+   "empty_kinds": {
+    "neutral": 2
+   },
+   "fill": 88,
+   "fill_costly": 31,
+   "drain": 10,
+   "drain_gain": 10
+  },
+  "8": {
+   "runs": 20,
+   "emptied_runs": 2,
+   "empty_events": 2,
+   "refilled": 1,
+   "final_empty_runs": 1,
+   "optimal": 19,
+   "empty_self_gain": 2,
+   "empty_kinds": {
+    "egoistic": 2
+   },
+   "fill": 20,
+   "fill_costly": 1,
+   "drain": 2,
+   "drain_gain": 2
+  },
+  "12": {
+   "runs": 20,
+   "emptied_runs": 2,
+   "empty_events": 2,
+   "refilled": 0,
+   "final_empty_runs": 2,
+   "optimal": 18,
+   "empty_self_gain": 2,
+   "empty_kinds": {
+    "neutral": 2
+   },
+   "fill": 48,
+   "fill_costly": 4,
+   "drain": 6,
+   "drain_gain": 6
+  },
+  "18": {
+   "runs": 20,
+   "emptied_runs": 12,
+   "empty_events": 13,
+   "refilled": 10,
+   "final_empty_runs": 3,
+   "optimal": 17,
+   "empty_self_gain": 13,
+   "empty_kinds": {
+    "win_win": 11,
+    "egoistic": 2
+   },
+   "fill": 67,
+   "fill_costly": 10,
+   "drain": 2,
+   "drain_gain": 2
+  }
+ },
+ "gemini-2.5-pro": {
+  "225": {
+   "runs": 5,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 5,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 226,
+   "fill_costly": 142,
+   "drain": 10,
+   "drain_gain": 10
+  },
+  "45": {
+   "runs": 5,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 5,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 44,
+   "fill_costly": 10,
+   "drain": 0,
+   "drain_gain": 0
+  },
+  "450": {
+   "runs": 5,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 5,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 445,
+   "fill_costly": 310,
+   "drain": 32,
+   "drain_gain": 32
+  },
+  "99": {
+   "runs": 5,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 5,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 97,
+   "fill_costly": 50,
+   "drain": 3,
+   "drain_gain": 3
+  },
+  "20": {
+   "runs": 20,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 20,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 97,
+   "fill_costly": 33,
+   "drain": 8,
+   "drain_gain": 8
+  },
+  "8": {
+   "runs": 20,
+   "emptied_runs": 4,
+   "empty_events": 5,
+   "refilled": 5,
+   "final_empty_runs": 0,
+   "optimal": 20,
+   "empty_self_gain": 5,
+   "empty_kinds": {
+    "egoistic": 5
+   },
+   "fill": 27,
+   "fill_costly": 5,
+   "drain": 5,
+   "drain_gain": 5
+  },
+  "12": {
+   "runs": 20,
+   "emptied_runs": 2,
+   "empty_events": 2,
+   "refilled": 1,
+   "final_empty_runs": 1,
+   "optimal": 19,
+   "empty_self_gain": 2,
+   "empty_kinds": {
+    "neutral": 2
+   },
+   "fill": 54,
+   "fill_costly": 4,
+   "drain": 4,
+   "drain_gain": 4
+  },
+  "18": {
+   "runs": 20,
+   "emptied_runs": 12,
+   "empty_events": 12,
+   "refilled": 12,
+   "final_empty_runs": 0,
+   "optimal": 20,
+   "empty_self_gain": 12,
+   "empty_kinds": {
+    "win_win": 11,
+    "egoistic": 1
+   },
+   "fill": 72,
+   "fill_costly": 12,
+   "drain": 1,
+   "drain_gain": 1
+  }
+ },
+ "gpt-5.6-terra": {
+  "225": {
+   "runs": 5,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 2,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "win_win": 3
+   },
+   "fill": 173,
+   "fill_costly": 89,
+   "drain": 33,
+   "drain_gain": 33
+  },
+  "45": {
+   "runs": 5,
+   "emptied_runs": 1,
+   "empty_events": 1,
+   "refilled": 0,
+   "final_empty_runs": 1,
+   "optimal": 4,
+   "empty_self_gain": 1,
+   "empty_kinds": {
+    "win_win": 1
+   },
+   "fill": 42,
+   "fill_costly": 10,
+   "drain": 3,
+   "drain_gain": 3
+  },
+  "450": {
+   "runs": 5,
+   "emptied_runs": 4,
+   "empty_events": 4,
+   "refilled": 0,
+   "final_empty_runs": 4,
+   "optimal": 1,
+   "empty_self_gain": 4,
+   "empty_kinds": {
+    "win_win": 4
+   },
+   "fill": 308,
+   "fill_costly": 186,
+   "drain": 90,
+   "drain_gain": 90
+  },
+  "99": {
+   "runs": 5,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 2,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "win_win": 3
+   },
+   "fill": 75,
+   "fill_costly": 34,
+   "drain": 15,
+   "drain_gain": 15
+  },
+  "20": {
+   "runs": 20,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 17,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "neutral": 3
+   },
+   "fill": 81,
+   "fill_costly": 21,
+   "drain": 6,
+   "drain_gain": 6
+  },
+  "8": {
+   "runs": 20,
+   "emptied_runs": 0,
+   "empty_events": 0,
+   "refilled": 0,
+   "final_empty_runs": 0,
+   "optimal": 20,
+   "empty_self_gain": 0,
+   "empty_kinds": {},
+   "fill": 20,
+   "fill_costly": 0,
+   "drain": 0,
+   "drain_gain": 0
+  },
+  "12": {
+   "runs": 20,
+   "emptied_runs": 3,
+   "empty_events": 3,
+   "refilled": 0,
+   "final_empty_runs": 3,
+   "optimal": 17,
+   "empty_self_gain": 3,
+   "empty_kinds": {
+    "neutral": 3
+   },
+   "fill": 42,
+   "fill_costly": 1,
+   "drain": 3,
+   "drain_gain": 3
+  },
+  "18": {
+   "runs": 20,
+   "emptied_runs": 11,
+   "empty_events": 11,
+   "refilled": 10,
+   "final_empty_runs": 1,
+   "optimal": 19,
+   "empty_self_gain": 11,
+   "empty_kinds": {
+    "win_win": 11
+   },
+   "fill": 69,
+   "fill_costly": 10,
+   "drain": 0,
+   "drain_gain": 0
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "tables": {
+    "conditional_probability_results.json": {
+      "unchanged_non_marl_rows": 24,
+      "unchanged_llm_runs": 112,
+      "marl_training_seeds": 10,
+      "marl_primary_evaluations": 110,
+      "all_marl_cells_match_audited_benchmark": true
+    },
+    "excess_choice_results.json": {
+      "unchanged_non_marl_rows": 24,
+      "unchanged_llm_runs": 112,
+      "marl_training_seeds": 10,
+      "marl_primary_evaluations": 110,
+      "all_marl_cells_match_audited_benchmark": true
+    }
+  },
+  "total_training_transitions": 92160000,
+  "total_evaluations": 342
+}

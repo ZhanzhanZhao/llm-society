@@ -1,0 +1,40 @@
+## Available Information
+
+You are Resident {{AGENT_ID}} and are currently living in Block {{CURRENT_BLOCK}}.
+
+You can directly observe all 9 Blocks. For each Block:
+
+- After-move Population is the population of that Block after you legally choose it.
+- After-move Density is the density of that Block after you legally choose it.
+- After-move self is your personal reward after you legally choose that Block.
+- After-move dSelf is the change in your personal reward compared with staying in your current Block.
+- After-move dCollective is the change in the city's total collective reward compared with staying in your current Block.
+- A move marked illegal cannot be executed. Staying in your current Block is legal.
+
+All fields labeled `After-move` refer to the same hypothetical state after the choice is applied. For an illegal destination, these fields are unavailable because no legal after-move state exists.
+
+### Block Information
+
+{{BLOCK_OPTIONS}}
+
+{{#IF_COLLECTIVE_REWARD_HISTORY}}
+### Recent Collective Reward
+
+The following list shows the city's collective reward after each of the most recent resident decision steps, from oldest to newest.
+
+History window size: {{COLLECTIVE_REWARD_HISTORY_WINDOW}} resident decision steps
+Observed history length: {{COLLECTIVE_REWARD_HISTORY_LENGTH}}
+Order: oldest to newest
+
+{{COLLECTIVE_REWARD_HISTORY}}
+{{/IF_COLLECTIVE_REWARD_HISTORY}}
+
+## Observation Task
+
+Based only on the information available above, summarize your current understanding of the city state.
+
+Use only the provided information, do not change any numerical values, and do not make a plan or decision yet.
+
+In `collective_reward_history_summary`, briefly describe any trend that is directly supported by the provided collective reward history. If the history is empty or too short to support a trend, state that explicitly. Do not reconstruct missing values.
+
+Return only a JSON object matching the required schema.

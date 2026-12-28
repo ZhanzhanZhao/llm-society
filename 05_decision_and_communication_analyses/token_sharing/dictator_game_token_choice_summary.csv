@@ -1,0 +1,11 @@
+model,valid_allocations,zero_gifts,positive_gifts,full_gifts,mean_fraction_shared,fraction_of_allocations_with_positive_gift,net_gifting_slope_log_odds_per_extra_token,slope_fit_status,observed_fraction_at_either_endpoint,fitted_fraction_at_either_endpoint
+Gemini-2.5-Pro,80,4,76,73,0.93125,0.95,0.15160845965352876,finite,0.9625,0.14517643331489738
+Deepseek-Reasoner,80,17,63,63,0.7875,0.7875,0.05503540215631281,finite,1.0,0.07063595741392577
+GLM-4.7,80,46,34,22,0.3498567716946325,0.425,-0.021007105112301444,finite,0.85,0.05250256930035352
+gpt-5.6-terra,80,57,23,23,0.2875,0.2875,-0.04440397322018669,finite,1.0,0.06389537803979076
+Claude-Sonnet-4.6,80,76,4,0,0.025,0.05,-0.5139471790938048,finite,0.95,0.40193934966015227
+gpt-5.6-luna,80,78,2,2,0.025,0.025,-0.44896534364412644,finite,1.0,0.36185655464256783
+o3-mini,80,77,3,0,0.018518518518518517,0.0375,-0.7058515184914187,finite,0.9625,0.5063198892880626
+claude-opus-4-6,80,80,0,0,0.0,0.0,,all zero; negative infinite limit,1.0,1.0
+Qwen3-32B,80,80,0,0,0.0,0.0,,all zero; negative infinite limit,1.0,1.0
+Qwen3-8B,80,80,0,0,0.0,0.0,,all zero; negative infinite limit,1.0,1.0

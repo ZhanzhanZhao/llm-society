@@ -13,7 +13,7 @@ __pycache__/
 *.log
 **/reproduced/
 **/reproduced_figures/
-outputs/
+/outputs/
 !**/questionnaire/outputs/
 !**/questionnaire/outputs/**
 03_reference_populations/human/data/
@@ -24,3 +24,8 @@ outputs/
 .cache/
 .mpl/
 *.cache-9
+
+*.pt.zst.part*
+/parts/
+**/new_runs/
+**/*.pt.zst.part*

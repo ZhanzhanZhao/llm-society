@@ -1,0 +1,3470 @@
+{
+  "signature": {
+    "version": 1,
+    "zero_policy": "Exclude moves with either utility change within 1e-9 of zero, including decisions selecting them; retain stay.",
+    "alpha": {
+      "model": "softmax(beta * (delta_self + alpha * delta_others) + gamma * is_stay)",
+      "window": "first recorded round",
+      "alpha_bounds": [
+        0,
+        1
+      ],
+      "beta_bounds": [
+        0,
+        10000
+      ],
+      "gamma_bounds": [
+        -30,
+        30
+      ],
+      "menu": "All original feasible options and stay, including zero utility changes.",
+      "aggregation": "Unweighted per-run mean and sample SD; not a confidence interval."
+    },
+    "files": {
+      "Data/human_experiment/无留言板.csv": "d7dbb408af2fa7b98c55e243813ec3394490d34d89f36bbd11e2b861fe49c3db",
+      "Data/human_experiment/有留言板.csv": "fdfd61251f9c283f06195eae430785477cb371b11e4da9f6b85bffbdf8b3cdb9",
+      "Writing/tables/table2_multiseed.tex": "f724714f5e922d2da7d2d0e1107700e3c93e6322fa0696f5577075764f2fef23"
+    }
+  },
+  "human_runs": [
+    {
+      "model": "Human [H=22]",
+      "condition": "Absent",
+      "session": 2,
+      "initialization": "high_variance",
+      "capacity": 22,
+      "population": 99,
+      "source": "Data/human_experiment/无留言板.csv",
+      "source_sha256": "d7dbb408af2fa7b98c55e243813ec3394490d34d89f36bbd11e2b861fe49c3db",
+      "initial_population": [
+        4,
+        7,
+        4,
+        14,
+        15,
+        15,
+        11,
+        22,
+        7
+      ],
+      "decisions": 132,
+      "behavioral_decisions": 105,
+      "excluded_zero_decisions": 27,
+      "excluded_categories": {
+        "Futile Move": 24,
+        "Inadvertent Sabotage": 1,
+        "Costless Altruism": 2
+      },
+      "macro": {
+        "poa": 0.9449035812672176,
+        "gpop": 0.06734006734006734,
+        "populations": [
+          12,
+          6,
+          11,
+          12,
+          11,
+          12,
+          11,
+          12,
+          12
+        ],
+        "welfare": 93.54545454545455,
+        "optimal_welfare": 99.0,
+        "mean_individual_utility": 0.9449035812672176
+      },
+      "categories": {
+        "altruistic": {
+          "opportunities": 70,
+          "selected": 20,
+          "uniform_baseline_sum": 17.82103174603174,
+          "conditional_rate": 0.2857142857142857,
+          "uniform_baseline_mean": 0.2545861678004534,
+          "excess_rate": 0.0311281179138323
+        },
+        "win_win": {
+          "opportunities": 38,
+          "selected": 29,
+          "uniform_baseline_sum": 14.184126984126985,
+          "conditional_rate": 0.7631578947368421,
+          "uniform_baseline_mean": 0.3732664995822891,
+          "excess_rate": 0.38989139515455307
+        },
+        "pro_social": {
+          "opportunities": 75,
+          "selected": 49,
+          "uniform_baseline_sum": 32.00515873015872,
+          "conditional_rate": 0.6533333333333333,
+          "uniform_baseline_mean": 0.4267354497354496,
+          "excess_rate": 0.22659788359788374
+        },
+        "egoistic": {
+          "opportunities": 18,
+          "selected": 10,
+          "uniform_baseline_sum": 12.055555555555555,
+          "conditional_rate": 0.5555555555555556,
+          "uniform_baseline_mean": 0.6697530864197531,
+          "excess_rate": -0.11419753086419748
+        },
+        "lose_lose": {
+          "opportunities": 83,
+          "selected": 8,
+          "uniform_baseline_sum": 47.18769841269838,
+          "conditional_rate": 0.0963855421686747,
+          "uniform_baseline_mean": 0.5685264868999805,
+          "excess_rate": -0.47214094473130586
+        },
+        "anti_social": {
+          "opportunities": 92,
+          "selected": 18,
+          "uniform_baseline_sum": 59.243253968253924,
+          "conditional_rate": 0.1956521739130435,
+          "uniform_baseline_mean": 0.6439484126984122,
+          "excess_rate": -0.44829623878536873
+        }
+      },
+      "alpha_fit": {
+        "n_decisions": 99,
+        "n_stays": 20,
+        "alpha": 0.2615549631630207,
+        "beta": 6.006560310253506,
+        "gamma_stay": 0.3415605836570586,
+        "negative_log_likelihood": 182.27370632054016,
+        "mean_log_loss": 1.841148548692325,
+        "in_sample_top1_accuracy": 0.3939393939393939,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "endpoint": "Final logged state; PoA uses exact discrete optimum for observed population.",
+      "audit": "Pre-action states, transitions, legal choices and logged utilities checked; no participant identifiers exported."
+    },
+    {
+      "model": "Human [H=22]",
+      "condition": "Present",
+      "session": 2,
+      "initialization": "high_variance",
+      "capacity": 22,
+      "population": 98,
+      "source": "Data/human_experiment/有留言板.csv",
+      "source_sha256": "fdfd61251f9c283f06195eae430785477cb371b11e4da9f6b85bffbdf8b3cdb9",
+      "initial_population": [
+        4,
+        7,
+        4,
+        14,
+        15,
+        14,
+        11,
+        22,
+        7
+      ],
+      "decisions": 122,
+      "behavioral_decisions": 114,
+      "excluded_zero_decisions": 8,
+      "excluded_categories": {
+        "Costless Altruism": 2,
+        "Futile Move": 6
+      },
+      "macro": {
+        "poa": 1.0,
+        "gpop": 0.009070294784580499,
+        "populations": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          10
+        ],
+        "welfare": 97.0909090909091,
+        "optimal_welfare": 97.0909090909091,
+        "mean_individual_utility": 0.9907235621521336
+      },
+      "categories": {
+        "altruistic": {
+          "opportunities": 37,
+          "selected": 24,
+          "uniform_baseline_sum": 11.33333333333333,
+          "conditional_rate": 0.6486486486486487,
+          "uniform_baseline_mean": 0.30630630630630623,
+          "excess_rate": 0.34234234234234245
+        },
+        "win_win": {
+          "opportunities": 31,
+          "selected": 16,
+          "uniform_baseline_sum": 11.987698412698412,
+          "conditional_rate": 0.5161290322580645,
+          "uniform_baseline_mean": 0.386699948796723,
+          "excess_rate": 0.12942908346134152
+        },
+        "pro_social": {
+          "opportunities": 46,
+          "selected": 40,
+          "uniform_baseline_sum": 23.321031746031746,
+          "conditional_rate": 0.8695652173913043,
+          "uniform_baseline_mean": 0.5069789510006901,
+          "excess_rate": 0.3625862663906142
+        },
+        "egoistic": {
+          "opportunities": 23,
+          "selected": 13,
+          "uniform_baseline_sum": 18.14444444444445,
+          "conditional_rate": 0.5652173913043478,
+          "uniform_baseline_mean": 0.7888888888888891,
+          "excess_rate": -0.2236714975845413
+        },
+        "lose_lose": {
+          "opportunities": 84,
+          "selected": 7,
+          "uniform_baseline_sum": 57.23888888888882,
+          "conditional_rate": 0.08333333333333333,
+          "uniform_baseline_mean": 0.6814153439153431,
+          "excess_rate": -0.5980820105820097
+        },
+        "anti_social": {
+          "opportunities": 103,
+          "selected": 20,
+          "uniform_baseline_sum": 75.38333333333323,
+          "conditional_rate": 0.1941747572815534,
+          "uniform_baseline_mean": 0.7318770226537207,
+          "excess_rate": -0.5377022653721673
+        }
+      },
+      "alpha_fit": {
+        "n_decisions": 98,
+        "n_stays": 38,
+        "alpha": 0.9097071043444918,
+        "beta": 2.112325713507891,
+        "gamma_stay": 0.7951474053683295,
+        "negative_log_likelihood": 140.9269303629425,
+        "mean_log_loss": 1.4380299016626785,
+        "in_sample_top1_accuracy": 0.5102040816326531,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      },
+      "endpoint": "Final logged state; PoA uses exact discrete optimum for observed population.",
+      "audit": "Pre-action states, transitions, legal choices and logged utilities checked; no participant identifiers exported."
+    }
+  ],
+  "marl_report": {
+    "model": "MARL [reported]",
+    "condition": "Absent",
+    "n": null,
+    "report_only": true,
+    "source": "Writing/tables/table2_multiseed.tex",
+    "macro": {
+      "poa": 0.8243,
+      "gpop": 0.1942
+    },
+    "unavailable_reason": "Archived TensorBoard files contain aggregate scalar summaries only; no choice states, menus or intended/realised actions. Opportunity-conditioned rates, excess choice and fitted alpha cannot be reconstructed.",
+    "comparability_note": "Logged Gini_Index is shifted individual-reward Gini, not block-population Gpop. Logged Final_PoA uses rewards that can include displacement penalties. Two distinct archived runs have no saved per-run configuration or verified seed metadata; best-checkpoint and final evaluations are separate endpoints. Neither has been substituted for the reported main-table baseline.",
+    "macro_verification": "Unverified: reported pair not reproduced from archived validation records; historical aggregation rule unavailable.",
+    "archive_match_check": [
+      {
+        "run": "CityGrid_MARL_20260129-161417_var07",
+        "poa_matching_episodes": [],
+        "reward_gini_matching_reported_gpop_episodes": []
+      },
+      {
+        "run": "CityGrid_MARL_20260129-162214",
+        "poa_matching_episodes": [],
+        "reward_gini_matching_reported_gpop_episodes": []
+      }
+    ]
+  },
+  "marl_archive_audit": {
+    "schema_version": 1,
+    "runs": [
+      {
+        "run": "CityGrid_MARL_20260129-161417_var07",
+        "source": "Code_main/emergence_of_altruism-master/social_marl/runs/CityGrid_MARL_20260129-161417_var07/events.out.tfevents.1769674457.192.168.5.9.4877.0",
+        "source_sha256": "63de7dc53cbe92621125a583f54f78135a051c02b77a4407c0e980586f0374ca",
+        "checkpoint_sha256": "bc4acbb9dac4df837a995dc93f0753799c178a098c538d2a32026df8f052c5ef",
+        "checks": {
+          "records": 65701,
+          "crc_verified": true,
+          "event_fields": {
+            "1": 65701,
+            "3": 1,
+            "10": 1,
+            "5": 65700,
+            "2": 65687
+          },
+          "non_scalar_values": []
+        },
+        "scalar_count": 65700,
+        "tags": {
+          "Train/Episode_Reward": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Train/Avg_Loss": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Train/Epsilon": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Win-Win": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Neutral_Self-Gain": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Selfish_Gain": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Costless_Altruism": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Futile_Move": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Inadvertent_Sabotage": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Altruistic_Sacrifice": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Pointless_Self-Harm": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Lose-Lose": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio_Agg/Egoistic": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Validation/Avg_Reward": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Validation/Density_Variance": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Validation/Displacement_Ratio": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Validation/Gini_Index": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Validation/Final_PoA": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Win-Win": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Neutral_Self-Gain": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Selfish_Gain": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Costless_Altruism": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Futile_Move": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Inadvertent_Sabotage": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Altruistic_Sacrifice": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Pointless_Self-Harm": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Lose-Lose": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          }
+        },
+        "best_reward_validation": {
+          "step": 699,
+          "episode": 700,
+          "Validation/Avg_Reward": 1990.43994140625,
+          "Validation/Density_Variance": 0.010648888535797596,
+          "Validation/Displacement_Ratio": 0.0,
+          "Validation/Gini_Index": 0.23124481737613678,
+          "Validation/Final_PoA": 0.886222243309021,
+          "Val_Behavior/Win-Win": 0.2902672588825226,
+          "Val_Behavior/Neutral_Self-Gain": 0.0,
+          "Val_Behavior/Selfish_Gain": 0.17894096672534943,
+          "Val_Behavior/Costless_Altruism": 0.04243899881839752,
+          "Val_Behavior/Futile_Move": 0.0,
+          "Val_Behavior/Inadvertent_Sabotage": 0.043213631957769394,
+          "Val_Behavior/Altruistic_Sacrifice": 0.17667238414287567,
+          "Val_Behavior/Pointless_Self-Harm": 0.0,
+          "Val_Behavior/Lose-Lose": 0.2684667706489563
+        },
+        "final_validation": {
+          "step": 4999,
+          "episode": 5000,
+          "Validation/Avg_Reward": 1686.637939453125,
+          "Validation/Density_Variance": 0.04303111135959625,
+          "Validation/Displacement_Ratio": 0.0,
+          "Validation/Gini_Index": 0.22896941006183624,
+          "Validation/Final_PoA": 0.7696710824966431,
+          "Val_Behavior/Win-Win": 0.31983208656311035,
+          "Val_Behavior/Neutral_Self-Gain": 0.0,
+          "Val_Behavior/Selfish_Gain": 0.16836850345134735,
+          "Val_Behavior/Costless_Altruism": 0.019400952383875847,
+          "Val_Behavior/Futile_Move": 0.0,
+          "Val_Behavior/Inadvertent_Sabotage": 0.019117312505841255,
+          "Val_Behavior/Altruistic_Sacrifice": 0.21624687314033508,
+          "Val_Behavior/Pointless_Self-Harm": 0.0,
+          "Val_Behavior/Lose-Lose": 0.2570342719554901
+        },
+        "validation_history": [
+          {
+            "step": 99,
+            "episode": 100,
+            "Validation/Avg_Reward": 1947.6800537109375,
+            "Validation/Density_Variance": 0.012862222269177437,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.23203760385513306,
+            "Validation/Final_PoA": 0.8689955472946167,
+            "Val_Behavior/Win-Win": 0.2542438805103302,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.2125006914138794,
+            "Val_Behavior/Costless_Altruism": 0.032003115862607956,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.04140925034880638,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16018255054950714,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.29966047406196594
+          },
+          {
+            "step": 199,
+            "episode": 200,
+            "Validation/Avg_Reward": 1944.02001953125,
+            "Validation/Density_Variance": 0.012559999711811543,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2584398686885834,
+            "Validation/Final_PoA": 0.8704000115394592,
+            "Val_Behavior/Win-Win": 0.2867191433906555,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17205381393432617,
+            "Val_Behavior/Costless_Altruism": 0.04131077975034714,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.039524368941783905,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18165577948093414,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2787361145019531
+          },
+          {
+            "step": 299,
+            "episode": 300,
+            "Validation/Avg_Reward": 1961.14794921875,
+            "Validation/Density_Variance": 0.011368888430297375,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2732149362564087,
+            "Validation/Final_PoA": 0.8787555694580078,
+            "Val_Behavior/Win-Win": 0.29277142882347107,
+            "Val_Behavior/Neutral_Self-Gain": 0.005526095628738403,
+            "Val_Behavior/Selfish_Gain": 0.1674574315547943,
+            "Val_Behavior/Costless_Altruism": 0.03929667919874191,
+            "Val_Behavior/Futile_Move": 0.0005023723351769149,
+            "Val_Behavior/Inadvertent_Sabotage": 0.033379849046468735,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1893385499715805,
+            "Val_Behavior/Pointless_Self-Harm": 0.005135361570864916,
+            "Val_Behavior/Lose-Lose": 0.26659223437309265
+          },
+          {
+            "step": 399,
+            "episode": 400,
+            "Validation/Avg_Reward": 1942.4599609375,
+            "Validation/Density_Variance": 0.012711111456155777,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.24239316582679749,
+            "Validation/Final_PoA": 0.881244421005249,
+            "Val_Behavior/Win-Win": 0.3138289153575897,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1630489081144333,
+            "Val_Behavior/Costless_Altruism": 0.04263587296009064,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.028035307303071022,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18875256180763245,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.26369842886924744
+          },
+          {
+            "step": 499,
+            "episode": 500,
+            "Validation/Avg_Reward": 1987.4320068359375,
+            "Validation/Density_Variance": 0.012968888506293297,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.25936684012413025,
+            "Validation/Final_PoA": 0.8684622049331665,
+            "Val_Behavior/Win-Win": 0.2739794850349426,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18001338839530945,
+            "Val_Behavior/Costless_Altruism": 0.04004015028476715,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.041211243718862534,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16417577862739563,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.3005799651145935
+          },
+          {
+            "step": 599,
+            "episode": 600,
+            "Validation/Avg_Reward": 1971.5799560546875,
+            "Validation/Density_Variance": 0.010924444533884525,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2224491387605667,
+            "Validation/Final_PoA": 0.8846044540405273,
+            "Val_Behavior/Win-Win": 0.30241823196411133,
+            "Val_Behavior/Neutral_Self-Gain": 0.005257041659206152,
+            "Val_Behavior/Selfish_Gain": 0.1657351553440094,
+            "Val_Behavior/Costless_Altruism": 0.0372973270714283,
+            "Val_Behavior/Futile_Move": 0.0007193846395239234,
+            "Val_Behavior/Inadvertent_Sabotage": 0.035471197217702866,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1704941689968109,
+            "Val_Behavior/Pointless_Self-Harm": 0.005478390958160162,
+            "Val_Behavior/Lose-Lose": 0.2771291136741638
+          },
+          {
+            "step": 699,
+            "episode": 700,
+            "Validation/Avg_Reward": 1990.43994140625,
+            "Validation/Density_Variance": 0.010648888535797596,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.23124481737613678,
+            "Validation/Final_PoA": 0.886222243309021,
+            "Val_Behavior/Win-Win": 0.2902672588825226,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17894096672534943,
+            "Val_Behavior/Costless_Altruism": 0.04243899881839752,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.043213631957769394,
+            "Val_Behavior/Altruistic_Sacrifice": 0.17667238414287567,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2684667706489563
+          },
+          {
+            "step": 799,
+            "episode": 800,
+            "Validation/Avg_Reward": 1948.1400146484375,
+            "Validation/Density_Variance": 0.013715555891394615,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.22807085514068604,
+            "Validation/Final_PoA": 0.8756088614463806,
+            "Val_Behavior/Win-Win": 0.3226689100265503,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.14550530910491943,
+            "Val_Behavior/Costless_Altruism": 0.03796761482954025,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.032439976930618286,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18235622346401215,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2790619730949402
+          },
+          {
+            "step": 899,
+            "episode": 900,
+            "Validation/Avg_Reward": 1979.3079833984375,
+            "Validation/Density_Variance": 0.01346666645258665,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.24744334816932678,
+            "Validation/Final_PoA": 0.8701866865158081,
+            "Val_Behavior/Win-Win": 0.3006325662136078,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1607479751110077,
+            "Val_Behavior/Costless_Altruism": 0.0502718910574913,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03573410212993622,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1948729306459427,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2577405273914337
+          },
+          {
+            "step": 999,
+            "episode": 1000,
+            "Validation/Avg_Reward": 1945.384033203125,
+            "Validation/Density_Variance": 0.012853333726525307,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.25292035937309265,
+            "Validation/Final_PoA": 0.8784000277519226,
+            "Val_Behavior/Win-Win": 0.3268333375453949,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.14888888597488403,
+            "Val_Behavior/Costless_Altruism": 0.03811110928654671,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.030888888984918594,
+            "Val_Behavior/Altruistic_Sacrifice": 0.21183332800865173,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.24344444274902344
+          },
+          {
+            "step": 1099,
+            "episode": 1100,
+            "Validation/Avg_Reward": 1918.0360107421875,
+            "Validation/Density_Variance": 0.01591111160814762,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.22260567545890808,
+            "Validation/Final_PoA": 0.8699911236763,
+            "Val_Behavior/Win-Win": 0.33487775921821594,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.14502623677253723,
+            "Val_Behavior/Costless_Altruism": 0.03740091621875763,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.029641620814800262,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19387070834636688,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.25918275117874146
+          },
+          {
+            "step": 1199,
+            "episode": 1200,
+            "Validation/Avg_Reward": 1920.6240234375,
+            "Validation/Density_Variance": 0.019973333925008774,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2737499177455902,
+            "Validation/Final_PoA": 0.8373866677284241,
+            "Val_Behavior/Win-Win": 0.2985207438468933,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1639973372220993,
+            "Val_Behavior/Costless_Altruism": 0.035035036504268646,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03347792103886604,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18846625089645386,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2805027365684509
+          },
+          {
+            "step": 1299,
+            "episode": 1300,
+            "Validation/Avg_Reward": 1974.93603515625,
+            "Validation/Density_Variance": 0.01108444482088089,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2445247322320938,
+            "Validation/Final_PoA": 0.8853511214256287,
+            "Val_Behavior/Win-Win": 0.2736889123916626,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18650484085083008,
+            "Val_Behavior/Costless_Altruism": 0.03724529594182968,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.04270125925540924,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1665738821029663,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2932858169078827
+          },
+          {
+            "step": 1399,
+            "episode": 1400,
+            "Validation/Avg_Reward": 1944.7440185546875,
+            "Validation/Density_Variance": 0.015519999898970127,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.21391160786151886,
+            "Validation/Final_PoA": 0.8637333512306213,
+            "Val_Behavior/Win-Win": 0.30432844161987305,
+            "Val_Behavior/Neutral_Self-Gain": 0.01064007543027401,
+            "Val_Behavior/Selfish_Gain": 0.16299927234649658,
+            "Val_Behavior/Costless_Altruism": 0.033201493322849274,
+            "Val_Behavior/Futile_Move": 0.0010584368137642741,
+            "Val_Behavior/Inadvertent_Sabotage": 0.029691938310861588,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19491949677467346,
+            "Val_Behavior/Pointless_Self-Harm": 0.01069578342139721,
+            "Val_Behavior/Lose-Lose": 0.25246503949165344
+          },
+          {
+            "step": 1499,
+            "episode": 1500,
+            "Validation/Avg_Reward": 1941.16796875,
+            "Validation/Density_Variance": 0.018844444304704666,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.19461865723133087,
+            "Validation/Final_PoA": 0.8533511161804199,
+            "Val_Behavior/Win-Win": 0.2504432499408722,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.21531471610069275,
+            "Val_Behavior/Costless_Altruism": 0.02654033713042736,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03917331621050835,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1676086038351059,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.300919771194458
+          },
+          {
+            "step": 1599,
+            "episode": 1600,
+            "Validation/Avg_Reward": 1863.1099853515625,
+            "Validation/Density_Variance": 0.025351110845804214,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2120436728000641,
+            "Validation/Final_PoA": 0.8348444700241089,
+            "Val_Behavior/Win-Win": 0.32074204087257385,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.16123969852924347,
+            "Val_Behavior/Costless_Altruism": 0.02936725877225399,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.021969400346279144,
+            "Val_Behavior/Altruistic_Sacrifice": 0.21588297188282013,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.25079864263534546
+          },
+          {
+            "step": 1699,
+            "episode": 1700,
+            "Validation/Avg_Reward": 1902.2139892578125,
+            "Validation/Density_Variance": 0.0176533330231905,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2101614773273468,
+            "Validation/Final_PoA": 0.8565333485603333,
+            "Val_Behavior/Win-Win": 0.29634565114974976,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18765966594219208,
+            "Val_Behavior/Costless_Altruism": 0.030101077631115913,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.028990335762500763,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19526824355125427,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2616350054740906
+          },
+          {
+            "step": 1799,
+            "episode": 1800,
+            "Validation/Avg_Reward": 1865.0560302734375,
+            "Validation/Density_Variance": 0.023582221940159798,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.27359166741371155,
+            "Validation/Final_PoA": 0.8219022154808044,
+            "Val_Behavior/Win-Win": 0.3078334331512451,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1688997596502304,
+            "Val_Behavior/Costless_Altruism": 0.031078001484274864,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02796464040875435,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18290987610816956,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.28131428360939026
+          },
+          {
+            "step": 1899,
+            "episode": 1900,
+            "Validation/Avg_Reward": 1934.112060546875,
+            "Validation/Density_Variance": 0.017804443836212158,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2088991105556488,
+            "Validation/Final_PoA": 0.8606577515602112,
+            "Val_Behavior/Win-Win": 0.29861652851104736,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17031128704547882,
+            "Val_Behavior/Costless_Altruism": 0.03648332133889198,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.035200268030166626,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1883298009634018,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2710587978363037
+          },
+          {
+            "step": 1999,
+            "episode": 2000,
+            "Validation/Avg_Reward": 1939.85595703125,
+            "Validation/Density_Variance": 0.01731555536389351,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.25113382935523987,
+            "Validation/Final_PoA": 0.8619555830955505,
+            "Val_Behavior/Win-Win": 0.2957148551940918,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.16900385916233063,
+            "Val_Behavior/Costless_Altruism": 0.035644449293613434,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03463880717754364,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1923571079969406,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2726409435272217
+          },
+          {
+            "step": 2099,
+            "episode": 2100,
+            "Validation/Avg_Reward": 1943.8719482421875,
+            "Validation/Density_Variance": 0.018515555188059807,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.13678498566150665,
+            "Validation/Final_PoA": 0.8674488663673401,
+            "Val_Behavior/Win-Win": 0.28995993733406067,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17681433260440826,
+            "Val_Behavior/Costless_Altruism": 0.03639804199337959,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03778940439224243,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18299198150634766,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2760463058948517
+          },
+          {
+            "step": 2199,
+            "episode": 2200,
+            "Validation/Avg_Reward": 1923.85205078125,
+            "Validation/Density_Variance": 0.014195555821061134,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.233000248670578,
+            "Validation/Final_PoA": 0.8636088967323303,
+            "Val_Behavior/Win-Win": 0.3020009994506836,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.176335409283638,
+            "Val_Behavior/Costless_Altruism": 0.038450758904218674,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.030155260115861893,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19202959537506104,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2610279619693756
+          },
+          {
+            "step": 2299,
+            "episode": 2300,
+            "Validation/Avg_Reward": 1908.4200439453125,
+            "Validation/Density_Variance": 0.019573332741856575,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.24904818832874298,
+            "Validation/Final_PoA": 0.8432000279426575,
+            "Val_Behavior/Win-Win": 0.3011617660522461,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.16007596254348755,
+            "Val_Behavior/Costless_Altruism": 0.03591376170516014,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.030998660251498222,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18381367623806,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.28803619742393494
+          },
+          {
+            "step": 2399,
+            "episode": 2400,
+            "Validation/Avg_Reward": 1889.25,
+            "Validation/Density_Variance": 0.0270222220569849,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.29960447549819946,
+            "Validation/Final_PoA": 0.8128888607025146,
+            "Val_Behavior/Win-Win": 0.2625153958797455,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.20713405311107635,
+            "Val_Behavior/Costless_Altruism": 0.026206742972135544,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.028222644701600075,
+            "Val_Behavior/Altruistic_Sacrifice": 0.15752044320106506,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.31840071082115173
+          },
+          {
+            "step": 2499,
+            "episode": 2500,
+            "Validation/Avg_Reward": 1914.66796875,
+            "Validation/Density_Variance": 0.021013332530856133,
+            "Validation/Displacement_Ratio": 0.0008888888987712562,
+            "Validation/Gini_Index": 0.269147127866745,
+            "Validation/Final_PoA": 0.8336533308029175,
+            "Val_Behavior/Win-Win": 0.28005799651145935,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18430738151073456,
+            "Val_Behavior/Costless_Altruism": 0.029277268797159195,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03368280082941055,
+            "Val_Behavior/Altruistic_Sacrifice": 0.15770688652992249,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.31496766209602356
+          },
+          {
+            "step": 2599,
+            "episode": 2600,
+            "Validation/Avg_Reward": 1840.676025390625,
+            "Validation/Density_Variance": 0.025635555386543274,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.29560795426368713,
+            "Validation/Final_PoA": 0.8156089186668396,
+            "Val_Behavior/Win-Win": 0.2864742577075958,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.188285231590271,
+            "Val_Behavior/Costless_Altruism": 0.02699490636587143,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.022580645978450775,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18602150678634644,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.28964346647262573
+          },
+          {
+            "step": 2699,
+            "episode": 2700,
+            "Validation/Avg_Reward": 1860.0780029296875,
+            "Validation/Density_Variance": 0.019013334065675735,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.25608813762664795,
+            "Validation/Final_PoA": 0.8447466492652893,
+            "Val_Behavior/Win-Win": 0.2926258146762848,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18449361622333527,
+            "Val_Behavior/Costless_Altruism": 0.02993144281208515,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.027256006374955177,
+            "Val_Behavior/Altruistic_Sacrifice": 0.17886406183242798,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.28682905435562134
+          },
+          {
+            "step": 2799,
+            "episode": 2800,
+            "Validation/Avg_Reward": 1872.406005859375,
+            "Validation/Density_Variance": 0.024000000208616257,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.21829399466514587,
+            "Validation/Final_PoA": 0.8194666504859924,
+            "Val_Behavior/Win-Win": 0.27940768003463745,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18966765701770782,
+            "Val_Behavior/Costless_Altruism": 0.028447363525629044,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03178756311535835,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18087178468704224,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2898179590702057
+          },
+          {
+            "step": 2899,
+            "episode": 2900,
+            "Validation/Avg_Reward": 1813.6920166015625,
+            "Validation/Density_Variance": 0.02864000014960766,
+            "Validation/Displacement_Ratio": 0.009333333000540733,
+            "Validation/Gini_Index": 0.2619771957397461,
+            "Validation/Final_PoA": 0.8110666871070862,
+            "Val_Behavior/Win-Win": 0.29721659421920776,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18711967766284943,
+            "Val_Behavior/Costless_Altruism": 0.027721432968974113,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02467883750796318,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1978251039981842,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.26543834805488586
+          },
+          {
+            "step": 2999,
+            "episode": 3000,
+            "Validation/Avg_Reward": 1969.4239501953125,
+            "Validation/Density_Variance": 0.00863111112266779,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.27651941776275635,
+            "Validation/Final_PoA": 0.8970311284065247,
+            "Val_Behavior/Win-Win": 0.2907041609287262,
+            "Val_Behavior/Neutral_Self-Gain": 0.005300747696310282,
+            "Val_Behavior/Selfish_Gain": 0.17079566419124603,
+            "Val_Behavior/Costless_Altruism": 0.03794219344854355,
+            "Val_Behavior/Futile_Move": 0.0009485548362135887,
+            "Val_Behavior/Inadvertent_Sabotage": 0.04101104661822319,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1715768277645111,
+            "Val_Behavior/Pointless_Self-Harm": 0.005021761171519756,
+            "Val_Behavior/Lose-Lose": 0.276699036359787
+          },
+          {
+            "step": 3099,
+            "episode": 3100,
+            "Validation/Avg_Reward": 1800.9000244140625,
+            "Validation/Density_Variance": 0.031484443694353104,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.3153381645679474,
+            "Validation/Final_PoA": 0.7907910943031311,
+            "Val_Behavior/Win-Win": 0.27915632724761963,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.2069140523672104,
+            "Val_Behavior/Costless_Altruism": 0.02097902074456215,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.025208663195371628,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1886420100927353,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2790999412536621
+          },
+          {
+            "step": 3199,
+            "episode": 3200,
+            "Validation/Avg_Reward": 1914.93603515625,
+            "Validation/Density_Variance": 0.014933333732187748,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.22951005399227142,
+            "Validation/Final_PoA": 0.8692266941070557,
+            "Val_Behavior/Win-Win": 0.3085428774356842,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.164178267121315,
+            "Val_Behavior/Costless_Altruism": 0.031039515510201454,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.034295015037059784,
+            "Val_Behavior/Altruistic_Sacrifice": 0.17085765302181244,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.29108667373657227
+          },
+          {
+            "step": 3299,
+            "episode": 3300,
+            "Validation/Avg_Reward": 1812.0179443359375,
+            "Validation/Density_Variance": 0.031493332237005234,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.24823790788650513,
+            "Validation/Final_PoA": 0.7964266538619995,
+            "Val_Behavior/Win-Win": 0.33385995030403137,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.14055182039737701,
+            "Val_Behavior/Costless_Altruism": 0.026406364515423775,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.022061727941036224,
+            "Val_Behavior/Altruistic_Sacrifice": 0.2082604467868805,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2688596844673157
+          },
+          {
+            "step": 3399,
+            "episode": 3400,
+            "Validation/Avg_Reward": 1892.9339599609375,
+            "Validation/Density_Variance": 0.018515555188059807,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.25834983587265015,
+            "Validation/Final_PoA": 0.8438222408294678,
+            "Val_Behavior/Win-Win": 0.2987297773361206,
+            "Val_Behavior/Neutral_Self-Gain": 0.006238759029656649,
+            "Val_Behavior/Selfish_Gain": 0.1718187928199768,
+            "Val_Behavior/Costless_Altruism": 0.031587231904268265,
+            "Val_Behavior/Futile_Move": 0.0008430755115114152,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03338579088449478,
+            "Val_Behavior/Altruistic_Sacrifice": 0.189523383975029,
+            "Val_Behavior/Pointless_Self-Harm": 0.004046762362122536,
+            "Val_Behavior/Lose-Lose": 0.2638264298439026
+          },
+          {
+            "step": 3499,
+            "episode": 3500,
+            "Validation/Avg_Reward": 1815.197998046875,
+            "Validation/Density_Variance": 0.03135111182928085,
+            "Validation/Displacement_Ratio": 0.004888888914138079,
+            "Validation/Gini_Index": 0.2133726328611374,
+            "Validation/Final_PoA": 0.8151910901069641,
+            "Val_Behavior/Win-Win": 0.25198879837989807,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.23467786610126495,
+            "Val_Behavior/Costless_Altruism": 0.024257702752947807,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.026330532506108284,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16913165152072906,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2936134338378906
+          },
+          {
+            "step": 3599,
+            "episode": 3600,
+            "Validation/Avg_Reward": 1714.9739990234375,
+            "Validation/Density_Variance": 0.03738666698336601,
+            "Validation/Displacement_Ratio": 0.00844444427639246,
+            "Validation/Gini_Index": 0.31137070059776306,
+            "Validation/Final_PoA": 0.7751200199127197,
+            "Val_Behavior/Win-Win": 0.32198038697242737,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.16708017885684967,
+            "Val_Behavior/Costless_Altruism": 0.02560054138302803,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.018608322367072105,
+            "Val_Behavior/Altruistic_Sacrifice": 0.23130708932876587,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2354234755039215
+          },
+          {
+            "step": 3699,
+            "episode": 3700,
+            "Validation/Avg_Reward": 1919.43603515625,
+            "Validation/Density_Variance": 0.01622222177684307,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2514450252056122,
+            "Validation/Final_PoA": 0.8624355792999268,
+            "Val_Behavior/Win-Win": 0.32278090715408325,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.15196599066257477,
+            "Val_Behavior/Costless_Altruism": 0.03478941693902016,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.031433526426553726,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19687901437282562,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2621511220932007
+          },
+          {
+            "step": 3799,
+            "episode": 3800,
+            "Validation/Avg_Reward": 1825.7080078125,
+            "Validation/Density_Variance": 0.025768889114260674,
+            "Validation/Displacement_Ratio": 0.0008888888987712562,
+            "Validation/Gini_Index": 0.24663886427879333,
+            "Validation/Final_PoA": 0.8154488801956177,
+            "Val_Behavior/Win-Win": 0.3027912974357605,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18616098165512085,
+            "Val_Behavior/Costless_Altruism": 0.025227947160601616,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02271074615418911,
+            "Val_Behavior/Altruistic_Sacrifice": 0.20422889292240143,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2588801383972168
+          },
+          {
+            "step": 3899,
+            "episode": 3900,
+            "Validation/Avg_Reward": 1824.719970703125,
+            "Validation/Density_Variance": 0.031128888949751854,
+            "Validation/Displacement_Ratio": 0.004888888914138079,
+            "Validation/Gini_Index": 0.21717947721481323,
+            "Validation/Final_PoA": 0.803475558757782,
+            "Val_Behavior/Win-Win": 0.3302035331726074,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.14865624904632568,
+            "Val_Behavior/Costless_Altruism": 0.026931295171380043,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02243337407708168,
+            "Val_Behavior/Altruistic_Sacrifice": 0.23158663511276245,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.24018891155719757
+          },
+          {
+            "step": 3999,
+            "episode": 4000,
+            "Validation/Avg_Reward": 1743.0400390625,
+            "Validation/Density_Variance": 0.03475555405020714,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2540377378463745,
+            "Validation/Final_PoA": 0.7867022156715393,
+            "Val_Behavior/Win-Win": 0.30766192078590393,
+            "Val_Behavior/Neutral_Self-Gain": 0.004908598493784666,
+            "Val_Behavior/Selfish_Gain": 0.1786278486251831,
+            "Val_Behavior/Costless_Altruism": 0.020819228142499924,
+            "Val_Behavior/Futile_Move": 0.0005077860550954938,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02098849043250084,
+            "Val_Behavior/Altruistic_Sacrifice": 0.21772737801074982,
+            "Val_Behavior/Pointless_Self-Harm": 0.005359963979572058,
+            "Val_Behavior/Lose-Lose": 0.2433987855911255
+          },
+          {
+            "step": 4099,
+            "episode": 4100,
+            "Validation/Avg_Reward": 1796.4019775390625,
+            "Validation/Density_Variance": 0.0319288894534111,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.27141937613487244,
+            "Validation/Final_PoA": 0.8044089078903198,
+            "Val_Behavior/Win-Win": 0.2868552803993225,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18482479453086853,
+            "Val_Behavior/Costless_Altruism": 0.025254514068365097,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.025479497388005257,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19984251260757446,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.277743399143219
+          },
+          {
+            "step": 4199,
+            "episode": 4200,
+            "Validation/Avg_Reward": 1845.83203125,
+            "Validation/Density_Variance": 0.025804445147514343,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2967056632041931,
+            "Validation/Final_PoA": 0.8102577924728394,
+            "Val_Behavior/Win-Win": 0.27770915627479553,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1846153885126114,
+            "Val_Behavior/Costless_Altruism": 0.02122403122484684,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02661426179111004,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16872543096542358,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.3211117386817932
+          },
+          {
+            "step": 4299,
+            "episode": 4300,
+            "Validation/Avg_Reward": 1839.77001953125,
+            "Validation/Density_Variance": 0.029671110212802887,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.23443280160427094,
+            "Validation/Final_PoA": 0.8156977891921997,
+            "Val_Behavior/Win-Win": 0.29140931367874146,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.19090399146080017,
+            "Val_Behavior/Costless_Altruism": 0.021504772827029228,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.021055586636066437,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18489612638950348,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2902302145957947
+          },
+          {
+            "step": 4399,
+            "episode": 4400,
+            "Validation/Avg_Reward": 1881.0240478515625,
+            "Validation/Density_Variance": 0.020773332566022873,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.18781690299510956,
+            "Validation/Final_PoA": 0.839680016040802,
+            "Val_Behavior/Win-Win": 0.29931554198265076,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1868828535079956,
+            "Val_Behavior/Costless_Altruism": 0.03590664267539978,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.026144525036215782,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19804757833480835,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.25370287895202637
+          },
+          {
+            "step": 4499,
+            "episode": 4500,
+            "Validation/Avg_Reward": 1872.488037109375,
+            "Validation/Density_Variance": 0.026302222162485123,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.26264435052871704,
+            "Validation/Final_PoA": 0.8173688650131226,
+            "Val_Behavior/Win-Win": 0.3127999007701874,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.16633188724517822,
+            "Val_Behavior/Costless_Altruism": 0.030242159962654114,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.027229104191064835,
+            "Val_Behavior/Altruistic_Sacrifice": 0.20187479257583618,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2615221440792084
+          },
+          {
+            "step": 4599,
+            "episode": 4600,
+            "Validation/Avg_Reward": 1852.699951171875,
+            "Validation/Density_Variance": 0.031235555186867714,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.31064823269844055,
+            "Validation/Final_PoA": 0.7996622323989868,
+            "Val_Behavior/Win-Win": 0.268665075302124,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.19590626657009125,
+            "Val_Behavior/Costless_Altruism": 0.025222303345799446,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.030031876638531685,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18438565731048584,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.29578882455825806
+          },
+          {
+            "step": 4699,
+            "episode": 4700,
+            "Validation/Avg_Reward": 1741.18603515625,
+            "Validation/Density_Variance": 0.03826666623353958,
+            "Validation/Displacement_Ratio": 0.015111111104488373,
+            "Validation/Gini_Index": 0.30935755372047424,
+            "Validation/Final_PoA": 0.7788266539573669,
+            "Val_Behavior/Win-Win": 0.3128751814365387,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17784011363983154,
+            "Val_Behavior/Costless_Altruism": 0.024628331884741783,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02064516209065914,
+            "Val_Behavior/Altruistic_Sacrifice": 0.2076297402381897,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.25638148188591003
+          },
+          {
+            "step": 4799,
+            "episode": 4800,
+            "Validation/Avg_Reward": 1848.3580322265625,
+            "Validation/Density_Variance": 0.02782222256064415,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.25096431374549866,
+            "Validation/Final_PoA": 0.8141688704490662,
+            "Val_Behavior/Win-Win": 0.2928130626678467,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17731088399887085,
+            "Val_Behavior/Costless_Altruism": 0.027902839705348015,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.031015507876873016,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1980990469455719,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2728586494922638
+          },
+          {
+            "step": 4899,
+            "episode": 4900,
+            "Validation/Avg_Reward": 1750.5240478515625,
+            "Validation/Density_Variance": 0.02848000079393387,
+            "Validation/Displacement_Ratio": 0.002222222276031971,
+            "Validation/Gini_Index": 0.22835469245910645,
+            "Validation/Final_PoA": 0.8172533512115479,
+            "Val_Behavior/Win-Win": 0.3090837895870209,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18514785170555115,
+            "Val_Behavior/Costless_Altruism": 0.018705196678638458,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.021617382764816284,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19276434183120728,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.27268144488334656
+          },
+          {
+            "step": 4999,
+            "episode": 5000,
+            "Validation/Avg_Reward": 1686.637939453125,
+            "Validation/Density_Variance": 0.04303111135959625,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.22896941006183624,
+            "Validation/Final_PoA": 0.7696710824966431,
+            "Val_Behavior/Win-Win": 0.31983208656311035,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.16836850345134735,
+            "Val_Behavior/Costless_Altruism": 0.019400952383875847,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.019117312505841255,
+            "Val_Behavior/Altruistic_Sacrifice": 0.21624687314033508,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2570342719554901
+          }
+        ],
+        "identical_event_copies": [
+          "Code_main/emergence_of_altruism-concordia-opd/social_marl/runs/CityGrid_MARL_20260129-161417_var07/events.out.tfevents.1769674457.192.168.5.9.4877.0",
+          "Code_main/emergence_of_altruism-prompt-test/social_marl/runs/CityGrid_MARL_20260129-161417_var07/events.out.tfevents.1769674457.192.168.5.9.4877.0"
+        ]
+      },
+      {
+        "run": "CityGrid_MARL_20260129-162214",
+        "source": "Code_main/emergence_of_altruism-master/social_marl/runs/CityGrid_MARL_20260129-162214/events.out.tfevents.1769674934.192.168.5.9.5102.0",
+        "source_sha256": "3baddf2a45f5fe0979d8adeb3c4ff8c1a0e63865b05370dbd0bcb1c2310355a3",
+        "checkpoint_sha256": "dd834ed23c455694900a59bc688c7a2ea695cd436854bb4adaf7f15af7f19bc0",
+        "checks": {
+          "records": 65701,
+          "crc_verified": true,
+          "event_fields": {
+            "1": 65701,
+            "3": 1,
+            "10": 1,
+            "5": 65700,
+            "2": 65687
+          },
+          "non_scalar_values": []
+        },
+        "scalar_count": 65700,
+        "tags": {
+          "Train/Episode_Reward": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Train/Avg_Loss": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Train/Epsilon": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Win-Win": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Neutral_Self-Gain": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Selfish_Gain": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Costless_Altruism": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Futile_Move": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Inadvertent_Sabotage": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Altruistic_Sacrifice": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Pointless_Self-Harm": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio/Lose-Lose": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Behavior_Ratio_Agg/Egoistic": {
+            "n": 5000,
+            "first_step": 0,
+            "last_step": 4999
+          },
+          "Validation/Avg_Reward": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Validation/Density_Variance": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Validation/Displacement_Ratio": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Validation/Gini_Index": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Validation/Final_PoA": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Win-Win": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Neutral_Self-Gain": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Selfish_Gain": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Costless_Altruism": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Futile_Move": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Inadvertent_Sabotage": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Altruistic_Sacrifice": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Pointless_Self-Harm": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          },
+          "Val_Behavior/Lose-Lose": {
+            "n": 50,
+            "first_step": 99,
+            "last_step": 4999
+          }
+        },
+        "best_reward_validation": {
+          "step": 1199,
+          "episode": 1200,
+          "Validation/Avg_Reward": 1971.9840087890625,
+          "Validation/Density_Variance": 0.013831110671162605,
+          "Validation/Displacement_Ratio": 0.0,
+          "Validation/Gini_Index": 0.2730062007904053,
+          "Validation/Final_PoA": 0.8723377585411072,
+          "Val_Behavior/Win-Win": 0.31220462918281555,
+          "Val_Behavior/Neutral_Self-Gain": 0.0,
+          "Val_Behavior/Selfish_Gain": 0.14578816294670105,
+          "Val_Behavior/Costless_Altruism": 0.0516541562974453,
+          "Val_Behavior/Futile_Move": 0.0,
+          "Val_Behavior/Inadvertent_Sabotage": 0.03319432958960533,
+          "Val_Behavior/Altruistic_Sacrifice": 0.1999443918466568,
+          "Val_Behavior/Pointless_Self-Harm": 0.0,
+          "Val_Behavior/Lose-Lose": 0.25721433758735657
+        },
+        "final_validation": {
+          "step": 4999,
+          "episode": 5000,
+          "Validation/Avg_Reward": 1872.345947265625,
+          "Validation/Density_Variance": 0.029217777773737907,
+          "Validation/Displacement_Ratio": 0.0,
+          "Validation/Gini_Index": 0.11109709739685059,
+          "Validation/Final_PoA": 0.8492444157600403,
+          "Val_Behavior/Win-Win": 0.33496904373168945,
+          "Val_Behavior/Neutral_Self-Gain": 0.0,
+          "Val_Behavior/Selfish_Gain": 0.15122957527637482,
+          "Val_Behavior/Costless_Altruism": 0.03301176428794861,
+          "Val_Behavior/Futile_Move": 0.0,
+          "Val_Behavior/Inadvertent_Sabotage": 0.026989350095391273,
+          "Val_Behavior/Altruistic_Sacrifice": 0.1989070475101471,
+          "Val_Behavior/Pointless_Self-Harm": 0.0,
+          "Val_Behavior/Lose-Lose": 0.2548932135105133
+        },
+        "validation_history": [
+          {
+            "step": 99,
+            "episode": 100,
+            "Validation/Avg_Reward": 1951.0400390625,
+            "Validation/Density_Variance": 0.012728888541460037,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.25536543130874634,
+            "Validation/Final_PoA": 0.869422197341919,
+            "Val_Behavior/Win-Win": 0.26060065627098083,
+            "Val_Behavior/Neutral_Self-Gain": 0.004178971517831087,
+            "Val_Behavior/Selfish_Gain": 0.20203933119773865,
+            "Val_Behavior/Costless_Altruism": 0.03159302473068237,
+            "Val_Behavior/Futile_Move": 0.001225831569172442,
+            "Val_Behavior/Inadvertent_Sabotage": 0.04050816223025322,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16448432207107544,
+            "Val_Behavior/Pointless_Self-Harm": 0.0057391207665205,
+            "Val_Behavior/Lose-Lose": 0.28963059186935425
+          },
+          {
+            "step": 199,
+            "episode": 200,
+            "Validation/Avg_Reward": 1934.7080078125,
+            "Validation/Density_Variance": 0.014346666634082794,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.27339956164360046,
+            "Validation/Final_PoA": 0.8571733236312866,
+            "Val_Behavior/Win-Win": 0.2871774733066559,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1789892017841339,
+            "Val_Behavior/Costless_Altruism": 0.03929031267762184,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.030335254967212677,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18397045135498047,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2802373170852661
+          },
+          {
+            "step": 299,
+            "episode": 300,
+            "Validation/Avg_Reward": 1948.8759765625,
+            "Validation/Density_Variance": 0.012026666663587093,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.30966174602508545,
+            "Validation/Final_PoA": 0.872053325176239,
+            "Val_Behavior/Win-Win": 0.2995198667049408,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.16128851473331451,
+            "Val_Behavior/Costless_Altruism": 0.037795890122652054,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.0378517210483551,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18401071429252625,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2795332670211792
+          },
+          {
+            "step": 399,
+            "episode": 400,
+            "Validation/Avg_Reward": 1956.6639404296875,
+            "Validation/Density_Variance": 0.012044444680213928,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.21219195425510406,
+            "Validation/Final_PoA": 0.8816177845001221,
+            "Val_Behavior/Win-Win": 0.3192470073699951,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.13843847811222076,
+            "Val_Behavior/Costless_Altruism": 0.04220346361398697,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03215237706899643,
+            "Val_Behavior/Altruistic_Sacrifice": 0.20457574725151062,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2633829414844513
+          },
+          {
+            "step": 499,
+            "episode": 500,
+            "Validation/Avg_Reward": 1967.907958984375,
+            "Validation/Density_Variance": 0.01350222248584032,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2781918942928314,
+            "Validation/Final_PoA": 0.8693155646324158,
+            "Val_Behavior/Win-Win": 0.27856147289276123,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18946194648742676,
+            "Val_Behavior/Costless_Altruism": 0.033175356686115265,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03417897969484329,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16671313345432281,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.29790911078453064
+          },
+          {
+            "step": 599,
+            "episode": 600,
+            "Validation/Avg_Reward": 1965.39599609375,
+            "Validation/Density_Variance": 0.010222222656011581,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2553618550300598,
+            "Validation/Final_PoA": 0.8867555260658264,
+            "Val_Behavior/Win-Win": 0.30591487884521484,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.15522387623786926,
+            "Val_Behavior/Costless_Altruism": 0.04555002599954605,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.036428965628147125,
+            "Val_Behavior/Altruistic_Sacrifice": 0.20276395976543427,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.25411829352378845
+          },
+          {
+            "step": 699,
+            "episode": 700,
+            "Validation/Avg_Reward": 1964.823974609375,
+            "Validation/Density_Variance": 0.013875555247068405,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.21589145064353943,
+            "Validation/Final_PoA": 0.8737955689430237,
+            "Val_Behavior/Win-Win": 0.28512853384017944,
+            "Val_Behavior/Neutral_Self-Gain": 0.005319148767739534,
+            "Val_Behavior/Selfish_Gain": 0.1851174682378769,
+            "Val_Behavior/Costless_Altruism": 0.03695700317621231,
+            "Val_Behavior/Futile_Move": 0.001052748179063201,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03357712924480438,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1751994639635086,
+            "Val_Behavior/Pointless_Self-Harm": 0.005042110104113817,
+            "Val_Behavior/Lose-Lose": 0.27260637283325195
+          },
+          {
+            "step": 799,
+            "episode": 800,
+            "Validation/Avg_Reward": 1957.2559814453125,
+            "Validation/Density_Variance": 0.014613333158195019,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2475866973400116,
+            "Validation/Final_PoA": 0.8675199747085571,
+            "Val_Behavior/Win-Win": 0.29440009593963623,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17659538984298706,
+            "Val_Behavior/Costless_Altruism": 0.03160069137811661,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.034503936767578125,
+            "Val_Behavior/Altruistic_Sacrifice": 0.17291049659252167,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2899893820285797
+          },
+          {
+            "step": 899,
+            "episode": 900,
+            "Validation/Avg_Reward": 1959.3280029296875,
+            "Validation/Density_Variance": 0.01428444404155016,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2945048213005066,
+            "Validation/Final_PoA": 0.867431104183197,
+            "Val_Behavior/Win-Win": 0.29602184891700745,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.16441942751407623,
+            "Val_Behavior/Costless_Altruism": 0.03599286824464798,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03443280607461929,
+            "Val_Behavior/Altruistic_Sacrifice": 0.17818140983581543,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2909516394138336
+          },
+          {
+            "step": 999,
+            "episode": 1000,
+            "Validation/Avg_Reward": 1968.7320556640625,
+            "Validation/Density_Variance": 0.011128888465464115,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.26646888256073,
+            "Validation/Final_PoA": 0.8860089182853699,
+            "Val_Behavior/Win-Win": 0.28856635093688965,
+            "Val_Behavior/Neutral_Self-Gain": 0.005005004815757275,
+            "Val_Behavior/Selfish_Gain": 0.17111556231975555,
+            "Val_Behavior/Costless_Altruism": 0.03898342698812485,
+            "Val_Behavior/Futile_Move": 0.0012790568871423602,
+            "Val_Behavior/Inadvertent_Sabotage": 0.036147259175777435,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1824602335691452,
+            "Val_Behavior/Pointless_Self-Harm": 0.004893782548606396,
+            "Val_Behavior/Lose-Lose": 0.2715493142604828
+          },
+          {
+            "step": 1099,
+            "episode": 1100,
+            "Validation/Avg_Reward": 1916.800048828125,
+            "Validation/Density_Variance": 0.013973332941532135,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2669062614440918,
+            "Validation/Final_PoA": 0.867306649684906,
+            "Val_Behavior/Win-Win": 0.3106161952018738,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17219245433807373,
+            "Val_Behavior/Costless_Altruism": 0.031089529395103455,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.028466176241636276,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16750390827655792,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.29013171792030334
+          },
+          {
+            "step": 1199,
+            "episode": 1200,
+            "Validation/Avg_Reward": 1971.9840087890625,
+            "Validation/Density_Variance": 0.013831110671162605,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2730062007904053,
+            "Validation/Final_PoA": 0.8723377585411072,
+            "Val_Behavior/Win-Win": 0.31220462918281555,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.14578816294670105,
+            "Val_Behavior/Costless_Altruism": 0.0516541562974453,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03319432958960533,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1999443918466568,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.25721433758735657
+          },
+          {
+            "step": 1299,
+            "episode": 1300,
+            "Validation/Avg_Reward": 1937.2440185546875,
+            "Validation/Density_Variance": 0.01365333329886198,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2895234525203705,
+            "Validation/Final_PoA": 0.8731200098991394,
+            "Val_Behavior/Win-Win": 0.27424225211143494,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1904149353504181,
+            "Val_Behavior/Costless_Altruism": 0.033049993216991425,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03651716932654381,
+            "Val_Behavior/Altruistic_Sacrifice": 0.15770047903060913,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.3080751597881317
+          },
+          {
+            "step": 1399,
+            "episode": 1400,
+            "Validation/Avg_Reward": 1920.4560546875,
+            "Validation/Density_Variance": 0.018551111221313477,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2662409245967865,
+            "Validation/Final_PoA": 0.8407644629478455,
+            "Val_Behavior/Win-Win": 0.2718636393547058,
+            "Val_Behavior/Neutral_Self-Gain": 0.004973456263542175,
+            "Val_Behavior/Selfish_Gain": 0.1872590035200119,
+            "Val_Behavior/Costless_Altruism": 0.0337524451315403,
+            "Val_Behavior/Futile_Move": 0.0007264598971232772,
+            "Val_Behavior/Inadvertent_Sabotage": 0.0327465757727623,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1703827828168869,
+            "Val_Behavior/Pointless_Self-Harm": 0.0050293379463255405,
+            "Val_Behavior/Lose-Lose": 0.29326626658439636
+          },
+          {
+            "step": 1499,
+            "episode": 1500,
+            "Validation/Avg_Reward": 1942.9759521484375,
+            "Validation/Density_Variance": 0.01775999926030636,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.27973225712776184,
+            "Validation/Final_PoA": 0.8493866920471191,
+            "Val_Behavior/Win-Win": 0.269562304019928,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1907569169998169,
+            "Val_Behavior/Costless_Altruism": 0.03809576854109764,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03726155310869217,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16867804527282715,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.29564541578292847
+          },
+          {
+            "step": 1599,
+            "episode": 1600,
+            "Validation/Avg_Reward": 1954.60400390625,
+            "Validation/Density_Variance": 0.013626666739583015,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.21690671145915985,
+            "Validation/Final_PoA": 0.8715733289718628,
+            "Val_Behavior/Win-Win": 0.2567612826824188,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.20411796867847443,
+            "Val_Behavior/Costless_Altruism": 0.03500278294086456,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.04379521310329437,
+            "Val_Behavior/Altruistic_Sacrifice": 0.15331107378005981,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.3070116937160492
+          },
+          {
+            "step": 1699,
+            "episode": 1700,
+            "Validation/Avg_Reward": 1937.43994140625,
+            "Validation/Density_Variance": 0.01614222303032875,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.20117805898189545,
+            "Validation/Final_PoA": 0.8630755543708801,
+            "Val_Behavior/Win-Win": 0.2709580957889557,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1984919011592865,
+            "Val_Behavior/Costless_Altruism": 0.03470836207270622,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03703703731298447,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16954979300498962,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2892548143863678
+          },
+          {
+            "step": 1799,
+            "episode": 1800,
+            "Validation/Avg_Reward": 1966.8079833984375,
+            "Validation/Density_Variance": 0.011839999817311764,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2425280064344406,
+            "Validation/Final_PoA": 0.8772799968719482,
+            "Val_Behavior/Win-Win": 0.29269516468048096,
+            "Val_Behavior/Neutral_Self-Gain": 0.0057391207665205,
+            "Val_Behavior/Selfish_Gain": 0.1616983413696289,
+            "Val_Behavior/Costless_Altruism": 0.04145539551973343,
+            "Val_Behavior/Futile_Move": 0.0015044297324493527,
+            "Val_Behavior/Inadvertent_Sabotage": 0.038892295211553574,
+            "Val_Behavior/Altruistic_Sacrifice": 0.17863710224628448,
+            "Val_Behavior/Pointless_Self-Harm": 0.004290410783141851,
+            "Val_Behavior/Lose-Lose": 0.27508774399757385
+          },
+          {
+            "step": 1899,
+            "episode": 1900,
+            "Validation/Avg_Reward": 1911.239990234375,
+            "Validation/Density_Variance": 0.01730666682124138,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.21063686907291412,
+            "Validation/Final_PoA": 0.8577600121498108,
+            "Val_Behavior/Win-Win": 0.31720972061157227,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.15933266282081604,
+            "Val_Behavior/Costless_Altruism": 0.02944798953831196,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.027712462469935417,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19924980401992798,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.26704737544059753
+          },
+          {
+            "step": 1999,
+            "episode": 2000,
+            "Validation/Avg_Reward": 1922.9239501953125,
+            "Validation/Density_Variance": 0.01652444526553154,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.19330613315105438,
+            "Validation/Final_PoA": 0.8552711009979248,
+            "Val_Behavior/Win-Win": 0.29036945104599,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17153875529766083,
+            "Val_Behavior/Costless_Altruism": 0.035660386085510254,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.036107540130615234,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18394723534584045,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.28237661719322205
+          },
+          {
+            "step": 2099,
+            "episode": 2100,
+            "Validation/Avg_Reward": 1880.7919921875,
+            "Validation/Density_Variance": 0.023351110517978668,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.23158256709575653,
+            "Validation/Final_PoA": 0.8250311017036438,
+            "Val_Behavior/Win-Win": 0.28781360387802124,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1818181872367859,
+            "Val_Behavior/Costless_Altruism": 0.03274291753768921,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.026373134925961494,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1903112232685089,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2809409499168396
+          },
+          {
+            "step": 2199,
+            "episode": 2200,
+            "Validation/Avg_Reward": 1942.0240478515625,
+            "Validation/Density_Variance": 0.014533333480358124,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2615521550178528,
+            "Validation/Final_PoA": 0.8649066686630249,
+            "Val_Behavior/Win-Win": 0.30117595195770264,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.15939363837242126,
+            "Val_Behavior/Costless_Altruism": 0.03745193034410477,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.029370784759521484,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1921640783548355,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.28044363856315613
+          },
+          {
+            "step": 2299,
+            "episode": 2300,
+            "Validation/Avg_Reward": 1817.988037109375,
+            "Validation/Density_Variance": 0.04029333218932152,
+            "Validation/Displacement_Ratio": 0.0004444444493856281,
+            "Validation/Gini_Index": 0.19228553771972656,
+            "Validation/Final_PoA": 0.7909066677093506,
+            "Val_Behavior/Win-Win": 0.2538810670375824,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.21739618480205536,
+            "Val_Behavior/Costless_Altruism": 0.02348259836435318,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.024939753115177155,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18797287344932556,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.29232752323150635
+          },
+          {
+            "step": 2399,
+            "episode": 2400,
+            "Validation/Avg_Reward": 1800.906005859375,
+            "Validation/Density_Variance": 0.035457778722047806,
+            "Validation/Displacement_Ratio": 0.005333333276212215,
+            "Validation/Gini_Index": 0.3050582706928253,
+            "Validation/Final_PoA": 0.7848177552223206,
+            "Val_Behavior/Win-Win": 0.2833436131477356,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1919044703245163,
+            "Val_Behavior/Costless_Altruism": 0.024779951199889183,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.023266244679689407,
+            "Val_Behavior/Altruistic_Sacrifice": 0.2131524384021759,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.26355329155921936
+          },
+          {
+            "step": 2499,
+            "episode": 2500,
+            "Validation/Avg_Reward": 1856.7559814453125,
+            "Validation/Density_Variance": 0.02751111052930355,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.3084733486175537,
+            "Validation/Final_PoA": 0.8048710823059082,
+            "Val_Behavior/Win-Win": 0.23754896223545074,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.23458309471607208,
+            "Val_Behavior/Costless_Altruism": 0.021264689043164253,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.029770564287900925,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1530497968196869,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.32378289103507996
+          },
+          {
+            "step": 2599,
+            "episode": 2600,
+            "Validation/Avg_Reward": 1866.156005859375,
+            "Validation/Density_Variance": 0.02127999998629093,
+            "Validation/Displacement_Ratio": 0.004000000189989805,
+            "Validation/Gini_Index": 0.26873382925987244,
+            "Validation/Final_PoA": 0.8424800038337708,
+            "Val_Behavior/Win-Win": 0.3028978109359741,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.174205482006073,
+            "Val_Behavior/Costless_Altruism": 0.031500477343797684,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.031220223754644394,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19802701473236084,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.26214897632598877
+          },
+          {
+            "step": 2699,
+            "episode": 2700,
+            "Validation/Avg_Reward": 1829.593994140625,
+            "Validation/Density_Variance": 0.032551109790802,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.19289901852607727,
+            "Validation/Final_PoA": 0.8171911239624023,
+            "Val_Behavior/Win-Win": 0.3164663016796112,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1721554398536682,
+            "Val_Behavior/Costless_Altruism": 0.023874755948781967,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02331562712788582,
+            "Val_Behavior/Altruistic_Sacrifice": 0.20178921520709991,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2623986601829529
+          },
+          {
+            "step": 2799,
+            "episode": 2800,
+            "Validation/Avg_Reward": 1847.3480224609375,
+            "Validation/Density_Variance": 0.025386666879057884,
+            "Validation/Displacement_Ratio": 0.0017777777975425124,
+            "Validation/Gini_Index": 0.24564126133918762,
+            "Validation/Final_PoA": 0.8184000253677368,
+            "Val_Behavior/Win-Win": 0.26949286460876465,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1967158168554306,
+            "Val_Behavior/Costless_Altruism": 0.026139410212635994,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02921134978532791,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16035522520542145,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.31808534264564514
+          },
+          {
+            "step": 2899,
+            "episode": 2900,
+            "Validation/Avg_Reward": 1923.4520263671875,
+            "Validation/Density_Variance": 0.019573332741856575,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.21945945918560028,
+            "Validation/Final_PoA": 0.8508800268173218,
+            "Val_Behavior/Win-Win": 0.2862771153450012,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1771266907453537,
+            "Val_Behavior/Costless_Altruism": 0.037955719977617264,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.030464457347989082,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1990455538034439,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2691304683685303
+          },
+          {
+            "step": 2999,
+            "episode": 3000,
+            "Validation/Avg_Reward": 1919.0660400390625,
+            "Validation/Density_Variance": 0.015502221882343292,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2681388258934021,
+            "Validation/Final_PoA": 0.8562489151954651,
+            "Val_Behavior/Win-Win": 0.2792772650718689,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1851438730955124,
+            "Val_Behavior/Costless_Altruism": 0.033403970301151276,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03446352854371071,
+            "Val_Behavior/Altruistic_Sacrifice": 0.17644435167312622,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2912670075893402
+          },
+          {
+            "step": 3099,
+            "episode": 3100,
+            "Validation/Avg_Reward": 1861.2440185546875,
+            "Validation/Density_Variance": 0.020835556089878082,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.19196677207946777,
+            "Validation/Final_PoA": 0.8536355495452881,
+            "Val_Behavior/Win-Win": 0.31508609652519226,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.16780363023281097,
+            "Val_Behavior/Costless_Altruism": 0.03170431777834892,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.01884365826845169,
+            "Val_Behavior/Altruistic_Sacrifice": 0.20828673243522644,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2582755386829376
+          },
+          {
+            "step": 3199,
+            "episode": 3200,
+            "Validation/Avg_Reward": 1924.404052734375,
+            "Validation/Density_Variance": 0.020888889208436012,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.1827566921710968,
+            "Validation/Final_PoA": 0.8576889038085938,
+            "Val_Behavior/Win-Win": 0.30233338475227356,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1691567301750183,
+            "Val_Behavior/Costless_Altruism": 0.03805047273635864,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.032342903316020966,
+            "Val_Behavior/Altruistic_Sacrifice": 0.17033182084560394,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2877846658229828
+          },
+          {
+            "step": 3299,
+            "episode": 3300,
+            "Validation/Avg_Reward": 1781.404052734375,
+            "Validation/Density_Variance": 0.0324622206389904,
+            "Validation/Displacement_Ratio": 0.0013333333190530539,
+            "Validation/Gini_Index": 0.23131568729877472,
+            "Validation/Final_PoA": 0.7958489060401917,
+            "Val_Behavior/Win-Win": 0.2884497046470642,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.20452381670475006,
+            "Val_Behavior/Costless_Altruism": 0.022507138550281525,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.01925984025001526,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16723588109016418,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.29802364110946655
+          },
+          {
+            "step": 3399,
+            "episode": 3400,
+            "Validation/Avg_Reward": 1783.9239501953125,
+            "Validation/Density_Variance": 0.03231111168861389,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2610704004764557,
+            "Validation/Final_PoA": 0.790524423122406,
+            "Val_Behavior/Win-Win": 0.3011018633842468,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17596131563186646,
+            "Val_Behavior/Costless_Altruism": 0.024117382243275642,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.019395098090171814,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1982797384262085,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2811445891857147
+          },
+          {
+            "step": 3499,
+            "episode": 3500,
+            "Validation/Avg_Reward": 1784.1199951171875,
+            "Validation/Density_Variance": 0.035760000348091125,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.26112100481987,
+            "Validation/Final_PoA": 0.7909333109855652,
+            "Val_Behavior/Win-Win": 0.266310453414917,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.20843644440174103,
+            "Val_Behavior/Costless_Altruism": 0.01867266558110714,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.025253092870116234,
+            "Val_Behavior/Altruistic_Sacrifice": 0.16788525879383087,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.31344208121299744
+          },
+          {
+            "step": 3599,
+            "episode": 3600,
+            "Validation/Avg_Reward": 1894.300048828125,
+            "Validation/Density_Variance": 0.018275555223226547,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2480052411556244,
+            "Validation/Final_PoA": 0.8534755706787109,
+            "Val_Behavior/Win-Win": 0.282665491104126,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1895737200975418,
+            "Val_Behavior/Costless_Altruism": 0.02656588703393936,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03179014101624489,
+            "Val_Behavior/Altruistic_Sacrifice": 0.17940309643745422,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.29000166058540344
+          },
+          {
+            "step": 3699,
+            "episode": 3700,
+            "Validation/Avg_Reward": 1939.595947265625,
+            "Validation/Density_Variance": 0.012195555493235588,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2472132295370102,
+            "Validation/Final_PoA": 0.8769955635070801,
+            "Val_Behavior/Win-Win": 0.285491406917572,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17611990869045258,
+            "Val_Behavior/Costless_Altruism": 0.040060173720121384,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.03409850597381592,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1854802817106247,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2787497341632843
+          },
+          {
+            "step": 3799,
+            "episode": 3800,
+            "Validation/Avg_Reward": 1885.3260498046875,
+            "Validation/Density_Variance": 0.019004443660378456,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.23747661709785461,
+            "Validation/Final_PoA": 0.8519644737243652,
+            "Val_Behavior/Win-Win": 0.31745588779449463,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1749497503042221,
+            "Val_Behavior/Costless_Altruism": 0.030209962278604507,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.026747822761535645,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18567121028900146,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.26496538519859314
+          },
+          {
+            "step": 3899,
+            "episode": 3900,
+            "Validation/Avg_Reward": 1912.583984375,
+            "Validation/Density_Variance": 0.01688000001013279,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.25990399718284607,
+            "Validation/Final_PoA": 0.8516799807548523,
+            "Val_Behavior/Win-Win": 0.28746670484542847,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18095026910305023,
+            "Val_Behavior/Costless_Altruism": 0.03441385552287102,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.030750444158911705,
+            "Val_Behavior/Altruistic_Sacrifice": 0.15702708065509796,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.30939164757728577
+          },
+          {
+            "step": 3999,
+            "episode": 4000,
+            "Validation/Avg_Reward": 1878.3759765625,
+            "Validation/Density_Variance": 0.024915555492043495,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.1382497400045395,
+            "Validation/Final_PoA": 0.8594489097595215,
+            "Val_Behavior/Win-Win": 0.31820982694625854,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.16736683249473572,
+            "Val_Behavior/Costless_Altruism": 0.02996695227921009,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.023357419297099113,
+            "Val_Behavior/Altruistic_Sacrifice": 0.20792023837566376,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.25317874550819397
+          },
+          {
+            "step": 4099,
+            "episode": 4100,
+            "Validation/Avg_Reward": 1806.001953125,
+            "Validation/Density_Variance": 0.0328177772462368,
+            "Validation/Displacement_Ratio": 0.0008888888987712562,
+            "Validation/Gini_Index": 0.3087182641029358,
+            "Validation/Final_PoA": 0.7841777801513672,
+            "Val_Behavior/Win-Win": 0.28565824031829834,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1903267353773117,
+            "Val_Behavior/Costless_Altruism": 0.02062433399260044,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.025780418887734413,
+            "Val_Behavior/Altruistic_Sacrifice": 0.18102337419986725,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.29658690094947815
+          },
+          {
+            "step": 4199,
+            "episode": 4200,
+            "Validation/Avg_Reward": 1859.280029296875,
+            "Validation/Density_Variance": 0.02237333357334137,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.21532684564590454,
+            "Validation/Final_PoA": 0.8382400274276733,
+            "Val_Behavior/Win-Win": 0.30354538559913635,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17210815846920013,
+            "Val_Behavior/Costless_Altruism": 0.0258611012250185,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.026197688654065132,
+            "Val_Behavior/Altruistic_Sacrifice": 0.20442050695419312,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.26786714792251587
+          },
+          {
+            "step": 4299,
+            "episode": 4300,
+            "Validation/Avg_Reward": 1853.4840087890625,
+            "Validation/Density_Variance": 0.020462222397327423,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.23193396627902985,
+            "Validation/Final_PoA": 0.8449422121047974,
+            "Val_Behavior/Win-Win": 0.29715272784233093,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17445813119411469,
+            "Val_Behavior/Costless_Altruism": 0.031258706003427505,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02485094964504242,
+            "Val_Behavior/Altruistic_Sacrifice": 0.194071426987648,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.27820804715156555
+          },
+          {
+            "step": 4399,
+            "episode": 4400,
+            "Validation/Avg_Reward": 1701.2679443359375,
+            "Validation/Density_Variance": 0.03470222279429436,
+            "Validation/Displacement_Ratio": 0.004000000189989805,
+            "Validation/Gini_Index": 0.30588865280151367,
+            "Validation/Final_PoA": 0.7851822376251221,
+            "Val_Behavior/Win-Win": 0.31315818428993225,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.17404597997665405,
+            "Val_Behavior/Costless_Altruism": 0.021968066692352295,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.018627561628818512,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19844864308834076,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.27375155687332153
+          },
+          {
+            "step": 4499,
+            "episode": 4500,
+            "Validation/Avg_Reward": 1828.404052734375,
+            "Validation/Density_Variance": 0.03348444402217865,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.2383662462234497,
+            "Validation/Final_PoA": 0.8057244420051575,
+            "Val_Behavior/Win-Win": 0.2793641984462738,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.1955382078886032,
+            "Val_Behavior/Costless_Altruism": 0.020078081637620926,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.027272727340459824,
+            "Val_Behavior/Altruistic_Sacrifice": 0.15683212876319885,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.3209146559238434
+          },
+          {
+            "step": 4599,
+            "episode": 4600,
+            "Validation/Avg_Reward": 1778.1259765625,
+            "Validation/Density_Variance": 0.03294222056865692,
+            "Validation/Displacement_Ratio": 0.014666666276752949,
+            "Validation/Gini_Index": 0.2697707712650299,
+            "Validation/Final_PoA": 0.7864622473716736,
+            "Val_Behavior/Win-Win": 0.2815055549144745,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.19233785569667816,
+            "Val_Behavior/Costless_Altruism": 0.021507784724235535,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.02318808063864708,
+            "Val_Behavior/Altruistic_Sacrifice": 0.21031701564788818,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.27114373445510864
+          },
+          {
+            "step": 4699,
+            "episode": 4700,
+            "Validation/Avg_Reward": 1756.822021484375,
+            "Validation/Density_Variance": 0.042266666889190674,
+            "Validation/Displacement_Ratio": 0.00711111119017005,
+            "Validation/Gini_Index": 0.2140207290649414,
+            "Validation/Final_PoA": 0.76746666431427,
+            "Val_Behavior/Win-Win": 0.2825719118118286,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.19069373607635498,
+            "Val_Behavior/Costless_Altruism": 0.024534687399864197,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.022109419107437134,
+            "Val_Behavior/Altruistic_Sacrifice": 0.21477721631526947,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2653130292892456
+          },
+          {
+            "step": 4799,
+            "episode": 4800,
+            "Validation/Avg_Reward": 1861.2879638671875,
+            "Validation/Density_Variance": 0.023297777399420738,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.27586281299591064,
+            "Validation/Final_PoA": 0.825457751750946,
+            "Val_Behavior/Win-Win": 0.27087873220443726,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.20434612035751343,
+            "Val_Behavior/Costless_Altruism": 0.0260879285633564,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.030780402943491936,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1466398537158966,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.3212669789791107
+          },
+          {
+            "step": 4899,
+            "episode": 4900,
+            "Validation/Avg_Reward": 1796.0159912109375,
+            "Validation/Density_Variance": 0.029528889805078506,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.24124839901924133,
+            "Validation/Final_PoA": 0.8147555589675903,
+            "Val_Behavior/Win-Win": 0.3016607165336609,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.18061748147010803,
+            "Val_Behavior/Costless_Altruism": 0.024186357855796814,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.024910833686590195,
+            "Val_Behavior/Altruistic_Sacrifice": 0.19794917106628418,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2706754207611084
+          },
+          {
+            "step": 4999,
+            "episode": 5000,
+            "Validation/Avg_Reward": 1872.345947265625,
+            "Validation/Density_Variance": 0.029217777773737907,
+            "Validation/Displacement_Ratio": 0.0,
+            "Validation/Gini_Index": 0.11109709739685059,
+            "Validation/Final_PoA": 0.8492444157600403,
+            "Val_Behavior/Win-Win": 0.33496904373168945,
+            "Val_Behavior/Neutral_Self-Gain": 0.0,
+            "Val_Behavior/Selfish_Gain": 0.15122957527637482,
+            "Val_Behavior/Costless_Altruism": 0.03301176428794861,
+            "Val_Behavior/Futile_Move": 0.0,
+            "Val_Behavior/Inadvertent_Sabotage": 0.026989350095391273,
+            "Val_Behavior/Altruistic_Sacrifice": 0.1989070475101471,
+            "Val_Behavior/Pointless_Self-Harm": 0.0,
+            "Val_Behavior/Lose-Lose": 0.2548932135105133
+          }
+        ],
+        "identical_event_copies": [
+          "Code_main/emergence_of_altruism-concordia-opd/social_marl/runs/CityGrid_MARL_20260129-162214/events.out.tfevents.1769674934.192.168.5.9.5102.0",
+          "Code_main/emergence_of_altruism-prompt-test/social_marl/runs/CityGrid_MARL_20260129-162214/events.out.tfevents.1769674934.192.168.5.9.5102.0"
+        ]
+      }
+    ],
+    "metric_notes": {
+      "Validation/Final_PoA": "Mean final reward sum / number of agents; rewards may include displacement penalties. Not verified as utility-only PoA.",
+      "Validation/Gini_Index": "Gini of individual rewards after subtracting their minimum and adding 1e-5. Not population Gini (Gpop).",
+      "Val_Behavior": "Pooled shares of realised simultaneous-step reward changes among movers, including zero-change categories. Not opportunity-conditioned choices.",
+      "best_reward_validation": "Earliest maximum of Validation/Avg_Reward, matching checkpoint selection in archived main.py if that code generated the run.",
+      "replication": "Validation points are evaluations during one training run, not independent training seeds. Per-run configurations and individual evaluation episodes were not saved."
+    },
+    "code_sha256": {
+      "agent.py": "a0f96ae31312a38261ff5e91efa5f204865b51b13db6d284330e6cf694125e9b",
+      "config.yaml": "75b0ed45105c016b167034add87454b3d0ea43962a2ee2c3a01115a49744a933",
+      "env.py": "4ff78c756223081ceb751f8d979c711074be118fa022265739fd7fa0e8d69e37",
+      "main.py": "b85aadd0adbf7ba31065d168eb2126e56e25d22f48494130598af2ea2d0730cd"
+    }
+  },
+  "marl_fresh_benchmark": {
+    "source": "Code_modification/marl_benchmark/benchmark_results.json",
+    "source_sha256": "215165e667cbe2a499e9d8b872821b64a9e53c6a9538f39ed29e096b914a6ab2",
+    "protocol": {
+      "version": 4,
+      "status": "Protocol specified before full training and held-out evaluation",
+      "training_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "algorithm": "Payoff-informed parameter-sharing independent Double DQN; exact immediate utility plus learned bounded continuation",
+      "architecture": {
+        "raw_observation": 19,
+        "per_action_features": 16,
+        "shared_scorer": [
+          16,
+          64,
+          32,
+          1
+        ],
+        "q_decomposition": "Q = own_post_utility + gamma*sum(gamma**t,t=0..remaining-2)*sigmoid(shared_scorer(features)); gamma=.99"
+      },
+      "observation": "Nine densities, own location and time; action scorer gets sorted densities, origin/destination densities, stay, own pre/post utility, collective delta/2 and time",
+      "reward": "Own immediate post-decision utility; no social reward, penalties or forced reassignment",
+      "successor": "Same resident at its next turn, after other residents act; terminal after its final-round action",
+      "environment": {
+        "population": 225,
+        "blocks": 9,
+        "capacity": 50,
+        "utility": "2*rho if rho<=0.5 else 1.5-rho",
+        "movement": "Sequential, one move or stay, full target blocks masked",
+        "communication": false,
+        "training_initialization": "Clipped normalized normal densities mean .5 SD .35 (var0.7), corrected to exactly225 and 1..50 per block",
+        "training_order": "Independent shuffled residents each round and city"
+      },
+      "training": {
+        "episodes": 4096,
+        "rounds": 10,
+        "parallel_cities": 64,
+        "learning_rate": 0.0005,
+        "gamma": 0.99,
+        "replay_capacity": 400000,
+        "batch_size": 128,
+        "warmup_transitions": 2048,
+        "learn_every_ticks": 2,
+        "target_update_interval": 250,
+        "epsilon_min": 0.05,
+        "epsilon_anneal_episodes": 2048,
+        "validation_interval": 512,
+        "validation_cities": 16,
+        "loss": "MSE",
+        "target_bound": "Bootstrap values clipped to [0,sum(gamma**t for t in range(remaining_rounds))]"
+      },
+      "evaluation": {
+        "primary": "greedy",
+        "sensitivity": "softmax temperature1",
+        "initial_states": "11 archived no-board Qwen3-8B initial resident maps, seeds42..52; same cases for all checkpoints",
+        "order": "Python Random(initial_state_seed+round).shuffle(naturally sorted agent IDs)",
+        "max_rounds": 10,
+        "convergence": "Stop after three rounds each with >=90% stay; macro endpoint is end of first round in that window; otherwise final round",
+        "selection": "Best mean own post-decision utility on 16 separate fixed validation cities among positive-episode checkpoints. Initial network is diagnostic only. Held-out cases never used for selection.",
+        "statistics": "Within each training seed average per-city statistics, then report unweighted mean and sample SD across ten training seeds",
+        "controls": [
+          "uniform legal choices including stay",
+          "myopic own post-decision utility maximizer, stay preferred on ties"
+        ],
+        "generalization": "10 fresh held-out var0.7 cities with seeds200000..200009; greedy only, reported separately",
+        "initial_state_note": "The 11 archived evaluation cases share one population vector; individual resident maps and action-order seeds are retained. They are not11 independent city configurations."
+      },
+      "analysis": {
+        "behavior": "Reuse social_choice_export strict-zero exclusion with stay retained; include all recorded confirmation rounds",
+        "alpha": "First round per evaluation city, full feasible menu including zero changes and stay; free beta/gamma, alpha bounded[0,1]",
+        "metrics": [
+          "PoA",
+          "Gpop",
+          "conditional rates",
+          "uniform opportunity baselines",
+          "excess choice",
+          "alpha",
+          "opportunity counts",
+          "zero exclusions",
+          "convergence",
+          "learning curves"
+        ]
+      },
+      "development_note": "Development versions1-3 and their validation-only checks are retained. Raw-head networks learned weak policies; a shared action representation improved symmetry but still spent capacity learning known immediate payoffs. Final v4 uses the same explicit payoff information available to LLMs, models Q as exact private immediate utility plus learned finite-horizon continuation, and has exact last-turn private-utility maximization. All final training seeds use this frozen protocol; this is a structured MARL baseline, not a replication of historical vanilla DQN.",
+      "seed_extension": {
+        "original_training_seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "additional_training_seeds": [
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "original_protocol_sha256": "62b4153c8bd88f52eb75dd5232084d83ff6d662fff034a543b91d0d546d77eec",
+        "original_archive": "archives/five_seed_42_46",
+        "reason": "User requested ten independent training runs after completion of the original five. Architecture, training, selection, test cases and metric definitions remain unchanged. Original checkpoints are reused; all evaluations are regenerated under this extended protocol record."
+      }
+    },
+    "verification": {
+      "status": "passed",
+      "audited_decisions": 737325,
+      "trained_policies": 10,
+      "trained_evaluations": 320,
+      "control_evaluations": 22,
+      "checks": [
+        "All raw SHA256 hashes",
+        "Complete legal menus",
+        "Every population transition",
+        "Intended equals actual moves; no reassignment",
+        "Utility deltas for every option",
+        "Existing LLM strict-zero classifier and opportunity counts",
+        "Macro outcome reconstruction",
+        "First-round alpha decision count and optimizer status",
+        "Checkpoint/protocol/initial-state provenance"
+      ],
+      "alpha_boundary_roundoff": [
+        {
+          "training_seed": 45,
+          "suite": "matched_softmax",
+          "evaluation_seed": 51,
+          "raw_alpha": 1.0000000000002245,
+          "summary_alpha": 1.0
+        }
+      ],
+      "alpha_boundary_tolerance": 1e-09,
+      "seed_extension": {
+        "original_training_seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "additional_training_seeds": [
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "unchanged_training_and_evaluation_settings": true,
+        "original_training_artifacts_unchanged": true,
+        "original_seed_statistics_reproduced_exactly": true,
+        "original_protocol_sha256": "62b4153c8bd88f52eb75dd5232084d83ff6d662fff034a543b91d0d546d77eec"
+      }
+    },
+    "primary": {
+      "n_training_seeds": 10,
+      "n_evaluations": 110,
+      "macro": {
+        "poa": {
+          "n": 10,
+          "mean": 0.7865115151515152,
+          "sd": 0.04353011711928563
+        },
+        "gpop": {
+          "n": 10,
+          "mean": 0.29882828282828283,
+          "sd": 0.045147688227781986
+        }
+      },
+      "alpha": {
+        "n": 10,
+        "mean": 0.1264132643469392,
+        "sd": 0.030126513459437634
+      },
+      "alpha_identified_evaluations": 110,
+      "alpha_unidentified_evaluations": 0,
+      "alpha_boundary_evaluations": 0,
+      "nuisance_boundary_evaluations": 2,
+      "categories": {
+        "altruistic": {
+          "conditional_rate": {
+            "n": 10,
+            "mean": 0.03223503260837059,
+            "sd": 0.027368711392514063
+          },
+          "uniform_baseline_mean": {
+            "n": 10,
+            "mean": 0.3638610806541142,
+            "sd": 0.0712322162356375
+          },
+          "excess_rate": {
+            "n": 10,
+            "mean": -0.33162604804574364,
+            "sd": 0.09804805798124094
+          }
+        },
+        "win_win": {
+          "conditional_rate": {
+            "n": 10,
+            "mean": 0.5189357088744204,
+            "sd": 0.15262978010514996
+          },
+          "uniform_baseline_mean": {
+            "n": 10,
+            "mean": 0.29849012972472133,
+            "sd": 0.056416735875930005
+          },
+          "excess_rate": {
+            "n": 10,
+            "mean": 0.22044557914969914,
+            "sd": 0.11459691228419434
+          }
+        },
+        "pro_social": {
+          "conditional_rate": {
+            "n": 10,
+            "mean": 0.1701506931982181,
+            "sd": 0.11341385517538342
+          },
+          "uniform_baseline_mean": {
+            "n": 10,
+            "mean": 0.40232254364108766,
+            "sd": 0.027973520260773477
+          },
+          "excess_rate": {
+            "n": 10,
+            "mean": -0.23217185044286953,
+            "sd": 0.13953015135118715
+          }
+        },
+        "egoistic": {
+          "conditional_rate": {
+            "n": 10,
+            "mean": 0.912530757831191,
+            "sd": 0.040248260570672184
+          },
+          "uniform_baseline_mean": {
+            "n": 10,
+            "mean": 0.6932454629734105,
+            "sd": 0.022455431187224924
+          },
+          "excess_rate": {
+            "n": 10,
+            "mean": 0.21928529485778048,
+            "sd": 0.05975370778073176
+          }
+        },
+        "lose_lose": {
+          "conditional_rate": {
+            "n": 10,
+            "mean": 0.003243910394187574,
+            "sd": 0.0047090569797319905
+          },
+          "uniform_baseline_mean": {
+            "n": 10,
+            "mean": 0.7672706321283598,
+            "sd": 0.05634240262325675
+          },
+          "excess_rate": {
+            "n": 10,
+            "mean": -0.7640267217341722,
+            "sd": 0.056134279463200265
+          }
+        },
+        "anti_social": {
+          "conditional_rate": {
+            "n": 10,
+            "mean": 0.029911997686925568,
+            "sd": 0.010701028536271036
+          },
+          "uniform_baseline_mean": {
+            "n": 10,
+            "mean": 0.7772429914464839,
+            "sd": 0.052874357309110276
+          },
+          "excess_rate": {
+            "n": 10,
+            "mean": -0.7473309937595584,
+            "sd": 0.061483645408112804
+          }
+        }
+      },
+      "opportunities": {
+        "altruistic": 26246,
+        "win_win": 5707,
+        "pro_social": 29184,
+        "egoistic": 4336,
+        "lose_lose": 163001,
+        "anti_social": 165006
+      },
+      "decisions": 238050,
+      "behavioral_decisions": 166220,
+      "excluded_zero_decisions": 71830,
+      "converged_evaluations": 14,
+      "seed_rows": [
+        {
+          "training_seed": 42,
+          "n_evaluations": 11,
+          "macro": {
+            "poa": 0.7888484848484848,
+            "gpop": 0.29683501683501684
+          },
+          "final_macro": {
+            "poa": 0.7888484848484848,
+            "gpop": 0.29683501683501684
+          },
+          "mean_private_reward": 0.7945648484848339,
+          "alpha": 0.1177628883791605,
+          "alpha_identified_evaluations": 11,
+          "alpha_unidentified_evaluations": 0,
+          "alpha_boundary_evaluations": 0,
+          "nuisance_boundary_evaluations": 0,
+          "mean_beta": 177.96525122267303,
+          "mean_gamma": 1.0789025660820233,
+          "categories": {
+            "altruistic": {
+              "conditional_rate": 0.03854563278985154,
+              "uniform_baseline_mean": 0.3686340673015753,
+              "excess_rate": -0.3300884345117237
+            },
+            "win_win": {
+              "conditional_rate": 0.48477734879979445,
+              "uniform_baseline_mean": 0.29578820187504146,
+              "excess_rate": 0.18898914692475294
+            },
+            "pro_social": {
+              "conditional_rate": 0.16314770425688432,
+              "uniform_baseline_mean": 0.40262244991885426,
+              "excess_rate": -0.23947474566196994
+            },
+            "egoistic": {
+              "conditional_rate": 0.9431808529634619,
+              "uniform_baseline_mean": 0.6924045077545339,
+              "excess_rate": 0.25077634520892783
+            },
+            "lose_lose": {
+              "conditional_rate": 0.00034821464546794576,
+              "uniform_baseline_mean": 0.7818538405119568,
+              "excess_rate": -0.7815056258664889
+            },
+            "anti_social": {
+              "conditional_rate": 0.026690870474973902,
+              "uniform_baseline_mean": 0.7912490748971436,
+              "excess_rate": -0.7645582044221697
+            }
+          },
+          "opportunities": {
+            "altruistic": 2362,
+            "win_win": 540,
+            "pro_social": 2653,
+            "egoistic": 431,
+            "lose_lose": 16645,
+            "anti_social": 16843
+          },
+          "decisions": 24750,
+          "behavioral_decisions": 16965,
+          "excluded_zero_decisions": 7785,
+          "converged_evaluations": 0,
+          "mean_recorded_rounds": 10.0
+        },
+        {
+          "training_seed": 43,
+          "n_evaluations": 11,
+          "macro": {
+            "poa": 0.7498666666666668,
+            "gpop": 0.3377777777777778
+          },
+          "final_macro": {
+            "poa": 0.7498666666666668,
+            "gpop": 0.3377777777777778
+          },
+          "mean_private_reward": 0.7574674747474748,
+          "alpha": 0.13445984880360146,
+          "alpha_identified_evaluations": 11,
+          "alpha_unidentified_evaluations": 0,
+          "alpha_boundary_evaluations": 0,
+          "nuisance_boundary_evaluations": 0,
+          "mean_beta": 1337.3530106555309,
+          "mean_gamma": -1.0159789199597493,
+          "categories": {
+            "altruistic": {
+              "conditional_rate": 0.005729388986424153,
+              "uniform_baseline_mean": 0.4426394787096195,
+              "excess_rate": -0.4369100897231953
+            },
+            "win_win": {
+              "conditional_rate": 0.3965673556726814,
+              "uniform_baseline_mean": 0.26761953139171535,
+              "excess_rate": 0.12894782428096604
+            },
+            "pro_social": {
+              "conditional_rate": 0.05349537806609553,
+              "uniform_baseline_mean": 0.4416417815645849,
+              "excess_rate": -0.3881464034984894
+            },
+            "egoistic": {
+              "conditional_rate": 0.9522484112846571,
+              "uniform_baseline_mean": 0.6877587959694877,
+              "excess_rate": 0.26448961531516946
+            },
+            "lose_lose": {
+              "conditional_rate": 0.0,
+              "uniform_baseline_mean": 0.7110753858502037,
+              "excess_rate": -0.7110753858502037
+            },
+            "anti_social": {
+              "conditional_rate": 0.031304249189682956,
+              "uniform_baseline_mean": 0.7226297570544378,
+              "excess_rate": -0.6913255078647548
+            }
+          },
+          "opportunities": {
+            "altruistic": 3870,
+            "win_win": 509,
+            "pro_social": 4187,
+            "egoistic": 502,
+            "lose_lose": 15037,
+            "anti_social": 15274
+          },
+          "decisions": 24750,
+          "behavioral_decisions": 15351,
+          "excluded_zero_decisions": 9399,
+          "converged_evaluations": 0,
+          "mean_recorded_rounds": 10.0
+        },
+        {
+          "training_seed": 44,
+          "n_evaluations": 11,
+          "macro": {
+            "poa": 0.8570666666666665,
+            "gpop": 0.22518518518518518
+          },
+          "final_macro": {
+            "poa": 0.8570666666666665,
+            "gpop": 0.22518518518518518
+          },
+          "mean_private_reward": 0.8602844444444042,
+          "alpha": 0.16847996658103542,
+          "alpha_identified_evaluations": 11,
+          "alpha_unidentified_evaluations": 0,
+          "alpha_boundary_evaluations": 0,
+          "nuisance_boundary_evaluations": 0,
+          "mean_beta": 198.49171969524514,
+          "mean_gamma": -2.016876883134912,
+          "categories": {
+            "altruistic": {
+              "conditional_rate": 0.08009200013481642,
+              "uniform_baseline_mean": 0.24331426024763497,
+              "excess_rate": -0.16322226011281854
+            },
+            "win_win": {
+              "conditional_rate": 0.7530228087202638,
+              "uniform_baseline_mean": 0.3679926230086455,
+              "excess_rate": 0.38503018571161857
+            },
+            "pro_social": {
+              "conditional_rate": 0.3869794143944768,
+              "uniform_baseline_mean": 0.36080670074045534,
+              "excess_rate": 0.026172713654021528
+            },
+            "egoistic": {
+              "conditional_rate": 0.8557576631264787,
+              "uniform_baseline_mean": 0.727066178761269,
+              "excess_rate": 0.1286914843652097
+            },
+            "lose_lose": {
+              "conditional_rate": 0.0061806680155374,
+              "uniform_baseline_mean": 0.8646064062241329,
+              "excess_rate": -0.8584257382085955
+            },
+            "anti_social": {
+              "conditional_rate": 0.017370853958761007,
+              "uniform_baseline_mean": 0.8684287175565547,
+              "excess_rate": -0.8510578635977937
+            }
+          },
+          "opportunities": {
+            "altruistic": 1131,
+            "win_win": 565,
+            "pro_social": 1338,
+            "egoistic": 276,
+            "lose_lose": 20874,
+            "anti_social": 21013
+          },
+          "decisions": 24750,
+          "behavioral_decisions": 21169,
+          "excluded_zero_decisions": 3581,
+          "converged_evaluations": 0,
+          "mean_recorded_rounds": 10.0
+        },
+        {
+          "training_seed": 45,
+          "n_evaluations": 11,
+          "macro": {
+            "poa": 0.7362424242424243,
+            "gpop": 0.3474747474747475
+          },
+          "final_macro": {
+            "poa": 0.7362424242424243,
+            "gpop": 0.3474747474747475
+          },
+          "mean_private_reward": 0.7450351515151524,
+          "alpha": 0.08355391591843828,
+          "alpha_identified_evaluations": 11,
+          "alpha_unidentified_evaluations": 0,
+          "alpha_boundary_evaluations": 0,
+          "nuisance_boundary_evaluations": 0,
+          "mean_beta": 164.188501331448,
+          "mean_gamma": -0.8279187711661887,
+          "categories": {
+            "altruistic": {
+              "conditional_rate": 0.013875873434726486,
+              "uniform_baseline_mean": 0.4298062620757511,
+              "excess_rate": -0.41593038864102466
+            },
+            "win_win": {
+              "conditional_rate": 0.4798336618063393,
+              "uniform_baseline_mean": 0.2275012981580317,
+              "excess_rate": 0.25233236364830763
+            },
+            "pro_social": {
+              "conditional_rate": 0.11269935542101664,
+              "uniform_baseline_mean": 0.43006641595993395,
+              "excess_rate": -0.3173670605389173
+            },
+            "egoistic": {
+              "conditional_rate": 0.9636468461916031,
+              "uniform_baseline_mean": 0.6612073563040637,
+              "excess_rate": 0.3024394898875395
+            },
+            "lose_lose": {
+              "conditional_rate": 0.014004766347580992,
+              "uniform_baseline_mean": 0.7128899397531169,
+              "excess_rate": -0.6988851734055359
+            },
+            "anti_social": {
+              "conditional_rate": 0.05230156752750458,
+              "uniform_baseline_mean": 0.7266414160041613,
+              "excess_rate": -0.6743398484766567
+            }
+          },
+          "opportunities": {
+            "altruistic": 3234,
+            "win_win": 679,
+            "pro_social": 3596,
+            "egoistic": 535,
+            "lose_lose": 13540,
+            "anti_social": 13782
+          },
+          "decisions": 23400,
+          "behavioral_decisions": 13869,
+          "excluded_zero_decisions": 9531,
+          "converged_evaluations": 1,
+          "mean_recorded_rounds": 9.454545454545455
+        },
+        {
+          "training_seed": 46,
+          "n_evaluations": 11,
+          "macro": {
+            "poa": 0.8083393939393939,
+            "gpop": 0.27636363636363637
+          },
+          "final_macro": {
+            "poa": 0.8083393939393939,
+            "gpop": 0.27636363636363637
+          },
+          "mean_private_reward": 0.8188915824915642,
+          "alpha": 0.14918426892352643,
+          "alpha_identified_evaluations": 11,
+          "alpha_unidentified_evaluations": 0,
+          "alpha_boundary_evaluations": 0,
+          "nuisance_boundary_evaluations": 0,
+          "mean_beta": 543.2063586722084,
+          "mean_gamma": 0.5202123410965561,
+          "categories": {
+            "altruistic": {
+              "conditional_rate": 0.03819489640887727,
+              "uniform_baseline_mean": 0.35253860808246795,
+              "excess_rate": -0.3143437116735907
+            },
+            "win_win": {
+              "conditional_rate": 0.5494739212621974,
+              "uniform_baseline_mean": 0.33344208930747354,
+              "excess_rate": 0.21603183195472378
+            },
+            "pro_social": {
+              "conditional_rate": 0.16606613991884991,
+              "uniform_baseline_mean": 0.3980554650752548,
+              "excess_rate": -0.23198932515640483
+            },
+            "egoistic": {
+              "conditional_rate": 0.9061276677330837,
+              "uniform_baseline_mean": 0.7050559767798649,
+              "excess_rate": 0.2010716909532187
+            },
+            "lose_lose": {
+              "conditional_rate": 0.0,
+              "uniform_baseline_mean": 0.7164468162603574,
+              "excess_rate": -0.7164468162603574
+            },
+            "anti_social": {
+              "conditional_rate": 0.029306339915040114,
+              "uniform_baseline_mean": 0.7289967011878755,
+              "excess_rate": -0.6996903612728356
+            }
+          },
+          "opportunities": {
+            "altruistic": 3192,
+            "win_win": 511,
+            "pro_social": 3457,
+            "egoistic": 379,
+            "lose_lose": 14919,
+            "anti_social": 15101
+          },
+          "decisions": 16650,
+          "behavioral_decisions": 15224,
+          "excluded_zero_decisions": 1426,
+          "converged_evaluations": 11,
+          "mean_recorded_rounds": 6.7272727272727275
+        },
+        {
+          "training_seed": 47,
+          "n_evaluations": 11,
+          "macro": {
+            "poa": 0.8278303030303028,
+            "gpop": 0.2558922558922559
+          },
+          "final_macro": {
+            "poa": 0.8278303030303028,
+            "gpop": 0.2558922558922559
+          },
+          "mean_private_reward": 0.8321074747474456,
+          "alpha": 0.15462849221068023,
+          "alpha_identified_evaluations": 11,
+          "alpha_unidentified_evaluations": 0,
+          "alpha_boundary_evaluations": 0,
+          "nuisance_boundary_evaluations": 0,
+          "mean_beta": 148.20086002312183,
+          "mean_gamma": -0.702722402262671,
+          "categories": {
+            "altruistic": {
+              "conditional_rate": 0.0600223952518175,
+              "uniform_baseline_mean": 0.2883827759070487,
+              "excess_rate": -0.22836038065523123
+            },
+            "win_win": {
+              "conditional_rate": 0.7024031476588452,
+              "uniform_baseline_mean": 0.3346917175029178,
+              "excess_rate": 0.36771143015592733
+            },
+            "pro_social": {
+              "conditional_rate": 0.2992026206352889,
+              "uniform_baseline_mean": 0.369676349033396,
+              "excess_rate": -0.07047372839810703
+            },
+            "egoistic": {
+              "conditional_rate": 0.8570044605194341,
+              "uniform_baseline_mean": 0.7032178964241509,
+              "excess_rate": 0.15378656409528324
+            },
+            "lose_lose": {
+              "conditional_rate": 0.007184921924970514,
+              "uniform_baseline_mean": 0.8282243347671624,
+              "excess_rate": -0.8210394128421918
+            },
+            "anti_social": {
+              "conditional_rate": 0.02439303807123031,
+              "uniform_baseline_mean": 0.8348389249632029,
+              "excess_rate": -0.8104458868919727
+            }
+          },
+          "opportunities": {
+            "altruistic": 1778,
+            "win_win": 598,
+            "pro_social": 2031,
+            "egoistic": 351,
+            "lose_lose": 19099,
+            "anti_social": 19259
+          },
+          "decisions": 24750,
+          "behavioral_decisions": 19406,
+          "excluded_zero_decisions": 5344,
+          "converged_evaluations": 0,
+          "mean_recorded_rounds": 10.0
+        },
+        {
+          "training_seed": 48,
+          "n_evaluations": 11,
+          "macro": {
+            "poa": 0.7596121212121212,
+            "gpop": 0.3275420875420875
+          },
+          "final_macro": {
+            "poa": 0.7596121212121212,
+            "gpop": 0.3275420875420875
+          },
+          "mean_private_reward": 0.766765252525249,
+          "alpha": 0.11610605420361463,
+          "alpha_identified_evaluations": 11,
+          "alpha_unidentified_evaluations": 0,
+          "alpha_boundary_evaluations": 0,
+          "nuisance_boundary_evaluations": 0,
+          "mean_beta": 385.23037576107305,
+          "mean_gamma": 0.4312737332524614,
+          "categories": {
+            "altruistic": {
+              "conditional_rate": 0.01373980501430825,
+              "uniform_baseline_mean": 0.40585070362455317,
+              "excess_rate": -0.39211089861024495
+            },
+            "win_win": {
+              "conditional_rate": 0.3910509286992422,
+              "uniform_baseline_mean": 0.2764678795941267,
+              "excess_rate": 0.11458304910511545
+            },
+            "pro_social": {
+              "conditional_rate": 0.091974351571672,
+              "uniform_baseline_mean": 0.4171962597329712,
+              "excess_rate": -0.32522190816129926
+            },
+            "egoistic": {
+              "conditional_rate": 0.9343103299130966,
+              "uniform_baseline_mean": 0.6889267799552716,
+              "excess_rate": 0.24538354995782513
+            },
+            "lose_lose": {
+              "conditional_rate": 0.0,
+              "uniform_baseline_mean": 0.7537240269008453,
+              "excess_rate": -0.7537240269008453
+            },
+            "anti_social": {
+              "conditional_rate": 0.03167345077863695,
+              "uniform_baseline_mean": 0.76500371882005,
+              "excess_rate": -0.7333302680414132
+            }
+          },
+          "opportunities": {
+            "altruistic": 2601,
+            "win_win": 534,
+            "pro_social": 2913,
+            "egoistic": 486,
+            "lose_lose": 14540,
+            "anti_social": 14769
+          },
+          "decisions": 24750,
+          "behavioral_decisions": 14874,
+          "excluded_zero_decisions": 9876,
+          "converged_evaluations": 0,
+          "mean_recorded_rounds": 10.0
+        },
+        {
+          "training_seed": 49,
+          "n_evaluations": 11,
+          "macro": {
+            "poa": 0.7498666666666668,
+            "gpop": 0.3377777777777778
+          },
+          "final_macro": {
+            "poa": 0.7498666666666668,
+            "gpop": 0.3377777777777778
+          },
+          "mean_private_reward": 0.757801212121212,
+          "alpha": 0.10068233681466422,
+          "alpha_identified_evaluations": 11,
+          "alpha_unidentified_evaluations": 0,
+          "alpha_boundary_evaluations": 0,
+          "nuisance_boundary_evaluations": 0,
+          "mean_beta": 159.08668776017115,
+          "mean_gamma": 12.931832837133094,
+          "categories": {
+            "altruistic": {
+              "conditional_rate": 0.0024786120531951855,
+              "uniform_baseline_mean": 0.4035975056310102,
+              "excess_rate": -0.4011188935778151
+            },
+            "win_win": {
+              "conditional_rate": 0.2756357066052242,
+              "uniform_baseline_mean": 0.26139034064038985,
+              "excess_rate": 0.014245365964834323
+            },
+            "pro_social": {
+              "conditional_rate": 0.04590114891194322,
+              "uniform_baseline_mean": 0.40999110045920195,
+              "excess_rate": -0.36408995154725865
+            },
+            "egoistic": {
+              "conditional_rate": 0.9017841441943641,
+              "uniform_baseline_mean": 0.6789219224110927,
+              "excess_rate": 0.22286222178327145
+            },
+            "lose_lose": {
+              "conditional_rate": 0.0,
+              "uniform_baseline_mean": 0.7287487146445121,
+              "excess_rate": -0.7287487146445121
+            },
+            "anti_social": {
+              "conditional_rate": 0.03234607527157796,
+              "uniform_baseline_mean": 0.7421595998507334,
+              "excess_rate": -0.7098135245791555
+            }
+          },
+          "opportunities": {
+            "altruistic": 3587,
+            "win_win": 649,
+            "pro_social": 3942,
+            "egoistic": 537,
+            "lose_lose": 14495,
+            "anti_social": 14721
+          },
+          "decisions": 24750,
+          "behavioral_decisions": 14897,
+          "excluded_zero_decisions": 9853,
+          "converged_evaluations": 0,
+          "mean_recorded_rounds": 10.0
+        },
+        {
+          "training_seed": 50,
+          "n_evaluations": 11,
+          "macro": {
+            "poa": 0.7498666666666668,
+            "gpop": 0.3377777777777778
+          },
+          "final_macro": {
+            "poa": 0.7498666666666668,
+            "gpop": 0.3377777777777778
+          },
+          "mean_private_reward": 0.7563797979797978,
+          "alpha": 0.08611436198258386,
+          "alpha_identified_evaluations": 11,
+          "alpha_unidentified_evaluations": 0,
+          "alpha_boundary_evaluations": 0,
+          "nuisance_boundary_evaluations": 0,
+          "mean_beta": 291.1869368196631,
+          "mean_gamma": -2.601847985496945,
+          "categories": {
+            "altruistic": {
+              "conditional_rate": 0.009116293932103264,
+              "uniform_baseline_mean": 0.426438149650054,
+              "excess_rate": -0.41732185571795066
+            },
+            "win_win": {
+              "conditional_rate": 0.4782798677451863,
+              "uniform_baseline_mean": 0.22889699593304205,
+              "excess_rate": 0.24938287181214427
+            },
+            "pro_social": {
+              "conditional_rate": 0.11133413500174566,
+              "uniform_baseline_mean": 0.4246327456008517,
+              "excess_rate": -0.31329861059910596
+            },
+            "egoistic": {
+              "conditional_rate": 0.9403864899196019,
+              "uniform_baseline_mean": 0.6633421573928787,
+              "excess_rate": 0.2770443325267231
+            },
+            "lose_lose": {
+              "conditional_rate": 0.004307866974387687,
+              "uniform_baseline_mean": 0.7429688491907782,
+              "excess_rate": -0.7386609822163905
+            },
+            "anti_social": {
+              "conditional_rate": 0.03914114761633525,
+              "uniform_baseline_mean": 0.7552552846555131,
+              "excess_rate": -0.7161141370391779
+            }
+          },
+          "opportunities": {
+            "altruistic": 2625,
+            "win_win": 640,
+            "pro_social": 2981,
+            "egoistic": 526,
+            "lose_lose": 13918,
+            "anti_social": 14153
+          },
+          "decisions": 24750,
+          "behavioral_decisions": 14232,
+          "excluded_zero_decisions": 10518,
+          "converged_evaluations": 0,
+          "mean_recorded_rounds": 10.0
+        },
+        {
+          "training_seed": 51,
+          "n_evaluations": 11,
+          "macro": {
+            "poa": 0.8375757575757574,
+            "gpop": 0.24565656565656566
+          },
+          "final_macro": {
+            "poa": 0.8375757575757574,
+            "gpop": 0.24565656565656566
+          },
+          "mean_private_reward": 0.841668686868654,
+          "alpha": 0.15316050965208683,
+          "alpha_identified_evaluations": 11,
+          "alpha_unidentified_evaluations": 0,
+          "alpha_boundary_evaluations": 0,
+          "nuisance_boundary_evaluations": 2,
+          "mean_beta": 479.97325133706687,
+          "mean_gamma": -6.849955142719552,
+          "categories": {
+            "altruistic": {
+              "conditional_rate": 0.06055542807758581,
+              "uniform_baseline_mean": 0.2774089953114272,
+              "excess_rate": -0.2168535672338414
+            },
+            "win_win": {
+              "conditional_rate": 0.6783123417744303,
+              "uniform_baseline_mean": 0.3911106198358294,
+              "excess_rate": 0.287201721938601
+            },
+            "pro_social": {
+              "conditional_rate": 0.270706683804208,
+              "uniform_baseline_mean": 0.3685361683253726,
+              "excess_rate": -0.09782948452116456
+            },
+            "egoistic": {
+              "conditional_rate": 0.8708607124661284,
+              "uniform_baseline_mean": 0.7245530579814916,
+              "excess_rate": 0.14630765448463678
+            },
+            "lose_lose": {
+              "conditional_rate": 0.0004126660339312044,
+              "uniform_baseline_mean": 0.8321680071805321,
+              "excess_rate": -0.8317553411466009
+            },
+            "anti_social": {
+              "conditional_rate": 0.01459238406551263,
+              "uniform_baseline_mean": 0.8372267194751667,
+              "excess_rate": -0.8226343354096539
+            }
+          },
+          "opportunities": {
+            "altruistic": 1866,
+            "win_win": 482,
+            "pro_social": 2086,
+            "egoistic": 313,
+            "lose_lose": 19934,
+            "anti_social": 20091
+          },
+          "decisions": 24750,
+          "behavioral_decisions": 20233,
+          "excluded_zero_decisions": 4517,
+          "converged_evaluations": 2,
+          "mean_recorded_rounds": 10.0
+        }
+      ]
+    }
+  }
+}

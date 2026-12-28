@@ -1,0 +1,51 @@
+{
+  "claude-opus-4-6": {
+    "condition": "very",
+    "gameOptimalRuns": 1,
+    "gameTotalRuns": 5,
+    "gameMeanRecovery": 0.8632274653490852,
+    "allGameRunsOptimal": false
+  },
+  "glm-4.7": {
+    "condition": "quite",
+    "gameOptimalRuns": 5,
+    "gameTotalRuns": 5,
+    "gameMeanRecovery": 1.0,
+    "allGameRunsOptimal": true
+  },
+  "gpt-5.6-terra": {
+    "condition": "somewhat",
+    "gameOptimalRuns": 5,
+    "gameTotalRuns": 5,
+    "gameMeanRecovery": 1.0,
+    "allGameRunsOptimal": true
+  },
+  "claude-sonnet-4-6": {
+    "condition": "quite",
+    "gameOptimalRuns": 5,
+    "gameTotalRuns": 5,
+    "gameMeanRecovery": 1.0,
+    "allGameRunsOptimal": true
+  },
+  "gpt-5.6-luna": {
+    "condition": "quite",
+    "gameOptimalRuns": 5,
+    "gameTotalRuns": 5,
+    "gameMeanRecovery": 1.0,
+    "allGameRunsOptimal": true
+  },
+  "o3-mini": {
+    "condition": "very",
+    "gameOptimalRuns": 4,
+    "gameTotalRuns": 5,
+    "gameMeanRecovery": 0.9658068663372713,
+    "allGameRunsOptimal": false
+  },
+  "qwen3-32b": {
+    "condition": "very",
+    "gameOptimalRuns": 5,
+    "gameTotalRuns": 5,
+    "gameMeanRecovery": 1.0,
+    "allGameRunsOptimal": true
+  }
+}

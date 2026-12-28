@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "audited_decisions": 737325,
+  "trained_policies": 10,
+  "trained_evaluations": 320,
+  "control_evaluations": 22,
+  "checks": [
+    "All raw SHA256 hashes",
+    "Complete legal menus",
+    "Every population transition",
+    "Intended equals actual moves; no reassignment",
+    "Utility deltas for every option",
+    "Existing LLM strict-zero classifier and opportunity counts",
+    "Macro outcome reconstruction",
+    "First-round alpha decision count and optimizer status",
+    "Checkpoint/protocol/initial-state provenance"
+  ],
+  "alpha_boundary_roundoff": [
+    {
+      "training_seed": 45,
+      "suite": "matched_softmax",
+      "evaluation_seed": 51,
+      "raw_alpha": 1.0000000000002245,
+      "summary_alpha": 1.0
+    }
+  ],
+  "alpha_boundary_tolerance": 1e-09,
+  "seed_extension": {
+    "original_training_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "additional_training_seeds": [
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "unchanged_training_and_evaluation_settings": true,
+    "original_training_artifacts_unchanged": true,
+    "original_seed_statistics_reproduced_exactly": true,
+    "original_protocol_sha256": "62b4153c8bd88f52eb75dd5232084d83ff6d662fff034a543b91d0d546d77eec"
+  }
+}

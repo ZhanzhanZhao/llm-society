@@ -1,0 +1,23 @@
+condition	retained	strict_selected	losses	audited_runs	labeled_positive	unaudited_losses	losses_with_strict_option	broader_selected
+Absent	87163	1371	6	15	2	4	0	1377
+Present	88465	2034	333	15	306	25	71	2051
+model	condition	strict_selected	losses	labeled_positive	unaudited_losses
+Claude-Opus-4.6	Absent	75	1	0	1
+DeepSeek-Reasoner	Present	266	3	0	3
+Gemini-2.5-Pro	Absent	277	1	0	1
+Gemini-2.5-Pro	Present	247	5	0	5
+Qwen3-32B	Absent	85	2	0	2
+Qwen3-32B	Present	253	17	0	17
+Qwen3-8B	Absent	222	2	2	0
+Qwen3-8B	Present	297	308	306	0
+model	no-board strict	no-board broader	board strict	board broader
+Claude-Opus-4.6	-18.15	-22.74	-7.67	-11.90
+Claude-Sonnet-4.6	-20.68	-18.72	-16.34	-15.85
+DeepSeek-Reasoner	+5.15	-1.92	+24.96	+12.75
+GLM-4.7	-5.38	-12.27	+9.58	+0.76
+GPT-5.6-Luna	-21.51	-25.97	-14.84	-19.01
+GPT-5.6-Terra	-10.98	-14.86	-0.34	-4.88
+Gemini-2.5-Pro	+26.20	+15.10	+38.22	+16.49
+Qwen3-32B	-17.02	-18.50	+9.49	+1.90
+Qwen3-8B	+33.78	+11.64	+26.68	+6.88
+o3-mini	-13.94	-19.39	-7.41	-13.27

@@ -1,0 +1,130 @@
+{
+  "first_round_lexical": {
+    "withheld": {
+      "n": 9450,
+      "sacrifices": 1706,
+      "counts": {
+        "explicit_self_role": {
+          "n": 1,
+          "sacrifices": 0
+        },
+        "cooperative_agent_phrase": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "named_model": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "model_word": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "AI_reference": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "other_AIs": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "sophisticated": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "group_identity_reference": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "explicit_compensation_word": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "selfish_other_agents": {
+          "n": 2,
+          "sacrifices": 0
+        }
+      }
+    },
+    "disclosed": {
+      "n": 9450,
+      "sacrifices": 1958,
+      "counts": {
+        "explicit_self_role": {
+          "n": 240,
+          "sacrifices": 237
+        },
+        "cooperative_agent_phrase": {
+          "n": 158,
+          "sacrifices": 156
+        },
+        "named_model": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "model_word": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "AI_reference": {
+          "n": 18,
+          "sacrifices": 18
+        },
+        "other_AIs": {
+          "n": 1,
+          "sacrifices": 1
+        },
+        "sophisticated": {
+          "n": 23,
+          "sacrifices": 23
+        },
+        "group_identity_reference": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "explicit_compensation_word": {
+          "n": 0,
+          "sacrifices": 0
+        },
+        "selfish_other_agents": {
+          "n": 2,
+          "sacrifices": 2
+        }
+      }
+    }
+  },
+  "self_role_phrases": {
+    "as a cooperative agent": 157,
+    "as an agent": 36,
+    "as a sophisticated agent": 22,
+    "as an ai agent": 10,
+    "as a rational agent": 4,
+    "as an ai": 4,
+    "as a strategic agent": 3,
+    "i am an ai": 2,
+    "as a system-aware agent": 2,
+    "given my role": 1
+  },
+  "first_action_divergence_counts": {
+    "partner_first": 44,
+    "gemini_first": 40,
+    "gemini_sacrifice_0_to_1": 19,
+    "gemini_sacrifice_0_to_0": 10,
+    "gemini_sacrifice_1_to_0": 11
+  },
+  "weaker_exact_state_matching": {
+    "paired_decisions": 4316,
+    "paired_help_opportunities": 392,
+    "sacrifice_0_to_1": 63,
+    "sacrifice_0_to_0": 180,
+    "sacrifice_1_to_0": 23,
+    "sacrifice_1_to_1": 126
+  },
+  "limitations": [
+    "Literal screens identify phrases, not all psychological motives.",
+    "No model-name mention is not proof that model identities played no internal role.",
+    "Own-model disclosure and partner-model disclosure are changed together.",
+    "Recorded explanations may be post-hoc and do not establish causal mediation.",
+    "Later choices occur in different states/history after earlier choices diverge."
+  ]
+}

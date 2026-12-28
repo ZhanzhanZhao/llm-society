@@ -1,0 +1,5 @@
+model,jaccard_exact,n_no_bbs,n_with_bbs,n_shared,n_only_no,n_only_with
+gemini-2.5-pro,0.0608,96,96,11,85,85
+glm-4.7,0.0500,139,113,12,127,101
+o3-mini,0.0397,112,150,10,102,140
+qwen3-8b,0.0413,96,232,13,83,219

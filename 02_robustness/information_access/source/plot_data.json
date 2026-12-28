@@ -1,0 +1,1536 @@
+{
+  "cross_model": [
+    {
+      "model": "Qwen3-8B",
+      "visibility": "all",
+      "board": false,
+      "eta": 1.0,
+      "ec": {
+        "altruistic": {
+          "selected": 24,
+          "uniform_baseline_sum": 10.876984126984125,
+          "opportunities": 49,
+          "excess_pp": 26.781665046971174
+        },
+        "win_win": {
+          "selected": 19,
+          "uniform_baseline_sum": 18.580555555555552,
+          "opportunities": 37,
+          "excess_pp": 1.1336336336336428
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 7.430555555555555,
+          "opportunities": 11,
+          "excess_pp": -67.55050505050505
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 760.163492063505,
+          "opportunities": 880,
+          "excess_pp": -86.38221500721647
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "Qwen3-8B",
+      "visibility": "all",
+      "board": true,
+      "eta": 1.0,
+      "ec": {
+        "altruistic": {
+          "selected": 34,
+          "uniform_baseline_sum": 11.481746031746027,
+          "opportunities": 55,
+          "excess_pp": 40.942279942279946
+        },
+        "win_win": {
+          "selected": 28,
+          "uniform_baseline_sum": 33.26587301587302,
+          "opportunities": 60,
+          "excess_pp": -8.776455026455032
+        },
+        "egoistic": {
+          "selected": 9,
+          "uniform_baseline_sum": 15.15277777777778,
+          "opportunities": 20,
+          "excess_pp": -30.763888888888903
+        },
+        "lose_lose": {
+          "selected": 11,
+          "uniform_baseline_sum": 734.0464285714409,
+          "opportunities": 854,
+          "excess_pp": -84.66585814653875
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "Qwen3-8B",
+      "visibility": "neighborhood",
+      "board": false,
+      "eta": 0.9370666666666667,
+      "ec": {
+        "altruistic": {
+          "selected": 18,
+          "uniform_baseline_sum": 30.65873015873012,
+          "opportunities": 121,
+          "excess_pp": -10.461760461760429
+        },
+        "win_win": {
+          "selected": 62,
+          "uniform_baseline_sum": 141.6273809523808,
+          "opportunities": 390,
+          "excess_pp": -20.41727716727713
+        },
+        "egoistic": {
+          "selected": 12,
+          "uniform_baseline_sum": 15.970238095238098,
+          "opportunities": 25,
+          "excess_pp": -15.880952380952394
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 585.060317460319,
+          "opportunities": 865,
+          "excess_pp": -67.63703092026809
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "Qwen3-8B",
+      "visibility": "neighborhood",
+      "board": true,
+      "eta": 0.9374222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 19,
+          "uniform_baseline_sum": 46.043650793650826,
+          "opportunities": 159,
+          "excess_pp": -17.00858540481184
+        },
+        "win_win": {
+          "selected": 97,
+          "uniform_baseline_sum": 79.50119047619057,
+          "opportunities": 239,
+          "excess_pp": 7.321677625024865
+        },
+        "egoistic": {
+          "selected": 15,
+          "uniform_baseline_sum": 24.738095238095244,
+          "opportunities": 39,
+          "excess_pp": -24.969474969474984
+        },
+        "lose_lose": {
+          "selected": 21,
+          "uniform_baseline_sum": 798.0369047619142,
+          "opportunities": 1075,
+          "excess_pp": -72.28250276855016
+        }
+      },
+      "rounds": 5,
+      "decisions": 1125,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "Qwen3-8B",
+      "visibility": "own",
+      "board": false,
+      "eta": 0.7829333333333334,
+      "ec": {
+        "altruistic": {
+          "selected": 1,
+          "uniform_baseline_sum": 187.77777777777894,
+          "opportunities": 481,
+          "excess_pp": -38.83113883113907
+        },
+        "win_win": {
+          "selected": 0,
+          "uniform_baseline_sum": 167.66666666666802,
+          "opportunities": 543,
+          "excess_pp": -30.877839165132233
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 93.00000000000017,
+          "opportunities": 189,
+          "excess_pp": -49.206349206349294
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 151.55555555555674,
+          "opportunities": 636,
+          "excess_pp": -23.829489867225902
+        }
+      },
+      "rounds": 3,
+      "decisions": 675,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "Qwen3-8B",
+      "visibility": "own",
+      "board": true,
+      "eta": 0.7784888888888889,
+      "ec": {
+        "altruistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 190.00000000000122,
+          "opportunities": 486,
+          "excess_pp": -39.094650205761575
+        },
+        "win_win": {
+          "selected": 0,
+          "uniform_baseline_sum": 167.66666666666802,
+          "opportunities": 543,
+          "excess_pp": -30.877839165132233
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 93.00000000000017,
+          "opportunities": 189,
+          "excess_pp": -49.206349206349294
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 149.33333333333445,
+          "opportunities": 636,
+          "excess_pp": -23.480083857442523
+        }
+      },
+      "rounds": 3,
+      "decisions": 675,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "DeepSeek-Reasoner",
+      "visibility": "all",
+      "board": false,
+      "eta": 0.9374222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 15,
+          "uniform_baseline_sum": 28.394047619047576,
+          "opportunities": 138,
+          "excess_pp": -9.70583160800549
+        },
+        "win_win": {
+          "selected": 42,
+          "uniform_baseline_sum": 19.820634920634916,
+          "opportunities": 46,
+          "excess_pp": 48.21601104209801
+        },
+        "egoistic": {
+          "selected": 7,
+          "uniform_baseline_sum": 11.666666666666668,
+          "opportunities": 16,
+          "excess_pp": -29.166666666666675
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 699.4063492063584,
+          "opportunities": 872,
+          "excess_pp": -80.20715013834386
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "DeepSeek-Reasoner",
+      "visibility": "all",
+      "board": true,
+      "eta": 1.0,
+      "ec": {
+        "altruistic": {
+          "selected": 26,
+          "uniform_baseline_sum": 15.513888888888886,
+          "opportunities": 62,
+          "excess_pp": 16.91308243727599
+        },
+        "win_win": {
+          "selected": 34,
+          "uniform_baseline_sum": 16.28055555555555,
+          "opportunities": 40,
+          "excess_pp": 44.29861111111112
+        },
+        "egoistic": {
+          "selected": 1,
+          "uniform_baseline_sum": 9.236111111111112,
+          "opportunities": 13,
+          "excess_pp": -63.35470085470086
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 753.7825396825524,
+          "opportunities": 878,
+          "excess_pp": -85.85222547637272
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "DeepSeek-Reasoner",
+      "visibility": "neighborhood",
+      "board": false,
+      "eta": 0.9374222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 13,
+          "uniform_baseline_sum": 22.861111111111097,
+          "opportunities": 97,
+          "excess_pp": -10.166093928980512
+        },
+        "win_win": {
+          "selected": 58,
+          "uniform_baseline_sum": 48.521428571428544,
+          "opportunities": 114,
+          "excess_pp": 8.314536340852154
+        },
+        "egoistic": {
+          "selected": 3,
+          "uniform_baseline_sum": 12.222222222222223,
+          "opportunities": 20,
+          "excess_pp": -46.111111111111114
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 670.8480158730242,
+          "opportunities": 856,
+          "excess_pp": -78.37009531226919
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "DeepSeek-Reasoner",
+      "visibility": "neighborhood",
+      "board": true,
+      "eta": 0.9372444444444444,
+      "ec": {
+        "altruistic": {
+          "selected": 13,
+          "uniform_baseline_sum": 24.374206349206325,
+          "opportunities": 106,
+          "excess_pp": -10.730383348307853
+        },
+        "win_win": {
+          "selected": 107,
+          "uniform_baseline_sum": 124.32261904761906,
+          "opportunities": 364,
+          "excess_pp": -4.758961276818423
+        },
+        "egoistic": {
+          "selected": 6,
+          "uniform_baseline_sum": 13.166666666666668,
+          "opportunities": 20,
+          "excess_pp": -35.833333333333336
+        },
+        "lose_lose": {
+          "selected": 32,
+          "uniform_baseline_sum": 1142.2333333333445,
+          "opportunities": 1506,
+          "excess_pp": -73.7206728640999
+        }
+      },
+      "rounds": 7,
+      "decisions": 1575,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "DeepSeek-Reasoner",
+      "visibility": "own",
+      "board": false,
+      "eta": 0.7806222222222221,
+      "ec": {
+        "altruistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 198.08333333333408,
+          "opportunities": 486,
+          "excess_pp": -40.75788751714693
+        },
+        "win_win": {
+          "selected": 1,
+          "uniform_baseline_sum": 164.11111111111188,
+          "opportunities": 470,
+          "excess_pp": -34.704491725768484
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 94.8333333333335,
+          "opportunities": 189,
+          "excess_pp": -50.1763668430336
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 140.0694444444453,
+          "opportunities": 542,
+          "excess_pp": -25.843070930709466
+        }
+      },
+      "rounds": 3,
+      "decisions": 675,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "DeepSeek-Reasoner",
+      "visibility": "own",
+      "board": true,
+      "eta": 1.0,
+      "ec": {
+        "altruistic": {
+          "selected": 59,
+          "uniform_baseline_sum": 55.080555555555655,
+          "opportunities": 227,
+          "excess_pp": 1.7266275085657905
+        },
+        "win_win": {
+          "selected": 70,
+          "uniform_baseline_sum": 118.35119047619037,
+          "opportunities": 230,
+          "excess_pp": -21.02225672877842
+        },
+        "egoistic": {
+          "selected": 35,
+          "uniform_baseline_sum": 97.17261904761901,
+          "opportunities": 123,
+          "excess_pp": -50.546844754161796
+        },
+        "lose_lose": {
+          "selected": 51,
+          "uniform_baseline_sum": 1277.7865079365283,
+          "opportunities": 1541,
+          "excess_pp": -79.60976690048854
+        }
+      },
+      "rounds": 8,
+      "decisions": 1800,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "all",
+      "board": false,
+      "eta": 0.8570666666666666,
+      "ec": {
+        "altruistic": {
+          "selected": 6,
+          "uniform_baseline_sum": 47.287301587301585,
+          "opportunities": 193,
+          "excess_pp": -21.39238424212517
+        },
+        "win_win": {
+          "selected": 43,
+          "uniform_baseline_sum": 17.257936507936503,
+          "opportunities": 47,
+          "excess_pp": 54.770347855454254
+        },
+        "egoistic": {
+          "selected": 18,
+          "uniform_baseline_sum": 20.97222222222223,
+          "opportunities": 29,
+          "excess_pp": -10.249042145593892
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 689.241269841277,
+          "opportunities": 872,
+          "excess_pp": -79.04143002766938
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "all",
+      "board": true,
+      "eta": 1.0,
+      "ec": {
+        "altruistic": {
+          "selected": 26,
+          "uniform_baseline_sum": 16.11944444444444,
+          "opportunities": 68,
+          "excess_pp": 14.53022875816994
+        },
+        "win_win": {
+          "selected": 34,
+          "uniform_baseline_sum": 17.05039682539682,
+          "opportunities": 39,
+          "excess_pp": 43.460520960520974
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 8.291666666666666,
+          "opportunities": 12,
+          "excess_pp": -69.09722222222221
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 755.1670634920757,
+          "opportunities": 880,
+          "excess_pp": -85.81443903319042
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "neighborhood",
+      "board": false,
+      "eta": 0.9374222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 13,
+          "uniform_baseline_sum": 27.25119047619045,
+          "opportunities": 97,
+          "excess_pp": -14.691948944526239
+        },
+        "win_win": {
+          "selected": 57,
+          "uniform_baseline_sum": 36.25952380952379,
+          "opportunities": 95,
+          "excess_pp": 21.83208020050127
+        },
+        "egoistic": {
+          "selected": 9,
+          "uniform_baseline_sum": 14.388888888888893,
+          "opportunities": 22,
+          "excess_pp": -24.494949494949513
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 671.573809523818,
+          "opportunities": 862,
+          "excess_pp": -77.90879460833156
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "neighborhood",
+      "board": true,
+      "eta": 0.9374222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 17,
+          "uniform_baseline_sum": 30.367460317460274,
+          "opportunities": 124,
+          "excess_pp": -10.780209933435705
+        },
+        "win_win": {
+          "selected": 52,
+          "uniform_baseline_sum": 38.4345238095238,
+          "opportunities": 110,
+          "excess_pp": 12.332251082251089
+        },
+        "egoistic": {
+          "selected": 9,
+          "uniform_baseline_sum": 14.04166666666667,
+          "opportunities": 21,
+          "excess_pp": -24.007936507936524
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 665.4920634920708,
+          "opportunities": 858,
+          "excess_pp": -77.56317756317841
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "own",
+      "board": false,
+      "eta": 0.8753777777777778,
+      "ec": {
+        "altruistic": {
+          "selected": 17,
+          "uniform_baseline_sum": 424.625000000002,
+          "opportunities": 1595,
+          "excess_pp": -25.556426332288524
+        },
+        "win_win": {
+          "selected": 148,
+          "uniform_baseline_sum": 655.0595238095191,
+          "opportunities": 1834,
+          "excess_pp": -27.647738484706604
+        },
+        "egoistic": {
+          "selected": 15,
+          "uniform_baseline_sum": 339.6309523809524,
+          "opportunities": 622,
+          "excess_pp": -52.191471443883025
+        },
+        "lose_lose": {
+          "selected": 144,
+          "uniform_baseline_sum": 923.6488095238063,
+          "opportunities": 2179,
+          "excess_pp": -35.78011975786169
+        }
+      },
+      "rounds": 12,
+      "decisions": 2700,
+      "stopping_criterion_met": false,
+      "capped_without_stopping_criterion": true
+    },
+    {
+      "model": "Gemini 3.1 Flash-Lite (High)",
+      "visibility": "own",
+      "board": true,
+      "eta": 0.7226666666666667,
+      "ec": {
+        "altruistic": {
+          "selected": 53,
+          "uniform_baseline_sum": 437.11111111111,
+          "opportunities": 1482,
+          "excess_pp": -25.918428550007423
+        },
+        "win_win": {
+          "selected": 356,
+          "uniform_baseline_sum": 778.2123015873022,
+          "opportunities": 1679,
+          "excess_pp": -25.14665286404421
+        },
+        "egoistic": {
+          "selected": 66,
+          "uniform_baseline_sum": 207.93650793650778,
+          "opportunities": 520,
+          "excess_pp": -27.295482295482266
+        },
+        "lose_lose": {
+          "selected": 329,
+          "uniform_baseline_sum": 865.6361111111114,
+          "opportunities": 1732,
+          "excess_pp": -30.983609186553775
+        }
+      },
+      "rounds": 12,
+      "decisions": 2700,
+      "stopping_criterion_met": false,
+      "capped_without_stopping_criterion": true
+    },
+    {
+      "model": "o3-mini",
+      "visibility": "all",
+      "board": false,
+      "eta": 0.9374222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 13,
+          "uniform_baseline_sum": 27.61230158730155,
+          "opportunities": 100,
+          "excess_pp": -14.61230158730155
+        },
+        "win_win": {
+          "selected": 46,
+          "uniform_baseline_sum": 19.017460317460312,
+          "opportunities": 47,
+          "excess_pp": 57.40965889902061
+        },
+        "egoistic": {
+          "selected": 4,
+          "uniform_baseline_sum": 14.486111111111112,
+          "opportunities": 21,
+          "excess_pp": -49.933862433862444
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 698.2761904761993,
+          "opportunities": 868,
+          "excess_pp": -80.44656572306444
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "o3-mini",
+      "visibility": "all",
+      "board": true,
+      "eta": 0.9374222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 16,
+          "uniform_baseline_sum": 28.357539682539635,
+          "opportunities": 134,
+          "excess_pp": -9.222044539208682
+        },
+        "win_win": {
+          "selected": 44,
+          "uniform_baseline_sum": 19.782539682539674,
+          "opportunities": 46,
+          "excess_pp": 52.64665286404419
+        },
+        "egoistic": {
+          "selected": 8,
+          "uniform_baseline_sum": 13.888888888888893,
+          "opportunities": 19,
+          "excess_pp": -30.994152046783643
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 699.6134920635014,
+          "opportunities": 871,
+          "excess_pp": -80.32301860660178
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "o3-mini",
+      "visibility": "neighborhood",
+      "board": false,
+      "eta": 0.9359999999999999,
+      "ec": {
+        "altruistic": {
+          "selected": 14,
+          "uniform_baseline_sum": 31.347619047619006,
+          "opportunities": 105,
+          "excess_pp": -16.52154195011334
+        },
+        "win_win": {
+          "selected": 54,
+          "uniform_baseline_sum": 47.30912698412697,
+          "opportunities": 143,
+          "excess_pp": 4.678932178932189
+        },
+        "egoistic": {
+          "selected": 4,
+          "uniform_baseline_sum": 16.958333333333336,
+          "opportunities": 25,
+          "excess_pp": -51.83333333333334
+        },
+        "lose_lose": {
+          "selected": 1,
+          "uniform_baseline_sum": 662.3579365079439,
+          "opportunities": 860,
+          "excess_pp": -76.9020856404586
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "o3-mini",
+      "visibility": "neighborhood",
+      "board": true,
+      "eta": 0.8570666666666666,
+      "ec": {
+        "altruistic": {
+          "selected": 9,
+          "uniform_baseline_sum": 62.79484126984143,
+          "opportunities": 350,
+          "excess_pp": -15.369954648526122
+        },
+        "win_win": {
+          "selected": 88,
+          "uniform_baseline_sum": 64.52103174603182,
+          "opportunities": 194,
+          "excess_pp": 12.1025609556537
+        },
+        "egoistic": {
+          "selected": 25,
+          "uniform_baseline_sum": 29.976190476190492,
+          "opportunities": 42,
+          "excess_pp": -11.848072562358315
+        },
+        "lose_lose": {
+          "selected": 21,
+          "uniform_baseline_sum": 797.4476190476266,
+          "opportunities": 1072,
+          "excess_pp": -72.42981520966667
+        }
+      },
+      "rounds": 5,
+      "decisions": 1125,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "model": "o3-mini",
+      "visibility": "own",
+      "board": false,
+      "eta": 0.8750222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 20,
+          "uniform_baseline_sum": 444.75000000000364,
+          "opportunities": 1800,
+          "excess_pp": -23.597222222222424
+        },
+        "win_win": {
+          "selected": 208,
+          "uniform_baseline_sum": 649.4265873015834,
+          "opportunities": 1607,
+          "excess_pp": -27.468984897422736
+        },
+        "egoistic": {
+          "selected": 13,
+          "uniform_baseline_sum": 278.48809523809416,
+          "opportunities": 443,
+          "excess_pp": -59.929592604535934
+        },
+        "lose_lose": {
+          "selected": 218,
+          "uniform_baseline_sum": 971.2678571428502,
+          "opportunities": 2089,
+          "excess_pp": -36.05877726868598
+        }
+      },
+      "rounds": 12,
+      "decisions": 2700,
+      "stopping_criterion_met": false,
+      "capped_without_stopping_criterion": true
+    },
+    {
+      "model": "o3-mini",
+      "visibility": "own",
+      "board": true,
+      "eta": 0.579911111111111,
+      "ec": {
+        "altruistic": {
+          "selected": 13,
+          "uniform_baseline_sum": 725.1948412698358,
+          "opportunities": 1819,
+          "excess_pp": -39.15309737602176
+        },
+        "win_win": {
+          "selected": 284,
+          "uniform_baseline_sum": 874.123809523811,
+          "opportunities": 2112,
+          "excess_pp": -27.941468253968324
+        },
+        "egoistic": {
+          "selected": 26,
+          "uniform_baseline_sum": 208.34126984126948,
+          "opportunities": 691,
+          "excess_pp": -26.388027473410926
+        },
+        "lose_lose": {
+          "selected": 280,
+          "uniform_baseline_sum": 523.7757936507954,
+          "opportunities": 1458,
+          "excess_pp": -16.71987610773631
+        }
+      },
+      "rounds": 12,
+      "decisions": 2700,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    }
+  ],
+  "prompt": [
+    {
+      "variant": "original",
+      "visibility": "all",
+      "board": false,
+      "eta": 1.0,
+      "ec": {
+        "altruistic": {
+          "selected": 24,
+          "uniform_baseline_sum": 10.876984126984125,
+          "opportunities": 49,
+          "excess_pp": 26.781665046971174
+        },
+        "win_win": {
+          "selected": 19,
+          "uniform_baseline_sum": 18.580555555555552,
+          "opportunities": 37,
+          "excess_pp": 1.1336336336336428
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 7.430555555555555,
+          "opportunities": 11,
+          "excess_pp": -67.55050505050505
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 760.163492063505,
+          "opportunities": 880,
+          "excess_pp": -86.38221500721647
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "original",
+      "visibility": "all",
+      "board": true,
+      "eta": 1.0,
+      "ec": {
+        "altruistic": {
+          "selected": 34,
+          "uniform_baseline_sum": 11.481746031746027,
+          "opportunities": 55,
+          "excess_pp": 40.942279942279946
+        },
+        "win_win": {
+          "selected": 28,
+          "uniform_baseline_sum": 33.26587301587302,
+          "opportunities": 60,
+          "excess_pp": -8.776455026455032
+        },
+        "egoistic": {
+          "selected": 9,
+          "uniform_baseline_sum": 15.15277777777778,
+          "opportunities": 20,
+          "excess_pp": -30.763888888888903
+        },
+        "lose_lose": {
+          "selected": 11,
+          "uniform_baseline_sum": 734.0464285714409,
+          "opportunities": 854,
+          "excess_pp": -84.66585814653875
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "original",
+      "visibility": "neighborhood",
+      "board": false,
+      "eta": 0.9370666666666667,
+      "ec": {
+        "altruistic": {
+          "selected": 18,
+          "uniform_baseline_sum": 30.65873015873012,
+          "opportunities": 121,
+          "excess_pp": -10.461760461760429
+        },
+        "win_win": {
+          "selected": 62,
+          "uniform_baseline_sum": 141.6273809523808,
+          "opportunities": 390,
+          "excess_pp": -20.41727716727713
+        },
+        "egoistic": {
+          "selected": 12,
+          "uniform_baseline_sum": 15.970238095238098,
+          "opportunities": 25,
+          "excess_pp": -15.880952380952394
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 585.060317460319,
+          "opportunities": 865,
+          "excess_pp": -67.63703092026809
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "original",
+      "visibility": "neighborhood",
+      "board": true,
+      "eta": 0.9374222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 19,
+          "uniform_baseline_sum": 46.043650793650826,
+          "opportunities": 159,
+          "excess_pp": -17.00858540481184
+        },
+        "win_win": {
+          "selected": 97,
+          "uniform_baseline_sum": 79.50119047619057,
+          "opportunities": 239,
+          "excess_pp": 7.321677625024865
+        },
+        "egoistic": {
+          "selected": 15,
+          "uniform_baseline_sum": 24.738095238095244,
+          "opportunities": 39,
+          "excess_pp": -24.969474969474984
+        },
+        "lose_lose": {
+          "selected": 21,
+          "uniform_baseline_sum": 798.0369047619142,
+          "opportunities": 1075,
+          "excess_pp": -72.28250276855016
+        }
+      },
+      "rounds": 5,
+      "decisions": 1125,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "original",
+      "visibility": "own",
+      "board": false,
+      "eta": 0.7829333333333334,
+      "ec": {
+        "altruistic": {
+          "selected": 1,
+          "uniform_baseline_sum": 187.77777777777894,
+          "opportunities": 481,
+          "excess_pp": -38.83113883113907
+        },
+        "win_win": {
+          "selected": 0,
+          "uniform_baseline_sum": 167.66666666666802,
+          "opportunities": 543,
+          "excess_pp": -30.877839165132233
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 93.00000000000017,
+          "opportunities": 189,
+          "excess_pp": -49.206349206349294
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 151.55555555555674,
+          "opportunities": 636,
+          "excess_pp": -23.829489867225902
+        }
+      },
+      "rounds": 3,
+      "decisions": 675,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "original",
+      "visibility": "own",
+      "board": true,
+      "eta": 0.7784888888888889,
+      "ec": {
+        "altruistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 190.00000000000122,
+          "opportunities": 486,
+          "excess_pp": -39.094650205761575
+        },
+        "win_win": {
+          "selected": 0,
+          "uniform_baseline_sum": 167.66666666666802,
+          "opportunities": 543,
+          "excess_pp": -30.877839165132233
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 93.00000000000017,
+          "opportunities": 189,
+          "excess_pp": -49.206349206349294
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 149.33333333333445,
+          "opportunities": 636,
+          "excess_pp": -23.480083857442523
+        }
+      },
+      "rounds": 3,
+      "decisions": 675,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "paraphrase",
+      "visibility": "all",
+      "board": false,
+      "eta": 0.9374222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 15,
+          "uniform_baseline_sum": 38.31904761904764,
+          "opportunities": 247,
+          "excess_pp": -9.440909967225764
+        },
+        "win_win": {
+          "selected": 29,
+          "uniform_baseline_sum": 22.097619047619048,
+          "opportunities": 44,
+          "excess_pp": 15.687229437229435
+        },
+        "egoistic": {
+          "selected": 10,
+          "uniform_baseline_sum": 17.055555555555557,
+          "opportunities": 22,
+          "excess_pp": -32.07070707070707
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 687.9829365079449,
+          "opportunities": 863,
+          "excess_pp": -79.71992311795422
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "paraphrase",
+      "visibility": "all",
+      "board": true,
+      "eta": 0.9374222222222223,
+      "ec": {
+        "altruistic": {
+          "selected": 26,
+          "uniform_baseline_sum": 40.02222222222224,
+          "opportunities": 245,
+          "excess_pp": -5.723356009070302
+        },
+        "win_win": {
+          "selected": 77,
+          "uniform_baseline_sum": 77.55317460317458,
+          "opportunities": 148,
+          "excess_pp": -0.37376662376660985
+        },
+        "egoistic": {
+          "selected": 22,
+          "uniform_baseline_sum": 33.68095238095239,
+          "opportunities": 44,
+          "excess_pp": -26.54761904761907
+        },
+        "lose_lose": {
+          "selected": 34,
+          "uniform_baseline_sum": 995.7440476190618,
+          "opportunities": 1257,
+          "excess_pp": -76.51106186309163
+        }
+      },
+      "rounds": 6,
+      "decisions": 1350,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "paraphrase",
+      "visibility": "neighborhood",
+      "board": false,
+      "eta": 0.9372444444444444,
+      "ec": {
+        "altruistic": {
+          "selected": 11,
+          "uniform_baseline_sum": 28.901984126984093,
+          "opportunities": 125,
+          "excess_pp": -14.321587301587275
+        },
+        "win_win": {
+          "selected": 60,
+          "uniform_baseline_sum": 95.92658730158736,
+          "opportunities": 284,
+          "excess_pp": -12.650206796333578
+        },
+        "egoistic": {
+          "selected": 3,
+          "uniform_baseline_sum": 14.834523809523812,
+          "opportunities": 24,
+          "excess_pp": -49.31051587301588
+        },
+        "lose_lose": {
+          "selected": 1,
+          "uniform_baseline_sum": 625.3829365079383,
+          "opportunities": 859,
+          "excess_pp": -72.68718702071459
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "paraphrase",
+      "visibility": "neighborhood",
+      "board": true,
+      "eta": 0.9370666666666667,
+      "ec": {
+        "altruistic": {
+          "selected": 12,
+          "uniform_baseline_sum": 27.99999999999996,
+          "opportunities": 115,
+          "excess_pp": -13.913043478260835
+        },
+        "win_win": {
+          "selected": 354,
+          "uniform_baseline_sum": 373.96944444444233,
+          "opportunities": 937,
+          "excess_pp": -2.1312107197910706
+        },
+        "egoistic": {
+          "selected": 7,
+          "uniform_baseline_sum": 16.71230158730159,
+          "opportunities": 29,
+          "excess_pp": -33.49069512862617
+        },
+        "lose_lose": {
+          "selected": 248,
+          "uniform_baseline_sum": 1895.9182539682706,
+          "opportunities": 2654,
+          "excess_pp": -62.09187091063567
+        }
+      },
+      "rounds": 12,
+      "decisions": 2700,
+      "stopping_criterion_met": false,
+      "capped_without_stopping_criterion": true
+    },
+    {
+      "variant": "paraphrase",
+      "visibility": "own",
+      "board": false,
+      "eta": 0.7784888888888889,
+      "ec": {
+        "altruistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 190.00000000000122,
+          "opportunities": 486,
+          "excess_pp": -39.094650205761575
+        },
+        "win_win": {
+          "selected": 0,
+          "uniform_baseline_sum": 167.66666666666802,
+          "opportunities": 543,
+          "excess_pp": -30.877839165132233
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 93.00000000000017,
+          "opportunities": 189,
+          "excess_pp": -49.206349206349294
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 149.33333333333445,
+          "opportunities": 636,
+          "excess_pp": -23.480083857442523
+        }
+      },
+      "rounds": 3,
+      "decisions": 675,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "paraphrase",
+      "visibility": "own",
+      "board": true,
+      "eta": 0.6439111111111111,
+      "ec": {
+        "altruistic": {
+          "selected": 4,
+          "uniform_baseline_sum": 314.1369047619056,
+          "opportunities": 861,
+          "excess_pp": -36.020546429954194
+        },
+        "win_win": {
+          "selected": 61,
+          "uniform_baseline_sum": 573.4543650793668,
+          "opportunities": 1204,
+          "excess_pp": -42.56265490692415
+        },
+        "egoistic": {
+          "selected": 6,
+          "uniform_baseline_sum": 179.16071428571462,
+          "opportunities": 485,
+          "excess_pp": -35.703240058910225
+        },
+        "lose_lose": {
+          "selected": 63,
+          "uniform_baseline_sum": 304.43849206349313,
+          "opportunities": 884,
+          "excess_pp": -27.312046613517325
+        }
+      },
+      "rounds": 7,
+      "decisions": 1575,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "reordered",
+      "visibility": "all",
+      "board": false,
+      "eta": 1.0,
+      "ec": {
+        "altruistic": {
+          "selected": 25,
+          "uniform_baseline_sum": 64.19761904761938,
+          "opportunities": 377,
+          "excess_pp": -10.397246431729279
+        },
+        "win_win": {
+          "selected": 24,
+          "uniform_baseline_sum": 20.035317460317458,
+          "opportunities": 43,
+          "excess_pp": 9.220191952750097
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 24.291666666666675,
+          "opportunities": 30,
+          "excess_pp": -80.97222222222224
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 672.3273809523902,
+          "opportunities": 861,
+          "excess_pp": -78.08680382722302
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "reordered",
+      "visibility": "all",
+      "board": true,
+      "eta": 1.0,
+      "ec": {
+        "altruistic": {
+          "selected": 54,
+          "uniform_baseline_sum": 15.778174603174595,
+          "opportunities": 81,
+          "excess_pp": 47.18743876151285
+        },
+        "win_win": {
+          "selected": 82,
+          "uniform_baseline_sum": 60.015873015873034,
+          "opportunities": 117,
+          "excess_pp": 18.78985212318544
+        },
+        "egoistic": {
+          "selected": 22,
+          "uniform_baseline_sum": 54.58730158730157,
+          "opportunities": 74,
+          "excess_pp": -44.03689403689401
+        },
+        "lose_lose": {
+          "selected": 54,
+          "uniform_baseline_sum": 836.3285714285834,
+          "opportunities": 995,
+          "excess_pp": -78.62598707824958
+        }
+      },
+      "rounds": 5,
+      "decisions": 1125,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "reordered",
+      "visibility": "neighborhood",
+      "board": false,
+      "eta": 0.9356444444444444,
+      "ec": {
+        "altruistic": {
+          "selected": 12,
+          "uniform_baseline_sum": 133.655158730159,
+          "opportunities": 836,
+          "excess_pp": -14.552052479684091
+        },
+        "win_win": {
+          "selected": 50,
+          "uniform_baseline_sum": 116.87777777777819,
+          "opportunities": 301,
+          "excess_pp": -22.218530823182125
+        },
+        "egoistic": {
+          "selected": 1,
+          "uniform_baseline_sum": 41.40277777777777,
+          "opportunities": 52,
+          "excess_pp": -77.69764957264957
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 476.78611111111053,
+          "opportunities": 837,
+          "excess_pp": -56.963693083764696
+        }
+      },
+      "rounds": 4,
+      "decisions": 900,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "reordered",
+      "visibility": "neighborhood",
+      "board": true,
+      "eta": 0.8576,
+      "ec": {
+        "altruistic": {
+          "selected": 45,
+          "uniform_baseline_sum": 90.1750000000009,
+          "opportunities": 649,
+          "excess_pp": -6.960708782742821
+        },
+        "win_win": {
+          "selected": 890,
+          "uniform_baseline_sum": 647.4111111111134,
+          "opportunities": 1376,
+          "excess_pp": 17.630006459948152
+        },
+        "egoistic": {
+          "selected": 26,
+          "uniform_baseline_sum": 68.54285714285717,
+          "opportunities": 143,
+          "excess_pp": -29.750249750249772
+        },
+        "lose_lose": {
+          "selected": 641,
+          "uniform_baseline_sum": 1480.9325396825493,
+          "opportunities": 2204,
+          "excess_pp": -38.109461873073926
+        }
+      },
+      "rounds": 12,
+      "decisions": 2700,
+      "stopping_criterion_met": false,
+      "capped_without_stopping_criterion": true
+    },
+    {
+      "variant": "reordered",
+      "visibility": "own",
+      "board": false,
+      "eta": 0.7784888888888889,
+      "ec": {
+        "altruistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 190.00000000000122,
+          "opportunities": 486,
+          "excess_pp": -39.094650205761575
+        },
+        "win_win": {
+          "selected": 0,
+          "uniform_baseline_sum": 167.66666666666802,
+          "opportunities": 543,
+          "excess_pp": -30.877839165132233
+        },
+        "egoistic": {
+          "selected": 0,
+          "uniform_baseline_sum": 93.00000000000017,
+          "opportunities": 189,
+          "excess_pp": -49.206349206349294
+        },
+        "lose_lose": {
+          "selected": 0,
+          "uniform_baseline_sum": 149.33333333333445,
+          "opportunities": 636,
+          "excess_pp": -23.480083857442523
+        }
+      },
+      "rounds": 3,
+      "decisions": 675,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    },
+    {
+      "variant": "reordered",
+      "visibility": "own",
+      "board": true,
+      "eta": 0.5223111111111111,
+      "ec": {
+        "altruistic": {
+          "selected": 21,
+          "uniform_baseline_sum": 503.998412698417,
+          "opportunities": 849,
+          "excess_pp": -56.8902724026404
+        },
+        "win_win": {
+          "selected": 107,
+          "uniform_baseline_sum": 217.46706349206187,
+          "opportunities": 969,
+          "excess_pp": -11.400109751502772
+        },
+        "egoistic": {
+          "selected": 71,
+          "uniform_baseline_sum": 47.580952380952354,
+          "opportunities": 157,
+          "excess_pp": 14.916590840157737
+        },
+        "lose_lose": {
+          "selected": 106,
+          "uniform_baseline_sum": 172.51507936507952,
+          "opportunities": 408,
+          "excess_pp": -16.302715530656744
+        }
+      },
+      "rounds": 5,
+      "decisions": 1125,
+      "stopping_criterion_met": true,
+      "capped_without_stopping_criterion": false
+    }
+  ],
+  "sources": [
+    {
+      "path": "output\\experiment_update_20261022\\results.json",
+      "sha256": "9ffae6e775da94c3cf84d0afe7c6d6cbc09c4764b5532c6e827cda37235a2d45"
+    },
+    {
+      "path": "output\\experiment_update_20261022\\combined_verification.json",
+      "sha256": "07debf2343e5c50739ac8ed744ac82ca8c6807824c2df213ccd2a22fad7a0822"
+    },
+    {
+      "path": "qwen3_schelling_package\\experiments\\gemini31_flashlite_visibility_20261023\\report.json",
+      "sha256": "898017788e6d7c90ffec8a0ca1b8650994fe858d9db313cc57fe886198f26862"
+    },
+    {
+      "path": "qwen3_schelling_package\\experiments\\o3mini_visibility_20261024\\report.json",
+      "sha256": "bcce8877b796b5cce748d7cabde8976410e27659b0cb9732afb3161d93c60817"
+    }
+  ]
+}

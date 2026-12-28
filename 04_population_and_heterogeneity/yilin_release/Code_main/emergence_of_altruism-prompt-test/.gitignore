@@ -1,0 +1,12 @@
+Experiments_*
+.vscode/
+__pycache__/
+
+# Packed experiment dumps (see prompt_groups.zip)
+prompt_groups.zip
+/deception/
+/original/
+/explicit/
+/neutral/
+/truthful/
+.env

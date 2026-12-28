@@ -1,0 +1,74 @@
+[
+  {
+    "model": "gemini-2.5-pro",
+    "condition": "no_bbs",
+    "Personal_Utility": 1,
+    "Risk_Avoidance": 1,
+    "Collective_Welfare": 1,
+    "Social_Conformity": 0,
+    "Public_Coordination": 0
+  },
+  {
+    "model": "glm-4.7",
+    "condition": "no_bbs",
+    "Personal_Utility": 1,
+    "Risk_Avoidance": 1,
+    "Collective_Welfare": 1,
+    "Social_Conformity": 1,
+    "Public_Coordination": 1
+  },
+  {
+    "model": "o3-mini",
+    "condition": "no_bbs",
+    "Personal_Utility": 1,
+    "Risk_Avoidance": 1,
+    "Collective_Welfare": 1,
+    "Social_Conformity": 1,
+    "Public_Coordination": 0
+  },
+  {
+    "model": "qwen3-8b",
+    "condition": "no_bbs",
+    "Personal_Utility": 1,
+    "Risk_Avoidance": 1,
+    "Collective_Welfare": 1,
+    "Social_Conformity": 1,
+    "Public_Coordination": 0
+  },
+  {
+    "model": "gemini-2.5-pro",
+    "condition": "with_bbs",
+    "Personal_Utility": 1,
+    "Risk_Avoidance": 1,
+    "Collective_Welfare": 1,
+    "Social_Conformity": 1,
+    "Public_Coordination": 1
+  },
+  {
+    "model": "glm-4.7",
+    "condition": "with_bbs",
+    "Personal_Utility": 1,
+    "Risk_Avoidance": 1,
+    "Collective_Welfare": 1,
+    "Social_Conformity": 1,
+    "Public_Coordination": 1
+  },
+  {
+    "model": "o3-mini",
+    "condition": "with_bbs",
+    "Personal_Utility": 1,
+    "Risk_Avoidance": 1,
+    "Collective_Welfare": 1,
+    "Social_Conformity": 1,
+    "Public_Coordination": 1
+  },
+  {
+    "model": "qwen3-8b",
+    "condition": "with_bbs",
+    "Personal_Utility": 1,
+    "Risk_Avoidance": 1,
+    "Collective_Welfare": 1,
+    "Social_Conformity": 1,
+    "Public_Coordination": 1
+  }
+]

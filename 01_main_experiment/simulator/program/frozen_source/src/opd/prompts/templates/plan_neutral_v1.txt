@@ -1,0 +1,17 @@
+## Validated Current Observation
+
+The exact directly observed Block information remains as provided above.
+
+The exact collective reward history also remains as provided above. Treat its numerical values as directly observed information and do not replace them with the summary below.
+
+Observation summary:
+{{OBSERVATION_SUMMARY}}
+
+Collective reward history summary:
+{{COLLECTIVE_REWARD_HISTORY_SUMMARY}}
+
+## Planning Task
+
+Based only on the current observation, briefly state how you are approaching the current decision.
+
+Do not make the final choice yet. Return only a JSON object matching the required schema.

@@ -1,0 +1,9 @@
+{
+  "matched_pairs": 17124,
+  "model_seed_runs": 100,
+  "alpha_fits": 200,
+  "all_fits_identified_and_optimization_verified": true,
+  "both_sides_same_pair_samples": true,
+  "duplicates": 0,
+  "new_API_calls": 0
+}

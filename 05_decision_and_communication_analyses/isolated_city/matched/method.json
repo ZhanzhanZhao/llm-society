@@ -1,0 +1,54 @@
+{
+  "source": "GSD1 native full corpus: historical104+supplement96 runs; no reasoning/convergence/optimal-state filtering applied",
+  "conditions": "no_bbs ONLY",
+  "round": "first recorded round step0 ONLY",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "models": [
+    "deepseek-reasoner",
+    "gemini-2.5-pro",
+    "qwen3-8b",
+    "qwen3-32b",
+    "o3-mini",
+    "glm-4.7",
+    "claude-sonnet-4-6",
+    "gpt-5.6-luna",
+    "gpt-5.6-terra",
+    "claude-opus-4-6"
+  ],
+  "scene_match": "Exact SHA256 of labelled pre-decision population map and origin block, identical to static catalogue; same model static output required",
+  "matched_pair_count": 17124,
+  "missing_status_policy": "Exclude absent scenes and nonvalid static responses from BOTH isolated and dynamic fit/helping samples; not zero",
+  "alpha_model": "softmax(beta*(delta_self+alpha*delta_others)+gamma*is_stay)",
+  "alpha_bounds": [
+    0,
+    1
+  ],
+  "beta_bounds": [
+    0,
+    10000
+  ],
+  "gamma_bounds": [
+    -30,
+    30
+  ],
+  "fit_menu": "All original feasible destinations, zero-change options and stay. No costly-helping restriction for alpha. Same events on both sides.",
+  "alpha_estimator": "Original approved fit_pooled_alpha.estimate(profile=False); three starts and convex cross-check; unidentifiable alpha excluded on BOTH sides for run mean",
+  "aggregation": "unweighted arithmetic mean across seed-specific estimates, not pooled decisions and not random ten groups",
+  "costly_helping": "delta_self<-1e-9 AND delta_system>1e-9 relative to stay; conditional on at least one such feasible destination. Stay/non-helping choice is nonselection",
+  "helping_aggregation": "For each seed percentage with its opportunity denominator, then equal-weight seed mean; skip zero-denominator runs on both sides",
+  "new_API_calls": 0,
+  "static_reuse": "Identical state occurring several times maps to same saved isolated answer; occurrences retained as dynamic decisions, not independent new isolated replications",
+  "strict_costly_legacy_check": "Qwen3-32B seed42 conditional denominator181, isolated9/181=4.9724%, dynamic4/181=2.2099%; reproduces pasted legacy 4.97/2.21",
+  "optimizer_repair_note": "o3-mini seed46 dynamic L-BFGS returned ABNORMAL despite zero convex objective gap; independently refit with two converged SLSQP convex starts, same NLL, restoring its paired run. Other boundary diagnostics retained."
+}

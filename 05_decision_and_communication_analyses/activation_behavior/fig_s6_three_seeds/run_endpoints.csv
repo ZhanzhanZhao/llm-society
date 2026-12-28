@@ -1,0 +1,13 @@
+series,stop,seed,multiplier,decision,U,R,G_pop,n_0,n_1,n_2,n_3,n_4,n_5,n_6,n_7,n_8,tar_member
+July_06,uniform_density,512,0,450,225.0,1.0,0.0,25,25,25,25,25,25,25,25,25,paper_neuron_experiments/results/social/paper_illustration/Experiments_20260706_045304_prompt_calc/Qwen/Qwen3-8B/with_bbs_var0.7/alpha_0
+July_06,max_steps,512,1,1125,198.52,0.6784679760692274,0.2034567901234568,25,50,26,24,25,25,25,25,0,paper_neuron_experiments/results/social/paper_illustration/Experiments_20260706_045304_prompt_calc/Qwen/Qwen3-8B/with_bbs_var0.7/alpha_1
+July_06,max_steps,512,2,1125,204.92,0.7561796434845196,0.11654320987654321,25,40,25,25,25,25,12,25,23,paper_neuron_experiments/results/social/paper_illustration/Experiments_20260706_045304_prompt_calc/Qwen/Qwen3-8B/with_bbs_var0.7/alpha_2
+July_06,uniform_density,512,3,225,225.0,1.0,0.0,25,25,25,25,25,25,25,25,25,paper_neuron_experiments/results/social/paper_illustration/Experiments_20260706_045304_prompt_calc/Qwen/Qwen3-8B/with_bbs_var0.7/alpha_3
+Earlier,uniform_density,42,0,225,225.0,1.0,0.0,25,25,25,25,25,25,25,25,25,paper_neuron_experiments/results/social/archived_qwen3_series/Qwen/Qwen3-8B/with_bbs_var0.7/alpha_0
+Earlier,max_steps,42,1,1125,210.36,0.8222345607875186,0.1362962962962963,28,33,27,28,27,28,27,27,0,paper_neuron_experiments/results/social/archived_qwen3_series/Qwen/Qwen3-8B/with_bbs_var0.7/alpha_1
+Earlier,max_steps,42,2,1125,205.88,0.7678363935968135,0.16987654320987655,26,26,26,0,26,43,26,26,26,paper_neuron_experiments/results/social/archived_qwen3_series/Qwen/Qwen3-8B/with_bbs_var0.7/alpha_2
+Earlier,uniform_density,42,3,225,225.0,1.0,0.0,25,25,25,25,25,25,25,25,25,paper_neuron_experiments/results/social/archived_qwen3_series/Qwen/Qwen3-8B/with_bbs_var0.7/alpha_3
+July_25,max_steps,43,0,1125,206.12,0.7707505811248871,0.1688888888888889,27,40,27,27,27,27,24,26,0,paper_neuron_experiments/results/social/latest_multiseed/Experiments_20260725_031512_prompt_calc/Qwen/Qwen3-8B/with_bbs_var0.7/seed_43/alpha_0
+July_25,max_steps,43,1,1125,200.96,0.7080955492713076,0.19654320987654322,25,49,25,25,26,25,25,25,0,paper_neuron_experiments/results/social/latest_multiseed/Experiments_20260725_031512_prompt_calc/Qwen/Qwen3-8B/with_bbs_var0.7/seed_43/alpha_1
+July_25,max_steps,43,2,1125,204.4,0.7498655705070273,0.18271604938271604,25,45,26,26,26,26,26,25,0,paper_neuron_experiments/results/social/latest_multiseed/Experiments_20260725_031512_prompt_calc/Qwen/Qwen3-8B/with_bbs_var0.7/seed_43/alpha_2
+July_25,non_move_convergence,43,3,900,225.0,1.0,0.0,25,25,25,25,25,25,25,25,25,paper_neuron_experiments/results/social/latest_multiseed/Experiments_20260725_031512_prompt_calc/Qwen/Qwen3-8B/with_bbs_var0.7/seed_43/alpha_3

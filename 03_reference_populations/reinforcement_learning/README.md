@@ -1,0 +1,13 @@
+# Private-reward reinforcement learning
+
+Supplementary Methods S1.2 and the MARL row in Table S2 use sequential parameter-sharing Double DQN. Ten independently trained policies (seeds 42–51) each trained for 4,096 episodes. Each was tested from the same initial city under eleven turn-order seeds (42–52). The published mean and sample SD refer to the ten policy averages.
+
+From this directory run `python3 verify_reference.py`. It uses the Python standard library to check the 110 primary trajectory files against their saved SHA-256 digests and reconstruct recovery and fitted α from the case metrics. The simulations' endpoint normalized total utility and the paper's recovery ratio are different quantities. The verification converts the former to the latter using the paper's selfish reference.
+
+Under `Code_modification/marl_benchmark/`, `protocol.json` describes the experiment, `core.py` defines the environment and network, `train.py` and `evaluate.py` implement training and evaluation, and `analyze.py` builds the reports. The original directory layout allows the analysis to import the fitted-choice and behavioral measurement routines in adjacent folders. Install the scientific dependencies before running `python test_benchmark.py` in that directory. The artifact also includes the fixed initial evaluation states, fitted policies, training histories, compressed trajectories, case metrics and control evaluations. `benchmark_results.json` is the original result summary. The archived five-seed subset supports the source analysis's consistency checks and overlaps with the final ten policies.
+
+Full training requires PyTorch. The portable verification reads saved evaluations and can be run without retraining, API keys, or a GPU.
+
+The distribution copy of the report script compares floating-point macro results with absolute tolerance 10⁻¹² and block populations exactly. This permits machine-level differences in NumPy dot products. It also accepts older Matplotlib versions. Across the packed cases, the largest endpoint difference from recomputing total utility on this machine was below 6 × 10⁻¹⁴. The earlier simultaneous protocol and its archived result are in [earlier_simultaneous_benchmark](earlier_simultaneous_benchmark/).
+
+To reproduce the full offline RL report, copy the entire reinforcement-learning component to a scratch directory and run `python analyze.py` inside that copy’s `Code_modification/marl_benchmark/`. This rebuilds reports and figures in place. In verification, all 737,325 logged decisions in 320 trained-policy evaluations and 22 controls passed the trajectory audit. Recomputed suite summaries agreed with the saved values within 3 × 10⁻¹⁷.

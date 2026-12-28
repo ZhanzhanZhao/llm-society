@@ -1,0 +1,110 @@
+[
+  {
+    "episodes": 0,
+    "transitions": 0,
+    "learner_updates": 0,
+    "mean_training_loss": null,
+    "validation_mean_private_reward": 0.6900955616616541,
+    "validation_final_poa": 0.6843,
+    "validation_final_gpop": 0.3844444444444444,
+    "elapsed_seconds": 2.2683782499516383,
+    "best_episode": null,
+    "best_validation_mean_private_reward": null
+  },
+  {
+    "episodes": 512,
+    "transitions": 1152000,
+    "learner_updates": 8872,
+    "mean_training_loss": 0.001708809284505819,
+    "validation_mean_private_reward": 0.6993366744965315,
+    "validation_final_poa": 0.6936666666666667,
+    "validation_final_gpop": 0.37777777777777777,
+    "elapsed_seconds": 67.83867987501435,
+    "best_episode": 512,
+    "best_validation_mean_private_reward": 0.6993366744965315
+  },
+  {
+    "episodes": 1024,
+    "transitions": 2304000,
+    "learner_updates": 17872,
+    "mean_training_loss": 0.0009114811882674176,
+    "validation_mean_private_reward": 0.6993477856102917,
+    "validation_final_poa": 0.6936666666666667,
+    "validation_final_gpop": 0.37777777777777777,
+    "elapsed_seconds": 142.3482003749814,
+    "best_episode": 1024,
+    "best_validation_mean_private_reward": 0.6993477856102917
+  },
+  {
+    "episodes": 1536,
+    "transitions": 3456000,
+    "learner_updates": 26872,
+    "mean_training_loss": 0.004228107624519099,
+    "validation_mean_private_reward": 0.7499516743040747,
+    "validation_final_poa": 0.7459,
+    "validation_final_gpop": 0.32925925925925925,
+    "elapsed_seconds": 223.45107399998233,
+    "best_episode": 1536,
+    "best_validation_mean_private_reward": 0.7499516743040747
+  },
+  {
+    "episodes": 2048,
+    "transitions": 4608000,
+    "learner_updates": 35872,
+    "mean_training_loss": 0.004347934483382334,
+    "validation_mean_private_reward": 0.7656722287568781,
+    "validation_final_poa": 0.7619666666666667,
+    "validation_final_gpop": 0.3155555555555556,
+    "elapsed_seconds": 324.08972420799546,
+    "best_episode": 2048,
+    "best_validation_mean_private_reward": 0.7656722287568781
+  },
+  {
+    "episodes": 2560,
+    "transitions": 5760000,
+    "learner_updates": 44872,
+    "mean_training_loss": 0.002063381189127136,
+    "validation_mean_private_reward": 0.792210558001366,
+    "validation_final_poa": 0.7900666666666666,
+    "validation_final_gpop": 0.29555555555555557,
+    "elapsed_seconds": 442.5354832910234,
+    "best_episode": 2560,
+    "best_validation_mean_private_reward": 0.792210558001366
+  },
+  {
+    "episodes": 3072,
+    "transitions": 6912000,
+    "learner_updates": 53872,
+    "mean_training_loss": 0.002148497622504591,
+    "validation_mean_private_reward": 0.7838522260809938,
+    "validation_final_poa": 0.7807,
+    "validation_final_gpop": 0.3022222222222223,
+    "elapsed_seconds": 557.6446574160364,
+    "best_episode": 2560,
+    "best_validation_mean_private_reward": 0.792210558001366
+  },
+  {
+    "episodes": 3584,
+    "transitions": 8064000,
+    "learner_updates": 62872,
+    "mean_training_loss": 0.00248438496531647,
+    "validation_mean_private_reward": 0.7838477815538645,
+    "validation_final_poa": 0.7807,
+    "validation_final_gpop": 0.3022222222222223,
+    "elapsed_seconds": 665.0517912909854,
+    "best_episode": 2560,
+    "best_validation_mean_private_reward": 0.792210558001366
+  },
+  {
+    "episodes": 4096,
+    "transitions": 9216000,
+    "learner_updates": 71872,
+    "mean_training_loss": 0.003682836610038066,
+    "validation_mean_private_reward": 0.7903911156050033,
+    "validation_final_poa": 0.7874,
+    "validation_final_gpop": 0.2951851851851852,
+    "elapsed_seconds": 753.1378845410654,
+    "best_episode": 2560,
+    "best_validation_mean_private_reward": 0.792210558001366
+  }
+]

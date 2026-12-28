@@ -1,0 +1,22 @@
+workflow_link,unique_target,kind,bytes_uncompressed,available_on_server_2026_12_10,source_of_file
+paper_neuron_experiments_20261026/external_data/Qwen3-8B,D01,directory,17216426805,True,The server has a local model directory. Public model: https://huggingface.co/Qwen/Qwen3-8B ; exact server revision unverified.
+paper_neuron_experiments_20261026/external_data/dataset_qwen3.pt,D02,file,3539042457,True,Included in upstream_release/dataset_qwen3.pt.zst
+paper_neuron_experiments_20261026/external_data/token_dataset_social_stream_200_qwen3.pt,D03,file,16898498389,True,Included in upstream_release/token_dataset_social_stream_200_qwen3.pt.zst
+extra_neuron_experiments_20261026/external_data/Qwen3-8B,D01,directory,17216426805,True,The server has a local model directory. Public model: https://huggingface.co/Qwen/Qwen3-8B ; exact server revision unverified.
+extra_neuron_experiments_20261026/external_data/cett_move_qwen3,D04,directory,83169044152,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/external_data/cett_persona_move_diff_qwen3,D05,directory,40413320548,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/external_data/dataset_move_answer_qwen3.pt,D06,file,3539042833,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/external_data/dataset_move_thinking_qwen3.pt,D07,file,3539042661,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/external_data/dataset_persona_move_answer_qwen3.pt,D08,file,1946474913,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/external_data/token_dataset_social_stream_200_qwen3.pt,D03,file,16898498389,True,Included in upstream_release/token_dataset_social_stream_200_qwen3.pt.zst
+extra_neuron_experiments_20261026/new_neurons/cett_v2/activations/a1_discovery/cett.f16.mmap,D09,file,1748238336,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/new_neurons/cett_v2/activations/a2_discovery/cett.f16.mmap,D10,file,829882368,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/results/new_neurons_runs/a1_attribution_p2/pair_attributions_f16.npy,D11,file,135364736,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/results/new_neurons_runs/activations/a1_resid.pt,D12,file,221160755,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/results/new_neurons_runs/activations/a2_resid.pt,D13,file,235265267,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/results/new_neurons_runs/activations_a1v2/a1_resid.pt,D14,file,218962291,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/results/new_neurons_runs/activations_a1v2b/a1_resid.pt,D15,file,220431603,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/results/new_neurons_runs/activations_a1v2c/a1_resid.pt,D16,file,220439411,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/results/new_neurons_runs/activations_a1v2d_anon/a1_resid.pt,D17,file,439429363,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/results/new_neurons_runs/activations_a1v2e/a1_resid.pt,D18,file,617780723,True,Original experimental artifact on the provider server or a separate backup.
+extra_neuron_experiments_20261026/results/new_neurons_runs/activations_a2_p0b/a2_resid.pt,D19,file,581143283,True,Original experimental artifact on the provider server or a separate backup.

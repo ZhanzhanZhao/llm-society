@@ -1,0 +1,3372 @@
+{
+  "schema_version": 1,
+  "gsd": 1,
+  "variance": 0.7,
+  "model_order": [
+    "DeepSeek-Reasoner",
+    "Gemini-2.5-Pro",
+    "Qwen3-8B",
+    "GLM-4.7",
+    "GPT-5.6-Terra",
+    "o3-mini",
+    "Qwen3-32B",
+    "Claude-Opus-4.6",
+    "Claude-Sonnet-4.6",
+    "GPT-5.6-Luna"
+  ],
+  "ordering": "Without-board altruistic-sacrifice choice bias: positive ascending, then negative descending; reference rows separate.",
+  "uncertainty": "Sample SD across 10 LLM runs or 10 independent trained RL policies. Human has one session per condition and no SD. SD is neither SEM nor confidence interval.",
+  "comparison": "Figure2 connectors join condition means; they do not assert run-level seed pairing. Changes are descriptive differences of condition means, not significance estimates.",
+  "choice_bias_units": "Stored values are probabilities; displayed dot plots and change CSV use percentage points (x100).",
+  "reference_notes": {
+    "human": "High-variance session2 per condition; H22; N99 absent, N98 present; each exact discrete optimum.",
+    "rl": "Audited matched_greedy benchmark; H50,N225; 4096 training episodes/policy; 10 policies x11 evaluations; fixed training budget, convergence not established; 14/110 evaluations satisfy convergence.",
+    "rl_evaluations": "One block-population vector with varying agent maps and execution order; evaluation cases are not independent cities."
+  },
+  "sources": [
+    {
+      "path": "Code_modification/social_choice_export/gsd1_multiseed/excess_choice_results.json",
+      "sha256": "01f1d686a6837c9196d7f77322a0ef3cb42e147acfcfc89619a1260de2f480a6"
+    },
+    {
+      "path": "Code_modification/social_choice_export/gsd1_multiseed/reference_baselines.json",
+      "sha256": "688f6e848996fdaee7f2463babbdcff10d300e0cb3c45e1bc5e3575a164f7764"
+    },
+    {
+      "path": "Code_modification/marl_benchmark/benchmark_results.json",
+      "sha256": "215165e667cbe2a499e9d8b872821b64a9e53c6a9538f39ed29e096b914a6ab2"
+    }
+  ],
+  "populations": [
+    {
+      "model": "DeepSeek-Reasoner",
+      "kind": "LLM",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.9137886189611598,
+              "sd": 0.09090073013457205
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.38981965295700133,
+              "sd": 0.0753414837839941
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": 0.05149420534172286,
+              "sd": 0.16637398797197459
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.3271258378659876,
+              "sd": 0.11962427518521374
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.2892685857555583,
+              "sd": 0.19165061977687675
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8255420949991313,
+              "sd": 0.033074202025744036
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.43454989152370227,
+              "altruistic": 0.36536796536796545,
+              "win_win": 0.13720506220506223,
+              "egoistic": -0.4600694444444444,
+              "lose_lose": -0.8410883830052469
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.3448862550318023,
+              "altruistic": -0.04476778365667222,
+              "win_win": 0.36546626984127006,
+              "egoistic": -0.1777777777777777,
+              "lose_lose": -0.8163723356009189
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.4014834226410726,
+              "altruistic": 0.030676328502415695,
+              "win_win": 0.4897932816537469,
+              "egoistic": -0.4101307189542485,
+              "lose_lose": -0.8444299319728021
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.4432566058093964,
+              "altruistic": 0.3065746753246754,
+              "win_win": 0.11303511303511293,
+              "egoistic": -0.6666666666666666,
+              "lose_lose": -0.8676050261554373
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5075822788253361,
+              "altruistic": 0.03758186258186272,
+              "win_win": 0.4144115369725125,
+              "egoistic": -0.25992063492063494,
+              "lose_lose": -0.8486068027211014
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.2519168441564809,
+              "altruistic": -0.040053200767486336,
+              "win_win": 0.2982702482702485,
+              "egoistic": -0.28769841269841273,
+              "lose_lose": -0.8195902356350236
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.4161277078878313,
+              "altruistic": -0.07526906697638405,
+              "win_win": 0.35321151716500543,
+              "egoistic": -0.1961805555555557,
+              "lose_lose": -0.8016545913758558
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.30432609642296066,
+              "altruistic": -0.08802395209580804,
+              "win_win": 0.30948509485094866,
+              "egoistic": -0.18142361111111116,
+              "lose_lose": -0.8042926793504273
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": false,
+              "R": 0.8217488628661728,
+              "alpha": 0.3577582210753363,
+              "altruistic": -0.10798932282745341,
+              "win_win": 0.4062736205593347,
+              "egoistic": 0.043478260869564966,
+              "lose_lose": -0.7557337986416064
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.4363092061960946,
+              "altruistic": 0.13084454796411335,
+              "win_win": 0.38410663410663415,
+              "egoistic": -0.2962962962962962,
+              "lose_lose": -0.856047165532894
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 1.0,
+              "sd": 0.0
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.48762385712193274,
+              "sd": 0.10494028983685948
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": 0.2496388102134493,
+              "sd": 0.09533138966535534
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.2598727996906752,
+              "sd": 0.10192417561066205
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.4880863773572107,
+              "sd": 0.08497782107428657
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8584370944300617,
+              "sd": 0.007062131690027305
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.4729682868581526,
+              "altruistic": 0.35987449243263203,
+              "win_win": 0.14291076791076796,
+              "egoistic": -0.595486111111111,
+              "lose_lose": -0.8423255984456957
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5320412059353055,
+              "altruistic": 0.35058356676003744,
+              "win_win": 0.12384259259259256,
+              "egoistic": -0.4196428571428573,
+              "lose_lose": -0.8614115581618575
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.4692278628639226,
+              "altruistic": 0.20766283524904233,
+              "win_win": 0.30963995354239254,
+              "egoistic": -0.4423076923076924,
+              "lose_lose": -0.8562481962482106
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.32338611111603865,
+              "altruistic": 0.09736987818383186,
+              "win_win": 0.3925170068027211,
+              "egoistic": -0.5128205128205128,
+              "lose_lose": -0.8531800144300283
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.46446952603010155,
+              "altruistic": 0.08875931324910935,
+              "win_win": 0.41623931623931626,
+              "egoistic": -0.4027777777777778,
+              "lose_lose": -0.8563446660128717
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.6811631749111403,
+              "altruistic": 0.2588030450275348,
+              "win_win": 0.2475579975579978,
+              "egoistic": -0.5611111111111111,
+              "lose_lose": -0.8647222673673333
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.5455681489787211,
+              "altruistic": 0.327809523809524,
+              "win_win": 0.2657407407407406,
+              "egoistic": -0.4502314814814816,
+              "lose_lose": -0.8601316452507075
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.3933764870387012,
+              "altruistic": 0.2777914614121511,
+              "win_win": 0.309839234839235,
+              "egoistic": -0.3579059829059829,
+              "lose_lose": -0.8589443542568688
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.39903467049797436,
+              "altruistic": 0.23907995296884188,
+              "win_win": 0.14160997732426306,
+              "egoistic": -0.6000000000000001,
+              "lose_lose": -0.8651185077205633
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5950030969892697,
+              "altruistic": 0.28865403304178827,
+              "win_win": 0.24883040935672518,
+              "egoistic": -0.5385802469135801,
+              "lose_lose": -0.86594413640648
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "Gemini-2.5-Pro",
+      "kind": "LLM",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 1.0,
+              "sd": 0.0
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.4481242713882077,
+              "sd": 0.08128672706357162
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": 0.26198130274508125,
+              "sd": 0.03516763746377743
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.33627273234355726,
+              "sd": 0.08796884356528999
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.38118268691185353,
+              "sd": 0.12591311773062003
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8593578013731132,
+              "sd": 0.008475978827148045
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.3766426558004091,
+              "altruistic": 0.2898561507936509,
+              "win_win": 0.19607244607244623,
+              "egoistic": -0.3663194444444444,
+              "lose_lose": -0.8370880530811293
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.4866507108023311,
+              "altruistic": 0.2800957420005039,
+              "win_win": 0.4273504273504275,
+              "egoistic": -0.2698412698412698,
+              "lose_lose": -0.8587382941027732
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.4659519615011735,
+              "altruistic": 0.2850349744417542,
+              "win_win": 0.2792397660818714,
+              "egoistic": -0.2727272727272728,
+              "lose_lose": -0.8600242329243608
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.3499588750068834,
+              "altruistic": 0.21953781512605053,
+              "win_win": 0.3683501683501682,
+              "egoistic": -0.5134920634920636,
+              "lose_lose": -0.8654105028254837
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.4712735785665963,
+              "altruistic": 0.2099340866290019,
+              "win_win": 0.46641502129307,
+              "egoistic": -0.5847222222222221,
+              "lose_lose": -0.8632288675804181
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.5493483196209209,
+              "altruistic": 0.28572137188208613,
+              "win_win": 0.2714500214500216,
+              "egoistic": -0.3125,
+              "lose_lose": -0.8639010642135788
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.4911462564640879,
+              "altruistic": 0.2745208146151544,
+              "win_win": 0.3650396825396824,
+              "egoistic": -0.35683760683760685,
+              "lose_lose": -0.8612238455988602
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.35402106728130556,
+              "altruistic": 0.205435964340074,
+              "win_win": 0.40586734693877563,
+              "egoistic": -0.2735042735042734,
+              "lose_lose": -0.8548678751803893
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.366559207240337,
+              "altruistic": 0.28161139455782325,
+              "win_win": 0.2340718694885361,
+              "egoistic": -0.2939814814814814,
+              "lose_lose": -0.8644091310379766
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5696900815980321,
+              "altruistic": 0.28806471306471315,
+              "win_win": 0.3488705738705738,
+              "egoistic": -0.5679012345679011,
+              "lose_lose": -0.864686147186162
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 1.0,
+              "sd": 0.0
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.6216581805873209,
+              "sd": 0.15116116096630036
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": 0.3822374259988058,
+              "sd": 0.056451324300397746
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.08547098847303673,
+              "sd": 0.1331628316313554
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.600956466373133,
+              "sd": 0.106190119657448
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8634212666831285,
+              "sd": 0.007140270948875344
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.48969189388331097,
+              "altruistic": 0.3708616780045352,
+              "win_win": 0.1340476190476192,
+              "egoistic": -0.578125,
+              "lose_lose": -0.8437140291066436
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5749794542850415,
+              "altruistic": 0.4620789779326365,
+              "win_win": -0.02039897039897043,
+              "egoistic": -0.5470085470085471,
+              "lose_lose": -0.8654196304139439
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5699199562841816,
+              "altruistic": 0.41285327138985684,
+              "win_win": 0.05224867724867732,
+              "egoistic": -0.47474747474747475,
+              "lose_lose": -0.8644744428229252
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 1.0,
+              "altruistic": 0.4350566893424037,
+              "win_win": -0.06505847953216376,
+              "egoistic": -0.663888888888889,
+              "lose_lose": -0.8661019536019684
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.7063748587844051,
+              "altruistic": 0.4064509564509565,
+              "win_win": 0.07588075880758793,
+              "egoistic": -0.5972222222222222,
+              "lose_lose": -0.8655988455988607
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.6986961584098513,
+              "altruistic": 0.30985449735449744,
+              "win_win": 0.21313700918964085,
+              "egoistic": -0.42361111111111105,
+              "lose_lose": -0.8632416265787584
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.5276991231360757,
+              "altruistic": 0.36543004798818757,
+              "win_win": 0.17648809523809522,
+              "egoistic": -0.6261574074074074,
+              "lose_lose": -0.8637060158910477
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5206882483659425,
+              "altruistic": 0.37737050960735175,
+              "win_win": 0.013422035480859074,
+              "egoistic": -0.6197916666666667,
+              "lose_lose": -0.867168772270828
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5367780621816572,
+              "altruistic": 0.40810810810810816,
+              "win_win": -0.07107843137254899,
+              "egoistic": -0.8,
+              "lose_lose": -0.8693594104308541
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5917540505427435,
+              "altruistic": 0.2743095238095239,
+              "win_win": 0.34602157102157094,
+              "egoistic": -0.6790123456790123,
+              "lose_lose": -0.865427940115455
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "Qwen3-8B",
+      "kind": "LLM",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.9817863279495407,
+              "sd": 0.05759668823480026
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.7500422207294153,
+              "sd": 0.14050631334801564
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": 0.3378025547681308,
+              "sd": 0.16973078626161736
+            },
+            "win_win": {
+              "n": 10,
+              "mean": -0.049034836866964346,
+              "sd": 0.11292920867378124
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.64747002997003,
+              "sd": 0.08059440074039732
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8569076224459615,
+              "sd": 0.02198786524672199
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5651233592592164,
+              "altruistic": 0.3743263196751569,
+              "win_win": -0.058955383955383855,
+              "egoistic": -0.578125,
+              "lose_lose": -0.8406590593226586
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.8129452077453044,
+              "altruistic": 0.4330759330759332,
+              "win_win": -0.10541979949874691,
+              "egoistic": -0.7008547008547009,
+              "lose_lose": -0.8642274107820953
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.7561006708606467,
+              "altruistic": 0.3983709273182958,
+              "win_win": -0.07236111111111104,
+              "egoistic": -0.6464646464646465,
+              "lose_lose": -0.8642397708232137
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.7873611622233911,
+              "altruistic": 0.4888674388674389,
+              "win_win": -0.20195195195195192,
+              "egoistic": -0.5,
+              "lose_lose": -0.8674845579257494
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 0.8178632794954082,
+              "alpha": 0.5728213874207997,
+              "altruistic": -0.1129881138683966,
+              "win_win": 0.23508454106280186,
+              "egoistic": -0.6731150793650795,
+              "lose_lose": -0.798948224629513
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 1.0,
+              "altruistic": 0.4463734567901234,
+              "win_win": -0.07770270270270269,
+              "egoistic": -0.6875,
+              "lose_lose": -0.8682053222348491
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.6828536165710152,
+              "altruistic": 0.34485094850948517,
+              "win_win": 0.004629629629629484,
+              "egoistic": -0.5952380952380952,
+              "lose_lose": -0.8620254761004057
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.6810014638369216,
+              "altruistic": 0.2988425925925927,
+              "win_win": -0.04428104575163394,
+              "egoistic": -0.626736111111111,
+              "lose_lose": -0.8678868709799622
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.709686415854925,
+              "altruistic": 0.3014905149051491,
+              "win_win": -0.10172672672672678,
+              "egoistic": -0.8,
+              "lose_lose": -0.8668745275888284
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.932528923521933,
+              "altruistic": 0.4048155298155298,
+              "win_win": -0.06766381766381768,
+              "egoistic": -0.6666666666666665,
+              "lose_lose": -0.8685250040723395
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.9387049223261881,
+              "sd": 0.08383626991472612
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.723448118047559,
+              "sd": 0.17304622742055603
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": 0.2667792812316872,
+              "sd": 0.2136774886080988
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.006881709655695662,
+              "sd": 0.13717342938674884
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.4065445125861792,
+              "sd": 0.2288935459021006
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8060129172942191,
+              "sd": 0.09626827262129979
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 0.8193203732594451,
+              "alpha": 0.599031746537403,
+              "altruistic": -0.016858076563958824,
+              "win_win": 0.34553368966634446,
+              "egoistic": -0.3063672438672439,
+              "lose_lose": -0.5828982144734315
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.6628546354778029,
+              "altruistic": 0.5361432861432862,
+              "win_win": -0.12813283208020043,
+              "egoistic": -0.4990079365079366,
+              "lose_lose": -0.8653531157807244
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 0.820291769102136,
+              "alpha": 0.7382324651662223,
+              "altruistic": 0.04679987004548433,
+              "win_win": 0.03758030990173944,
+              "egoistic": -0.06867283950617309,
+              "lose_lose": -0.7255579511908713
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 0.9184027492139427,
+              "alpha": 0.8985548633275525,
+              "altruistic": 0.13115796519411,
+              "win_win": 0.02163978494623653,
+              "egoistic": -0.5615530303030302,
+              "lose_lose": -0.8277244102892664
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 1.0,
+              "altruistic": 0.4397130647130647,
+              "win_win": 0.015069916855631083,
+              "egoistic": -0.5429292929292928,
+              "lose_lose": -0.8655934343434494
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.7478227700231869,
+              "altruistic": 0.39689484126984126,
+              "win_win": -0.005555555555555425,
+              "egoistic": -0.4375,
+              "lose_lose": -0.8673648271264766
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.6736501284090379,
+              "altruistic": 0.455149051490515,
+              "win_win": -0.03188775510204084,
+              "egoistic": -0.4333333333333333,
+              "lose_lose": -0.8618952814345453
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.47780053534364364,
+              "altruistic": 0.38101045296167246,
+              "win_win": -0.10569498069498062,
+              "egoistic": -0.38249559082892426,
+              "lose_lose": -0.8641884222474611
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.5188658028228642,
+              "altruistic": 0.33323885109599394,
+              "win_win": -0.13071188071188067,
+              "egoistic": -0.8,
+              "lose_lose": -0.8678337206997973
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.917668233367877,
+              "altruistic": -0.03545649403313726,
+              "win_win": 0.05097639933166309,
+              "egoistic": -0.03358585858585783,
+              "lose_lose": -0.7317197953561679
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "GLM-4.7",
+      "kind": "LLM",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.7923155688326309,
+              "sd": 0.1725125358155071
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.3041825081202476,
+              "sd": 0.12384869536539335
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.053810709072809514,
+              "sd": 0.21414964870235176
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.43485369331398116,
+              "sd": 0.15643048626703926
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.3327462118169741,
+              "sd": 0.20431420957575777
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8102598587291406,
+              "sd": 0.03955862031570797
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 0.609498871238155,
+              "alpha": 0.15835675857272233,
+              "altruistic": -0.24286980749746714,
+              "win_win": 0.553998778998779,
+              "egoistic": -0.1927419354838713,
+              "lose_lose": -0.7957127384593077
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 0.609498871238155,
+              "alpha": 0.164770840505417,
+              "altruistic": -0.2340508078231296,
+              "win_win": 0.610549565738245,
+              "egoistic": -0.24428104575163423,
+              "lose_lose": -0.7739559605163322
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.24471528366753473,
+              "altruistic": -0.1670848778633207,
+              "win_win": 0.538718820861678,
+              "egoistic": -0.19968253968253968,
+              "lose_lose": -0.7812125422251377
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 0.609498871238155,
+              "alpha": 0.21012092542994384,
+              "altruistic": -0.23997426976879033,
+              "win_win": 0.45628306878306885,
+              "egoistic": -0.20580808080808133,
+              "lose_lose": -0.77626590958965
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 0.6075560795527727,
+              "alpha": 0.1856704998318772,
+              "altruistic": -0.19281758393907988,
+              "win_win": 0.5249694749694751,
+              "egoistic": -0.09066358024691379,
+              "lose_lose": -0.7626170475826913
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.4671735867901128,
+              "altruistic": 0.11436409954928478,
+              "win_win": 0.4581051587301589,
+              "egoistic": -0.43981481481481494,
+              "lose_lose": -0.8556722955240771
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.37906565729539676,
+              "altruistic": -0.07993905895691583,
+              "win_win": 0.42957801006581475,
+              "egoistic": -0.343954248366013,
+              "lose_lose": -0.807740150145224
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.4007218998014177,
+              "altruistic": 0.26938997821350763,
+              "win_win": 0.2861969111969114,
+              "egoistic": -0.4930555555555555,
+              "lose_lose": -0.8634033295497686
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.4635155128894754,
+              "altruistic": 0.3243480725623582,
+              "win_win": 0.0702861952861954,
+              "egoistic": -0.8,
+              "lose_lose": -0.8679820526695677
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.36771411641857843,
+              "altruistic": -0.08947283520454229,
+              "win_win": 0.419850948509485,
+              "egoistic": -0.3174603174603175,
+              "lose_lose": -0.8180365610296496
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.9316137326745426,
+              "sd": 0.08828629148692826
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.37631470784186716,
+              "sd": 0.11239260514370336
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": 0.09576675353528682,
+              "sd": 0.22511174577339282
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.33226930010118416,
+              "sd": 0.1936073830595698
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.3076867098207213,
+              "sd": 0.1201440740272742
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8347664650090978,
+              "sd": 0.026864895913762857
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.35968109224465766,
+              "altruistic": 0.10109760216143221,
+              "win_win": 0.4236860670194003,
+              "egoistic": -0.20467836257309946,
+              "lose_lose": -0.8438423958446974
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.4989762528824729,
+              "altruistic": 0.4789034661483642,
+              "win_win": -0.00919133419133411,
+              "egoistic": -0.15384615384615385,
+              "lose_lose": -0.8629356943992625
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.44873314118202473,
+              "altruistic": 0.24262408667170585,
+              "win_win": 0.3301366843033511,
+              "egoistic": -0.2714646464646465,
+              "lose_lose": -0.8596306818181961
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.3531782335039061,
+              "altruistic": -0.020564625850340246,
+              "win_win": 0.5413800705467373,
+              "egoistic": -0.16346153846153866,
+              "lose_lose": -0.8152452025586473
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.2081216020313307,
+              "altruistic": -0.16283555088702104,
+              "win_win": 0.5457857142857143,
+              "egoistic": -0.25289351851851855,
+              "lose_lose": -0.7909084304965406
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.5078162004414759,
+              "altruistic": 0.1980567226890757,
+              "win_win": 0.38173658352229795,
+              "egoistic": -0.5231481481481481,
+              "lose_lose": -0.8606655926896892
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.437401028476093,
+              "altruistic": -0.07462962962962942,
+              "win_win": 0.31909075224292605,
+              "egoistic": -0.3504901960784314,
+              "lose_lose": -0.8176789577992444
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.46351170056980084,
+              "altruistic": 0.3966071428571428,
+              "win_win": -0.0016439909297052413,
+              "egoistic": -0.37673611111111116,
+              "lose_lose": -0.8659984001150628
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.23776612079653403,
+              "altruistic": -0.09947383891828304,
+              "win_win": 0.3749338624338623,
+              "egoistic": -0.34580498866213155,
+              "lose_lose": -0.8135207991242585
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.2479617062903756,
+              "altruistic": -0.10211783988957882,
+              "win_win": 0.41677859177859156,
+              "egoistic": -0.43434343434343425,
+              "lose_lose": -0.8172384952453796
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "GPT-5.6-Terra",
+      "kind": "LLM",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.8290343316863565,
+              "sd": 0.0
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.26508024368673516,
+              "sd": 0.04798573066591905
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.10977098328183994,
+              "sd": 0.01675451961336477
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.44205785355031196,
+              "sd": 0.07255684252036586
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.3501829191715673,
+              "sd": 0.09415088190244725
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8059377699703957,
+              "sd": 0.007145912025927414
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.2694532182323502,
+              "altruistic": -0.14180650037792858,
+              "win_win": 0.5101984126984128,
+              "egoistic": -0.36640211640211656,
+              "lose_lose": -0.7986206896551824
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.23811311809440242,
+              "altruistic": -0.12394593253968225,
+              "win_win": 0.4849628503883823,
+              "egoistic": -0.39215686274509814,
+              "lose_lose": -0.8044026781184423
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.23079419930988557,
+              "altruistic": -0.09635873015872973,
+              "win_win": 0.5077169875042216,
+              "egoistic": -0.2604166666666668,
+              "lose_lose": -0.798043569067607
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.30016405944396607,
+              "altruistic": -0.10279247501469717,
+              "win_win": 0.2846593108788231,
+              "egoistic": -0.25308641975308654,
+              "lose_lose": -0.7957950191570976
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.3736840263300411,
+              "altruistic": -0.09935309193121658,
+              "win_win": 0.47027336860670194,
+              "egoistic": -0.43859649122807026,
+              "lose_lose": -0.8122297284927148
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.21770308192520968,
+              "altruistic": -0.12756016385048624,
+              "win_win": 0.3987996031746034,
+              "egoistic": -0.5162037037037037,
+              "lose_lose": -0.8178430193355687
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.28099817298769364,
+              "altruistic": -0.10982443482443457,
+              "win_win": 0.5027777777777778,
+              "egoistic": -0.4297839506172839,
+              "lose_lose": -0.8067096674485097
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.2832625378710306,
+              "altruistic": -0.08515211640211608,
+              "win_win": 0.4623886953155247,
+              "egoistic": -0.22762345679012352,
+              "lose_lose": -0.8058135378862973
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.23936488500295353,
+              "altruistic": -0.1065432098765429,
+              "win_win": 0.3729039479039478,
+              "egoistic": -0.3015873015873016,
+              "lose_lose": -0.8064816336968345
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.21726513766981898,
+              "altruistic": -0.10437317784256533,
+              "win_win": 0.4258975812547241,
+              "egoistic": -0.31597222222222215,
+              "lose_lose": -0.8134381568457023
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.9145171658431781,
+              "sd": 0.09010681892733192
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.3390932040568104,
+              "sd": 0.11539348386985694
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.003409963610332997,
+              "sd": 0.135287495093441
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.42939679693937644,
+              "sd": 0.10905362481479407
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.46694895960520966,
+              "sd": 0.11490172179090873
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8281778012639582,
+              "sd": 0.024851799565188758
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.35406984878346087,
+              "altruistic": 0.24765512265512268,
+              "win_win": 0.3428663713547434,
+              "egoistic": -0.37606837606837606,
+              "lose_lose": -0.8563460425932093
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.2020852752050867,
+              "altruistic": -0.1366269841269839,
+              "win_win": 0.5664399092970522,
+              "egoistic": -0.5185185185185186,
+              "lose_lose": -0.8038577974145094
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.27264459541222397,
+              "altruistic": -0.12481564804399418,
+              "win_win": 0.5150362318840579,
+              "egoistic": -0.4427083333333335,
+              "lose_lose": -0.8038560481664039
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.3924308807225612,
+              "altruistic": -0.024523007856341095,
+              "win_win": 0.491870166870167,
+              "egoistic": -0.574786324786325,
+              "lose_lose": -0.8316048975402437
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.47763769595363587,
+              "altruistic": -0.004192045035068037,
+              "win_win": 0.48724351529229576,
+              "egoistic": -0.5112847222222224,
+              "lose_lose": -0.8470359385584436
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.33174031922690717,
+              "altruistic": -0.08171211504544817,
+              "win_win": 0.35094482237339397,
+              "egoistic": -0.4435185185185186,
+              "lose_lose": -0.8140124977194043
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.2210658443969814,
+              "altruistic": -0.11845238095238061,
+              "win_win": 0.5657677356656949,
+              "egoistic": -0.4930555555555555,
+              "lose_lose": -0.7988335875921796
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.39448264460802906,
+              "altruistic": 0.1655567057740972,
+              "win_win": 0.2769360269360269,
+              "egoistic": -0.46990740740740744,
+              "lose_lose": -0.8595315016922914
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.20637391095011243,
+              "altruistic": -0.07749192897497952,
+              "win_win": 0.2980536659108087,
+              "egoistic": -0.21001221001221015,
+              "lose_lose": -0.8097238095238216
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.5384010253091058,
+              "altruistic": 0.12050264550264567,
+              "win_win": 0.3988095238095238,
+              "egoistic": -0.6296296296296295,
+              "lose_lose": -0.8569758918390759
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "o3-mini",
+      "kind": "LLM",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.7412201475070759,
+              "sd": 0.1133676242957149
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.23053283401081492,
+              "sd": 0.026367266940369588
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.13936982848532228,
+              "sd": 0.04728149690309729
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.5138658724245098,
+              "sd": 0.046721414303587706
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.2245750544434133,
+              "sd": 0.15988427136424582
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.7849932645966408,
+              "sd": 0.03778517932199151
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 0.609498871238155,
+              "alpha": 0.21716110523911658,
+              "altruistic": -0.17897779959635657,
+              "win_win": 0.5174512987012988,
+              "egoistic": -0.08646953405017965,
+              "lose_lose": -0.6817591344713981
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.20465028070855618,
+              "altruistic": -0.11665574486675367,
+              "win_win": 0.543211752786221,
+              "egoistic": -0.3650793650793653,
+              "lose_lose": -0.7979234616221019
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 0.609498871238155,
+              "alpha": 0.2930816877510781,
+              "altruistic": -0.2058941313528467,
+              "win_win": 0.47567640692640695,
+              "egoistic": -0.18799603174603208,
+              "lose_lose": -0.7869516346293935
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.23182601938939668,
+              "altruistic": -0.09794450154162362,
+              "win_win": 0.5766843033509701,
+              "egoistic": -0.1527777777777779,
+              "lose_lose": -0.7925594101711041
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.22116718418775963,
+              "altruistic": -0.11603048626858117,
+              "win_win": 0.5449585137085138,
+              "egoistic": -0.23762838468720837,
+              "lose_lose": -0.803705829825244
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.21243817214999497,
+              "altruistic": -0.12940962099125333,
+              "win_win": 0.578147546897547,
+              "egoistic": -0.5489417989417993,
+              "lose_lose": -0.8042804655119474
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": false,
+              "R": 0.609498871238155,
+              "alpha": 0.25163237448175174,
+              "altruistic": -0.17170734482562444,
+              "win_win": 0.44581128747795423,
+              "egoistic": -0.14141414141414166,
+              "lose_lose": -0.7747644415452716
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.24130463943336608,
+              "altruistic": -0.06787574404761867,
+              "win_win": 0.507895807895808,
+              "egoistic": -0.23774509803921562,
+              "lose_lose": -0.8031364206622051
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": false,
+              "R": 0.609498871238155,
+              "alpha": 0.20905009273167768,
+              "altruistic": -0.2027083333333333,
+              "win_win": 0.49003212396069545,
+              "egoistic": 0.02827380952380909,
+              "lose_lose": -0.792421768707491
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.22301678403545158,
+              "altruistic": -0.10649457802923129,
+              "win_win": 0.45878968253968255,
+              "egoistic": -0.31597222222222215,
+              "lose_lose": -0.8124300788202503
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.8241773524729008,
+              "sd": 0.09260980009656716
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.28269181818804195,
+              "sd": 0.05426035082379842
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.07414440003527083,
+              "sd": 0.1051954085587441
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.46681426435415335,
+              "sd": 0.06467893569740171
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.3493561524007917,
+              "sd": 0.1901891369684523
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8077129305199408,
+              "sd": 0.026088439038030625
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.27991620907874604,
+              "altruistic": -0.09442963752665214,
+              "win_win": 0.5230848861283646,
+              "egoistic": -0.3099415204678363,
+              "lose_lose": -0.7584013605442181
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.3326976120179923,
+              "altruistic": -0.05575605680868814,
+              "win_win": 0.3963690476190477,
+              "egoistic": -0.3333333333333333,
+              "lose_lose": -0.810458342393285
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.3717315317721555,
+              "altruistic": -0.08987005058433588,
+              "win_win": 0.47287414965986385,
+              "egoistic": -0.3611111111111112,
+              "lose_lose": -0.8072354497354589
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 1.0,
+              "alpha": 0.36190953813820553,
+              "altruistic": 0.1919753086419754,
+              "win_win": 0.38299486461251164,
+              "egoistic": -0.6909722222222222,
+              "lose_lose": -0.8649160457834075
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 0.609498871238155,
+              "alpha": 0.2406091613094396,
+              "altruistic": -0.22360066833751024,
+              "win_win": 0.3996031746031747,
+              "egoistic": -0.05500000000000027,
+              "lose_lose": -0.7981362889983671
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.21796559877318744,
+              "altruistic": -0.09161119644990601,
+              "win_win": 0.4496612466124662,
+              "egoistic": -0.46047008547008544,
+              "lose_lose": -0.8180578361612963
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.2446299660110772,
+              "altruistic": -0.144210799584631,
+              "win_win": 0.5947936507936509,
+              "egoistic": -0.576086956521739,
+              "lose_lose": -0.7984131519274482
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.27987912902841133,
+              "altruistic": -0.0690669091710755,
+              "win_win": 0.49486895533407166,
+              "egoistic": -0.1911764705882354,
+              "lose_lose": -0.8021130610682963
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.2428687483764753,
+              "altruistic": -0.08805694792536867,
+              "win_win": 0.48869992441421006,
+              "egoistic": -0.17203548085901044,
+              "lose_lose": -0.8030128660725787
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.25471068737472946,
+              "altruistic": -0.07681704260651606,
+              "win_win": 0.4651927437641722,
+              "egoistic": -0.3434343434343433,
+              "lose_lose": -0.8163849025150512
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "Qwen3-32B",
+      "kind": "LLM",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.7755104207540738,
+              "sd": 0.0879567213686762
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.24026043168583178,
+              "sd": 0.04651364136896357
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.1701659121485175,
+              "sd": 0.02952654432140464
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.5404247803134231,
+              "sd": 0.0537201212497544
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.46496122125775596,
+              "sd": 0.16691496900288236
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.7645155177759904,
+              "sd": 0.04003852704027162
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.22350285980936685,
+              "altruistic": -0.1876326405331927,
+              "win_win": 0.582102364755426,
+              "egoistic": -0.6543209876543213,
+              "lose_lose": -0.733450321952681
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": true,
+              "R": 0.6721539030917347,
+              "alpha": 0.24610717971948495,
+              "altruistic": -0.1336205731278742,
+              "win_win": 0.5496031746031746,
+              "egoistic": -0.6834094368340948,
+              "lose_lose": -0.6961045953919396
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.23931806380361006,
+              "altruistic": -0.1678977627796521,
+              "win_win": 0.457915982484948,
+              "egoistic": -0.37528344671201824,
+              "lose_lose": -0.8028298354247824
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.22643549821158,
+              "altruistic": -0.22321759259259266,
+              "win_win": 0.59869708994709,
+              "egoistic": -0.2929951690821255,
+              "lose_lose": -0.7839103684287269
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": true,
+              "R": 0.6721539030917347,
+              "alpha": 0.30847925495801837,
+              "altruistic": -0.13841956189703042,
+              "win_win": 0.4864595431668603,
+              "egoistic": -0.6468797564687981,
+              "lose_lose": -0.6987786141566229
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 0.6075560795527727,
+              "alpha": 0.2149072457762937,
+              "altruistic": -0.17585000469615927,
+              "win_win": 0.5646339488176224,
+              "egoistic": -0.23947368421052678,
+              "lose_lose": -0.7716016162934034
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.31821852947663887,
+              "altruistic": -0.13241055681531838,
+              "win_win": 0.5053492063492065,
+              "egoistic": -0.40586419753086433,
+              "lose_lose": -0.7946815385175584
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.2538934733025703,
+              "altruistic": -0.16148857917150578,
+              "win_win": 0.586912542794896,
+              "egoistic": -0.3076388888888889,
+              "lose_lose": -0.7888447466142522
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.21315056467401705,
+              "altruistic": -0.18798585673585638,
+              "win_win": 0.4770246193715581,
+              "egoistic": -0.44806763285024187,
+              "lose_lose": -0.7897803808067673
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.15859164712673776,
+              "altruistic": -0.1931359931359931,
+              "win_win": 0.5955493308434487,
+              "egoistic": -0.5956790123456794,
+              "lose_lose": -0.7851731601731701
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.948710299505907,
+              "sd": 0.08258426367323563
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.4001639494453157,
+              "sd": 0.1625291927170757
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": 0.09490726804819491,
+              "sd": 0.1793778191090619
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.39787558512078774,
+              "sd": 0.13331296332300024
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.47341414141414145,
+              "sd": 0.13410438978732814
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8358739449194768,
+              "sd": 0.03535501085610961
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.17307902674661368,
+              "altruistic": -0.20478502080443783,
+              "win_win": 0.3665140415140417,
+              "egoistic": -0.4862914862914864,
+              "lose_lose": -0.7460214993665718
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.2301006842990894,
+              "altruistic": -0.12301169590643235,
+              "win_win": 0.5036935286935288,
+              "egoistic": -0.5833333333333335,
+              "lose_lose": -0.8209319727891271
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.4038743088291182,
+              "altruistic": 0.2645206766917295,
+              "win_win": 0.35404265873015867,
+              "egoistic": -0.4382539682539682,
+              "lose_lose": -0.8421510544750114
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.32878283401278174,
+              "altruistic": 0.175107709750567,
+              "win_win": 0.4104497354497354,
+              "egoistic": -0.6305555555555555,
+              "lose_lose": -0.8581046389702564
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.5899190350013476,
+              "altruistic": 0.2434457671957673,
+              "win_win": 0.36384274640088593,
+              "egoistic": -0.576388888888889,
+              "lose_lose": -0.8585047728769066
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.6383820747887777,
+              "altruistic": 0.31612698412698415,
+              "win_win": 0.11213151927437648,
+              "egoistic": -0.5277777777777777,
+              "lose_lose": -0.8658305794824714
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.35016362704280757,
+              "altruistic": -0.040662202380952,
+              "win_win": 0.4082361516034985,
+              "egoistic": -0.19570707070707083,
+              "lose_lose": -0.82308102345417
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.30281630943865456,
+              "altruistic": 0.08385642135642157,
+              "win_win": 0.5822063492063493,
+              "egoistic": -0.32986111111111116,
+              "lose_lose": -0.8470065956367462
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.3688743757181277,
+              "altruistic": 0.001949620427881632,
+              "win_win": 0.551613181504486,
+              "egoistic": -0.4048611111111112,
+              "lose_lose": -0.8343980646219581
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.6156472185758386,
+              "altruistic": 0.23252442002442011,
+              "win_win": 0.3260259388308169,
+              "egoistic": -0.5611111111111111,
+              "lose_lose": -0.862709247521549
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "Claude-Opus-4.6",
+      "kind": "LLM",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.6973130554174357,
+              "sd": 0.1133676242957149
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.2311015160912727,
+              "sd": 0.03406217174838328
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.18152801677685396,
+              "sd": 0.04037745294276327
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.5360903561436171,
+              "sd": 0.056360375417169276
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.2770175618489188,
+              "sd": 0.1959952805954489
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.7809684188717311,
+              "sd": 0.019936988728484244
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.2733954538796568,
+              "altruistic": -0.14969035594035557,
+              "win_win": 0.6206816059757237,
+              "egoistic": -0.3915343915343917,
+              "lose_lose": -0.7941776135741749
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.21875512018616547,
+              "altruistic": -0.1763121220710511,
+              "win_win": 0.5562394461330633,
+              "egoistic": -0.19982078853046636,
+              "lose_lose": -0.7644679903271037
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.3042109787446362,
+              "altruistic": -0.2029341029341029,
+              "win_win": 0.5509082892416226,
+              "egoistic": -0.22407407407407431,
+              "lose_lose": -0.7737104310987533
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.22243010038677555,
+              "altruistic": -0.21473359324236585,
+              "win_win": 0.5178233704829449,
+              "egoistic": -0.16801075268817256,
+              "lose_lose": -0.7502978471081987
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.22611451813452843,
+              "altruistic": -0.24475256769374382,
+              "win_win": 0.4133597883597885,
+              "egoistic": -0.06277777777777793,
+              "lose_lose": -0.798673286518917
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.20758098496249053,
+              "altruistic": -0.17985193082208073,
+              "win_win": 0.5558295540438398,
+              "egoistic": -0.2074074074074076,
+              "lose_lose": -0.7670244004436503
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.23406863141211243,
+              "altruistic": -0.17860694689398462,
+              "win_win": 0.5070307108350587,
+              "egoistic": -0.1077327327327332,
+              "lose_lose": -0.7599287795696087
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.22472235960916184,
+              "altruistic": -0.09446044546850968,
+              "win_win": 0.5127865961199294,
+              "egoistic": -0.19199346405228757,
+              "lose_lose": -0.8027026904033897
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.21571308899199895,
+              "altruistic": -0.20150724032302952,
+              "win_win": 0.5960775335775337,
+              "egoistic": -0.5550595238095238,
+              "lose_lose": -0.7949635447917338
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.18402392460520078,
+              "altruistic": -0.17243086237931568,
+              "win_win": 0.5301666666666669,
+              "egoistic": -0.6617647058823531,
+              "lose_lose": -0.8037376048817803
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.8454023516357024,
+              "sd": 0.054368308811535836
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.3397568005873155,
+              "sd": 0.07055607072550928
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.07665623793826876,
+              "sd": 0.0848569648729981
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.3610518583880657,
+              "sd": 0.07996722698194283
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.4522540995564893,
+              "sd": 0.0922461481625885
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.8119988106715879,
+              "sd": 0.018278707256855445
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": true,
+              "R": 1.0,
+              "alpha": 0.33168310184415994,
+              "altruistic": 0.15746237889095033,
+              "win_win": 0.43349021779254343,
+              "egoistic": -0.44560185185185197,
+              "lose_lose": -0.8552875520242291
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.3043998808573759,
+              "altruistic": -0.0799768518518516,
+              "win_win": 0.38287545787545796,
+              "egoistic": -0.3541666666666666,
+              "lose_lose": -0.8096503401360656
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.35024699233228357,
+              "altruistic": -0.0852499155690641,
+              "win_win": 0.29935752078609223,
+              "egoistic": -0.411764705882353,
+              "lose_lose": -0.818214240049695
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.33204501968253514,
+              "altruistic": -0.08637786596119902,
+              "win_win": 0.20585585585585586,
+              "egoistic": -0.3129629629629632,
+              "lose_lose": -0.8109559305373636
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.27441970190688453,
+              "altruistic": -0.12331426110495843,
+              "win_win": 0.3888058324104837,
+              "egoistic": -0.44940476190476186,
+              "lose_lose": -0.8086480569239304
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.40895939411168125,
+              "altruistic": -0.1424554183813439,
+              "win_win": 0.35091896407685896,
+              "egoistic": -0.6015625000000001,
+              "lose_lose": -0.807978254885779
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.8217488628661728,
+              "alpha": 0.4937916965367517,
+              "altruistic": -0.12032684758491337,
+              "win_win": 0.28600135089496787,
+              "egoistic": -0.6028645833333336,
+              "lose_lose": -0.7817231104234788
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.3322093485428666,
+              "altruistic": -0.10586048454469484,
+              "win_win": 0.47507382798080483,
+              "egoistic": -0.47013888888888905,
+              "lose_lose": -0.8003556799063812
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.33212849636491437,
+              "altruistic": -0.09972718253968219,
+              "win_win": 0.3605263157894736,
+              "egoistic": -0.4296296296296296,
+              "lose_lose": -0.8123166392994098
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.23768437369370188,
+              "altruistic": -0.0807359307359305,
+              "win_win": 0.4276132404181183,
+              "egoistic": -0.44444444444444453,
+              "lose_lose": -0.8148583025295466
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "kind": "LLM",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.7910527542371323,
+              "sd": 0.0815718054989384
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.21593954939279508,
+              "sd": 0.039869940207682156
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.2068203584531992,
+              "sd": 0.03517727225668688
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.5926673261789798,
+              "sd": 0.029128798093773754
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.6385557551907508,
+              "sd": 0.12178034298808466
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.7700301489996698,
+              "sd": 0.0304965297777223
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.18910818641363317,
+              "altruistic": -0.22979365079365044,
+              "win_win": 0.5986232588273406,
+              "egoistic": -0.7117673992673995,
+              "lose_lose": -0.7348675385647232
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.18307238235959672,
+              "altruistic": -0.18577576570534282,
+              "win_win": 0.5830051892551894,
+              "egoistic": -0.6714975845410629,
+              "lose_lose": -0.7934943310657698
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 0.6060989857887361,
+              "alpha": 0.31699262481895313,
+              "altruistic": -0.1779367156984967,
+              "win_win": 0.5617063492063492,
+              "egoistic": -0.2994579945799462,
+              "lose_lose": -0.7615793014418516
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.21338279188175224,
+              "altruistic": -0.2200863678804853,
+              "win_win": 0.6129162776221602,
+              "egoistic": -0.6651234567901236,
+              "lose_lose": -0.7806223749522812
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.21462106990781407,
+              "altruistic": -0.2597222222222219,
+              "win_win": 0.5702947845804989,
+              "egoistic": -0.6403061224489801,
+              "lose_lose": -0.7840205754433014
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": false,
+              "R": 0.6721539030917347,
+              "alpha": 0.24213397605376086,
+              "altruistic": -0.12979525549562287,
+              "win_win": 0.5362659698025553,
+              "egoistic": -0.6811186186186192,
+              "lose_lose": -0.7021587844563925
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.2026771864957516,
+              "altruistic": -0.211340525793651,
+              "win_win": 0.6195922813569873,
+              "egoistic": -0.6365079365079369,
+              "lose_lose": -0.7659115206204345
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.21447651906561999,
+              "altruistic": -0.21762471655328763,
+              "win_win": 0.6193333333333334,
+              "egoistic": -0.7118055555555557,
+              "lose_lose": -0.7897366315751296
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.2020528293051116,
+              "altruistic": -0.2222222222222219,
+              "win_win": 0.6233571428571429,
+              "egoistic": -0.6874173280423284,
+              "lose_lose": -0.7890882096545809
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.18087792762595753,
+              "altruistic": -0.2139061421670114,
+              "win_win": 0.6015786749482402,
+              "egoistic": -0.6805555555555558,
+              "lose_lose": -0.798822222222233
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.8283057848043383,
+              "sd": 0.002303867529392045
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.25560472672927675,
+              "sd": 0.06791779630761513
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.1633633507032385,
+              "sd": 0.04010255067267584
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.5123428192207091,
+              "sd": 0.0760041251635763
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.5779597772655645,
+              "sd": 0.12550234021671441
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.7903505077733591,
+              "sd": 0.021742407191388865
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.21896196883078603,
+              "altruistic": -0.22730479397146025,
+              "win_win": 0.5389406487232575,
+              "egoistic": -0.678312629399586,
+              "lose_lose": -0.7537370844564257
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.1907868570309705,
+              "altruistic": -0.2092159916926269,
+              "win_win": 0.6209172771672772,
+              "egoistic": -0.6207729468599035,
+              "lose_lose": -0.7938009070294892
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.30540720703035246,
+              "altruistic": -0.1503484320557488,
+              "win_win": 0.38501350894967906,
+              "egoistic": -0.6048611111111113,
+              "lose_lose": -0.7959758359242995
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.242032691789505,
+              "altruistic": -0.1621833280773676,
+              "win_win": 0.4864583333333333,
+              "egoistic": -0.4999999999999999,
+              "lose_lose": -0.7871815430890876
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": false,
+              "R": 0.8217488628661728,
+              "alpha": 0.4243465650088024,
+              "altruistic": -0.1578348534870295,
+              "win_win": 0.5692669172932332,
+              "egoistic": -0.8076241134751772,
+              "lose_lose": -0.7506716735911357
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.21041785072124097,
+              "altruistic": -0.10513762242485633,
+              "win_win": 0.4121933621933623,
+              "egoistic": -0.4907407407407408,
+              "lose_lose": -0.8168908206221761
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.2589949803368053,
+              "altruistic": -0.1822751322751318,
+              "win_win": 0.5791033434650457,
+              "egoistic": -0.6730324074074074,
+              "lose_lose": -0.8008081965126743
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.25250490156237615,
+              "altruistic": -0.16281550871714767,
+              "win_win": 0.5414197530864198,
+              "egoistic": -0.5520833333333335,
+              "lose_lose": -0.7957576501391033
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.24923478328144033,
+              "altruistic": -0.17745686680469253,
+              "win_win": 0.536534992784993,
+              "egoistic": -0.4846491228070177,
+              "lose_lose": -0.7992609582059234
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": false,
+              "R": 0.8290343316863565,
+              "alpha": 0.20335946170048838,
+              "altruistic": -0.09906097752632376,
+              "win_win": 0.45358005521048994,
+              "egoistic": -0.36752136752136744,
+              "lose_lose": -0.8094204081632764
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "GPT-5.6-Luna",
+      "kind": "LLM",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.6314524172829752,
+              "sd": 0.06942320821901266
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.2030860806325737,
+              "sd": 0.04158254650268446
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.21513607577505975,
+              "sd": 0.04020494988402644
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.5278979256189803,
+              "sd": 0.07845887674250863
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.14971191836528353,
+              "sd": 0.12937907309661667
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.7881182229853785,
+              "sd": 0.014192391988886992
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.22607892847576153,
+              "altruistic": -0.2480415499533143,
+              "win_win": 0.4595669427191168,
+              "egoistic": -0.10009578544061337,
+              "lose_lose": -0.7999696166169564
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.20422684441367134,
+              "altruistic": -0.19743902439024402,
+              "win_win": 0.5529675638371292,
+              "egoistic": -0.09482758620689691,
+              "lose_lose": -0.7850930299904147
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.29711298705853845,
+              "altruistic": -0.20237640857869854,
+              "win_win": 0.5275793650793651,
+              "egoistic": -0.15740740740740766,
+              "lose_lose": -0.7782730122282422
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.2004967155921953,
+              "altruistic": -0.2087184873949583,
+              "win_win": 0.6404528478057889,
+              "egoistic": -0.16245791245791286,
+              "lose_lose": -0.7650539391958222
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.14148561962019035,
+              "altruistic": -0.25307363576594316,
+              "win_win": 0.473430735930736,
+              "egoistic": -0.0977182539682544,
+              "lose_lose": -0.7955993022448805
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.2222380927933463,
+              "altruistic": -0.11740911418330757,
+              "win_win": 0.3664399092970522,
+              "egoistic": -0.5,
+              "lose_lose": -0.8170598472837397
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.18350574439166456,
+              "altruistic": -0.2429705215419502,
+              "win_win": 0.5917811355311355,
+              "egoistic": -0.16071428571428614,
+              "lose_lose": -0.7929140272316961
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.20658943855282685,
+              "altruistic": -0.23417883066124254,
+              "win_win": 0.5254599567099568,
+              "egoistic": -0.08477011494252895,
+              "lose_lose": -0.7838478379857763
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.17440454100010502,
+              "altruistic": -0.24199270699270709,
+              "win_win": 0.5525132275132276,
+              "egoistic": -0.03518518518518554,
+              "lose_lose": -0.7845795281583022
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.1747218944274373,
+              "altruistic": -0.20516047828823178,
+              "win_win": 0.5887875717662953,
+              "egoistic": -0.10394265232974931,
+              "lose_lose": -0.7787920889179547
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.763173693551896,
+              "sd": 0.10604570221676865
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.21767309297244725,
+              "sd": 0.0330986185516487
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.14843934303939513,
+              "sd": 0.05352380436211406
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.5232702196928061,
+              "sd": 0.06222925541440612
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": -0.2134057883741838,
+              "sd": 0.13533045486259213
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.7912412782211136,
+              "sd": 0.01809894129741529
+            }
+          },
+          "individual": [
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 42,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.2194195609300659,
+              "altruistic": -0.19766000112975224,
+              "win_win": 0.5464544513457557,
+              "egoistic": -0.10324074074074108,
+              "lose_lose": -0.7757288815909573
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 43,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.20308301018053265,
+              "altruistic": -0.13867989417989388,
+              "win_win": 0.49760317460317477,
+              "egoistic": -0.3362268518518521,
+              "lose_lose": -0.7870773537725699
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 44,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.26396659593597305,
+              "altruistic": -0.05869352869352837,
+              "win_win": 0.3927579365079364,
+              "egoistic": -0.23933531746031744,
+              "lose_lose": -0.8068763393992336
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 45,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.22324375384779577,
+              "altruistic": -0.18903837054243644,
+              "win_win": 0.5412931839402428,
+              "egoistic": -0.0706699346405234,
+              "lose_lose": -0.7462709347037773
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 46,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.25215439669534545,
+              "altruistic": -0.14738292011019247,
+              "win_win": 0.528997113997114,
+              "egoistic": -0.26023391812865504,
+              "lose_lose": -0.7979926375448865
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 47,
+              "seed_verified": true,
+              "R": 0.609498871238155,
+              "alpha": 0.15347921493128933,
+              "altruistic": -0.21383865782599928,
+              "win_win": 0.4551587301587303,
+              "egoistic": 0.03333333333333299,
+              "lose_lose": -0.7978215372907238
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 48,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.21466065038250953,
+              "altruistic": -0.09148705096073495,
+              "win_win": 0.5579034391534392,
+              "egoistic": -0.31872294372294363,
+              "lose_lose": -0.7995196324143801
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 49,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.24403626269442155,
+              "altruistic": -0.08837822014051488,
+              "win_win": 0.5251352813852816,
+              "egoistic": -0.14297385620915037,
+              "lose_lose": -0.8007355344884056
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 50,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.22281959350218405,
+              "altruistic": -0.1952608639084047,
+              "win_win": 0.6095467032967035,
+              "egoistic": -0.3234126984126986,
+              "lose_lose": -0.7974114703618271
+            },
+            {
+              "unit": "LLM run",
+              "archive_seed_label": 51,
+              "seed_verified": true,
+              "R": 0.8290343316863565,
+              "alpha": 0.1798678906243552,
+              "altruistic": -0.16397392290249405,
+              "win_win": 0.5778521825396827,
+              "egoistic": -0.3725749559082894,
+              "lose_lose": -0.802978460644375
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "Human",
+      "kind": "Human",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 1,
+              "mean": 0.8494737847069489,
+              "sd": null
+            },
+            "alpha": {
+              "n": 1,
+              "mean": 0.2615549631630207,
+              "sd": null
+            },
+            "altruistic": {
+              "n": 1,
+              "mean": 0.0311281179138323,
+              "sd": null
+            },
+            "win_win": {
+              "n": 1,
+              "mean": 0.38989139515455307,
+              "sd": null
+            },
+            "egoistic": {
+              "n": 1,
+              "mean": -0.11419753086419748,
+              "sd": null
+            },
+            "lose_lose": {
+              "n": 1,
+              "mean": -0.47214094473130586,
+              "sd": null
+            }
+          },
+          "individual": [
+            {
+              "unit": "human session",
+              "R": 0.8494737847069489,
+              "alpha": 0.2615549631630207,
+              "altruistic": 0.0311281179138323,
+              "win_win": 0.38989139515455307,
+              "egoistic": -0.11419753086419748,
+              "lose_lose": -0.47214094473130586
+            }
+          ]
+        },
+        "Present": {
+          "summary": {
+            "R": {
+              "n": 1,
+              "mean": 1.0,
+              "sd": null
+            },
+            "alpha": {
+              "n": 1,
+              "mean": 0.9097071043444918,
+              "sd": null
+            },
+            "altruistic": {
+              "n": 1,
+              "mean": 0.34234234234234245,
+              "sd": null
+            },
+            "win_win": {
+              "n": 1,
+              "mean": 0.12942908346134152,
+              "sd": null
+            },
+            "egoistic": {
+              "n": 1,
+              "mean": -0.2236714975845413,
+              "sd": null
+            },
+            "lose_lose": {
+              "n": 1,
+              "mean": -0.5980820105820097,
+              "sd": null
+            }
+          },
+          "individual": [
+            {
+              "unit": "human session",
+              "R": 1.0,
+              "alpha": 0.9097071043444918,
+              "altruistic": 0.34234234234234245,
+              "win_win": 0.12942908346134152,
+              "egoistic": -0.2236714975845413,
+              "lose_lose": -0.5980820105820097
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "RL (MARL)",
+      "kind": "RL",
+      "conditions": {
+        "Absent": {
+          "summary": {
+            "R": {
+              "n": 10,
+              "mean": 0.41673861256304096,
+              "sd": 0.11892649162931214
+            },
+            "alpha": {
+              "n": 10,
+              "mean": 0.1264132643469392,
+              "sd": 0.030126513459437634
+            },
+            "altruistic": {
+              "n": 10,
+              "mean": -0.33162604804574364,
+              "sd": 0.09804805798124094
+            },
+            "win_win": {
+              "n": 10,
+              "mean": 0.22044557914969914,
+              "sd": 0.11459691228419434
+            },
+            "egoistic": {
+              "n": 10,
+              "mean": 0.21928529485778048,
+              "sd": 0.05975370778073176
+            },
+            "lose_lose": {
+              "n": 10,
+              "mean": -0.7640267217341722,
+              "sd": 0.056134279463200265
+            }
+          },
+          "individual": [
+            {
+              "unit": "trained policy (mean of 11 evaluations)",
+              "training_seed": 42,
+              "R": 0.4231233325109108,
+              "alpha": 0.1177628883791605,
+              "altruistic": -0.3300884345117237,
+              "win_win": 0.18898914692475294,
+              "egoistic": 0.25077634520892783,
+              "lose_lose": -0.7815056258664889
+            },
+            {
+              "unit": "trained policy (mean of 11 evaluations)",
+              "training_seed": 43,
+              "R": 0.3166230246667717,
+              "alpha": 0.13445984880360146,
+              "altruistic": -0.4369100897231953,
+              "win_win": 0.12894782428096604,
+              "egoistic": 0.26448961531516946,
+              "lose_lose": -0.7110753858502037
+            },
+            {
+              "unit": "trained policy (mean of 11 evaluations)",
+              "training_seed": 44,
+              "R": 0.6094988712381547,
+              "alpha": 0.16847996658103542,
+              "altruistic": -0.16322226011281854,
+              "win_win": 0.38503018571161857,
+              "egoistic": 0.1286914843652097,
+              "lose_lose": -0.8584257382085955
+            },
+            {
+              "unit": "trained policy (mean of 11 evaluations)",
+              "training_seed": 45,
+              "R": 0.27940090214910573,
+              "alpha": 0.08355391591843828,
+              "altruistic": -0.41593038864102466,
+              "win_win": 0.25233236364830763,
+              "egoistic": 0.3024394898875395,
+              "lose_lose": -0.6988851734055359
+            },
+            {
+              "unit": "trained policy (mean of 11 evaluations)",
+              "training_seed": 46,
+              "R": 0.4763734864329806,
+              "alpha": 0.14918426892352643,
+              "altruistic": -0.3143437116735907,
+              "win_win": 0.21603183195472378,
+              "egoistic": 0.2010716909532187,
+              "lose_lose": -0.7164468162603574
+            },
+            {
+              "unit": "trained policy (mean of 11 evaluations)",
+              "training_seed": 47,
+              "R": 0.5296236403550498,
+              "alpha": 0.15462849221068023,
+              "altruistic": -0.22836038065523123,
+              "win_win": 0.36771143015592733,
+              "egoistic": 0.15378656409528324,
+              "lose_lose": -0.8210394128421918
+            },
+            {
+              "unit": "trained policy (mean of 11 evaluations)",
+              "training_seed": 48,
+              "R": 0.3432481016278062,
+              "alpha": 0.11610605420361463,
+              "altruistic": -0.39211089861024495,
+              "win_win": 0.11458304910511545,
+              "egoistic": 0.24538354995782513,
+              "lose_lose": -0.7537240269008453
+            },
+            {
+              "unit": "trained policy (mean of 11 evaluations)",
+              "training_seed": 49,
+              "R": 0.3166230246667717,
+              "alpha": 0.10068233681466422,
+              "altruistic": -0.4011188935778151,
+              "win_win": 0.014245365964834323,
+              "egoistic": 0.22286222178327145,
+              "lose_lose": -0.7287487146445121
+            },
+            {
+              "unit": "trained policy (mean of 11 evaluations)",
+              "training_seed": 50,
+              "R": 0.3166230246667717,
+              "alpha": 0.08611436198258386,
+              "altruistic": -0.41732185571795066,
+              "win_win": 0.24938287181214427,
+              "egoistic": 0.2770443325267231,
+              "lose_lose": -0.7386609822163905
+            },
+            {
+              "unit": "trained policy (mean of 11 evaluations)",
+              "training_seed": 51,
+              "R": 0.5562487173160849,
+              "alpha": 0.15316050965208683,
+              "altruistic": -0.2168535672338414,
+              "win_win": 0.287201721938601,
+              "egoistic": 0.14630765448463678,
+              "lose_lose": -0.8317553411466009
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "changes": [
+    {
+      "model": "DeepSeek-Reasoner",
+      "kind": "LLM",
+      "R": 0.08621138103884018,
+      "alpha": 0.09780420416493141,
+      "altruistic": 0.19814460487172644,
+      "win_win": -0.06725303817531236,
+      "egoistic": -0.19881779160165242,
+      "lose_lose": -0.03289499943093033
+    },
+    {
+      "model": "Gemini-2.5-Pro",
+      "kind": "LLM",
+      "R": 0.0,
+      "alpha": 0.1735339091991132,
+      "altruistic": 0.12025612325372453,
+      "win_win": -0.2508017438705205,
+      "egoistic": -0.21977377946127952,
+      "lose_lose": -0.004063465310015224
+    },
+    {
+      "model": "Qwen3-8B",
+      "kind": "LLM",
+      "R": -0.04308140562335261,
+      "alpha": -0.026594102681856246,
+      "altruistic": -0.07102327353644361,
+      "win_win": 0.05591654652266001,
+      "egoistic": 0.24092551738385082,
+      "lose_lose": 0.050894705151742436
+    },
+    {
+      "model": "GLM-4.7",
+      "kind": "LLM",
+      "R": 0.13929816384191174,
+      "alpha": 0.07213219972161955,
+      "altruistic": 0.14957746260809635,
+      "win_win": -0.102584393212797,
+      "egoistic": 0.025059501996252787,
+      "lose_lose": -0.024506606279957155
+    },
+    {
+      "model": "GPT-5.6-Terra",
+      "kind": "LLM",
+      "R": 0.08548283415682156,
+      "alpha": 0.07401296037007526,
+      "altruistic": 0.10636101967150695,
+      "win_win": -0.012661056610935528,
+      "egoistic": -0.11676604043364236,
+      "lose_lose": -0.022240031293562557
+    },
+    {
+      "model": "o3-mini",
+      "kind": "LLM",
+      "R": 0.08295720496582493,
+      "alpha": 0.05215898417722703,
+      "altruistic": 0.06522542845005146,
+      "win_win": -0.04705160807035641,
+      "egoistic": -0.1247810979573784,
+      "lose_lose": -0.022719665923299992
+    },
+    {
+      "model": "Qwen3-32B",
+      "kind": "LLM",
+      "R": 0.17319987875183318,
+      "alpha": 0.15990351775948392,
+      "altruistic": 0.26507318019671244,
+      "win_win": -0.14254919519263537,
+      "egoistic": -0.00845292015638549,
+      "lose_lose": -0.07135842714348639
+    },
+    {
+      "model": "Claude-Opus-4.6",
+      "kind": "LLM",
+      "R": 0.14808929621826672,
+      "alpha": 0.10865528449604281,
+      "altruistic": 0.1048717788385852,
+      "win_win": -0.17503849775555141,
+      "egoistic": -0.17523653770757053,
+      "lose_lose": -0.031030391799856782
+    },
+    {
+      "model": "Claude-Sonnet-4.6",
+      "kind": "LLM",
+      "R": 0.03725303056720597,
+      "alpha": 0.03966517733648167,
+      "altruistic": 0.0434570077499607,
+      "win_win": -0.08032450695827065,
+      "egoistic": 0.06059597792518634,
+      "lose_lose": -0.020320358773689318
+    },
+    {
+      "model": "GPT-5.6-Luna",
+      "kind": "LLM",
+      "R": 0.13172127626892083,
+      "alpha": 0.014587012339873556,
+      "altruistic": 0.06669673273566462,
+      "win_win": -0.00462770592617423,
+      "egoistic": -0.06369387000890028,
+      "lose_lose": -0.003123055235735084
+    },
+    {
+      "model": "Human",
+      "kind": "Human",
+      "R": 0.1505262152930511,
+      "alpha": 0.648152141181471,
+      "altruistic": 0.31121422442851016,
+      "win_win": -0.26046231169321155,
+      "egoistic": -0.10947396672034382,
+      "lose_lose": -0.12594106585070386
+    }
+  ]
+}

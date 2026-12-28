@@ -1,0 +1,31 @@
+{
+  "created_date": "2026-10-26",
+  "includes_model": false,
+  "code_config_credentials_removed": true,
+  "personal_provenance_excluded": true,
+  "features": [
+    {
+      "file": "dataset_qwen3.pt.zst",
+      "original_file": "dataset_qwen3.pt",
+      "original_bytes": 3539042457,
+      "compressed_bytes": 2789607368,
+      "original_sha256": "5772c5bd5fdc1c1baf1b5497bb8ba50259bbe5b4548a70df355f46ea334c826b",
+      "compression": "zstd level 3, frame checksum enabled",
+      "decompression_sha256_verified": true
+    },
+    {
+      "file": "token_dataset_social_stream_200_qwen3.pt.zst",
+      "original_file": "token_dataset_social_stream_200_qwen3.pt",
+      "original_bytes": 16898498389,
+      "compressed_bytes": 7727559286,
+      "original_sha256": "387a374e2728181bc0f48cab4828c87aaeb4434aec75e045b2d2e6f928cd8633",
+      "compression": "zstd level 3, frame checksum enabled",
+      "decompression_sha256_verified": true
+    }
+  ],
+  "code_archive": {
+    "file": "paper_neuron_experiments.tar.gz",
+    "compressed_bytes": 39157144
+  },
+  "total_archive_bytes": 10556323798
+}

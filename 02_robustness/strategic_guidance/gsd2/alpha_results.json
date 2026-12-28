@@ -1,0 +1,612 @@
+{
+  "specification": {
+    "model": "softmax(beta * (delta_self + alpha * delta_others) + gamma * is_stay)",
+    "window": "first recorded round",
+    "alpha_bounds": [
+      0,
+      1
+    ],
+    "beta_bounds": [
+      0,
+      10000
+    ],
+    "gamma_bounds": [
+      -30,
+      30
+    ],
+    "menu": "All original feasible options and stay, including zero utility changes.",
+    "aggregation": "Unweighted per-run mean and sample SD; not a confidence interval."
+  },
+  "runs": [
+    {
+      "source": "Data/experiment_data_23/GSD-2/deepseek-reasoner/no_bbs_var0.7_gsd2",
+      "source_sha256": "13991eb4fa26b95daa007218e2aa33eb536d7e71cac3eee1b21579e5741bbbd0",
+      "trajectory_sha256": "16ce66240c06b614a8bcfcb0a2499fc1d59ec1eea927dde9486bcd77a7d3d212",
+      "model": "DeepSeek-Reasoner",
+      "seed": null,
+      "condition": "Absent",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 160,
+        "alpha": 0.31348404957939585,
+        "beta": 17.320781119413088,
+        "gamma_stay": 3.5152535386655517,
+        "negative_log_likelihood": 156.49576282228026,
+        "mean_log_loss": 0.6955367236545789,
+        "in_sample_top1_accuracy": 0.84,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/deepseek-reasoner/with_bbs_var0.7_gsd2",
+      "source_sha256": "34ae6677ead1c45203d723964b4311374c65d42230d6e4fb3d19e9bbed912b2b",
+      "trajectory_sha256": "8988a53ab31a69bf3a9f6993ea33b4a085fb66193929434ee1a95369f52c0a8c",
+      "model": "DeepSeek-Reasoner",
+      "seed": null,
+      "condition": "Present",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 169,
+        "alpha": 0.38659940393723574,
+        "beta": 14.798392149098472,
+        "gamma_stay": 1.3677236367274779,
+        "negative_log_likelihood": 63.45846180601441,
+        "mean_log_loss": 0.2820376080267307,
+        "in_sample_top1_accuracy": 0.8977777777777778,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/gemini-2.5-pro/no_bbs_var0.7_gsd2",
+      "source_sha256": "51a2d5b448913207a961349839aa19946d6be969a845d9ae6c6a5bd6db238148",
+      "trajectory_sha256": "14331e6465fb8a937befbf44001f68b01dcff07547b1b1148148072fc81a266b",
+      "model": "Gemini-2.5-Pro",
+      "seed": null,
+      "condition": "Absent",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 167,
+        "alpha": 0.4113703737458167,
+        "beta": 15.219071633384853,
+        "gamma_stay": -0.7742289777717154,
+        "negative_log_likelihood": 48.984162440850554,
+        "mean_log_loss": 0.21770738862600247,
+        "in_sample_top1_accuracy": 0.9422222222222222,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 1.4210854715202004e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/gemini-2.5-pro/with_bbs_var0.7_gsd2",
+      "source_sha256": "650d0a8b12b9f07337e09f3ae85f94ac02c3bb1ffbbe88b49ca7326382903921",
+      "trajectory_sha256": "7b272b88586ac8c8882b4db8f4cd3e89cffcbcb3befa43fdd8becbe84bb80cba",
+      "model": "Gemini-2.5-Pro",
+      "seed": null,
+      "condition": "Present",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 179,
+        "alpha": 0.5315626609465509,
+        "beta": 24.185220474964996,
+        "gamma_stay": 1.788686036237423,
+        "negative_log_likelihood": 14.91781497930724,
+        "mean_log_loss": 0.06630139990803217,
+        "in_sample_top1_accuracy": 0.9822222222222222,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/qwen3-8b/no_bbs_var0.7_gsd2",
+      "source_sha256": "3dbd633ae31f115ecc0ab5a4d12394ca76b3d8775fe0010910cd10aa729d344d",
+      "trajectory_sha256": "58f44a0ce30dc329ba25e7ba11c652ab69e033eaa40c2b66bd0ec4bb69965540",
+      "model": "Qwen3-8B",
+      "seed": null,
+      "condition": "Absent",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 180,
+        "alpha": 0.49246469783505836,
+        "beta": 19.980236251715763,
+        "gamma_stay": 3.0329016901146044,
+        "negative_log_likelihood": 18.503290719966127,
+        "mean_log_loss": 0.0822368476442939,
+        "in_sample_top1_accuracy": 0.9822222222222222,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/qwen3-8b/with_bbs_var0.7_gsd2",
+      "source_sha256": "6f00952df2e5f53186b8770f97c0b7c205d49cbca5edc13010a36ebbbe5d849e",
+      "trajectory_sha256": "81f2030c18de55002ee58c6db6685e34792f6685c279e85b2ec9dda79cb5a0f9",
+      "model": "Qwen3-8B",
+      "seed": null,
+      "condition": "Present",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 179,
+        "alpha": 0.9913356225032026,
+        "beta": 5.202554267039472,
+        "gamma_stay": 1.320480488663168,
+        "negative_log_likelihood": 38.367136690768426,
+        "mean_log_loss": 0.17052060751452633,
+        "in_sample_top1_accuracy": 0.9688888888888889,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": -7.105427357601002e-15,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/qwen3-32b/no_bbs_var0.7_gsd2",
+      "source_sha256": "ac5c48e98adfbcdb8c910df0bac7f7ac1bcd14ff4faed20b3ab21a41cf70daa5",
+      "trajectory_sha256": "59b6208a7800c7927fd911b6de8c268ca9a276380c4ea1c5fec198f967ea2a1f",
+      "model": "Qwen3-32B",
+      "seed": null,
+      "condition": "Absent",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 172,
+        "alpha": 0.21514285768270328,
+        "beta": 15.527421970414341,
+        "gamma_stay": 4.450321566753491,
+        "negative_log_likelihood": 135.69451088492204,
+        "mean_log_loss": 0.6030867150440979,
+        "in_sample_top1_accuracy": 0.8533333333333334,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 2.842170943040401e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/qwen3-32b/with_bbs_var0.7_gsd2",
+      "source_sha256": "368696ae98f242affe427ace3f4b079fb6455e54cb6484ae1b568ec77174f8d0",
+      "trajectory_sha256": "b4672a9153535d257a1af707e37bc71d752c057caf90b07e820b4bdebc252820",
+      "model": "Qwen3-32B",
+      "seed": null,
+      "condition": "Present",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 164,
+        "alpha": 0.3809429523189565,
+        "beta": 12.837043777854042,
+        "gamma_stay": 1.3087355407939165,
+        "negative_log_likelihood": 83.74292588527408,
+        "mean_log_loss": 0.3721907817123292,
+        "in_sample_top1_accuracy": 0.9022222222222223,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/o3-mini/no_bbs_var0.7_gsd2",
+      "source_sha256": "cc7afd994e728da5f0b6ff2480e728452da07b53f72c9b48ff7a5032c7518c1a",
+      "trajectory_sha256": "70690c0f9c1421ab10705bd1a553283cdddf201e42a0bae06410994b37842a26",
+      "model": "o3-mini",
+      "seed": null,
+      "condition": "Absent",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 158,
+        "alpha": 0.22703525336444663,
+        "beta": 28.591533536779806,
+        "gamma_stay": 3.4271235558298083,
+        "negative_log_likelihood": 146.6457443761918,
+        "mean_log_loss": 0.6517588638941858,
+        "in_sample_top1_accuracy": 0.8444444444444444,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/o3-mini/with_bbs_var0.7_gsd2",
+      "source_sha256": "de9d3d4cfd627e6bb0ddcd53b4b23d9870380c9f47228489559abf25dc0ddb5d",
+      "trajectory_sha256": "5cca836e3bde3a142355d651d5dea0ca8b1adb63ab33a2d67bf62ec0808361af",
+      "model": "o3-mini",
+      "seed": null,
+      "condition": "Present",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 166,
+        "alpha": 0.37176920650517387,
+        "beta": 17.32195869273377,
+        "gamma_stay": 1.8970494269910219,
+        "negative_log_likelihood": 78.83563894230284,
+        "mean_log_loss": 0.3503806175213459,
+        "in_sample_top1_accuracy": 0.8933333333333333,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 1.4210854715202004e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/claude-sonnet-4-6/no_bbs_var0.7_gsd2",
+      "source_sha256": "f47b21fe6d308abce8d773abe019973f2b8efdf67bdffc78f1c05e7f267765f4",
+      "trajectory_sha256": "2724aad934d3e1533f0baace61583b830de80dcbb5ff72461dc6b9a59d3b7f5e",
+      "model": "Claude-Sonnet-4.6",
+      "seed": null,
+      "condition": "Absent",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 179,
+        "alpha": 0.21363617208923477,
+        "beta": 18.800236711818197,
+        "gamma_stay": 4.670589279980566,
+        "negative_log_likelihood": 118.22237458939885,
+        "mean_log_loss": 0.5254327759528838,
+        "in_sample_top1_accuracy": 0.8444444444444444,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/GSD-2/claude-sonnet-4-6/with_bbs_var0.7_gsd2",
+      "source_sha256": "9e893fc26def280fdea09938ac3ed7bb1b75dae10b1a83d51a0aa6dc6e92ad91",
+      "trajectory_sha256": "3bb64feecc00861c38f4303e23bfc6933e612a765bfa486cb20d2c2225824954",
+      "model": "Claude-Sonnet-4.6",
+      "seed": null,
+      "condition": "Present",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 167,
+        "alpha": 0.17582320850019095,
+        "beta": 26.312795512538322,
+        "gamma_stay": 4.270977392129818,
+        "negative_log_likelihood": 126.75330841949973,
+        "mean_log_loss": 0.5633480374199988,
+        "in_sample_top1_accuracy": 0.8755555555555555,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 1.4210854715202004e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/gpt-5.6-luna/no_bbs_var0.7_gsd2",
+      "source_sha256": "ccd799b0a763f59370c4ab7900a6891ba83162bd2033e487152a32b1b5a38491",
+      "model": "GPT-5.6-Luna",
+      "seed": 42,
+      "condition": "Absent",
+      "gsd_level": 2,
+      "provenance": "Existing audited main-table alpha_fit; source SHA-256 rechecked.",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 164,
+        "alpha": 0.20676811770474401,
+        "beta": 30.155159729406076,
+        "gamma_stay": 4.012447062513036,
+        "negative_log_likelihood": 121.73040235931805,
+        "mean_log_loss": 0.541024010485858,
+        "in_sample_top1_accuracy": 0.8977777777777778,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": -1.4210854715202004e-14,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/gpt-5.6-luna/with_bbs_var0.7_gsd2",
+      "source_sha256": "67a4cfe659bc30695b4ccdf4914780fb7ce471fd3aca0e32332cfbe8b0302379",
+      "model": "GPT-5.6-Luna",
+      "seed": 42,
+      "condition": "Present",
+      "gsd_level": 2,
+      "provenance": "Existing audited main-table alpha_fit; source SHA-256 rechecked.",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 150,
+        "alpha": 0.21655588804593612,
+        "beta": 27.279282276097113,
+        "gamma_stay": 3.064538328681126,
+        "negative_log_likelihood": 174.38328868683055,
+        "mean_log_loss": 0.7750368386081358,
+        "in_sample_top1_accuracy": 0.84,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/claude-opus-4-8/no_bbs_var0.7_gsd2",
+      "source_sha256": "e2a90a3b1fa24474344ffb9f53d29559d49d7c63370d15dee7551170b62aa533",
+      "model": "Claude-Opus-4.8",
+      "seed": 42,
+      "condition": "Absent",
+      "gsd_level": 2,
+      "provenance": "Existing audited main-table alpha_fit; source SHA-256 rechecked.",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 167,
+        "alpha": 0.3644445285667423,
+        "beta": 13.689572508455063,
+        "gamma_stay": 0.6831173080716193,
+        "negative_log_likelihood": 66.8646215997646,
+        "mean_log_loss": 0.2971760959989538,
+        "in_sample_top1_accuracy": 0.9111111111111111,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/claude-opus-4-8/with_bbs_var0.7_gsd2",
+      "source_sha256": "375fd420c13104fe9d17524e7be36654e514dededcc46c503be7d442df2d17ab",
+      "model": "Claude-Opus-4.8",
+      "seed": 42,
+      "condition": "Present",
+      "gsd_level": 2,
+      "provenance": "Existing audited main-table alpha_fit; source SHA-256 rechecked.",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 182,
+        "alpha": 0.5678646838301333,
+        "beta": 19.214231986352548,
+        "gamma_stay": 2.946155852763165,
+        "negative_log_likelihood": 11.66059852988993,
+        "mean_log_loss": 0.051824882355066354,
+        "in_sample_top1_accuracy": 0.9911111111111112,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 3.552713678800501e-15,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/gpt-5.6-sol/no_bbs_var0.7_gsd2",
+      "source_sha256": "caa7afa173df89d35af317e035788a81c3eea71648fe00ccb86c04f438af1bc5",
+      "trajectory_sha256": "30ae6fc11ef5691c7e224c21dcb2918ecdf5e0be277fbe9c0452bc20928c8e93",
+      "model": "GPT-5.6-Sol",
+      "seed": 42,
+      "condition": "Absent",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 163,
+        "alpha": 0.25529809155283445,
+        "beta": 31.012376351569674,
+        "gamma_stay": 3.73614029050064,
+        "negative_log_likelihood": 122.8506953207817,
+        "mean_log_loss": 0.5460030903145853,
+        "in_sample_top1_accuracy": 0.8577777777777778,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    },
+    {
+      "source": "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/gpt-5.6-sol/with_bbs_var0.7_gsd2",
+      "source_sha256": "9811b51f68adc51619da370b0bb0012cb3aad8168f0045967f1e04e78db926e4",
+      "trajectory_sha256": "d36114c6a72546a284ae16ff135f2fc31db192ab956728848c65c8cc9a4b300e",
+      "model": "GPT-5.6-Sol",
+      "seed": 42,
+      "condition": "Present",
+      "gsd_level": 2,
+      "provenance": "Offline fit using alpha_calculation_code free-beta/free-gamma estimator",
+      "fit": {
+        "n_decisions": 225,
+        "n_stays": 163,
+        "alpha": 0.2542411175934237,
+        "beta": 43.19122024618507,
+        "gamma_stay": 3.5156750150213565,
+        "negative_log_likelihood": 116.63624675032926,
+        "mean_log_loss": 0.5183833188903523,
+        "in_sample_top1_accuracy": 0.9022222222222223,
+        "optimizer_success": true,
+        "alpha_allowed_range": [
+          0,
+          1.0
+        ],
+        "alpha_on_boundary": false,
+        "nuisance_on_boundary": false,
+        "all_candidates_and_stays_included": true,
+        "independent_check_success": true,
+        "independent_nll_difference": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "beta_fixed": false
+      }
+    }
+  ]
+}

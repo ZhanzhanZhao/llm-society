@@ -1,0 +1,5 @@
+## Decision Task
+
+Based only on the current observation and the plan you just provided, choose the Block where you want to live.
+
+Return only a JSON object matching the required schema. Do not include an explanation or any additional fields.

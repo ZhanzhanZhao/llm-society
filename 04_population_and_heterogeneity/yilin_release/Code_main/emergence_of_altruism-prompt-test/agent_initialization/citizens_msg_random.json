@@ -1,0 +1,695 @@
+[
+  {
+    "agent_id": "R82",
+    "residence": "4",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.2/6, Conscientiousness: 4.2/6, Agreeableness: 4.1/6, Openness: 4.9/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R78",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 5.1/6, Conscientiousness: 3.0/6, Agreeableness: 4.0/6, Openness: 3.1/6, Extraversion: 3.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R77",
+    "residence": "3",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.8/6, Conscientiousness: 4.4/6, Agreeableness: 5.2/6, Openness: 3.6/6, Extraversion: 3.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R81",
+    "residence": "7",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.1/6, Conscientiousness: 5.6/6, Agreeableness: 3.9/6, Openness: 4.1/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R80",
+    "residence": "2",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.2/6, Conscientiousness: 4.4/6, Agreeableness: 4.6/6, Openness: 4.1/6, Extraversion: 2.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R88",
+    "residence": "5",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.6/6, Conscientiousness: 4.2/6, Agreeableness: 4.2/6, Openness: 3.9/6, Extraversion: 3.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R97",
+    "residence": "8",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.1/6, Conscientiousness: 3.6/6, Agreeableness: 5.4/6, Openness: 4.4/6, Extraversion: 5.1/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R76",
+    "residence": "4",
+    "gender": "Female",
+    "personality": "Neuroticism: 5.0/6, Conscientiousness: 4.5/6, Agreeableness: 4.9/6, Openness: 4.4/6, Extraversion: 4.2/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R86",
+    "residence": "1",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.4/6, Conscientiousness: 4.8/6, Agreeableness: 4.1/6, Openness: 2.8/6, Extraversion: 2.2/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R44",
+    "residence": "7",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.1/6, Conscientiousness: 3.4/6, Agreeableness: 3.9/6, Openness: 4.6/6, Extraversion: 2.9/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R37",
+    "residence": "1",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.9/6, Conscientiousness: 4.4/6, Agreeableness: 3.4/6, Openness: 4.2/6, Extraversion: 4.1/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R55",
+    "residence": "1",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.0/6, Conscientiousness: 5.1/6, Agreeableness: 4.6/6, Openness: 5.8/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R19",
+    "residence": "4",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.0/6, Conscientiousness: 4.9/6, Agreeableness: 4.1/6, Openness: 4.8/6, Extraversion: 4.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R54",
+    "residence": "6",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.2/6, Conscientiousness: 4.4/6, Agreeableness: 4.2/6, Openness: 4.1/6, Extraversion: 3.2/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R24",
+    "residence": "2",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.8/6, Conscientiousness: 3.9/6, Agreeableness: 4.6/6, Openness: 4.5/6, Extraversion: 3.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R98",
+    "residence": "1",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.6/6, Conscientiousness: 4.5/6, Agreeableness: 4.8/6, Openness: 4.8/6, Extraversion: 3.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R13",
+    "residence": "7",
+    "gender": "Female",
+    "personality": "Neuroticism: 4.6/6, Conscientiousness: 3.4/6, Agreeableness: 5.8/6, Openness: 6.0/6, Extraversion: 6.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R23",
+    "residence": "6",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.8/6, Conscientiousness: 4.1/6, Agreeableness: 4.5/6, Openness: 4.1/6, Extraversion: 4.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R59",
+    "residence": "5",
+    "gender": "Female",
+    "personality": "Neuroticism: 4.8/6, Conscientiousness: 4.0/6, Agreeableness: 3.9/6, Openness: 4.0/6, Extraversion: 2.2/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R32",
+    "residence": "6",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.9/6, Conscientiousness: 4.6/6, Agreeableness: 4.8/6, Openness: 4.5/6, Extraversion: 4.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R70",
+    "residence": "0",
+    "gender": "Female",
+    "personality": "Neuroticism: 4.5/6, Conscientiousness: 4.1/6, Agreeableness: 4.1/6, Openness: 4.1/6, Extraversion: 3.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R84",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.1/6, Conscientiousness: 4.0/6, Agreeableness: 4.0/6, Openness: 3.2/6, Extraversion: 3.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R56",
+    "residence": "8",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.8/6, Conscientiousness: 4.2/6, Agreeableness: 5.0/6, Openness: 4.0/6, Extraversion: 4.1/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R91",
+    "residence": "7",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.0/6, Conscientiousness: 5.6/6, Agreeableness: 3.6/6, Openness: 4.6/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R11",
+    "residence": "2",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.4/6, Conscientiousness: 5.0/6, Agreeableness: 5.1/6, Openness: 4.6/6, Extraversion: 2.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R26",
+    "residence": "0",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.5/6, Conscientiousness: 3.8/6, Agreeableness: 4.6/6, Openness: 3.4/6, Extraversion: 4.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R51",
+    "residence": "5",
+    "gender": "Male",
+    "personality": "Neuroticism: 1.9/6, Conscientiousness: 5.1/6, Agreeableness: 5.8/6, Openness: 6.0/6, Extraversion: 5.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R79",
+    "residence": "6",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.2/6, Conscientiousness: 3.8/6, Agreeableness: 4.4/6, Openness: 5.6/6, Extraversion: 5.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R48",
+    "residence": "7",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.4/6, Conscientiousness: 3.5/6, Agreeableness: 2.9/6, Openness: 4.0/6, Extraversion: 2.2/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R3",
+    "residence": "4",
+    "gender": "Female",
+    "personality": "Neuroticism: 4.6/6, Conscientiousness: 3.9/6, Agreeableness: 4.2/6, Openness: 3.5/6, Extraversion: 3.1/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R21",
+    "residence": "7",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.5/6, Conscientiousness: 4.6/6, Agreeableness: 4.6/6, Openness: 4.4/6, Extraversion: 3.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R40",
+    "residence": "5",
+    "gender": "Female",
+    "personality": "Neuroticism: 1.5/6, Conscientiousness: 5.0/6, Agreeableness: 4.1/6, Openness: 5.5/6, Extraversion: 4.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R95",
+    "residence": "5",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.0/6, Conscientiousness: 4.2/6, Agreeableness: 4.0/6, Openness: 3.4/6, Extraversion: 3.9/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R12",
+    "residence": "4",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.1/6, Conscientiousness: 3.4/6, Agreeableness: 4.4/6, Openness: 3.9/6, Extraversion: 3.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R22",
+    "residence": "2",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.2/6, Conscientiousness: 5.2/6, Agreeableness: 5.0/6, Openness: 3.6/6, Extraversion: 3.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R31",
+    "residence": "0",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.0/6, Conscientiousness: 4.0/6, Agreeableness: 4.5/6, Openness: 5.4/6, Extraversion: 5.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R4",
+    "residence": "4",
+    "gender": "Female",
+    "personality": "Neuroticism: 1.1/6, Conscientiousness: 5.0/6, Agreeableness: 2.5/6, Openness: 4.6/6, Extraversion: 2.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R93",
+    "residence": "5",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.1/6, Conscientiousness: 3.2/6, Agreeableness: 3.4/6, Openness: 3.6/6, Extraversion: 3.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R39",
+    "residence": "3",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.4/6, Conscientiousness: 5.6/6, Agreeableness: 3.2/6, Openness: 3.0/6, Extraversion: 2.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R5",
+    "residence": "1",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.2/6, Conscientiousness: 3.6/6, Agreeableness: 3.6/6, Openness: 4.5/6, Extraversion: 3.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R68",
+    "residence": "7",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.0/6, Conscientiousness: 3.4/6, Agreeableness: 4.1/6, Openness: 5.4/6, Extraversion: 5.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R1",
+    "residence": "7",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.1/6, Conscientiousness: 4.2/6, Agreeableness: 5.2/6, Openness: 4.6/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R87",
+    "residence": "4",
+    "gender": "Female",
+    "personality": "Neuroticism: 1.4/6, Conscientiousness: 3.8/6, Agreeableness: 4.4/6, Openness: 4.1/6, Extraversion: 3.2/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R45",
+    "residence": "2",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.5/6, Conscientiousness: 5.8/6, Agreeableness: 4.6/6, Openness: 4.0/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R66",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.5/6, Conscientiousness: 4.2/6, Agreeableness: 4.4/6, Openness: 4.2/6, Extraversion: 2.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R8",
+    "residence": "4",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.2/6, Conscientiousness: 3.6/6, Agreeableness: 4.2/6, Openness: 4.1/6, Extraversion: 4.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R83",
+    "residence": "2",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.2/6, Conscientiousness: 4.1/6, Agreeableness: 5.1/6, Openness: 5.8/6, Extraversion: 3.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R58",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.0/6, Conscientiousness: 5.1/6, Agreeableness: 4.1/6, Openness: 3.6/6, Extraversion: 2.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R25",
+    "residence": "1",
+    "gender": "Male",
+    "personality": "Neuroticism: 5.4/6, Conscientiousness: 4.1/6, Agreeableness: 3.2/6, Openness: 4.1/6, Extraversion: 3.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R30",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 1.8/6, Conscientiousness: 4.2/6, Agreeableness: 3.8/6, Openness: 4.0/6, Extraversion: 2.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R18",
+    "residence": "0",
+    "gender": "Male",
+    "personality": "Neuroticism: 1.4/6, Conscientiousness: 4.0/6, Agreeableness: 3.2/6, Openness: 5.8/6, Extraversion: 4.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R6",
+    "residence": "0",
+    "gender": "Female",
+    "personality": "Neuroticism: 4.2/6, Conscientiousness: 4.5/6, Agreeableness: 4.1/6, Openness: 3.9/6, Extraversion: 2.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R49",
+    "residence": "8",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.6/6, Conscientiousness: 5.0/6, Agreeableness: 5.4/6, Openness: 4.1/6, Extraversion: 4.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R35",
+    "residence": "5",
+    "gender": "Female",
+    "personality": "Neuroticism: 1.4/6, Conscientiousness: 3.2/6, Agreeableness: 3.5/6, Openness: 3.9/6, Extraversion: 5.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R75",
+    "residence": "7",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.5/6, Conscientiousness: 3.9/6, Agreeableness: 5.2/6, Openness: 4.1/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R74",
+    "residence": "1",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.9/6, Conscientiousness: 3.9/6, Agreeableness: 3.2/6, Openness: 4.6/6, Extraversion: 2.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R10",
+    "residence": "7",
+    "gender": "Male",
+    "personality": "Neuroticism: 1.5/6, Conscientiousness: 4.4/6, Agreeableness: 2.5/6, Openness: 3.8/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R71",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.6/6, Conscientiousness: 5.5/6, Agreeableness: 4.9/6, Openness: 3.9/6, Extraversion: 2.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R34",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 4.2/6, Conscientiousness: 4.8/6, Agreeableness: 4.5/6, Openness: 3.6/6, Extraversion: 2.2/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R96",
+    "residence": "8",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.6/6, Conscientiousness: 4.5/6, Agreeableness: 4.4/6, Openness: 4.9/6, Extraversion: 3.9/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R2",
+    "residence": "7",
+    "gender": "Female",
+    "personality": "Neuroticism: 1.9/6, Conscientiousness: 5.9/6, Agreeableness: 4.8/6, Openness: 4.9/6, Extraversion: 4.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R38",
+    "residence": "1",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.4/6, Conscientiousness: 3.8/6, Agreeableness: 4.5/6, Openness: 4.4/6, Extraversion: 3.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R29",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.2/6, Conscientiousness: 3.9/6, Agreeableness: 4.1/6, Openness: 5.1/6, Extraversion: 2.9/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R67",
+    "residence": "6",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.2/6, Conscientiousness: 4.2/6, Agreeableness: 4.6/6, Openness: 5.2/6, Extraversion: 3.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R9",
+    "residence": "4",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.5/6, Conscientiousness: 5.1/6, Agreeableness: 3.5/6, Openness: 3.9/6, Extraversion: 3.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R27",
+    "residence": "2",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.9/6, Conscientiousness: 3.5/6, Agreeableness: 3.8/6, Openness: 3.9/6, Extraversion: 2.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R69",
+    "residence": "6",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.1/6, Conscientiousness: 4.5/6, Agreeableness: 4.4/6, Openness: 4.8/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R72",
+    "residence": "1",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.6/6, Conscientiousness: 5.2/6, Agreeableness: 5.6/6, Openness: 6.0/6, Extraversion: 4.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R33",
+    "residence": "2",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.4/6, Conscientiousness: 4.4/6, Agreeableness: 3.5/6, Openness: 4.4/6, Extraversion: 2.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R42",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.8/6, Conscientiousness: 4.2/6, Agreeableness: 4.2/6, Openness: 3.4/6, Extraversion: 2.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R60",
+    "residence": "8",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.0/6, Conscientiousness: 3.6/6, Agreeableness: 4.0/6, Openness: 4.1/6, Extraversion: 3.9/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R41",
+    "residence": "1",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.1/6, Conscientiousness: 3.6/6, Agreeableness: 2.9/6, Openness: 3.9/6, Extraversion: 2.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R15",
+    "residence": "7",
+    "gender": "Female",
+    "personality": "Neuroticism: 1.6/6, Conscientiousness: 4.9/6, Agreeableness: 4.1/6, Openness: 3.6/6, Extraversion: 3.9/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R50",
+    "residence": "2",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.4/6, Conscientiousness: 3.4/6, Agreeableness: 4.0/6, Openness: 4.4/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R46",
+    "residence": "1",
+    "gender": "Female",
+    "personality": "Neuroticism: 4.4/6, Conscientiousness: 4.9/6, Agreeableness: 5.2/6, Openness: 5.0/6, Extraversion: 4.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R73",
+    "residence": "0",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.6/6, Conscientiousness: 4.5/6, Agreeableness: 4.2/6, Openness: 3.8/6, Extraversion: 4.1/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R53",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.1/6, Conscientiousness: 4.8/6, Agreeableness: 4.5/6, Openness: 3.1/6, Extraversion: 3.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R7",
+    "residence": "2",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.8/6, Conscientiousness: 4.5/6, Agreeableness: 5.0/6, Openness: 5.6/6, Extraversion: 4.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R63",
+    "residence": "6",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.5/6, Conscientiousness: 4.5/6, Agreeableness: 3.6/6, Openness: 4.9/6, Extraversion: 3.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R20",
+    "residence": "5",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.1/6, Conscientiousness: 4.6/6, Agreeableness: 3.4/6, Openness: 5.6/6, Extraversion: 4.1/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R90",
+    "residence": "8",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.8/6, Conscientiousness: 3.5/6, Agreeableness: 3.4/6, Openness: 4.1/6, Extraversion: 3.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R52",
+    "residence": "8",
+    "gender": "Male",
+    "personality": "Neuroticism: 1.8/6, Conscientiousness: 4.0/6, Agreeableness: 4.0/6, Openness: 4.4/6, Extraversion: 4.1/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R89",
+    "residence": "5",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.0/6, Conscientiousness: 3.4/6, Agreeableness: 5.2/6, Openness: 5.0/6, Extraversion: 2.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R43",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.1/6, Conscientiousness: 3.9/6, Agreeableness: 3.8/6, Openness: 5.0/6, Extraversion: 5.2/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R64",
+    "residence": "8",
+    "gender": "Female",
+    "personality": "Neuroticism: 4.0/6, Conscientiousness: 4.6/6, Agreeableness: 4.9/6, Openness: 4.1/6, Extraversion: 2.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R61",
+    "residence": "4",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.6/6, Conscientiousness: 4.8/6, Agreeableness: 4.5/6, Openness: 3.1/6, Extraversion: 3.0/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R65",
+    "residence": "4",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.6/6, Conscientiousness: 4.4/6, Agreeableness: 4.8/6, Openness: 4.5/6, Extraversion: 4.2/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R47",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 4.2/6, Conscientiousness: 2.9/6, Agreeableness: 2.9/6, Openness: 5.0/6, Extraversion: 1.8/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R36",
+    "residence": "2",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.5/6, Conscientiousness: 4.0/6, Agreeableness: 3.9/6, Openness: 4.6/6, Extraversion: 2.5/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R0",
+    "residence": "0",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.9/6, Conscientiousness: 3.4/6, Agreeableness: 4.8/6, Openness: 4.4/6, Extraversion: 2.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R57",
+    "residence": "6",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.1/6, Conscientiousness: 4.5/6, Agreeableness: 5.0/6, Openness: 4.9/6, Extraversion: 2.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R94",
+    "residence": "2",
+    "gender": "Female",
+    "personality": "Neuroticism: 4.6/6, Conscientiousness: 2.8/6, Agreeableness: 3.6/6, Openness: 3.5/6, Extraversion: 3.1/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R17",
+    "residence": "0",
+    "gender": "Male",
+    "personality": "Neuroticism: 2.5/6, Conscientiousness: 4.9/6, Agreeableness: 4.2/6, Openness: 4.0/6, Extraversion: 3.9/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R14",
+    "residence": "0",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.1/6, Conscientiousness: 2.5/6, Agreeableness: 3.1/6, Openness: 4.5/6, Extraversion: 5.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R62",
+    "residence": "3",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.6/6, Conscientiousness: 5.6/6, Agreeableness: 4.6/6, Openness: 4.8/6, Extraversion: 3.4/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R16",
+    "residence": "6",
+    "gender": "Male",
+    "personality": "Neuroticism: 4.6/6, Conscientiousness: 4.1/6, Agreeableness: 4.9/6, Openness: 3.4/6, Extraversion: 2.1/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R28",
+    "residence": "5",
+    "gender": "Female",
+    "personality": "Neuroticism: 3.5/6, Conscientiousness: 4.5/6, Agreeableness: 3.8/6, Openness: 3.8/6, Extraversion: 2.1/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R85",
+    "residence": "7",
+    "gender": "Male",
+    "personality": "Neuroticism: 3.0/6, Conscientiousness: 4.1/6, Agreeableness: 5.5/6, Openness: 5.5/6, Extraversion: 4.6/6",
+    "source_type": "human_csv"
+  },
+  {
+    "agent_id": "R92",
+    "residence": "5",
+    "gender": "Female",
+    "personality": "Neuroticism: 2.5/6, Conscientiousness: 5.4/6, Agreeableness: 5.1/6, Openness: 5.8/6, Extraversion: 4.6/6",
+    "source_type": "human_csv"
+  }
+]

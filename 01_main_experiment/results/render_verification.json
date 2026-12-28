@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "layout": "one combined table; paired without/with message-board columns; separate reference block",
+  "pdf_pages": 1,
+  "metric_cells_checked": 144,
+  "llm_mean_sd_cells": 120,
+  "rl_mean_sd_cells": 6,
+  "human_point_estimate_cells": 12,
+  "rl_with_board_unavailable_cells": 6,
+  "row_order": [
+    "DeepSeek-Reasoner",
+    "Gemini-2.5-Pro",
+    "Qwen3-8B",
+    "GLM-4.7",
+    "GPT-5.6-Terra",
+    "o3-mini",
+    "Qwen3-32B",
+    "Claude-Opus-4.6",
+    "Claude-Sonnet-4.6",
+    "GPT-5.6-Luna",
+    "Human",
+    "RL (MARL)"
+  ],
+  "ordering_basis": "Without-board mean Altruistic Sacrifice choice bias; references excluded from LLM sorting",
+  "llm_scope": {
+    "models": 10,
+    "runs_per_condition": 10,
+    "runs": 200,
+    "gsd": 1,
+    "variance": 0.7
+  },
+  "reference_scope": {
+    "human_sessions_per_condition": 1,
+    "rl_independent_policies": 10,
+    "rl_evaluations_per_policy": 11,
+    "rl_total_evaluations": 110,
+    "rl_training_episodes": 4096,
+    "rl_with_board_available": false
+  },
+  "checks": [
+    "All126 PDF mean/SD pairs match saved summaries in order",
+    "All12 Human point estimates match saved summaries in order, with single-session markers",
+    "All6 RL with-board cells are em dashes",
+    "LLM row order preserved",
+    "No pooled prosocial/antisocial columns",
+    "Native desktop LaTeX compilation successful",
+    "Exported PDF is one page with no overfull warnings",
+    "Final PDF page and final PNG visually inspected without clipping or overlap"
+  ],
+  "sources": [
+    {
+      "path": "excess_choice_results.json",
+      "sha256": "01f1d686a6837c9196d7f77322a0ef3cb42e147acfcfc89619a1260de2f480a6"
+    },
+    {
+      "path": "reference_baselines.json",
+      "sha256": "688f6e848996fdaee7f2463babbdcff10d300e0cb3c45e1bc5e3575a164f7764"
+    },
+    {
+      "path": "gsd1_measures.tex",
+      "sha256": "7b12ade5fd02f6b688dadb2f1eb2540f57542ef7a9150ff0a61e5047baf3275d"
+    },
+    {
+      "path": "gsd1_measures.png",
+      "sha256": "446094845703cf0956bc2090f9013d9bdb15c5d1aaf6a73bb808326b6992a25a"
+    },
+    {
+      "path": "gsd1_measures.pdf",
+      "sha256": "cb3ee3ce2d9451fadc523be4e4789f621f5aced0d95bf15141efc873b64d5c00"
+    }
+  ],
+  "png_dimensions": [
+    5928,
+    2846
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "page_boxes_pt": [
+    [
+      0.0,
+      0.0,
+      522.0,
+      342.0
+    ]
+  ],
+  "image_xobjects": [],
+  "fonts": [
+    {
+      "name": "/Arial-BoldMT",
+      "embedded": true
+    },
+    {
+      "name": "/ArialMT",
+      "embedded": true
+    },
+    {
+      "name": "/DejaVuSans",
+      "embedded": true
+    },
+    {
+      "name": "/DejaVuSans-Oblique",
+      "embedded": true
+    }
+  ],
+  "N_initial": 225,
+  "U_optimum": 225.0,
+  "U_example_endpoint": 210.92,
+  "action_examples": {
+    "2": {
+      "own_change": 0.04,
+      "total_change": 1.52
+    },
+    "9": {
+      "own_change": -0.16,
+      "total_change": 1.12
+    }
+  },
+  "pdf_sha256": "27363de2ae14e733135702be1ef9ef426fd9083c2f80ec586e73a0f8944c28a6",
+  "available_actions": 9,
+  "displayed_actions": 3,
+  "omitted_moves": 6,
+  "example_update": {
+    "origin": [
+      39,
+      38
+    ],
+    "destination": [
+      13,
+      14
+    ]
+  },
+  "move_type_matrix": [
+    {
+      "move_type": "Win–win",
+      "own_utility_change": 1,
+      "total_utility_change": 1
+    },
+    {
+      "move_type": "Egoistic gain",
+      "own_utility_change": 1,
+      "total_utility_change": -1
+    },
+    {
+      "move_type": "Altruistic sacrifice",
+      "own_utility_change": -1,
+      "total_utility_change": 1
+    },
+    {
+      "move_type": "Lose–lose",
+      "own_utility_change": -1,
+      "total_utility_change": -1
+    }
+  ]
+}

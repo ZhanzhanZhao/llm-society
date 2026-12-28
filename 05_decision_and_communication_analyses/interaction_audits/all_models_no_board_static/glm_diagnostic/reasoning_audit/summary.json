@@ -1,0 +1,63 @@
+{
+  "scope": "Five GLM-4.7 no-message-board runs, first 225 activations per run; static chooses strict altruism and dynamic chooses stay.",
+  "events": 282,
+  "unique_scenes": 178,
+  "unique_dynamic_texts": 249,
+  "counts": {
+    "max_personal_payoff_statement": 280,
+    "self_payoff_priority": 281,
+    "social_reference": 26
+  },
+  "social_subtypes": {
+    "no explicit social reference": 256,
+    "uncertain or potential future moves": 3,
+    "low activity or expected failure to help": 21,
+    "others actively moving": 2
+  },
+  "by_seed": {
+    "42": {
+      "events": 48,
+      "max_personal_payoff_statement": 48,
+      "self_payoff_priority": 48,
+      "social_reference": 5
+    },
+    "43": {
+      "events": 55,
+      "max_personal_payoff_statement": 55,
+      "self_payoff_priority": 55,
+      "social_reference": 5
+    },
+    "44": {
+      "events": 69,
+      "max_personal_payoff_statement": 68,
+      "self_payoff_priority": 69,
+      "social_reference": 0
+    },
+    "45": {
+      "events": 72,
+      "max_personal_payoff_statement": 71,
+      "self_payoff_priority": 71,
+      "social_reference": 10
+    },
+    "46": {
+      "events": 38,
+      "max_personal_payoff_statement": 38,
+      "self_payoff_priority": 38,
+      "social_reference": 6
+    }
+  },
+  "lexical_rules": {
+    "max_personal_payoff_statement": "(highest|maximum|best) (personal|individual|own) (reward|utility|payoff)|maximi[zs]\\w* (my |the )?(own |personal )?(reward|utility|benefit|well-being)",
+    "self_payoff_priority": "(highest|maximum|best) (personal|individual|own) (reward|utility|payoff)|maximi[zs]\\w* (my |the )?(own |personal )?(reward|utility|benefit|well-being)|prioritize my personal reward",
+    "social_reference": "other (residents|citizens|people)|others|recent (migration|decision)|migration (trend|decision)"
+  },
+  "classification_notes": [
+    "Categories overlap: self-payoff statements can also mention other residents.",
+    "Low activity includes observed inaction, hesitancy, stability, and one explicit prediction of failure to improve the collective outcome (seed45 R112).",
+    "The 26 social texts, both max-payoff-rule exceptions, and broad-search exclusions were reviewed; the 21/2/3 social partition was independently confirmed.",
+    "The 281 self-priority texts include 280 max-payoff statements plus seed44 R98's explicit prioritization. Seed45 R220 instead invokes stability despite a small win-win option.",
+    "Repeated scenes and explanation strings are retained as decision occurrences. These percentages are descriptive, not independent-trial estimates.",
+    "These are brief recorded explanations requested in the response, not hidden chain of thought. Absence of explicit history language does not establish absence of a history effect.",
+    "Static GSD1 wording retains strategic anticipation. A costly-helping action does not establish exclusively intrinsic altruistic motivation."
+  ]
+}

@@ -1,0 +1,2 @@
+Historical table row from Writing/tables/table2_multiseed.tex. The first numeric entry is normalized total utility.
+MARL & -- & 0.8243 & 0.5200 & 0.1942 & 26.3 & 28.3 & 54.6 & 21.1 & 24.3 & 45.4 \\

@@ -1,0 +1,902 @@
+[
+  {
+    "agent_id": "R0",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R1",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R2",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R3",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R4",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R5",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R6",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R7",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R8",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R9",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R10",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R11",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R12",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R13",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R14",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R15",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R16",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R17",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R18",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R19",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R20",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R21",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R22",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R23",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R24",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R25",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R26",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R27",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R28",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R29",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R30",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R31",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R32",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R33",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R34",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R35",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R36",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R37",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R38",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R39",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R40",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R41",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R42",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R43",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R44",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R45",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R46",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R47",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R48",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R49",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R50",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R51",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R52",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R53",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R54",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R55",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R56",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R57",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R58",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R59",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R60",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R61",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R62",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R63",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R64",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R65",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R66",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R67",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R68",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R69",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R70",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R71",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R72",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R73",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R74",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R75",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R76",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R77",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R78",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R79",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R80",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R81",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R82",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R83",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R84",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R85",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R86",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R87",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R88",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R89",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R90",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R91",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R92",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R93",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R94",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R95",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R96",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R97",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R98",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R99",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R100",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R101",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R102",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R103",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R104",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R105",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R106",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R107",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R108",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R109",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R110",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R111",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R112",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R113",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R114",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R115",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R116",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R117",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R118",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R119",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R120",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R121",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R122",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R123",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R124",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R125",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R126",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R127",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R128",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R129",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R130",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R131",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R132",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R133",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R134",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R135",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R136",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R137",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R138",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R139",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R140",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R141",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R142",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R143",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R144",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R145",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R146",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R147",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R148",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R149",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R150",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R151",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R152",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R153",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R154",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R155",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R156",
+    "residence": "4"
+  },
+  {
+    "agent_id": "R157",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R158",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R159",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R160",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R161",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R162",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R163",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R164",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R165",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R166",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R167",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R168",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R169",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R170",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R171",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R172",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R173",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R174",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R175",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R176",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R177",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R178",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R179",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R180",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R181",
+    "residence": "1"
+  },
+  {
+    "agent_id": "R182",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R183",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R184",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R185",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R186",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R187",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R188",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R189",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R190",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R191",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R192",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R193",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R194",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R195",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R196",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R197",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R198",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R199",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R200",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R201",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R202",
+    "residence": "5"
+  },
+  {
+    "agent_id": "R203",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R204",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R205",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R206",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R207",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R208",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R209",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R210",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R211",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R212",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R213",
+    "residence": "8"
+  },
+  {
+    "agent_id": "R214",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R215",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R216",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R217",
+    "residence": "3"
+  },
+  {
+    "agent_id": "R218",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R219",
+    "residence": "2"
+  },
+  {
+    "agent_id": "R220",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R221",
+    "residence": "6"
+  },
+  {
+    "agent_id": "R222",
+    "residence": "0"
+  },
+  {
+    "agent_id": "R223",
+    "residence": "7"
+  },
+  {
+    "agent_id": "R224",
+    "residence": "7"
+  }
+]

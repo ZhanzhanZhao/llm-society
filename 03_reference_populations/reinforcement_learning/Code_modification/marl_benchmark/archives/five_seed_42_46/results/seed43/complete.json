@@ -1,0 +1,11 @@
+{
+  "training_seed": 43,
+  "episodes": 4096,
+  "transitions": 9216000,
+  "learner_updates": 71872,
+  "best_episode": 3072,
+  "selection_metric": "validation_mean_private_reward",
+  "best_checkpoint_sha256": "920e213da2d2f0dffacd2281330aef044a181d6984fd84c8406ca23984f26ae6",
+  "final_checkpoint_sha256": "a8f72c6a0d7b94b6ca4e23ebc2990dadeb039493c988ff6712ebfb6ad9b2dcb3",
+  "elapsed_seconds": 793.1688951249234
+}

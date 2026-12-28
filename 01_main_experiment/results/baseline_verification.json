@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "audit": "Independent numerical, provenance and TeX table audit; no refits or new experiments.",
+  "verification_time_utc": "2026-10-06T08:54:57.027927+00:00",
+  "source_sha256": {
+    "Code_modification/social_choice_export/excess_choice_results.json": "42792893009cb315013ab7f36b8eeb3b5d6202818b5e8c499f826641dd2b070b",
+    "Code_modification/social_choice_export/reference_results.json": "a6c376c1be8ad333af284047dc7ba756efaaa022520e23d57fa7f3764c827326",
+    "Code_modification/marl_benchmark/benchmark_results.json": "215165e667cbe2a499e9d8b872821b64a9e53c6a9538f39ed29e096b914a6ab2",
+    "Code_modification/marl_benchmark/protocol.json": "3f5b1614bd724ab72017e95b8f565e67ed16093ddbeef400affe89fc638ff313",
+    "Data/human_experiment/无留言板.csv": "d7dbb408af2fa7b98c55e243813ec3394490d34d89f36bbd11e2b861fe49c3db",
+    "Data/human_experiment/有留言板.csv": "fdfd61251f9c283f06195eae430785477cb371b11e4da9f6b85bffbdf8b3cdb9",
+    "Code_modification/social_choice_export/gsd1_multiseed/excess_choice_results.json": "01f1d686a6837c9196d7f77322a0ef3cb42e147acfcfc89619a1260de2f480a6",
+    "Code_modification/social_choice_export/gsd1_multiseed/reference_baselines.json": "688f6e848996fdaee7f2463babbdcff10d300e0cb3c45e1bc5e3575a164f7764",
+    "Code_modification/social_choice_export/gsd1_multiseed/gsd1_measures.tex": "7b12ade5fd02f6b688dadb2f1eb2540f57542ef7a9150ff0a61e5047baf3275d"
+  },
+  "independent_numerical_provenance_checks": {
+    "total": 117,
+    "reference_summary_and_source_checks": 33,
+    "within_policy_averaging_and_human_optimum_checks": 84,
+    "checks": [
+      "Human welfare recovery from final welfare and exact discrete optimum",
+      "Human alpha and four choice biases reproduced from stored fit and opportunity sufficient statistics",
+      "Human single-session sample units and absent between-session SD",
+      "Human source CSV hashes",
+      "Fresh MARL primary suite matches reference cache and audited protocol hash",
+      "Ten distinct trained policies, eleven evaluations per policy",
+      "MARL mean and sample SD reproduced from policy averages",
+      "Every policy average reproduced from eleven evaluation records",
+      "Human finite-population optima and final welfare independently reproduced",
+      "RL absent-only availability"
+    ]
+  },
+  "tex_table_audit": {
+    "status": "passed",
+    "llm_metric_cells_unchanged_against_saved_results": 120,
+    "human_single_estimate_cells": 12,
+    "rl_mean_sd_cells": 6,
+    "unavailable_with_board_rl_cells": 6,
+    "total_metric_cells": 144,
+    "model_rows": 12,
+    "columns": 13,
+    "no_n_column": true,
+    "no_union_category_columns": true,
+    "llm_source_payload_unchanged": true,
+    "baseline_snapshot_matches_original_reference_rows_exactly": true,
+    "human_single_session_marker": "*",
+    "unavailable_rl_marker": "textemdash"
+  },
+  "reference_display_values": {
+    "column_order": [
+      "R",
+      "alpha",
+      "Altruistic Sacrifice choice bias (pp)",
+      "Win-Win choice bias (pp)",
+      "Egoistic Gain choice bias (pp)",
+      "Lose-Lose choice bias (pp)"
+    ],
+    "Human_without_board": [
+      "0.8495",
+      "0.2616",
+      "+3.11",
+      "+38.99",
+      "-11.42",
+      "-47.21"
+    ],
+    "Human_with_board": [
+      "1.0000",
+      "0.9097",
+      "+34.23",
+      "+12.94",
+      "-22.37",
+      "-59.81"
+    ],
+    "RL_without_board": [
+      "0.4167 ± 0.1189",
+      "0.1264 ± 0.0301",
+      "-33.16 ± 9.80",
+      "+22.04 ± 11.46",
+      "+21.93 ± 5.98",
+      "-76.40 ± 5.61"
+    ],
+    "RL_with_board": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "replication_and_availability": {
+    "Human": {
+      "sessions_per_condition": 1,
+      "selected_session": 2,
+      "initialization": "high_variance",
+      "capacity": 22,
+      "population_without_board": 99,
+      "population_with_board": 98,
+      "between_session_sd_available": false,
+      "conditions": [
+        "Absent",
+        "Present"
+      ],
+      "welfare_optimum": "exact finite-population optimum"
+    },
+    "RL": {
+      "training_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "training_episodes_per_policy": 4096,
+      "evaluations_per_policy": 11,
+      "total_primary_evaluations": 110,
+      "sd_unit": "independently trained policy",
+      "aggregation": "average evaluation statistics within each policy, then equally weighted mean and sample SD across ten policies",
+      "conditions": [
+        "Absent"
+      ],
+      "with_board_evaluated": false,
+      "capacity": 50,
+      "population": 225,
+      "training_convergence_established": false,
+      "evaluation_initial_state_caveat": "The eleven archived cases share one population vector; resident maps and action order differ. They are not eleven independent city configurations."
+    }
+  },
+  "scope_notes": [
+    "Reference baselines are independent of the LLM GSD treatment and are placed outside its sign-based model ordering.",
+    "The audited matched_greedy MARL suite is used, not the old unverified report-only baseline.",
+    "This audit covers numeric content and TeX structure; final PDF rendering is audited separately."
+  ]
+}

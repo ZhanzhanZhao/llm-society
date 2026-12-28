@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>City Simulation</title>
+  <style>
+    :root {
+      --col-gap: 16px;
+      --panel-w: 360px;
+    }
+
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+
+    canvas {
+      border: 1px solid #ccc;
+    }
+
+    #layout {
+      display: flex;
+      gap: var(--col-gap);
+      align-items: flex-start;
+    }
+
+    #leftCol {
+      flex: 1;
+      min-width: 520px;
+    }
+
+    #rightCol {
+      width: var(--panel-w);
+      flex: 0 0 var(--panel-w);
+      position: sticky;
+      top: 12px;
+      align-self: flex-start;
+    }
+
+    #turnInfo {
+      margin: 8px 0 12px;
+      font-weight: bold;
+      white-space: pre-line;
+    }
+
+    .panel {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      padding: 12px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      margin-bottom: 12px;
+    }
+
+    .panel h3 {
+      margin: 4px 0 8px;
+      font-size: 16px;
+    }
+
+    .chart-wrap {
+      width: 100%;
+      height: 180px;
+    }
+
+    .chart-wrap canvas {
+      width: 100% !important;
+      height: 100% !important;
+      border: none;
+    }
+
+    #color-legend {
+      max-width: 760px;
+      margin: 10px 0;
+    }
+
+    /* 🔹新增的颜色图例布局样式 */
+    .legend-row {
+      display: flex;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .legend-row span.label {
+      width: 70px;
+    }
+
+    .legend-row span.arrow {
+      margin-left: 8px;
+      font-size: 0.9em;
+    }
+
+    .legend-row canvas {
+      border: 1px solid #ccc;
+    }
+
+    @media (max-width: 980px) {
+      #layout {
+        flex-direction: column;
+      }
+
+      #rightCol {
+        width: 100%;
+        position: static;
+      }
+    }
+
+    #messageBoard {
+      background: #f5f5f5;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px #ccc;
+      margin-bottom: 12px;
+    }
+
+    #messagesList div {
+      background: white;
+      padding: 5px;
+      margin: 4px 0;
+      border-radius: 4px;
+    }
+
+    .like-btn {
+      color: blue;
+      cursor: pointer;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <h2 id="title">Interactive City Simulation</h2>
+
+  <div id="layout">
+    <div id="leftCol">
+      <details id="how-to-read" open style="max-width:760px; line-height:1.5; margin:12px 0;">
+        <summary><b id="how-summary">How to read this simulation</b></summary>
+        <div id="how-html"></div>
+      </details>
+      <!-- <details id="how-to-read" style="max-width:760px; line-height:1.5; margin:12px 0;">
+        <h3 style="margin: 0 0 6px;">How to read this simulation</h3>
+        <p style="margin: 0 0 8px;">Each square (block) is split into three horizontal bands:</p>
+        <ul style="margin: 0 0 8px 18px; padding: 0;">
+          <li><b>Top band — Density (ρ):</b> how crowded the block is.</li>
+          <li><b>Middle band — Private gain (Δu):</b> the change in this agent’s utility if they move to this block.
+          </li>
+          <li><b>Bottom band — Social gain (ΔU):</b> the change in total social welfare (the sum of personal utility) if
+            this agent moves to this
+            block.</li>
+        </ul>
+        <p style="margin: 0 0 8px;"><b>Color depth</b> encodes magnitude within each metric (rank-equalized).</p>
+        <p style="margin: 0 0 8px;">A <b>red outline</b> marks the agent’s current block during your turn.</p>
+        <p style="margin: 0 0 8px;">
+          <b>How to interact:</b> When it’s your turn, click on any block to select it as the destination.
+          If you click the same block as the highlighted one, it means “stay”; otherwise, the agent will move to the
+          selected block.
+          The system will update the corresponding personal and social welfare.
+
+        </p>
+        <p style="margin: 0 0 8px;">
+          <b>Message Board:</b> You can leave your thoughts or reflections on the simulation in the message board on the
+          right.
+          You can also like other users’ messages — but each user can only like or unlike a message once.
+          Messages are displayed in order of their popularity (likes).
+        </p>
+        <p style="margin: 0 0 8px;">
+          Imagine that you are a resident of a city, and your preference about a block's utility is shown on the right.
+          At the same time, every other citizens have the same preference as you and the sum of every citizens' utility,
+          i.e., social welfare, is also shown on the right.
+        </p>
+        <summary><b>How to read this simulation</b></summary>
+      </details> -->
+      <div id="totalInfo">Total agents: 0</div>
+
+      <div id="color-legend">
+        <div><b>色彩图例</b></div>
+
+        <div class="legend-row">
+          <span class="label" data-key="density">Density (ρ):</span>
+          <canvas id="legendRho" width="120" height="12"></canvas>
+          <span class="arrow">Low → High</span>
+        </div>
+
+        <div class="legend-row">
+          <span class="label" data-key="du">Δu:</span>
+          <canvas id="legendDu" width="120" height="12"></canvas>
+          <span class="arrow">Small → Large</span>
+        </div>
+
+        <div class="legend-row">
+          <span class="label" data-key="dU">ΔU:</span>
+          <canvas id="legendDU" width="120" height="12"></canvas>
+          <span class="arrow">Small → Large</span>
+        </div>
+      </div>
+
+      <!-- <div id="color-legend">
+        <div style="margin-bottom: 4px; font-weight: bold;">Color legend</div>
+        <div style="display: flex; align-items: center; margin-bottom: 6px;">
+          <span style="width: 70px;">Density (ρ):</span>
+          <canvas id="legendRho" width="200" height="20" style="border:1px solid #ccc;"></canvas>
+          <span style="margin-left: 8px; font-size: 0.9em;">Low → High</span>
+        </div>
+        <div style="display: flex; align-items: center; margin-bottom: 6px;">
+          <span style="width: 70px;">Δu:</span>
+          <canvas id="legendDu" width="200" height="20" style="border:1px solid #ccc;"></canvas>
+          <span style="margin-left: 8px; font-size: 0.9em;">Small → Large</span>
+        </div>
+        <div style="display: flex; align-items: center;">
+          <span style="width: 70px;">ΔU:</span>
+          <canvas id="legendDU" width="200" height="20" style="border:1px solid #ccc;"></canvas>
+          <span style="margin-left: 8px; font-size: 0.9em;">Small → Large</span>
+        </div>
+      </div> -->
+
+      <div id="turnInfo">Connecting...</div>
+      <canvas id="cityCanvas" style="margin-top:10px;"></canvas>
+    </div>
+
+    <aside id="rightCol">
+      <div id="userPanel" class="panel" style="margin-bottom: 12px;">
+        <h3>User Control</h3>
+        <div id="userLabel">Not logged in</div>
+        <button id="loginBtn">Log In</button>
+        <button id="logoutBtn">Log Out</button>
+      </div>
+      <h3 id="pageTitle">Interactive City Simulation</h3>
+      <div style="margin: 8px 0 16px;">
+        <label for="langSwitcher" id="langLabel">Language</label>
+        <select id="langSwitcher" style="margin-left:8px;">
+          <option value="en">English</option>
+          <option value="zh">中文</option>
+        </select>
+      </div>
+
+      <div class="panel">
+        <h3>Utility Function u(ρ)</h3>
+        <div class="chart-wrap"><canvas id="utilityChart"></canvas></div>
+      </div>
+
+      <div class="panel">
+        <h3>Social Welfare Over Time</h3>
+        <div class="chart-wrap"><canvas id="socialUtilityChart"></canvas></div>
+      </div>
+
+      <div id="messageBoard" class="panel">
+        <h3>Message Board</h3>
+        <div id="messagesList"></div>
+        <textarea id="messageInput" rows="3" placeholder="在你的两个回合之间，你拥有一次留言机会与一次点赞机会"
+          style="width: 95%; font-size: 15px; padding: 6px 8px; resize: none; border-radius: 6px; border: 1px solid #ccc; margin-top: 6px;"></textarea>
+        <button id="sendMessageBtn" style="margin-top: 6px;">Send</button>
+        <!-- <button id="sendMessageBtn">Send</button> -->
+      </div>
+    </aside>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

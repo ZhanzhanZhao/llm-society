@@ -1,0 +1,14 @@
+model_name: qwen3-cuc4
+base_url: REPLACE_WITH_API_BASE
+api_key_env: LOCAL_LLM_API_KEY
+temperature: 0
+top_p: 1
+max_tokens: 240
+parse_attempts: 2
+network_attempts: 1
+pause: 0
+capabilities:
+  max_tokens: true
+  top_p: true
+  seed: false
+  json_object: false

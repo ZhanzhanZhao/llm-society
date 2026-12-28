@@ -1,0 +1,111 @@
+{
+  "version": 4,
+  "status": "Protocol specified before full training and held-out evaluation",
+  "training_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "algorithm": "Payoff-informed parameter-sharing independent Double DQN; exact immediate utility plus learned bounded continuation",
+  "architecture": {
+    "raw_observation": 19,
+    "per_action_features": 16,
+    "shared_scorer": [
+      16,
+      64,
+      32,
+      1
+    ],
+    "q_decomposition": "Q = own_post_utility + gamma*sum(gamma**t,t=0..remaining-2)*sigmoid(shared_scorer(features)); gamma=.99"
+  },
+  "observation": "Nine densities, own location and time; action scorer gets sorted densities, origin/destination densities, stay, own pre/post utility, collective delta/2 and time",
+  "reward": "Own immediate post-decision utility; no social reward, penalties or forced reassignment",
+  "successor": "Same resident at its next turn, after other residents act; terminal after its final-round action",
+  "environment": {
+    "population": 225,
+    "blocks": 9,
+    "capacity": 50,
+    "utility": "2*rho if rho<=0.5 else 1.5-rho",
+    "movement": "Sequential, one move or stay, full target blocks masked",
+    "communication": false,
+    "training_initialization": "Clipped normalized normal densities mean .5 SD .35 (var0.7), corrected to exactly225 and 1..50 per block",
+    "training_order": "Independent shuffled residents each round and city"
+  },
+  "training": {
+    "episodes": 4096,
+    "rounds": 10,
+    "parallel_cities": 64,
+    "learning_rate": 0.0005,
+    "gamma": 0.99,
+    "replay_capacity": 400000,
+    "batch_size": 128,
+    "warmup_transitions": 2048,
+    "learn_every_ticks": 2,
+    "target_update_interval": 250,
+    "epsilon_min": 0.05,
+    "epsilon_anneal_episodes": 2048,
+    "validation_interval": 512,
+    "validation_cities": 16,
+    "loss": "MSE",
+    "target_bound": "Bootstrap values clipped to [0,sum(gamma**t for t in range(remaining_rounds))]"
+  },
+  "evaluation": {
+    "primary": "greedy",
+    "sensitivity": "softmax temperature1",
+    "initial_states": "11 archived no-board Qwen3-8B initial resident maps, seeds42..52; same cases for all checkpoints",
+    "order": "Python Random(initial_state_seed+round).shuffle(naturally sorted agent IDs)",
+    "max_rounds": 10,
+    "convergence": "Stop after three rounds each with >=90% stay; macro endpoint is end of first round in that window; otherwise final round",
+    "selection": "Best mean own post-decision utility on 16 separate fixed validation cities among positive-episode checkpoints. Initial network is diagnostic only. Held-out cases never used for selection.",
+    "statistics": "Within each training seed average per-city statistics, then report unweighted mean and sample SD across ten training seeds",
+    "controls": [
+      "uniform legal choices including stay",
+      "myopic own post-decision utility maximizer, stay preferred on ties"
+    ],
+    "generalization": "10 fresh held-out var0.7 cities with seeds200000..200009; greedy only, reported separately",
+    "initial_state_note": "The 11 archived evaluation cases share one population vector; individual resident maps and action-order seeds are retained. They are not11 independent city configurations."
+  },
+  "analysis": {
+    "behavior": "Reuse social_choice_export strict-zero exclusion with stay retained; include all recorded confirmation rounds",
+    "alpha": "First round per evaluation city, full feasible menu including zero changes and stay; free beta/gamma, alpha bounded[0,1]",
+    "metrics": [
+      "PoA",
+      "Gpop",
+      "conditional rates",
+      "uniform opportunity baselines",
+      "excess choice",
+      "alpha",
+      "opportunity counts",
+      "zero exclusions",
+      "convergence",
+      "learning curves"
+    ]
+  },
+  "development_note": "Development versions1-3 and their validation-only checks are retained. Raw-head networks learned weak policies; a shared action representation improved symmetry but still spent capacity learning known immediate payoffs. Final v4 uses the same explicit payoff information available to LLMs, models Q as exact private immediate utility plus learned finite-horizon continuation, and has exact last-turn private-utility maximization. All final training seeds use this frozen protocol; this is a structured MARL baseline, not a replication of historical vanilla DQN.",
+  "seed_extension": {
+    "original_training_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "additional_training_seeds": [
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "original_protocol_sha256": "62b4153c8bd88f52eb75dd5232084d83ff6d662fff034a543b91d0d546d77eec",
+    "original_archive": "archives/five_seed_42_46",
+    "reason": "User requested ten independent training runs after completion of the original five. Architecture, training, selection, test cases and metric definitions remain unchanged. Original checkpoints are reused; all evaluations are regenerated under this extended protocol record."
+  }
+}

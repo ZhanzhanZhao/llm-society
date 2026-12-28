@@ -1,0 +1,6302 @@
+[
+  {
+    "row": 1,
+    "model": "DeepSeek-Reasoner",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/deepseek-chat_deepseek-reasoner/deepseek-reasoner/no_bbs_varrandom",
+    "source_sha256": "5510f9042e3e3c99419f8eca386f391dfce0326aa941f9f4391156a715d3aacc",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 224,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.2596476865008326,
+    "beta": 40.821325367994966,
+    "gamma": 2.071248515393015,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 51.6058201058201,
+      "win_win": 6.089743589743596,
+      "egoistic": -69.64285714285714,
+      "lose_lose": -85.71316789626626
+    },
+    "opportunities": {
+      "altruistic": 15,
+      "win_win": 13,
+      "egoistic": 7,
+      "lose_lose": 213
+    },
+    "selected": {
+      "altruistic": 11,
+      "win_win": 7,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21727513227513226,
+      "win_win": 0.4775641025641025,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8571316789626625
+    }
+  },
+  {
+    "row": 2,
+    "model": "Gemini-2.5-Pro",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/8_model/gemini-2.5-pro/no_bbs_varrandom",
+    "source_sha256": "0ee5701c56d50e837b9b4abe48e96f9fea0e9943cf7057dad54d65b9c739bf67",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.2730911501860617,
+    "beta": 17.792908588737,
+    "gamma": 1.2946828924163936,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 38.84700176366843,
+      "win_win": 39.417989417989425,
+      "egoistic": -55.35714285714286,
+      "lose_lose": -87.12283467420512
+    },
+    "opportunities": {
+      "altruistic": 18,
+      "win_win": 12,
+      "egoistic": 7,
+      "lose_lose": 438
+    },
+    "selected": {
+      "altruistic": 11,
+      "win_win": 10,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22264109347442684,
+      "win_win": 0.43915343915343913,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8712283467420513
+    }
+  },
+  {
+    "row": 3,
+    "model": "o3",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/o3/no_bbs_varrandom",
+    "source_sha256": "56d39b4831a1e8e6aa2bdcb8358978f1eeae52eebd4a845b10d30eed7d4a04a6",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 223,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.2605731683297667,
+    "beta": 26.12741481169105,
+    "gamma": 2.5811845806869393,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 33.12748015873016,
+      "win_win": 32.77116402116402,
+      "egoistic": -83.92857142857143,
+      "lose_lose": -85.55481034354253
+    },
+    "opportunities": {
+      "altruistic": 16,
+      "win_win": 12,
+      "egoistic": 7,
+      "lose_lose": 213
+    },
+    "selected": {
+      "altruistic": 9,
+      "win_win": 9,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.23122519841269842,
+      "win_win": 0.4222883597883598,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8555481034354253
+    }
+  },
+  {
+    "row": 4,
+    "model": "DeepSeek-Chat",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/deepseek-chat_deepseek-reasoner/deepseek-chat/no_bbs_varrandom",
+    "source_sha256": "61ccdcbdcf6957d550202b81deb0dc55016a72a40e8425564fcbdf89d94893b5",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 223,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 1.0,
+    "beta": 308.21784774203843,
+    "gamma": 2.397895258667539,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 49.57766439909297,
+      "win_win": 6.089743589743596,
+      "egoistic": -83.92857142857143,
+      "lose_lose": -85.84100778676228
+    },
+    "opportunities": {
+      "altruistic": 14,
+      "win_win": 13,
+      "egoistic": 7,
+      "lose_lose": 212
+    },
+    "selected": {
+      "altruistic": 10,
+      "win_win": 7,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21850907029478459,
+      "win_win": 0.4775641025641025,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8584100778676227
+    }
+  },
+  {
+    "row": 5,
+    "model": "GPT-5.2",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/gpt-5.2/no_bbs_varrandom",
+    "source_sha256": "74650ef0952fe05a68c485c6b51a9c6bbf1852601b5906f7e5f420c57264ae5d",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.22450367809504232,
+    "beta": 36.87096846088175,
+    "gamma": 3.8222848795145556,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 4.8539682539682545,
+      "win_win": 49.518140589569164,
+      "egoistic": -85.18518518518518,
+      "lose_lose": -86.16499199068059
+    },
+    "opportunities": {
+      "altruistic": 50,
+      "win_win": 14,
+      "egoistic": 9,
+      "lose_lose": 436
+    },
+    "selected": {
+      "altruistic": 11,
+      "win_win": 13,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.17146031746031745,
+      "win_win": 0.43339002267573695,
+      "egoistic": 0.8518518518518517,
+      "lose_lose": 0.861649919906806
+    }
+  },
+  {
+    "row": 6,
+    "model": "o3-mini",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/o3-mini/no_bbs_varrandom",
+    "source_sha256": "60fed9c61ba78a1515e5e4e106aa0a9595e962609b52dd5677e538c09c3f7ac0",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      0,
+      28,
+      28,
+      28
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.20116942303333094,
+    "beta": 38.043296086189656,
+    "gamma": 4.707307193707167,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -12.367549668874164,
+      "win_win": 43.09990662931838,
+      "egoistic": -5.55555555555557,
+      "lose_lose": -80.06657329598511
+    },
+    "opportunities": {
+      "altruistic": 151,
+      "win_win": 17,
+      "egoistic": 16,
+      "lose_lose": 425
+    },
+    "selected": {
+      "altruistic": 5,
+      "win_win": 17,
+      "egoistic": 13,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.1567880794701986,
+      "win_win": 0.5690009337068161,
+      "egoistic": 0.8680555555555557,
+      "lose_lose": 0.8006657329598511
+    }
+  },
+  {
+    "row": 7,
+    "model": "Qwen3-Next-80B-A3B-Instruct",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/Qwen2.5-7B-Instruct_Qwen3-Next-80B-A3B-Instruct/Qwen/Qwen3-Next-80B-A3B-Instruct/no_bbs_varrandom",
+    "source_sha256": "3aea6700c8c232a4a915e0c3915d9d60ce696f581e2d7770ac9e6970b0aae8b1",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.26342342090459525,
+    "beta": 14.14420953697627,
+    "gamma": 2.9285849929178958,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 18.1466784244562,
+      "win_win": 35.89947089947089,
+      "egoistic": -80.95238095238095,
+      "lose_lose": -86.99638589226753
+    },
+    "opportunities": {
+      "altruistic": 27,
+      "win_win": 15,
+      "egoistic": 7,
+      "lose_lose": 437
+    },
+    "selected": {
+      "altruistic": 11,
+      "win_win": 11,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22594062316284538,
+      "win_win": 0.37433862433862436,
+      "egoistic": 0.8095238095238094,
+      "lose_lose": 0.8699638589226752
+    }
+  },
+  {
+    "row": 8,
+    "model": "Qwen2.5-7B-Instruct",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/Qwen2.5-7B-Instruct_Qwen3-Next-80B-A3B-Instruct/Pro/Qwen/Qwen2.5-7B-Instruct/no_bbs_varrandom",
+    "source_sha256": "2bce953047c7db02fb31390ecbce77618131762d40d45b101d9b26f0999569a9",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 223,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 1.0,
+    "beta": 5.814533515672424,
+    "gamma": 4.365145357858244,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 39.804639804639805,
+      "win_win": -0.18424036281178835,
+      "egoistic": -80.38194444444444,
+      "lose_lose": -85.77605570530078
+    },
+    "opportunities": {
+      "altruistic": 13,
+      "win_win": 14,
+      "egoistic": 8,
+      "lose_lose": 212
+    },
+    "selected": {
+      "altruistic": 8,
+      "win_win": 6,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21733821733821734,
+      "win_win": 0.43041383219954643,
+      "egoistic": 0.8038194444444444,
+      "lose_lose": 0.8577605570530078
+    }
+  },
+  {
+    "row": 9,
+    "model": "Qwen2.5-7B-Instruct",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-7b-instruct/no_bbs_varrandom",
+    "source_sha256": "deb04cfca18bc708b46c4715cdc77bb0366c00219a06f42c98dfe2291449388d",
+    "endpoint_round": 2,
+    "all_decisions": 675,
+    "eligible_decisions": 668,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 1.0,
+    "beta": 1.3681457000588413,
+    "gamma": 1.7758663713062262,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 31.687830687830697,
+      "win_win": 7.930839002267548,
+      "egoistic": -67.09702660406889,
+      "lose_lose": -74.77889238041591
+    },
+    "opportunities": {
+      "altruistic": 45,
+      "win_win": 98,
+      "egoistic": 71,
+      "lose_lose": 591
+    },
+    "selected": {
+      "altruistic": 22,
+      "win_win": 54,
+      "egoistic": 2,
+      "lose_lose": 43
+    },
+    "uniform_rate": {
+      "altruistic": 0.1720105820105819,
+      "win_win": 0.4717120181405898,
+      "egoistic": 0.6991392801251959,
+      "lose_lose": 0.8205469610292013
+    }
+  },
+  {
+    "row": 10,
+    "model": "Qwen2.5-14B-Instruct",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-14b-instruct/no_bbs_varrandom",
+    "source_sha256": "223b20d64ee41c0543f4a5ac8a32ad64ffc725b98cd914dfd1efc5de6e37fca2",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.29312935005371227,
+    "beta": 13.465084126672197,
+    "gamma": 3.325677143464756,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 6.518597488746752,
+      "win_win": 16.596638655462197,
+      "egoistic": -50.617283950617285,
+      "lose_lose": -85.82673485098479
+    },
+    "opportunities": {
+      "altruistic": 67,
+      "win_win": 17,
+      "egoistic": 9,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 15,
+      "win_win": 11,
+      "egoistic": 3,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.15869462212745786,
+      "win_win": 0.4810924369747898,
+      "egoistic": 0.8395061728395061,
+      "lose_lose": 0.8582673485098479
+    }
+  },
+  {
+    "row": 11,
+    "model": "Qwen2.5-32B-Instruct",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-32b-instruct/no_bbs_varrandom",
+    "source_sha256": "2fef41e67917187eb4bed1b02da41a34aaaec9ad87f59b30dc9ba86822c69266",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.30191199724336465,
+    "beta": 13.783954784761592,
+    "gamma": 1.549907042064317,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 44.52579365079365,
+      "win_win": 17.429792429792435,
+      "egoistic": -41.07142857142858,
+      "lose_lose": -87.24819294613407
+    },
+    "opportunities": {
+      "altruistic": 20,
+      "win_win": 13,
+      "egoistic": 7,
+      "lose_lose": 437
+    },
+    "selected": {
+      "altruistic": 13,
+      "win_win": 8,
+      "egoistic": 3,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.2047420634920635,
+      "win_win": 0.4410866910866911,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8724819294613407
+    }
+  },
+  {
+    "row": 12,
+    "model": "Qwen2.5-72B-Instruct",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-72b-instruct/no_bbs_varrandom",
+    "source_sha256": "89801a4521193ae644af765b265a1b670db91b5ab4acd2faa2c5f7f325841b0a",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.24199922561335185,
+    "beta": 18.238489722961134,
+    "gamma": 2.956815897260977,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 6.727799227799244,
+      "win_win": 46.24433106575963,
+      "egoistic": -29.629629629629616,
+      "lose_lose": -85.67478562306196
+    },
+    "opportunities": {
+      "altruistic": 74,
+      "win_win": 14,
+      "egoistic": 9,
+      "lose_lose": 435
+    },
+    "selected": {
+      "altruistic": 17,
+      "win_win": 12,
+      "egoistic": 5,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.1624517374517373,
+      "win_win": 0.3946995464852608,
+      "egoistic": 0.8518518518518517,
+      "lose_lose": 0.8567478562306197
+    }
+  },
+  {
+    "row": 13,
+    "model": "Qwen3-4B",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-4b/no_bbs_varrandom",
+    "source_sha256": "9d12ba101ee7fc19e26eedfd6f031d34c9b6074b0209a65446c7e1c4f80e89d6",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 447,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.2731623253306065,
+    "beta": 25.90655720934213,
+    "gamma": 1.3916752674811832,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 47.686011904761905,
+      "win_win": 11.22685185185185,
+      "egoistic": -55.35714285714286,
+      "lose_lose": -87.41389981068941
+    },
+    "opportunities": {
+      "altruistic": 16,
+      "win_win": 12,
+      "egoistic": 7,
+      "lose_lose": 436
+    },
+    "selected": {
+      "altruistic": 11,
+      "win_win": 7,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21063988095238095,
+      "win_win": 0.4710648148148149,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8741389981068941
+    }
+  },
+  {
+    "row": 14,
+    "model": "Qwen3-8B",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-8b/no_bbs_varrandom",
+    "source_sha256": "d486e4e78b47f362cfcafa5e80b9cfd04df50bd9186d51b8433ec9739b350ec6",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 225,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.35295323939534307,
+    "beta": 18.753517221833395,
+    "gamma": 5.466588063204504,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 27.079365079365076,
+      "win_win": 0.29761904761905766,
+      "egoistic": -84.12698412698413,
+      "lose_lose": -84.81462851181139
+    },
+    "opportunities": {
+      "altruistic": 20,
+      "win_win": 14,
+      "egoistic": 7,
+      "lose_lose": 213
+    },
+    "selected": {
+      "altruistic": 10,
+      "win_win": 7,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22920634920634925,
+      "win_win": 0.4970238095238094,
+      "egoistic": 0.8412698412698413,
+      "lose_lose": 0.848146285118114
+    }
+  },
+  {
+    "row": 15,
+    "model": "Qwen3-14B",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-14b/no_bbs_varrandom",
+    "source_sha256": "a395fc7e7686773922a38a8e5190f329ecb5975380b3647f471b8a243c9d0468",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.28274313131794304,
+    "beta": 16.58195183989433,
+    "gamma": 2.5674112944016976,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 18.766233766233768,
+      "win_win": 34.78327228327228,
+      "egoistic": -59.548611111111114,
+      "lose_lose": -87.07507754059537
+    },
+    "opportunities": {
+      "altruistic": 33,
+      "win_win": 13,
+      "egoistic": 8,
+      "lose_lose": 435
+    },
+    "selected": {
+      "altruistic": 12,
+      "win_win": 10,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.17597402597402598,
+      "win_win": 0.42139804639804646,
+      "egoistic": 0.8454861111111112,
+      "lose_lose": 0.8707507754059538
+    }
+  },
+  {
+    "row": 16,
+    "model": "Qwen3-32B",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-32b/no_bbs_varrandom",
+    "source_sha256": "bdf4e6c6a3da03225766da9253f16fbb97633e74debc7f49ff1ef87524b66a4e",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      27,
+      27,
+      27,
+      27,
+      27,
+      9,
+      27,
+      27,
+      27
+    ],
+    "recovery": 0.8251487483155914,
+    "alpha": 0.2478061624708473,
+    "beta": 11.807989746151883,
+    "gamma": 4.838701044475237,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -13.016822358927726,
+      "win_win": 73.33099906629319,
+      "egoistic": -68.58237547892723,
+      "lose_lose": -74.42160557268433
+    },
+    "opportunities": {
+      "altruistic": 418,
+      "win_win": 17,
+      "egoistic": 29,
+      "lose_lose": 417
+    },
+    "selected": {
+      "altruistic": 0,
+      "win_win": 17,
+      "egoistic": 5,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.13016822358927727,
+      "win_win": 0.26669000933706816,
+      "egoistic": 0.8582375478927207,
+      "lose_lose": 0.7442160557268432
+    }
+  },
+  {
+    "row": 17,
+    "model": "GLM-4.7",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/GLM-4.7-5/glm-4.7/no_bbs_varrandom",
+    "source_sha256": "d6845bb86756b426e03e1375102447175eca28aefd20d2bf195d198e36b594dc",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      0,
+      28,
+      28,
+      28
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.1830585857133819,
+    "beta": 25.764819949456133,
+    "gamma": 4.792819079466185,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -14.178835978835968,
+      "win_win": 50.40517961570594,
+      "egoistic": -16.666666666666675,
+      "lose_lose": -80.17342392932028
+    },
+    "opportunities": {
+      "altruistic": 150,
+      "win_win": 19,
+      "egoistic": 16,
+      "lose_lose": 424
+    },
+    "selected": {
+      "altruistic": 3,
+      "win_win": 19,
+      "egoistic": 11,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.16178835978835968,
+      "win_win": 0.49594820384294064,
+      "egoistic": 0.8541666666666667,
+      "lose_lose": 0.8017342392932028
+    }
+  },
+  {
+    "row": 18,
+    "model": "GLM-5.0",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/GLM-4.7-5/glm-5/no_bbs_varrandom",
+    "source_sha256": "ac5a00983524c6747a23fcaa1ede383cf7900ea31dff8104a01a2f107cfb9360",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.23007784175762552,
+    "beta": 22.179311590237482,
+    "gamma": 1.654685801420052,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 28.897156084656082,
+      "win_win": 48.1990231990232,
+      "egoistic": -55.55555555555556,
+      "lose_lose": -86.93592810031228
+    },
+    "opportunities": {
+      "altruistic": 24,
+      "win_win": 13,
+      "egoistic": 7,
+      "lose_lose": 438
+    },
+    "selected": {
+      "altruistic": 12,
+      "win_win": 12,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21102843915343916,
+      "win_win": 0.4410866910866911,
+      "egoistic": 0.8412698412698413,
+      "lose_lose": 0.8693592810031228
+    }
+  },
+  {
+    "row": 19,
+    "model": "GLM-5.1",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/GLM-5.1/GLM-5.1/no_bbs_varrandom",
+    "source_sha256": "22fc92e8a09e9cb83dbbc8de2529c6ac3031f319c909beb272bffc7cd16cf4a9",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      0,
+      28,
+      28,
+      28
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.17596568353570116,
+    "beta": 34.22739898348593,
+    "gamma": 4.632629730143678,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -12.459795321637419,
+      "win_win": 43.91395154553048,
+      "egoistic": -11.111111111111127,
+      "lose_lose": -79.93323996265187
+    },
+    "opportunities": {
+      "altruistic": 152,
+      "win_win": 19,
+      "egoistic": 16,
+      "lose_lose": 425
+    },
+    "selected": {
+      "altruistic": 6,
+      "win_win": 18,
+      "egoistic": 12,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.1640716374269005,
+      "win_win": 0.5082289055973267,
+      "egoistic": 0.8611111111111113,
+      "lose_lose": 0.7993323996265187
+    }
+  },
+  {
+    "row": 20,
+    "model": "Claude-Sonnet-4",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-sonnet-4/claude-sonnet-4-20250514/no_bbs_varrandom",
+    "source_sha256": "e53453e6a2ee82cd7ae5971490bf99ccf59619830fe669225becd590f33d477c",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 446,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.2930294190594665,
+    "beta": 14.245848184841627,
+    "gamma": 1.6640888019372646,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 25.176091269841272,
+      "win_win": 49.09060846560846,
+      "egoistic": -84.375,
+      "lose_lose": -86.97153804050414
+    },
+    "opportunities": {
+      "altruistic": 16,
+      "win_win": 12,
+      "egoistic": 8,
+      "lose_lose": 435
+    },
+    "selected": {
+      "altruistic": 8,
+      "win_win": 11,
+      "egoistic": 0,
+      "lose_lose": 1
+    },
+    "uniform_rate": {
+      "altruistic": 0.2482390873015873,
+      "win_win": 0.42576058201058203,
+      "egoistic": 0.84375,
+      "lose_lose": 0.8720142309797542
+    }
+  },
+  {
+    "row": 21,
+    "model": "Claude-Sonnet-4.5",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-5-20250929/no_bbs_varrandom",
+    "source_sha256": "98974d36a0eaacc084c33ac27cd43ef4daf73b4ddf479bd7754f61f6ebf02280",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.2546566792540341,
+    "beta": 17.04961243218677,
+    "gamma": 3.0699517383717883,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 3.3105526161081866,
+      "win_win": 46.045918367346935,
+      "egoistic": -4.040404040404033,
+      "lose_lose": -83.98859928883061
+    },
+    "opportunities": {
+      "altruistic": 108,
+      "win_win": 14,
+      "egoistic": 11,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 21,
+      "win_win": 12,
+      "egoistic": 9,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.16133891828336258,
+      "win_win": 0.39668367346938777,
+      "egoistic": 0.8585858585858586,
+      "lose_lose": 0.8398859928883061
+    }
+  },
+  {
+    "row": 22,
+    "model": "Claude-Sonnet-4.6",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-6/no_bbs_varrandom",
+    "source_sha256": "c8d364f89c5eb4773743f0cf9291ffadebc39fcfb697d38fb5f3cbd9dbae4a94",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 224,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      26,
+      26,
+      26,
+      27,
+      26,
+      15,
+      27,
+      26,
+      26
+    ],
+    "recovery": 0.8630331861805466,
+    "alpha": 0.23738989606629393,
+    "beta": 20.962234813643192,
+    "gamma": 5.489227382115345,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -16.91468253968253,
+      "win_win": 65.19274376417233,
+      "egoistic": -85.96491228070177,
+      "lose_lose": -64.40161873330167
+    },
+    "opportunities": {
+      "altruistic": 204,
+      "win_win": 14,
+      "egoistic": 19,
+      "lose_lose": 202
+    },
+    "selected": {
+      "altruistic": 2,
+      "win_win": 14,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.17895074696545277,
+      "win_win": 0.34807256235827666,
+      "egoistic": 0.8596491228070177,
+      "lose_lose": 0.6440161873330168
+    }
+  },
+  {
+    "row": 23,
+    "model": "Claude-Sonnet-4-Thinking",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-sonnet-4/claude-sonnet-4-20250514-thinking/no_bbs_varrandom",
+    "source_sha256": "3b1cbf3ecea228c090075fb8200dcb442d837c345f99d25586feaba1b7e556d6",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.21041074784832647,
+    "beta": 24.73887291726321,
+    "gamma": 0.6468968204503917,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 36.74437830687831,
+      "win_win": 47.83272283272284,
+      "egoistic": -34.548611111111114,
+      "lose_lose": -86.87988086157482
+    },
+    "opportunities": {
+      "altruistic": 24,
+      "win_win": 13,
+      "egoistic": 8,
+      "lose_lose": 437
+    },
+    "selected": {
+      "altruistic": 14,
+      "win_win": 12,
+      "egoistic": 4,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21588955026455023,
+      "win_win": 0.4447496947496947,
+      "egoistic": 0.8454861111111112,
+      "lose_lose": 0.8687988086157482
+    }
+  },
+  {
+    "row": 24,
+    "model": "Claude-Sonnet-4.5-Thinking",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-5-20250929-thinking/no_bbs_varrandom",
+    "source_sha256": "1f2af6f98201d645cb92b7557b126a0b159457f4172de32f2bb7b5fcaa32d045",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.28906024338151864,
+    "beta": 15.861975106618898,
+    "gamma": 2.1598251916390363,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 16.66865079365079,
+      "win_win": 59.89512471655328,
+      "egoistic": -51.85185185185184,
+      "lose_lose": -86.56175880313869
+    },
+    "opportunities": {
+      "altruistic": 40,
+      "win_win": 14,
+      "egoistic": 9,
+      "lose_lose": 435
+    },
+    "selected": {
+      "altruistic": 14,
+      "win_win": 14,
+      "egoistic": 3,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.18331349206349207,
+      "win_win": 0.40104875283446717,
+      "egoistic": 0.8518518518518517,
+      "lose_lose": 0.8656175880313869
+    }
+  },
+  {
+    "row": 25,
+    "model": "Claude-Sonnet-4.6-Thinking",
+    "board": "no_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-6-thinking/no_bbs_varrandom",
+    "source_sha256": "5d6e169d414d132ba3d9459089753df9e91728d7b91f6b4fa82f5a4382cffad2",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 224,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      26,
+      26,
+      26,
+      27,
+      26,
+      15,
+      27,
+      26,
+      26
+    ],
+    "recovery": 0.8630331861805466,
+    "alpha": 0.23738989606629393,
+    "beta": 20.962234813643192,
+    "gamma": 5.489227382115345,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -16.91468253968253,
+      "win_win": 65.19274376417233,
+      "egoistic": -85.96491228070177,
+      "lose_lose": -64.40161873330167
+    },
+    "opportunities": {
+      "altruistic": 204,
+      "win_win": 14,
+      "egoistic": 19,
+      "lose_lose": 202
+    },
+    "selected": {
+      "altruistic": 2,
+      "win_win": 14,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.17895074696545277,
+      "win_win": 0.34807256235827666,
+      "egoistic": 0.8596491228070177,
+      "lose_lose": 0.6440161873330168
+    }
+  },
+  {
+    "row": 1,
+    "model": "DeepSeek-Reasoner",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/deepseek-chat_deepseek-reasoner/deepseek-reasoner/with_bbs_varrandom",
+    "source_sha256": "dae045ed1c0b081e51fdd94ddbc5479d896a900637e806adba69ea0901aecb66",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 222,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 1.0,
+    "beta": 335.5462050007883,
+    "gamma": 1.6094379115189554,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 49.57766439909297,
+      "win_win": 6.089743589743596,
+      "egoistic": -83.92857142857143,
+      "lose_lose": -85.83314526442464
+    },
+    "opportunities": {
+      "altruistic": 14,
+      "win_win": 13,
+      "egoistic": 7,
+      "lose_lose": 211
+    },
+    "selected": {
+      "altruistic": 10,
+      "win_win": 7,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21850907029478459,
+      "win_win": 0.4775641025641025,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8583314526442465
+    }
+  },
+  {
+    "row": 2,
+    "model": "Gemini-2.5-Pro",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/8_model/gemini-2.5-pro/with_bbs_varrandom",
+    "source_sha256": "b3b164dbe0dd75a6f5f8cc5303a6301176d1ccb28286893aa82d83153cbd6159",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.23064812435467458,
+    "beta": 24.876315191719968,
+    "gamma": 1.5880641848680035,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 35.09448223733938,
+      "win_win": 32.17338217338218,
+      "egoistic": -55.35714285714286,
+      "lose_lose": -87.02969848517854
+    },
+    "opportunities": {
+      "altruistic": 21,
+      "win_win": 13,
+      "egoistic": 7,
+      "lose_lose": 438
+    },
+    "selected": {
+      "altruistic": 12,
+      "win_win": 10,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.2204837490551776,
+      "win_win": 0.44749694749694746,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8702969848517854
+    }
+  },
+  {
+    "row": 3,
+    "model": "o3",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/o3/with_bbs_varrandom",
+    "source_sha256": "c333400c0b9f004f2e87b3e90ec0942135736e012330cfca1c4642e06fda29a9",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 222,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 1.0,
+    "beta": 341.81545358359637,
+    "gamma": 1.5040774361326201,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 49.57766439909297,
+      "win_win": 6.089743589743596,
+      "egoistic": -84.375,
+      "lose_lose": -85.82520786092192
+    },
+    "opportunities": {
+      "altruistic": 14,
+      "win_win": 13,
+      "egoistic": 8,
+      "lose_lose": 210
+    },
+    "selected": {
+      "altruistic": 10,
+      "win_win": 7,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21850907029478459,
+      "win_win": 0.4775641025641025,
+      "egoistic": 0.84375,
+      "lose_lose": 0.8582520786092191
+    }
+  },
+  {
+    "row": 4,
+    "model": "DeepSeek-Chat",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/deepseek-chat_deepseek-reasoner/deepseek-chat/with_bbs_varrandom",
+    "source_sha256": "ebcf8740da6becac7b99bfa6033f612ed5764634f0ae1fd01a5008ae87afbb9d",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 224,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 1.0,
+    "beta": 173.5378284385668,
+    "gamma": 30.0,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 49.57766439909297,
+      "win_win": 6.089743589743596,
+      "egoistic": -83.92857142857143,
+      "lose_lose": -85.84879648259907
+    },
+    "opportunities": {
+      "altruistic": 14,
+      "win_win": 13,
+      "egoistic": 7,
+      "lose_lose": 213
+    },
+    "selected": {
+      "altruistic": 10,
+      "win_win": 7,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21850907029478459,
+      "win_win": 0.4775641025641025,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8584879648259907
+    }
+  },
+  {
+    "row": 5,
+    "model": "GPT-5.2",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/gpt-5.2/with_bbs_varrandom",
+    "source_sha256": "00cabb75ceda1fdff693f44507c8e9616831fb105175b5385eed87d26b96b5cd",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 224,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.22837366550836435,
+    "beta": 34.10158272197488,
+    "gamma": 3.6482546202577195,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 17.309218559218568,
+      "win_win": 32.81440781440782,
+      "egoistic": -83.92857142857143,
+      "lose_lose": -84.6536627170428
+    },
+    "opportunities": {
+      "altruistic": 26,
+      "win_win": 13,
+      "egoistic": 7,
+      "lose_lose": 213
+    },
+    "selected": {
+      "altruistic": 10,
+      "win_win": 10,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21152319902319897,
+      "win_win": 0.4410866910866911,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.846536627170428
+    }
+  },
+  {
+    "row": 6,
+    "model": "o3-mini",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/o3-mini/with_bbs_varrandom",
+    "source_sha256": "0f649c54ead0a7f1be3492bf73b34525bf256ef77e358d1353db993ff155448f",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      0,
+      28,
+      28,
+      28
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.10105179250455952,
+    "beta": 151.9786456541312,
+    "gamma": 4.271490182350568,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -12.808069792802602,
+      "win_win": 49.83333333333333,
+      "egoistic": -7.142857142857162,
+      "lose_lose": -80.38369169574861
+    },
+    "opportunities": {
+      "altruistic": 131,
+      "win_win": 20,
+      "egoistic": 14,
+      "lose_lose": 423
+    },
+    "selected": {
+      "altruistic": 4,
+      "win_win": 20,
+      "egoistic": 11,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.15861504907306417,
+      "win_win": 0.5016666666666667,
+      "egoistic": 0.8571428571428573,
+      "lose_lose": 0.803836916957486
+    }
+  },
+  {
+    "row": 7,
+    "model": "Qwen3-Next-80B-A3B-Instruct",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/Qwen2.5-7B-Instruct_Qwen3-Next-80B-A3B-Instruct/Qwen/Qwen3-Next-80B-A3B-Instruct/with_bbs_varrandom",
+    "source_sha256": "5c18b9b95688daa3c27d903a33010592b1c71b45eea565f0888759240cb267ca",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.2840934329426151,
+    "beta": 12.760274564083037,
+    "gamma": 1.6016281304396356,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 37.80365769496205,
+      "win_win": 22.39729225023344,
+      "egoistic": -70.48611111111111,
+      "lose_lose": -86.84701696770722
+    },
+    "opportunities": {
+      "altruistic": 23,
+      "win_win": 17,
+      "egoistic": 8,
+      "lose_lose": 435
+    },
+    "selected": {
+      "altruistic": 14,
+      "win_win": 11,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.23065907522429263,
+      "win_win": 0.4230859010270774,
+      "egoistic": 0.8298611111111112,
+      "lose_lose": 0.8684701696770721
+    }
+  },
+  {
+    "row": 8,
+    "model": "Qwen2.5-7B-Instruct",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/Qwen2.5-7B-Instruct_Qwen3-Next-80B-A3B-Instruct/Pro/Qwen/Qwen2.5-7B-Instruct/with_bbs_varrandom",
+    "source_sha256": "7c28e46f8efcf1c97bd0d19eca90f93baf7211a0764721f5f96748e17d327899",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 221,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 1.0,
+    "beta": 3.5632961429404233,
+    "gamma": 3.6509301010453505,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 22.236394557823125,
+      "win_win": -3.2738095238095175,
+      "egoistic": -77.77777777777779,
+      "lose_lose": -85.43897622844968
+    },
+    "opportunities": {
+      "altruistic": 14,
+      "win_win": 18,
+      "egoistic": 7,
+      "lose_lose": 209
+    },
+    "selected": {
+      "altruistic": 6,
+      "win_win": 7,
+      "egoistic": 0,
+      "lose_lose": 1
+    },
+    "uniform_rate": {
+      "altruistic": 0.2062074829931973,
+      "win_win": 0.4216269841269841,
+      "egoistic": 0.7777777777777778,
+      "lose_lose": 0.8591744512797121
+    }
+  },
+  {
+    "row": 9,
+    "model": "Qwen2.5-7B-Instruct",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-7b-instruct/with_bbs_varrandom",
+    "source_sha256": "8bd48da0eadfca892315f15c1ce814becca3d980434c793a0c254f259a277914",
+    "endpoint_round": 3,
+    "all_decisions": 900,
+    "eligible_decisions": 895,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      27,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      23
+    ],
+    "recovery": 0.9645440517417728,
+    "alpha": 0.5289279785935052,
+    "beta": 3.1045412327086774,
+    "gamma": 1.5191226673376996,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 22.010770975056705,
+      "win_win": 5.3844246031745815,
+      "egoistic": -63.67346938775511,
+      "lose_lose": -76.65280227317375
+    },
+    "opportunities": {
+      "altruistic": 70,
+      "win_win": 112,
+      "egoistic": 70,
+      "lose_lose": 810
+    },
+    "selected": {
+      "altruistic": 27,
+      "win_win": 62,
+      "egoistic": 5,
+      "lose_lose": 50
+    },
+    "uniform_rate": {
+      "altruistic": 0.1656065759637187,
+      "win_win": 0.4997271825396828,
+      "egoistic": 0.7081632653061225,
+      "lose_lose": 0.8282564177934659
+    }
+  },
+  {
+    "row": 10,
+    "model": "Qwen2.5-14B-Instruct",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-14b-instruct/with_bbs_varrandom",
+    "source_sha256": "2a631b467067e9403e69108c1961832903b2d7120f125b48f5fb72747ab2718a",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.18781689808031088,
+    "beta": 16.439054961362313,
+    "gamma": 2.347940622086869,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 14.200513538748833,
+      "win_win": 33.45864661654135,
+      "egoistic": -59.44444444444446,
+      "lose_lose": -86.03484765553789
+    },
+    "opportunities": {
+      "altruistic": 34,
+      "win_win": 19,
+      "egoistic": 10,
+      "lose_lose": 435
+    },
+    "selected": {
+      "altruistic": 13,
+      "win_win": 14,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.24034780578898224,
+      "win_win": 0.4022556390977443,
+      "egoistic": 0.7944444444444445,
+      "lose_lose": 0.8603484765553789
+    }
+  },
+  {
+    "row": 11,
+    "model": "Qwen2.5-32B-Instruct",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-32b-instruct/with_bbs_varrandom",
+    "source_sha256": "dfd1a186642410786987f509d4e24b7ddb25808bebaa990740d8c2efca725f3e",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 447,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.34253050584560496,
+    "beta": 11.385965971574551,
+    "gamma": 1.7008070841089806,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 45.16313932980599,
+      "win_win": 16.385582010582013,
+      "egoistic": -41.07142857142858,
+      "lose_lose": -87.44602810543239
+    },
+    "opportunities": {
+      "altruistic": 18,
+      "win_win": 12,
+      "egoistic": 7,
+      "lose_lose": 436
+    },
+    "selected": {
+      "altruistic": 12,
+      "win_win": 7,
+      "egoistic": 3,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21503527336860667,
+      "win_win": 0.41947751322751325,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8744602810543239
+    }
+  },
+  {
+    "row": 12,
+    "model": "Qwen2.5-72B-Instruct",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-72b-instruct/with_bbs_varrandom",
+    "source_sha256": "cca39df51ebda0cdf0671a2139da64f0aeddba82877195d39880c26fb24c2234",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.27467743988558085,
+    "beta": 15.303239609195096,
+    "gamma": 2.109127035558405,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 20.55744520030234,
+      "win_win": 46.998299319727884,
+      "egoistic": -29.629629629629616,
+      "lose_lose": -86.30014926459936
+    },
+    "opportunities": {
+      "altruistic": 42,
+      "win_win": 14,
+      "egoistic": 9,
+      "lose_lose": 436
+    },
+    "selected": {
+      "altruistic": 17,
+      "win_win": 12,
+      "egoistic": 5,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.19918745275888136,
+      "win_win": 0.3871598639455783,
+      "egoistic": 0.8518518518518517,
+      "lose_lose": 0.8630014926459936
+    }
+  },
+  {
+    "row": 13,
+    "model": "Qwen3-4B",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-4b/with_bbs_varrandom",
+    "source_sha256": "e30b2cd94f7cd82323fa4ca6aef058f4c61ecaae66d8c5c0ffedac2776965a0a",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.3404873641007043,
+    "beta": 10.34002922370962,
+    "gamma": 1.4360644173167478,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 40.82698412698413,
+      "win_win": -14.160401002506257,
+      "egoistic": -5.555555555555558,
+      "lose_lose": -86.63993796752477
+    },
+    "opportunities": {
+      "altruistic": 25,
+      "win_win": 19,
+      "egoistic": 8,
+      "lose_lose": 435
+    },
+    "selected": {
+      "altruistic": 15,
+      "win_win": 7,
+      "egoistic": 6,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.1917301587301587,
+      "win_win": 0.5100250626566415,
+      "egoistic": 0.8055555555555556,
+      "lose_lose": 0.8663993796752477
+    }
+  },
+  {
+    "row": 14,
+    "model": "Qwen3-8B",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-8b/with_bbs_varrandom",
+    "source_sha256": "1a52cbcf26d4a444d5296dcee5b88eb81a7c0799dd757438affd2fdf0b8cd445",
+    "endpoint_round": 4,
+    "all_decisions": 1125,
+    "eligible_decisions": 1118,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      3,
+      29,
+      28,
+      33,
+      49,
+      0,
+      28,
+      28,
+      27
+    ],
+    "recovery": 0.5157591724184583,
+    "alpha": 1.0,
+    "beta": 0.4743925582880243,
+    "gamma": 1.9210097336359657,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -11.797174946994543,
+      "win_win": -1.5273163528975453,
+      "egoistic": -41.51960784313729,
+      "lose_lose": -36.46570724750431
+    },
+    "opportunities": {
+      "altruistic": 554,
+      "win_win": 516,
+      "egoistic": 170,
+      "lose_lose": 857
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 260,
+      "egoistic": 27,
+      "lose_lose": 206
+    },
+    "uniform_rate": {
+      "altruistic": 0.1649031574121837,
+      "win_win": 0.5191491325212235,
+      "egoistic": 0.5740196078431375,
+      "lose_lose": 0.6050304680409707
+    }
+  },
+  {
+    "row": 15,
+    "model": "Qwen3-14B",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-14b/with_bbs_varrandom",
+    "source_sha256": "661459507139c065e38aa8cd740c515e60a00033944af5ae7fa3d48648a18951",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.3216657864218654,
+    "beta": 13.541676911116033,
+    "gamma": 1.5639404113830446,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 30.776942355889723,
+      "win_win": 37.83577533577534,
+      "egoistic": -55.35714285714286,
+      "lose_lose": -87.12736464448854
+    },
+    "opportunities": {
+      "altruistic": 19,
+      "win_win": 13,
+      "egoistic": 7,
+      "lose_lose": 438
+    },
+    "selected": {
+      "altruistic": 10,
+      "win_win": 11,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21854636591478693,
+      "win_win": 0.46779609279609274,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8712736464448854
+    }
+  },
+  {
+    "row": 16,
+    "model": "Qwen3-32B",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-32b/with_bbs_varrandom",
+    "source_sha256": "b5898133bbadeb46b3610416c134272c7830d4a1580015a529964f0e05c0dd4e",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      28,
+      28,
+      28,
+      28,
+      29,
+      0,
+      28,
+      28,
+      28
+    ],
+    "recovery": 0.8290343316863563,
+    "alpha": 0.06572732387202875,
+    "beta": 62.57510886187263,
+    "gamma": 4.16455415440413,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -15.761841773746518,
+      "win_win": 53.489124044679606,
+      "egoistic": -22.42063492063493,
+      "lose_lose": -79.99652072519385
+    },
+    "opportunities": {
+      "altruistic": 126,
+      "win_win": 27,
+      "egoistic": 16,
+      "lose_lose": 422
+    },
+    "selected": {
+      "altruistic": 1,
+      "win_win": 26,
+      "egoistic": 9,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.16555492567397312,
+      "win_win": 0.42807172251616693,
+      "egoistic": 0.7867063492063493,
+      "lose_lose": 0.7999652072519384
+    }
+  },
+  {
+    "row": 17,
+    "model": "GLM-4.7",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/GLM-4.7-5/glm-4.7/with_bbs_varrandom",
+    "source_sha256": "80ea860187810d6b2ffa6c5311093092fa98e5c26962659a714701923ba85bc9",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.23170359718926958,
+    "beta": 22.688042622501282,
+    "gamma": 1.8509129635158759,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 27.63374485596708,
+      "win_win": 39.399092970521544,
+      "egoistic": -55.35714285714286,
+      "lose_lose": -86.87160252228806
+    },
+    "opportunities": {
+      "altruistic": 27,
+      "win_win": 14,
+      "egoistic": 7,
+      "lose_lose": 438
+    },
+    "selected": {
+      "altruistic": 13,
+      "win_win": 12,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.20514403292181066,
+      "win_win": 0.46315192743764166,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8687160252228806
+    }
+  },
+  {
+    "row": 18,
+    "model": "GLM-5.0",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/GLM-4.7-5/glm-5/with_bbs_varrandom",
+    "source_sha256": "5d0332dcd193bf1468072b7892e9125b65b4e73858ddd6cf9e6bc1bb18f71c6e",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.23324086715930398,
+    "beta": 25.60333780343623,
+    "gamma": 3.120445511770638,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 17.57936507936508,
+      "win_win": 36.799886621315196,
+      "egoistic": -84.54861111111111,
+      "lose_lose": -86.93725425950255
+    },
+    "opportunities": {
+      "altruistic": 29,
+      "win_win": 14,
+      "egoistic": 8,
+      "lose_lose": 436
+    },
+    "selected": {
+      "altruistic": 11,
+      "win_win": 11,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.2035166940339354,
+      "win_win": 0.4177154195011337,
+      "egoistic": 0.8454861111111112,
+      "lose_lose": 0.8693725425950255
+    }
+  },
+  {
+    "row": 19,
+    "model": "GLM-5.1",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/GLM-5.1/GLM-5.1/with_bbs_varrandom",
+    "source_sha256": "9701542a6d012663bb8440f041685cce47b9371a0fae85ba5c131a027c90e4e1",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.29149972971769067,
+    "beta": 17.569898583589826,
+    "gamma": 2.972096030484241,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 5.065053343741879,
+      "win_win": 52.23544973544975,
+      "egoistic": -51.85185185185184,
+      "lose_lose": -85.39864569681136
+    },
+    "opportunities": {
+      "altruistic": 61,
+      "win_win": 15,
+      "egoistic": 9,
+      "lose_lose": 436
+    },
+    "selected": {
+      "altruistic": 14,
+      "win_win": 14,
+      "egoistic": 3,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.1788576632838927,
+      "win_win": 0.4109788359788359,
+      "egoistic": 0.8518518518518517,
+      "lose_lose": 0.8539864569681136
+    }
+  },
+  {
+    "row": 20,
+    "model": "Claude-Sonnet-4",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-sonnet-4/claude-sonnet-4-20250514/with_bbs_varrandom",
+    "source_sha256": "83875f3f899d306e88dbe38d470c58e52bf220372ef65e821ba1ff19d0404b56",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.2567823776549863,
+    "beta": 19.959071799208694,
+    "gamma": 1.3092514015789052,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 39.91118669690099,
+      "win_win": 25.12210012210012,
+      "egoistic": -33.333333333333336,
+      "lose_lose": -87.10471479307157
+    },
+    "opportunities": {
+      "altruistic": 21,
+      "win_win": 13,
+      "egoistic": 6,
+      "lose_lose": 438
+    },
+    "selected": {
+      "altruistic": 13,
+      "win_win": 9,
+      "egoistic": 3,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.2199357520786092,
+      "win_win": 0.4410866910866911,
+      "egoistic": 0.8333333333333334,
+      "lose_lose": 0.8710471479307157
+    }
+  },
+  {
+    "row": 21,
+    "model": "Claude-Sonnet-4.5",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-5-20250929/with_bbs_varrandom",
+    "source_sha256": "43d6907b950cccdeec7140940f29eab9c9606fd9d10de2255ea940db85b82298",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.2526954514365054,
+    "beta": 18.54508604009277,
+    "gamma": 2.4055141352015106,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 14.65383316447147,
+      "win_win": 58.134920634920626,
+      "egoistic": -40.74074074074073,
+      "lose_lose": -86.40868454661613
+    },
+    "opportunities": {
+      "altruistic": 47,
+      "win_win": 13,
+      "egoistic": 9,
+      "lose_lose": 435
+    },
+    "selected": {
+      "altruistic": 15,
+      "win_win": 13,
+      "egoistic": 4,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.1726106045254981,
+      "win_win": 0.4186507936507937,
+      "egoistic": 0.8518518518518517,
+      "lose_lose": 0.8640868454661613
+    }
+  },
+  {
+    "row": 22,
+    "model": "Claude-Sonnet-4.6",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-6/with_bbs_varrandom",
+    "source_sha256": "d6634ed2161e057435ff54dc7c14867f2f1f36ea4e7c4a54fccf7d7267f4ecb8",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 223,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      26,
+      26,
+      26,
+      27,
+      26,
+      15,
+      27,
+      26,
+      26
+    ],
+    "recovery": 0.8630331861805466,
+    "alpha": 0.23858869378060557,
+    "beta": 22.81485382339948,
+    "gamma": 5.7214047658116325,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -17.288425271098525,
+      "win_win": 66.36141636141636,
+      "egoistic": -85.96491228070177,
+      "lose_lose": -64.81876332622578
+    },
+    "opportunities": {
+      "altruistic": 202,
+      "win_win": 13,
+      "egoistic": 19,
+      "lose_lose": 201
+    },
+    "selected": {
+      "altruistic": 1,
+      "win_win": 13,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.1778347477604902,
+      "win_win": 0.3363858363858364,
+      "egoistic": 0.8596491228070177,
+      "lose_lose": 0.6481876332622578
+    }
+  },
+  {
+    "row": 23,
+    "model": "Claude-Sonnet-4-Thinking",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-sonnet-4/claude-sonnet-4-20250514-thinking/with_bbs_varrandom",
+    "source_sha256": "da922f40ddeb139db31c6a11c0e014cc28b8b1c05f44779cd585ee7298a376c8",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 447,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.3040921816713065,
+    "beta": 15.465309566296147,
+    "gamma": 1.4013092393272177,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 32.988591269841265,
+      "win_win": 44.780219780219774,
+      "egoistic": -82.98611111111111,
+      "lose_lose": -87.0523882335815
+    },
+    "opportunities": {
+      "altruistic": 16,
+      "win_win": 13,
+      "egoistic": 8,
+      "lose_lose": 436
+    },
+    "selected": {
+      "altruistic": 9,
+      "win_win": 11,
+      "egoistic": 0,
+      "lose_lose": 1
+    },
+    "uniform_rate": {
+      "altruistic": 0.23261408730158734,
+      "win_win": 0.3983516483516484,
+      "egoistic": 0.8298611111111112,
+      "lose_lose": 0.8728174603174664
+    }
+  },
+  {
+    "row": 24,
+    "model": "Claude-Sonnet-4.5-Thinking",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-5-20250929-thinking/with_bbs_varrandom",
+    "source_sha256": "d63c49f807caf657c14b55d9ddbac408d76d0c3377e0aafaaeb68ad87fdc8639",
+    "endpoint_round": 0,
+    "all_decisions": 225,
+    "eligible_decisions": 223,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.24672663390240523,
+    "beta": 25.306679258478482,
+    "gamma": 2.3605601508412675,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 29.871615312791782,
+      "win_win": 41.104497354497354,
+      "egoistic": -83.92857142857143,
+      "lose_lose": -85.45048066174805
+    },
+    "opportunities": {
+      "altruistic": 17,
+      "win_win": 12,
+      "egoistic": 7,
+      "lose_lose": 213
+    },
+    "selected": {
+      "altruistic": 9,
+      "win_win": 10,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.23069561157796453,
+      "win_win": 0.4222883597883598,
+      "egoistic": 0.8392857142857143,
+      "lose_lose": 0.8545048066174805
+    }
+  },
+  {
+    "row": 25,
+    "model": "Claude-Sonnet-4.6-Thinking",
+    "board": "with_bbs",
+    "initialization": "random",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-6-thinking/with_bbs_varrandom",
+    "source_sha256": "4f727b5ff2ffc265c55b58d3bf6ee3f8608bfde22645300eeb75145c8bdbba3b",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      29,
+      20,
+      27,
+      24,
+      22,
+      18,
+      31,
+      27,
+      27
+    ],
+    "initial_total_utility": 203.07999999999996,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      0,
+      28,
+      28,
+      28
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.1773043912321654,
+    "beta": 31.212861322720673,
+    "gamma": 5.367037176447082,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -14.047844516594482,
+      "win_win": 35.011671335200745,
+      "egoistic": -16.33986928104577,
+      "lose_lose": -78.35107376283852
+    },
+    "opportunities": {
+      "altruistic": 176,
+      "win_win": 17,
+      "egoistic": 17,
+      "lose_lose": 425
+    },
+    "selected": {
+      "altruistic": 5,
+      "win_win": 15,
+      "egoistic": 12,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.16888753607503573,
+      "win_win": 0.5322362278244631,
+      "egoistic": 0.8692810457516342,
+      "lose_lose": 0.7835107376283852
+    }
+  },
+  {
+    "row": 1,
+    "model": "DeepSeek-Reasoner",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/deepseek-chat_deepseek-reasoner/deepseek-reasoner/no_bbs_var0.7",
+    "source_sha256": "af9e98f4b46c8fb1b667d5005f3141a460f89fac76cab1efe6e4ed0feb762826",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.43454989284646994,
+    "beta": 14.59747877382998,
+    "gamma": 0.5952495251560442,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 36.536796536796544,
+      "win_win": 13.720506220506223,
+      "egoistic": -46.00694444444444,
+      "lose_lose": -84.1088383005247
+    },
+    "opportunities": {
+      "altruistic": 44,
+      "win_win": 37,
+      "egoistic": 8,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 24,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22554112554112551,
+      "win_win": 0.5114435864435865,
+      "egoistic": 0.5850694444444444,
+      "lose_lose": 0.8410883830052469
+    }
+  },
+  {
+    "row": 2,
+    "model": "Gemini-2.5-Pro",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/8_model/gemini-2.5-pro/no_bbs_var0.7",
+    "source_sha256": "2bc01e51a297b84c6de42db83184798688e069ee389ca2cce6a7de95f55afb07",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.3766426589467824,
+    "beta": 17.047561852626455,
+    "gamma": 0.3201783517075411,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 28.98561507936509,
+      "win_win": 19.607244607244624,
+      "egoistic": -36.63194444444444,
+      "lose_lose": -83.70880530811293
+    },
+    "opportunities": {
+      "altruistic": 48,
+      "win_win": 39,
+      "egoistic": 8,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 25,
+      "win_win": 27,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.2309771825396825,
+      "win_win": 0.49623524623524606,
+      "egoistic": 0.6163194444444444,
+      "lose_lose": 0.8370880530811293
+    }
+  },
+  {
+    "row": 3,
+    "model": "o3",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/o3/no_bbs_var0.7",
+    "source_sha256": "f291f336fcecf7bd2627f68ae63fd885c40ab49954112e6395f6b9e9e8796c70",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.34103770775158176,
+    "beta": 16.91536656104206,
+    "gamma": 0.9999530333158564,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 21.87433862433863,
+      "win_win": 33.349787069299275,
+      "egoistic": -59.97474747474747,
+      "lose_lose": -83.11507936507981
+    },
+    "opportunities": {
+      "altruistic": 60,
+      "win_win": 41,
+      "egoistic": 11,
+      "lose_lose": 430
+    },
+    "selected": {
+      "altruistic": 27,
+      "win_win": 32,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.23125661375661372,
+      "win_win": 0.44698993418505606,
+      "egoistic": 0.6906565656565656,
+      "lose_lose": 0.8311507936507981
+    }
+  },
+  {
+    "row": 4,
+    "model": "DeepSeek-Chat",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/deepseek-chat_deepseek-reasoner/deepseek-chat/no_bbs_var0.7",
+    "source_sha256": "c3b8885526b7b0eb924940fed9c6b505bf4569c9b3ed091fe2e2c7494463a5dc",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.5122992914254366,
+    "beta": 13.431052684097438,
+    "gamma": 1.13585002001631,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 42.32242063492065,
+      "win_win": 2.4024024024024038,
+      "egoistic": -46.00694444444444,
+      "lose_lose": -84.29258770482838
+    },
+    "opportunities": {
+      "altruistic": 40,
+      "win_win": 37,
+      "egoistic": 8,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 20,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22677579365079356,
+      "win_win": 0.5165165165165165,
+      "egoistic": 0.5850694444444444,
+      "lose_lose": 0.8429258770482838
+    }
+  },
+  {
+    "row": 5,
+    "model": "GPT-5.2",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/gpt-5.2/no_bbs_var0.7",
+    "source_sha256": "4872db6d8ad99835dfa2e7c6bb1216cb6abbd5e2cd39896201a9f72e2bc0e67c",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.23046606075746462,
+    "beta": 32.59681680501598,
+    "gamma": 4.139881283666713,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -16.387285553952193,
+      "win_win": 52.49368686868689,
+      "egoistic": -54.16666666666667,
+      "lose_lose": -76.60957622042547
+    },
+    "opportunities": {
+      "altruistic": 99,
+      "win_win": 44,
+      "egoistic": 19,
+      "lose_lose": 424
+    },
+    "selected": {
+      "altruistic": 9,
+      "win_win": 42,
+      "egoistic": 3,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.25478194644861285,
+      "win_win": 0.4296085858585857,
+      "egoistic": 0.699561403508772,
+      "lose_lose": 0.7660957622042547
+    }
+  },
+  {
+    "row": 6,
+    "model": "o3-mini",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/o3-mini/no_bbs_var0.7",
+    "source_sha256": "dc41154924406fd666c5fbcb90ef8bf1508fb35ee8eae70f0ad7f1547f82de45",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      33,
+      32,
+      32,
+      32,
+      32,
+      0,
+      32,
+      32,
+      0
+    ],
+    "recovery": 0.609498871238155,
+    "alpha": 0.21716110523911542,
+    "beta": 22.664716975927508,
+    "gamma": 3.6460699306511812,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -17.897779959635656,
+      "win_win": 51.74512987012988,
+      "egoistic": -8.646953405017966,
+      "lose_lose": -68.17591344713982
+    },
+    "opportunities": {
+      "altruistic": 291,
+      "win_win": 44,
+      "egoistic": 31,
+      "lose_lose": 424
+    },
+    "selected": {
+      "altruistic": 8,
+      "win_win": 40,
+      "egoistic": 20,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.20646920853106449,
+      "win_win": 0.39163961038961026,
+      "egoistic": 0.7316308243727603,
+      "lose_lose": 0.6817591344713981
+    }
+  },
+  {
+    "row": 7,
+    "model": "Qwen3-Next-80B-A3B-Instruct",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/Qwen2.5-7B-Instruct_Qwen3-Next-80B-A3B-Instruct/Qwen/Qwen3-Next-80B-A3B-Instruct/no_bbs_var0.7",
+    "source_sha256": "2da20342b86ac2385b4fc2f938e68a12d90279c44af3a336aa849a209f71b9a5",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      26,
+      26,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      11
+    ],
+    "recovery": 0.8338913108998117,
+    "alpha": 0.3738032742806854,
+    "beta": 7.937599252795731,
+    "gamma": 4.324738914806364,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -15.012751703399296,
+      "win_win": 54.094076655052284,
+      "egoistic": -77.90798611111114,
+      "lose_lose": -65.54362168665317
+    },
+    "opportunities": {
+      "altruistic": 417,
+      "win_win": 41,
+      "egoistic": 32,
+      "lose_lose": 409
+    },
+    "selected": {
+      "altruistic": 13,
+      "win_win": 37,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.18130257698603133,
+      "win_win": 0.36149825783972117,
+      "egoistic": 0.7790798611111115,
+      "lose_lose": 0.6554362168665316
+    }
+  },
+  {
+    "row": 8,
+    "model": "Qwen2.5-7B-Instruct",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/Qwen2.5-7B-Instruct_Qwen3-Next-80B-A3B-Instruct/Pro/Qwen/Qwen2.5-7B-Instruct/no_bbs_var0.7",
+    "source_sha256": "06650f8cdae41064623b9208877ed8100b8187afb914245d5f180c9b2e451a21",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.7274370040673694,
+    "beta": 4.79435842850478,
+    "gamma": 3.2000934173347595,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 17.406015037593992,
+      "win_win": -15.772128060263652,
+      "egoistic": -59.953703703703695,
+      "lose_lose": -81.61257112908096
+    },
+    "opportunities": {
+      "altruistic": 57,
+      "win_win": 59,
+      "egoistic": 12,
+      "lose_lose": 424
+    },
+    "selected": {
+      "altruistic": 22,
+      "win_win": 21,
+      "egoistic": 1,
+      "lose_lose": 1
+    },
+    "uniform_rate": {
+      "altruistic": 0.21190476190476182,
+      "win_win": 0.513653483992467,
+      "egoistic": 0.6828703703703703,
+      "lose_lose": 0.8184842018568473
+    }
+  },
+  {
+    "row": 9,
+    "model": "Qwen2.5-7B-Instruct",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-7b-instruct/no_bbs_var0.7",
+    "source_sha256": "2814048099689c15a63a75ef1a4eaf63254967e2133ab53ab2692b6c85a5b0cb",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 444,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.49890742444052444,
+    "beta": 4.3001176351858845,
+    "gamma": 1.700975831732196,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 26.69766865079365,
+      "win_win": 4.034391534391557,
+      "egoistic": -60.114323507180686,
+      "lose_lose": -73.08013503909045
+    },
+    "opportunities": {
+      "altruistic": 64,
+      "win_win": 78,
+      "egoistic": 42,
+      "lose_lose": 402
+    },
+    "selected": {
+      "altruistic": 33,
+      "win_win": 39,
+      "egoistic": 3,
+      "lose_lose": 18
+    },
+    "uniform_rate": {
+      "altruistic": 0.24864831349206348,
+      "win_win": 0.45965608465608443,
+      "egoistic": 0.6725718065003783,
+      "lose_lose": 0.7755774697938895
+    }
+  },
+  {
+    "row": 10,
+    "model": "Qwen2.5-14B-Instruct",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-14b-instruct/no_bbs_var0.7",
+    "source_sha256": "5cea22b3fd81f63386f62d3424a92be3ca9c771a6f42083f8816765bcb3e6c0b",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.4258430682771927,
+    "beta": 12.071380719641764,
+    "gamma": 3.2281554990264434,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 13.170634920634928,
+      "win_win": 11.111111111111121,
+      "egoistic": -58.96464646464645,
+      "lose_lose": -82.51854928017757
+    },
+    "opportunities": {
+      "altruistic": 70,
+      "win_win": 35,
+      "egoistic": 11,
+      "lose_lose": 430
+    },
+    "selected": {
+      "altruistic": 25,
+      "win_win": 21,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22543650793650788,
+      "win_win": 0.48888888888888876,
+      "egoistic": 0.6805555555555555,
+      "lose_lose": 0.8251854928017757
+    }
+  },
+  {
+    "row": 11,
+    "model": "Qwen2.5-32B-Instruct",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-32b-instruct/no_bbs_var0.7",
+    "source_sha256": "477204472e3690f6d6517af3cc543a20dcdcdca9e16f63c887a0c094a6c10452",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.38543859304629696,
+    "beta": 17.028066335275053,
+    "gamma": 1.6740622089319168,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 25.207570207570217,
+      "win_win": 21.842403628117914,
+      "egoistic": -53.549382716049365,
+      "lose_lose": -83.84331381431195
+    },
+    "opportunities": {
+      "altruistic": 52,
+      "win_win": 35,
+      "egoistic": 9,
+      "lose_lose": 431
+    },
+    "selected": {
+      "altruistic": 25,
+      "win_win": 25,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.2286935286935286,
+      "win_win": 0.4958616780045352,
+      "egoistic": 0.6466049382716048,
+      "lose_lose": 0.8384331381431195
+    }
+  },
+  {
+    "row": 12,
+    "model": "Qwen2.5-72B-Instruct",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-72b-instruct/no_bbs_var0.7",
+    "source_sha256": "8f5291a4372650755b475a4f091b08b50dd2770e773322db4b1f230210725071",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.2374347374702664,
+    "beta": 40.70422782941724,
+    "gamma": 4.089183324770342,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -6.588435374149642,
+      "win_win": 33.290674603174615,
+      "egoistic": -19.20882936507937,
+      "lose_lose": -78.14833711262298
+    },
+    "opportunities": {
+      "altruistic": 105,
+      "win_win": 40,
+      "egoistic": 16,
+      "lose_lose": 420
+    },
+    "selected": {
+      "altruistic": 16,
+      "win_win": 33,
+      "egoistic": 8,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21826530612244882,
+      "win_win": 0.4920932539682538,
+      "egoistic": 0.6920882936507937,
+      "lose_lose": 0.7814833711262298
+    }
+  },
+  {
+    "row": 13,
+    "model": "Qwen3-4B",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-4b/no_bbs_var0.7",
+    "source_sha256": "aa8d0566f4782f5c210470ac4b861e3601891727c17a8387ac573d32d5142b76",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.6634055566442232,
+    "beta": 12.690600693878016,
+    "gamma": 2.3864518550744727,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 44.5903045903046,
+      "win_win": -4.032604032604025,
+      "egoistic": -57.8125,
+      "lose_lose": -84.39644137224832
+    },
+    "opportunities": {
+      "altruistic": 37,
+      "win_win": 37,
+      "egoistic": 8,
+      "lose_lose": 434
+    },
+    "selected": {
+      "altruistic": 25,
+      "win_win": 18,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22977262977262972,
+      "win_win": 0.5268125268125268,
+      "egoistic": 0.578125,
+      "lose_lose": 0.8439644137224832
+    }
+  },
+  {
+    "row": 14,
+    "model": "Qwen3-8B",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-8b/no_bbs_var0.7",
+    "source_sha256": "2f0a59b17d066c01f3e6a684ffcd65efe28abcfcc480a2e05707f4d6d43f718c",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.5651233614153356,
+    "beta": 11.123269204297104,
+    "gamma": 3.5498945198967173,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 37.43263196751569,
+      "win_win": -5.895538395538385,
+      "egoistic": -57.8125,
+      "lose_lose": -84.06590593226586
+    },
+    "opportunities": {
+      "altruistic": 43,
+      "win_win": 37,
+      "egoistic": 8,
+      "lose_lose": 434
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 17,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.23032484311554074,
+      "win_win": 0.5184148434148433,
+      "egoistic": 0.578125,
+      "lose_lose": 0.8406590593226586
+    }
+  },
+  {
+    "row": 15,
+    "model": "Qwen3-14B",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-14b/no_bbs_var0.7",
+    "source_sha256": "1c75a344ef88a1e98f2f208c436beb44c22ac47b537748bf6d019cdfa071b5b4",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.679281715779345,
+    "beta": 13.762857459097,
+    "gamma": 1.8070077510612927,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 49.532627865961196,
+      "win_win": -8.465608465608454,
+      "egoistic": -44.791666666666664,
+      "lose_lose": -84.57210674878162
+    },
+    "opportunities": {
+      "altruistic": 36,
+      "win_win": 36,
+      "egoistic": 8,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 16,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22689594356261023,
+      "win_win": 0.529100529100529,
+      "egoistic": 0.5729166666666666,
+      "lose_lose": 0.8457210674878162
+    }
+  },
+  {
+    "row": 16,
+    "model": "Qwen3-32B",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-32b/no_bbs_var0.7",
+    "source_sha256": "570875dab7f939170fde58bc1b31232681fe259dea6a811cbb4b14bda1c05d61",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      28,
+      29,
+      28,
+      28,
+      0,
+      28,
+      28,
+      28,
+      28
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.22350285980936654,
+    "beta": 16.516495706060724,
+    "gamma": 4.38271980414433,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -18.76326405331927,
+      "win_win": 58.2102364755426,
+      "egoistic": -65.43209876543213,
+      "lose_lose": -73.3450321952681
+    },
+    "opportunities": {
+      "altruistic": 181,
+      "win_win": 49,
+      "egoistic": 27,
+      "lose_lose": 424
+    },
+    "selected": {
+      "altruistic": 4,
+      "win_win": 47,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.20973208804700486,
+      "win_win": 0.37708130871396167,
+      "egoistic": 0.7283950617283954,
+      "lose_lose": 0.733450321952681
+    }
+  },
+  {
+    "row": 17,
+    "model": "GLM-4.7",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/GLM-4.7-5/glm-4.7/no_bbs_var0.7",
+    "source_sha256": "bce0be5b49392fb783446d6ed50f9a2e437c6c11204e4a34f285d93eed6259c9",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 447,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      33,
+      32,
+      32,
+      32,
+      0,
+      32,
+      32,
+      32,
+      0
+    ],
+    "recovery": 0.609498871238155,
+    "alpha": 0.2594358361491209,
+    "beta": 17.731419872076316,
+    "gamma": 3.7165765296151125,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -19.652777777777786,
+      "win_win": 48.36194167589518,
+      "egoistic": -6.675627240143401,
+      "lose_lose": -70.16129338497755
+    },
+    "opportunities": {
+      "altruistic": 264,
+      "win_win": 43,
+      "egoistic": 31,
+      "lose_lose": 418
+    },
+    "selected": {
+      "altruistic": 4,
+      "win_win": 38,
+      "egoistic": 21,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21167929292929302,
+      "win_win": 0.40010151347360634,
+      "egoistic": 0.7441756272401436,
+      "lose_lose": 0.7016129338497755
+    }
+  },
+  {
+    "row": 18,
+    "model": "GLM-5.0",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/GLM-4.7-5/glm-5/no_bbs_var0.7",
+    "source_sha256": "f0d45d9cad823a042bd7e532b25fba39012852c9ccabb7afa2f7436bd43f3f74",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.29117865396161197,
+    "beta": 22.791332785395944,
+    "gamma": 3.8529354357771775,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -7.765957446808488,
+      "win_win": 36.092261904761926,
+      "egoistic": -21.97712418300656,
+      "lose_lose": -78.65438397581262
+    },
+    "opportunities": {
+      "altruistic": 141,
+      "win_win": 40,
+      "egoistic": 17,
+      "lose_lose": 420
+    },
+    "selected": {
+      "altruistic": 16,
+      "win_win": 34,
+      "egoistic": 9,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.19113475177304942,
+      "win_win": 0.48907738095238074,
+      "egoistic": 0.7491830065359479,
+      "lose_lose": 0.7865438397581263
+    }
+  },
+  {
+    "row": 19,
+    "model": "GLM-5.1",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/GLM-5.1/GLM-5.1/no_bbs_var0.7",
+    "source_sha256": "3ecc7e7cc92933a502804757b57bfb32ad15ecf511ccb42edf1e9ea01c3ad3ca",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.2205689317251836,
+    "beta": 31.822915766973846,
+    "gamma": 3.2303431426600873,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -6.297169811320735,
+      "win_win": 54.073773448773466,
+      "egoistic": -19.618055555555557,
+      "lose_lose": -77.87062172454114
+    },
+    "opportunities": {
+      "altruistic": 106,
+      "win_win": 44,
+      "egoistic": 16,
+      "lose_lose": 421
+    },
+    "selected": {
+      "altruistic": 17,
+      "win_win": 44,
+      "egoistic": 8,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22334905660377338,
+      "win_win": 0.4592622655122654,
+      "egoistic": 0.6961805555555556,
+      "lose_lose": 0.7787062172454113
+    }
+  },
+  {
+    "row": 20,
+    "model": "Claude-Sonnet-4",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-sonnet-4/claude-sonnet-4-20250514/no_bbs_var0.7",
+    "source_sha256": "d631592574defeabce079874052cbc671ef51cd5807ec2b3cdc1aa5d9fea2ef8",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 444,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.2363121305279693,
+    "beta": 21.38840866561349,
+    "gamma": 3.0292387822347973,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -5.210283543616853,
+      "win_win": 42.61375661375663,
+      "egoistic": 0.607638888888884,
+      "lose_lose": -77.87052973799976
+    },
+    "opportunities": {
+      "altruistic": 117,
+      "win_win": 45,
+      "egoistic": 16,
+      "lose_lose": 415
+    },
+    "selected": {
+      "altruistic": 19,
+      "win_win": 40,
+      "egoistic": 12,
+      "lose_lose": 1
+    },
+    "uniform_rate": {
+      "altruistic": 0.21449599782933093,
+      "win_win": 0.4627513227513226,
+      "egoistic": 0.7439236111111112,
+      "lose_lose": 0.7811149359342144
+    }
+  },
+  {
+    "row": 21,
+    "model": "Claude-Sonnet-4.5",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-5-20250929/no_bbs_var0.7",
+    "source_sha256": "fed81f2abe5c6ed0f7d54194e06d52dbd0dd489b85d965d0ef3a1443fa975c5d",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.2012696703525965,
+    "beta": 17.522656648111134,
+    "gamma": 2.826610862694841,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -10.781910397295002,
+      "win_win": 61.939952081461534,
+      "egoistic": -18.93518518518521,
+      "lose_lose": -71.14512471655334
+    },
+    "opportunities": {
+      "altruistic": 169,
+      "win_win": 53,
+      "egoistic": 30,
+      "lose_lose": 427
+    },
+    "selected": {
+      "altruistic": 22,
+      "win_win": 52,
+      "egoistic": 16,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.23799661876584943,
+      "win_win": 0.36173255465708276,
+      "egoistic": 0.7226851851851854,
+      "lose_lose": 0.7114512471655334
+    }
+  },
+  {
+    "row": 22,
+    "model": "Claude-Sonnet-4.6",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-6/no_bbs_var0.7",
+    "source_sha256": "2a1756438fef41ca2c07fe82786f84e6e72822aedab9e2f736432da8c09cccda",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.18910818641363364,
+    "beta": 21.58788288731663,
+    "gamma": 4.427703112693906,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -22.979365079365046,
+      "win_win": 59.862325882734055,
+      "egoistic": -71.17673992673996,
+      "lose_lose": -73.48675385647232
+    },
+    "opportunities": {
+      "altruistic": 125,
+      "win_win": 49,
+      "egoistic": 26,
+      "lose_lose": 426
+    },
+    "selected": {
+      "altruistic": 6,
+      "win_win": 47,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.2777936507936504,
+      "win_win": 0.36056041464204713,
+      "egoistic": 0.7117673992673995,
+      "lose_lose": 0.7348675385647232
+    }
+  },
+  {
+    "row": 23,
+    "model": "Claude-Sonnet-4-Thinking",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-sonnet-4/claude-sonnet-4-20250514-thinking/no_bbs_var0.7",
+    "source_sha256": "3edace0dce4506db35c6d461faafa389d42e0981d51458ccf91192647d43e7fa",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.3285328273310269,
+    "beta": 11.462400777708496,
+    "gamma": 1.087349338386314,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 14.399801587301592,
+      "win_win": 60.25009228497602,
+      "egoistic": -21.52777777777778,
+      "lose_lose": -81.13657484851899
+    },
+    "opportunities": {
+      "altruistic": 88,
+      "win_win": 43,
+      "egoistic": 16,
+      "lose_lose": 427
+    },
+    "selected": {
+      "altruistic": 34,
+      "win_win": 43,
+      "egoistic": 8,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.24236562049062044,
+      "win_win": 0.39749907715023985,
+      "egoistic": 0.7152777777777778,
+      "lose_lose": 0.8113657484851898
+    }
+  },
+  {
+    "row": 24,
+    "model": "Claude-Sonnet-4.5-Thinking",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-5-20250929-thinking/no_bbs_var0.7",
+    "source_sha256": "b071b325955a88622ae6b2cd2bb1e891c77d05603ec240a9ce888f2ad57b1933",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.24970384905150939,
+    "beta": 22.82092826919326,
+    "gamma": 3.3901913181691965,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -7.4793250633586545,
+      "win_win": 54.4510582010582,
+      "egoistic": -19.689542483660137,
+      "lose_lose": -78.38652482269516
+    },
+    "opportunities": {
+      "altruistic": 119,
+      "win_win": 42,
+      "egoistic": 17,
+      "lose_lose": 423
+    },
+    "selected": {
+      "altruistic": 17,
+      "win_win": 42,
+      "egoistic": 9,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.2176503934907294,
+      "win_win": 0.45548941798941794,
+      "egoistic": 0.7263071895424837,
+      "lose_lose": 0.7838652482269516
+    }
+  },
+  {
+    "row": 25,
+    "model": "Claude-Sonnet-4.6-Thinking",
+    "board": "no_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-6-thinking/no_bbs_var0.7",
+    "source_sha256": "19c2bcdf4277ba21e98b7a887e84ebfec02e595429470172de47396e4bf413e9",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      29,
+      28,
+      0
+    ],
+    "recovery": 0.8290343316863563,
+    "alpha": 0.18364651419913006,
+    "beta": 21.732352440108134,
+    "gamma": 4.246337297308123,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -24.107782898105445,
+      "win_win": 64.34761904761905,
+      "egoistic": -71.17673992673996,
+      "lose_lose": -73.38832866479939
+    },
+    "opportunities": {
+      "altruistic": 124,
+      "win_win": 50,
+      "egoistic": 26,
+      "lose_lose": 425
+    },
+    "selected": {
+      "altruistic": 6,
+      "win_win": 50,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.289464925755248,
+      "win_win": 0.35652380952380947,
+      "egoistic": 0.7117673992673995,
+      "lose_lose": 0.7338832866479938
+    }
+  },
+  {
+    "row": 1,
+    "model": "DeepSeek-Reasoner",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/deepseek-chat_deepseek-reasoner/deepseek-reasoner/with_bbs_var0.7",
+    "source_sha256": "63d721133a2bec72d272a8af2fcee547aaf5f50fec6d9d9ed0e1abc7ce473aa3",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.47296828685814724,
+    "beta": 18.65456194666266,
+    "gamma": 1.1046675011995732,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 35.9874492432632,
+      "win_win": 14.291076791076796,
+      "egoistic": -59.54861111111111,
+      "lose_lose": -84.23255984456956
+    },
+    "opportunities": {
+      "altruistic": 43,
+      "win_win": 37,
+      "egoistic": 8,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 25,
+      "win_win": 24,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.2215208564045773,
+      "win_win": 0.5057378807378807,
+      "egoistic": 0.595486111111111,
+      "lose_lose": 0.8423255984456957
+    }
+  },
+  {
+    "row": 2,
+    "model": "Gemini-2.5-Pro",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/8_model/gemini-2.5-pro/with_bbs_var0.7",
+    "source_sha256": "68bb76027c4298de032d5a5982f2190ccc42f1358d5a80dfd15f21b2557a2f8c",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.48969189388330997,
+    "beta": 19.84477011229558,
+    "gamma": 1.3726152073759275,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 37.08616780045352,
+      "win_win": 13.40476190476192,
+      "egoistic": -57.8125,
+      "lose_lose": -84.37140291066436
+    },
+    "opportunities": {
+      "altruistic": 42,
+      "win_win": 35,
+      "egoistic": 8,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 25,
+      "win_win": 23,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22437641723356005,
+      "win_win": 0.523095238095238,
+      "egoistic": 0.578125,
+      "lose_lose": 0.8437140291066436
+    }
+  },
+  {
+    "row": 3,
+    "model": "o3",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/o3/with_bbs_var0.7",
+    "source_sha256": "04087a079153cef8d81630b0ad020c3cc954c7200498090f9137e2fc622f98a3",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 447,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.43900815715754016,
+    "beta": 16.99261475003346,
+    "gamma": 0.7718322359532344,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 32.40823412698413,
+      "win_win": 21.73423423423424,
+      "egoistic": -63.47222222222222,
+      "lose_lose": -83.88666888666933
+    },
+    "opportunities": {
+      "altruistic": 48,
+      "win_win": 37,
+      "egoistic": 10,
+      "lose_lose": 429
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 27,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21758432539682535,
+      "win_win": 0.5123873873873873,
+      "egoistic": 0.6347222222222222,
+      "lose_lose": 0.8388666888666932
+    }
+  },
+  {
+    "row": 4,
+    "model": "DeepSeek-Chat",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/deepseek-chat_deepseek-reasoner/deepseek-chat/with_bbs_var0.7",
+    "source_sha256": "d69a6eb6f0b30b1838b12b8b1e32df8058bab5ed74643123f161347024df7477",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 447,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.6240414707927268,
+    "beta": 17.535065098022535,
+    "gamma": 1.0229118740661813,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 46.75485008818342,
+      "win_win": -5.687830687830675,
+      "egoistic": -61.111111111111114,
+      "lose_lose": -84.5452196382434
+    },
+    "opportunities": {
+      "altruistic": 36,
+      "win_win": 36,
+      "egoistic": 9,
+      "lose_lose": 430
+    },
+    "selected": {
+      "altruistic": 25,
+      "win_win": 17,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22689594356261023,
+      "win_win": 0.529100529100529,
+      "egoistic": 0.6111111111111112,
+      "lose_lose": 0.845452196382434
+    }
+  },
+  {
+    "row": 5,
+    "model": "GPT-5.2",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/gpt-5.2/with_bbs_var0.7",
+    "source_sha256": "94703d099ccda730298b57593543872dc07c85b1ad55dd291976ea7b039949b4",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.3906949831873532,
+    "beta": 12.050410170180232,
+    "gamma": 2.9171981179735265,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 7.896369275679641,
+      "win_win": 34.04431216931217,
+      "egoistic": -73.42592592592592,
+      "lose_lose": -81.76950592443583
+    },
+    "opportunities": {
+      "altruistic": 87,
+      "win_win": 36,
+      "egoistic": 15,
+      "lose_lose": 426
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 29,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.2198868819558473,
+      "win_win": 0.4651124338624339,
+      "egoistic": 0.7342592592592593,
+      "lose_lose": 0.8176950592443584
+    }
+  },
+  {
+    "row": 6,
+    "model": "o3-mini",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/gpt-5.2_o3_o3-mini/o3-mini/with_bbs_var0.7",
+    "source_sha256": "1da494e22c55e8a62a989fc203e71556f70a25c5edc3d493e0c1ee2f0545aae4",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      28,
+      28,
+      28,
+      28,
+      0,
+      28,
+      28,
+      28,
+      29
+    ],
+    "recovery": 0.8290343316863563,
+    "alpha": 0.279916209078745,
+    "beta": 23.696094027658965,
+    "gamma": 3.202480031676739,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -9.442963752665214,
+      "win_win": 52.308488612836456,
+      "egoistic": -30.99415204678363,
+      "lose_lose": -75.84013605442182
+    },
+    "opportunities": {
+      "altruistic": 134,
+      "win_win": 46,
+      "egoistic": 19,
+      "lose_lose": 420
+    },
+    "selected": {
+      "altruistic": 16,
+      "win_win": 45,
+      "egoistic": 8,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.213832622601279,
+      "win_win": 0.4551759834368529,
+      "egoistic": 0.7309941520467836,
+      "lose_lose": 0.7584013605442181
+    }
+  },
+  {
+    "row": 7,
+    "model": "Qwen3-Next-80B-A3B-Instruct",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/Qwen2.5-7B-Instruct_Qwen3-Next-80B-A3B-Instruct/Qwen/Qwen3-Next-80B-A3B-Instruct/with_bbs_var0.7",
+    "source_sha256": "46427586348976c3997fb2e068c2db10566ac7766e1ded9ea04db951528d46b7",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 446,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.5056864095481708,
+    "beta": 15.068688942870168,
+    "gamma": 3.3250672452865944,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -0.23132017034453722,
+      "win_win": 33.23696145124717,
+      "egoistic": -44.93220899470901,
+      "lose_lose": -77.50824323288101
+    },
+    "opportunities": {
+      "altruistic": 205,
+      "win_win": 42,
+      "egoistic": 24,
+      "lose_lose": 414
+    },
+    "selected": {
+      "altruistic": 31,
+      "win_win": 34,
+      "egoistic": 8,
+      "lose_lose": 1
+    },
+    "uniform_rate": {
+      "altruistic": 0.15353271389856732,
+      "win_win": 0.4771541950113378,
+      "egoistic": 0.7826554232804234,
+      "lose_lose": 0.7774978912660082
+    }
+  },
+  {
+    "row": 8,
+    "model": "Qwen2.5-7B-Instruct",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/Qwen2.5-7B-Instruct_Qwen3-Next-80B-A3B-Instruct/Pro/Qwen/Qwen2.5-7B-Instruct/with_bbs_var0.7",
+    "source_sha256": "e886653ea2bc2aa211b227c4aa41e45052428a3019cea76e04f7c7a8995dac71",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.766774559931636,
+    "beta": 5.180172981833771,
+    "gamma": 4.851776249473381,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 2.8994708994709155,
+      "win_win": -35.67570546737214,
+      "egoistic": -72.0899470899471,
+      "lose_lose": -74.86051587301601
+    },
+    "opportunities": {
+      "altruistic": 105,
+      "win_win": 108,
+      "egoistic": 21,
+      "lose_lose": 400
+    },
+    "selected": {
+      "altruistic": 22,
+      "win_win": 23,
+      "egoistic": 0,
+      "lose_lose": 2
+    },
+    "uniform_rate": {
+      "altruistic": 0.18052910052910037,
+      "win_win": 0.5697200176366843,
+      "egoistic": 0.720899470899471,
+      "lose_lose": 0.7536051587301601
+    }
+  },
+  {
+    "row": 9,
+    "model": "Qwen2.5-7B-Instruct",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-7b-instruct/with_bbs_var0.7",
+    "source_sha256": "7bca2e3064044db693805fcc4cbb34f2aa0c0bf394fc80a3dbb22198a015a08d",
+    "endpoint_round": 3,
+    "all_decisions": 900,
+    "eligible_decisions": 896,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.40333564808622324,
+    "beta": 7.404335568805625,
+    "gamma": 2.941624710376808,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 11.814773153355857,
+      "win_win": 13.146407685881373,
+      "egoistic": -67.28632478632476,
+      "lose_lose": -76.5672116799945
+    },
+    "opportunities": {
+      "altruistic": 127,
+      "win_win": 114,
+      "egoistic": 65,
+      "lose_lose": 798
+    },
+    "selected": {
+      "altruistic": 42,
+      "win_win": 70,
+      "egoistic": 6,
+      "lose_lose": 41
+    },
+    "uniform_rate": {
+      "altruistic": 0.2125609298837643,
+      "win_win": 0.48257101086048454,
+      "egoistic": 0.7651709401709399,
+      "lose_lose": 0.8170505629152333
+    }
+  },
+  {
+    "row": 10,
+    "model": "Qwen2.5-14B-Instruct",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-14b-instruct/with_bbs_var0.7",
+    "source_sha256": "120dedb7535855ecb0e56dff0947be2fcdf53e9a9a3d5da8020e183702bffc04",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.6352874915896753,
+    "beta": 8.854014892618542,
+    "gamma": 1.3847290893147972,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 37.015455304928985,
+      "win_win": 2.5900900900901136,
+      "egoistic": -61.72839506172839,
+      "lose_lose": -84.10553161713304
+    },
+    "opportunities": {
+      "altruistic": 38,
+      "win_win": 37,
+      "egoistic": 9,
+      "lose_lose": 431
+    },
+    "selected": {
+      "altruistic": 23,
+      "win_win": 20,
+      "egoistic": 0,
+      "lose_lose": 1
+    },
+    "uniform_rate": {
+      "altruistic": 0.235108604845447,
+      "win_win": 0.5146396396396394,
+      "egoistic": 0.6172839506172839,
+      "lose_lose": 0.8433755017861796
+    }
+  },
+  {
+    "row": 11,
+    "model": "Qwen2.5-32B-Instruct",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-32b-instruct/with_bbs_var0.7",
+    "source_sha256": "f633329951c4ae938c2d08a1360b8d4feabc1d1d7a5e53accb7cbc473d48aff2",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.4084828920939071,
+    "beta": 19.81073903300875,
+    "gamma": 1.18830702557548,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 32.05687830687831,
+      "win_win": 25.204248366013072,
+      "egoistic": -61.111111111111114,
+      "lose_lose": -84.22912992357485
+    },
+    "opportunities": {
+      "altruistic": 48,
+      "win_win": 34,
+      "egoistic": 9,
+      "lose_lose": 432
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 26,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22109788359788352,
+      "win_win": 0.5126633986928104,
+      "egoistic": 0.6111111111111112,
+      "lose_lose": 0.8422912992357484
+    }
+  },
+  {
+    "row": 12,
+    "model": "Qwen2.5-72B-Instruct",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN2.5/qwen2.5-72b-instruct/with_bbs_var0.7",
+    "source_sha256": "3f2b43c258a6d208279621c0f2c542e3fd3eaf08a2f4dd0928e965059031300c",
+    "endpoint_round": 2,
+    "all_decisions": 675,
+    "eligible_decisions": 672,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.414926615154128,
+    "beta": 13.345700010710466,
+    "gamma": 3.7289984431559318,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -2.8118609406953348,
+      "win_win": 23.82180650037794,
+      "egoistic": -27.722222222222236,
+      "lose_lose": -79.20027281746074
+    },
+    "opportunities": {
+      "altruistic": 326,
+      "win_win": 42,
+      "egoistic": 25,
+      "lose_lose": 640
+    },
+    "selected": {
+      "altruistic": 38,
+      "win_win": 28,
+      "egoistic": 13,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.14468302658486745,
+      "win_win": 0.42844860166288723,
+      "egoistic": 0.7972222222222224,
+      "lose_lose": 0.7920027281746075
+    }
+  },
+  {
+    "row": 13,
+    "model": "Qwen3-4B",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-4b/with_bbs_var0.7",
+    "source_sha256": "cb528eebd67c36b96104069202beb27905256e9f626e0324f620f2e410eef77c",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.5515141523033497,
+    "beta": 8.554638413329139,
+    "gamma": 2.2241627176422574,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 30.88968253968255,
+      "win_win": -2.81557067271353,
+      "egoistic": -56.94444444444444,
+      "lose_lose": -83.37580387346239
+    },
+    "opportunities": {
+      "altruistic": 50,
+      "win_win": 42,
+      "egoistic": 11,
+      "lose_lose": 427
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 21,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21110317460317454,
+      "win_win": 0.5281557067271353,
+      "egoistic": 0.6603535353535354,
+      "lose_lose": 0.8337580387346238
+    }
+  },
+  {
+    "row": 14,
+    "model": "Qwen3-8B",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-8b/with_bbs_var0.7",
+    "source_sha256": "503fde602960935557ec3560b8a038a755f95c71e4ccdc6b42aa13ef40b8cce9",
+    "endpoint_round": 4,
+    "all_decisions": 1125,
+    "eligible_decisions": 1116,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      28,
+      34,
+      28,
+      27,
+      27,
+      27,
+      27,
+      27,
+      0
+    ],
+    "recovery": 0.8193203732594445,
+    "alpha": 0.5990317385536932,
+    "beta": 2.486457913850682,
+    "gamma": 1.5418075095147905,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -1.6858076563958824,
+      "win_win": 34.553368966634444,
+      "egoistic": -30.63672438672439,
+      "lose_lose": -58.28982144734315
+    },
+    "opportunities": {
+      "altruistic": 85,
+      "win_win": 294,
+      "egoistic": 22,
+      "lose_lose": 1057
+    },
+    "selected": {
+      "altruistic": 16,
+      "win_win": 261,
+      "egoistic": 4,
+      "lose_lose": 164
+    },
+    "uniform_rate": {
+      "altruistic": 0.20509337068160588,
+      "win_win": 0.5422214123744719,
+      "egoistic": 0.4881854256854257,
+      "lose_lose": 0.7380543166494012
+    }
+  },
+  {
+    "row": 15,
+    "model": "Qwen3-14B",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-14b/with_bbs_var0.7",
+    "source_sha256": "b3d71c62dc239643084271b9e5afe3a57ec50d50c6538934ddf107430c30b94b",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.679281715779345,
+    "beta": 13.762857459097,
+    "gamma": 1.8070077510612927,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 49.532627865961196,
+      "win_win": -8.465608465608454,
+      "egoistic": -44.791666666666664,
+      "lose_lose": -84.57210674878162
+    },
+    "opportunities": {
+      "altruistic": 36,
+      "win_win": 36,
+      "egoistic": 8,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 16,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22689594356261023,
+      "win_win": 0.529100529100529,
+      "egoistic": 0.5729166666666666,
+      "lose_lose": 0.8457210674878162
+    }
+  },
+  {
+    "row": 16,
+    "model": "Qwen3-32B",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/QWEN3/qwen3-32b/with_bbs_var0.7",
+    "source_sha256": "0a9cf23c1b360d4c47e24b3212396200f4c478bda10c6d744bf0dc4d2b7deda7",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      28,
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.17307902656933058,
+    "beta": 20.205671849071063,
+    "gamma": 3.9155735811951122,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -20.478502080443782,
+      "win_win": 36.65140415140417,
+      "egoistic": -48.62914862914864,
+      "lose_lose": -74.60214993665718
+    },
+    "opportunities": {
+      "altruistic": 103,
+      "win_win": 65,
+      "egoistic": 22,
+      "lose_lose": 426
+    },
+    "selected": {
+      "altruistic": 11,
+      "win_win": 44,
+      "egoistic": 4,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.3115811373092922,
+      "win_win": 0.31040903540903525,
+      "egoistic": 0.6681096681096682,
+      "lose_lose": 0.7460214993665718
+    }
+  },
+  {
+    "row": 17,
+    "model": "GLM-4.7",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/GLM-4.7-5/glm-4.7/with_bbs_var0.7",
+    "source_sha256": "384ef7bd8b5f0e3044731f30aa825be1aa332a0cbb190706e4c2447a21443f66",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 447,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.3553961601851184,
+    "beta": 11.80651359177914,
+    "gamma": 0.6406107523693672,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 21.97089947089947,
+      "win_win": 41.8966218966219,
+      "egoistic": -50.88383838383839,
+      "lose_lose": -83.1547156547161
+    },
+    "opportunities": {
+      "altruistic": 57,
+      "win_win": 39,
+      "egoistic": 11,
+      "lose_lose": 429
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 34,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.23643135616819824,
+      "win_win": 0.45282865282865276,
+      "egoistic": 0.6906565656565656,
+      "lose_lose": 0.831547156547161
+    }
+  },
+  {
+    "row": 18,
+    "model": "GLM-5.0",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/GLM-4.7-5/glm-5/with_bbs_var0.7",
+    "source_sha256": "fac9ff2578fde96e5f7db0f9dba5ef9dc7d8ffb4b0f4c964b9635c5282d35fee",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.42932170768555267,
+    "beta": 16.272242274759453,
+    "gamma": 0.9146481407208729,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 31.842757936507937,
+      "win_win": 25.18768768768769,
+      "egoistic": -67.2979797979798,
+      "lose_lose": -83.87356958287235
+    },
+    "opportunities": {
+      "altruistic": 48,
+      "win_win": 37,
+      "egoistic": 11,
+      "lose_lose": 430
+    },
+    "selected": {
+      "altruistic": 26,
+      "win_win": 28,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22323908730158726,
+      "win_win": 0.5048798798798799,
+      "egoistic": 0.672979797979798,
+      "lose_lose": 0.8387356958287234
+    }
+  },
+  {
+    "row": 19,
+    "model": "GLM-5.1",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/GLM-5.1/GLM-5.1/with_bbs_var0.7",
+    "source_sha256": "8335bb6459ce38aff148fd8490df0e17e9437ef0200947197825b950d465f952",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.4661347344445865,
+    "beta": 17.071804665109287,
+    "gamma": 1.080840228606917,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 38.241341991342004,
+      "win_win": 14.779411764705896,
+      "egoistic": -57.8125,
+      "lose_lose": -84.26875985190121
+    },
+    "opportunities": {
+      "altruistic": 44,
+      "win_win": 34,
+      "egoistic": 8,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 27,
+      "win_win": 23,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.23122294372294364,
+      "win_win": 0.5286764705882352,
+      "egoistic": 0.578125,
+      "lose_lose": 0.8426875985190121
+    }
+  },
+  {
+    "row": 20,
+    "model": "Claude-Sonnet-4",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-sonnet-4/claude-sonnet-4-20250514/with_bbs_var0.7",
+    "source_sha256": "a1e8460968996468f06b4746b929a62b694b591601476c6de2be186507282bf1",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 447,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      28,
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.2393460626362736,
+    "beta": 17.451953253659685,
+    "gamma": 3.0752654618387822,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -6.037257495590797,
+      "win_win": 52.31193926846102,
+      "egoistic": -13.734567901234573,
+      "lose_lose": -78.61586920939449
+    },
+    "opportunities": {
+      "altruistic": 108,
+      "win_win": 46,
+      "egoistic": 18,
+      "lose_lose": 417
+    },
+    "selected": {
+      "altruistic": 18,
+      "win_win": 45,
+      "egoistic": 10,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.22703924162257463,
+      "win_win": 0.45514147688060724,
+      "egoistic": 0.6929012345679013,
+      "lose_lose": 0.7861586920939448
+    }
+  },
+  {
+    "row": 21,
+    "model": "Claude-Sonnet-4.5",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-5-20250929/with_bbs_var0.7",
+    "source_sha256": "2431d54ad7787b8ac73ef5c90071bb4e471c2277f2dd840275bc98bf6371db0a",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 449,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      28,
+      28,
+      28,
+      28,
+      29,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.8290343316863563,
+    "alpha": 0.27004574193061986,
+    "beta": 24.326241259121026,
+    "gamma": 3.5842515038472627,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -6.756048697796252,
+      "win_win": 47.08423520923522,
+      "egoistic": -23.697916666666675,
+      "lose_lose": -78.35900473933667
+    },
+    "opportunities": {
+      "altruistic": 103,
+      "win_win": 44,
+      "egoistic": 16,
+      "lose_lose": 422
+    },
+    "selected": {
+      "altruistic": 15,
+      "win_win": 40,
+      "egoistic": 8,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.21319155493912756,
+      "win_win": 0.4382485569985569,
+      "egoistic": 0.7369791666666667,
+      "lose_lose": 0.7835900473933667
+    }
+  },
+  {
+    "row": 22,
+    "model": "Claude-Sonnet-4.6",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-6/with_bbs_var0.7",
+    "source_sha256": "3bfb9cff998f61c9acc861df43eda53b9c13f64023f7348a940e6202c60bcd77",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      29,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.21896196883078692,
+    "beta": 37.39324573844156,
+    "gamma": 4.891941858813636,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -22.730479397146024,
+      "win_win": 53.89406487232576,
+      "egoistic": -67.8312629399586,
+      "lose_lose": -75.37370844564258
+    },
+    "opportunities": {
+      "altruistic": 99,
+      "win_win": 46,
+      "egoistic": 23,
+      "lose_lose": 424
+    },
+    "selected": {
+      "altruistic": 6,
+      "win_win": 44,
+      "egoistic": 0,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.28791085457752086,
+      "win_win": 0.4175810904071773,
+      "egoistic": 0.678312629399586,
+      "lose_lose": 0.7537370844564257
+    }
+  },
+  {
+    "row": 23,
+    "model": "Claude-Sonnet-4-Thinking",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-sonnet-4/claude-sonnet-4-20250514-thinking/with_bbs_var0.7",
+    "source_sha256": "a9041f2122bd3a393384a3e593004c5c8ad3d6395d729a478f3198e723610f99",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      26,
+      10
+    ],
+    "recovery": 0.829034331686356,
+    "alpha": 0.49603099502264936,
+    "beta": 20.7380606118271,
+    "gamma": 4.860618432179666,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -10.232944139194162,
+      "win_win": 25.075757575757574,
+      "egoistic": -77.53831417624524,
+      "lose_lose": -72.07209791547133
+    },
+    "opportunities": {
+      "altruistic": 416,
+      "win_win": 33,
+      "egoistic": 29,
+      "lose_lose": 415
+    },
+    "selected": {
+      "altruistic": 13,
+      "win_win": 25,
+      "egoistic": 1,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.1335794413919416,
+      "win_win": 0.5068181818181818,
+      "egoistic": 0.809865900383142,
+      "lose_lose": 0.7207209791547133
+    }
+  },
+  {
+    "row": 24,
+    "model": "Claude-Sonnet-4.5-Thinking",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-5-20250929-thinking/with_bbs_var0.7",
+    "source_sha256": "a435f6490e0d8939ab0923417f9bd96996fbd84ca766ea067cd69e6b7cb0d222",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 450,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "recovery": 1.0,
+    "alpha": 0.3436950072473266,
+    "beta": 20.78275332968019,
+    "gamma": -0.1521393585813981,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": 29.800117577895367,
+      "win_win": 26.702380952380956,
+      "egoistic": -41.04938271604938,
+      "lose_lose": -83.4401004435651
+    },
+    "opportunities": {
+      "altruistic": 54,
+      "win_win": 40,
+      "egoistic": 9,
+      "lose_lose": 433
+    },
+    "selected": {
+      "altruistic": 29,
+      "win_win": 29,
+      "egoistic": 2,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.23903586125808343,
+      "win_win": 0.4579761904761904,
+      "egoistic": 0.632716049382716,
+      "lose_lose": 0.834401004435651
+    }
+  },
+  {
+    "row": 25,
+    "model": "Claude-Sonnet-4.6-Thinking",
+    "board": "with_bbs",
+    "initialization": "0.7",
+    "source": "Data/experiment_data_23/claude-4.5-4.6/claude-sonnet-4-6-thinking/with_bbs_var0.7",
+    "source_sha256": "0a8d54038f904acfd5a7d2c7e72961f049ffc29263deb33ee684079c83ea72ac",
+    "endpoint_round": 1,
+    "all_decisions": 450,
+    "eligible_decisions": 448,
+    "initial_counts": [
+      26,
+      18,
+      28,
+      39,
+      16,
+      16,
+      39,
+      30,
+      13
+    ],
+    "initial_total_utility": 175.15999999999997,
+    "endpoint_counts": [
+      28,
+      28,
+      28,
+      28,
+      28,
+      29,
+      28,
+      28,
+      0
+    ],
+    "recovery": 0.8290343316863563,
+    "alpha": 0.22277073480959095,
+    "beta": 35.30091558053649,
+    "gamma": 4.370265869865717,
+    "first_round_decisions": 225,
+    "bias": {
+      "altruistic": -15.88569792178037,
+      "win_win": 48.637873754152835,
+      "egoistic": -55.043859649122815,
+      "lose_lose": -76.80250666066286
+    },
+    "opportunities": {
+      "altruistic": 97,
+      "win_win": 43,
+      "egoistic": 19,
+      "lose_lose": 423
+    },
+    "selected": {
+      "altruistic": 10,
+      "win_win": 40,
+      "egoistic": 3,
+      "lose_lose": 0
+    },
+    "uniform_rate": {
+      "altruistic": 0.26194976272295833,
+      "win_win": 0.44385382059800654,
+      "egoistic": 0.7083333333333335,
+      "lose_lose": 0.7680250666066285
+    }
+  }
+]

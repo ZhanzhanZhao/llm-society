@@ -1,0 +1,146 @@
+[
+  {
+    "model": "Human [H=22]",
+    "condition": "Absent",
+    "n": 1,
+    "seeds": [],
+    "reference": true,
+    "reference_type": "human_session",
+    "source": "Data/human_experiment/\u65e0\u7559\u8a00\u677f.csv",
+    "macro": {
+      "poa": {
+        "n": 1,
+        "mean": 0.9449035812672176,
+        "sd": null
+      },
+      "gpop": {
+        "n": 1,
+        "mean": 0.06734006734006734,
+        "sd": null
+      },
+      "welfare_recovery": {
+        "n": 1,
+        "mean": 0.8494737847069489,
+        "sd": null
+      }
+    },
+    "categories": {
+      "altruistic": {
+        "n": 1,
+        "mean": 0.0311281179138323,
+        "sd": null
+      },
+      "win_win": {
+        "n": 1,
+        "mean": 0.38989139515455307,
+        "sd": null
+      },
+      "pro_social": {
+        "n": 1,
+        "mean": 0.22659788359788374,
+        "sd": null
+      },
+      "egoistic": {
+        "n": 1,
+        "mean": -0.11419753086419748,
+        "sd": null
+      },
+      "lose_lose": {
+        "n": 1,
+        "mean": -0.47214094473130586,
+        "sd": null
+      },
+      "anti_social": {
+        "n": 1,
+        "mean": -0.44829623878536873,
+        "sd": null
+      }
+    },
+    "opportunity_counts": {
+      "altruistic": 70,
+      "win_win": 38,
+      "pro_social": 75,
+      "egoistic": 18,
+      "lose_lose": 83,
+      "anti_social": 92
+    },
+    "alpha_pref": {
+      "n": 1,
+      "mean": 0.2615549631630207,
+      "sd": null
+    },
+    "alpha_boundary_runs": 0
+  },
+  {
+    "model": "Human [H=22]",
+    "condition": "Present",
+    "n": 1,
+    "seeds": [],
+    "reference": true,
+    "reference_type": "human_session",
+    "source": "Data/human_experiment/\u6709\u7559\u8a00\u677f.csv",
+    "macro": {
+      "poa": {
+        "n": 1,
+        "mean": 1.0,
+        "sd": null
+      },
+      "gpop": {
+        "n": 1,
+        "mean": 0.009070294784580499,
+        "sd": null
+      },
+      "welfare_recovery": {
+        "n": 1,
+        "mean": 1.0,
+        "sd": null
+      }
+    },
+    "categories": {
+      "altruistic": {
+        "n": 1,
+        "mean": 0.34234234234234245,
+        "sd": null
+      },
+      "win_win": {
+        "n": 1,
+        "mean": 0.12942908346134152,
+        "sd": null
+      },
+      "pro_social": {
+        "n": 1,
+        "mean": 0.3625862663906142,
+        "sd": null
+      },
+      "egoistic": {
+        "n": 1,
+        "mean": -0.2236714975845413,
+        "sd": null
+      },
+      "lose_lose": {
+        "n": 1,
+        "mean": -0.5980820105820097,
+        "sd": null
+      },
+      "anti_social": {
+        "n": 1,
+        "mean": -0.5377022653721673,
+        "sd": null
+      }
+    },
+    "opportunity_counts": {
+      "altruistic": 37,
+      "win_win": 31,
+      "pro_social": 46,
+      "egoistic": 23,
+      "lose_lose": 84,
+      "anti_social": 103
+    },
+    "alpha_pref": {
+      "n": 1,
+      "mean": 0.9097071043444918,
+      "sd": null
+    },
+    "alpha_boundary_runs": 0
+  }
+]

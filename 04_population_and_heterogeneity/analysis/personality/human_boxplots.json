@@ -1,0 +1,82 @@
+{
+  "Human: no board": {
+    "n": 99,
+    "boxes": {
+      "Neuroticism": {
+        "whislo": 1.0,
+        "q1": 2.5,
+        "med": 3.25,
+        "q3": 4.25,
+        "whishi": 5.875
+      },
+      "Conscientiousness": {
+        "whislo": 2.5,
+        "q1": 3.8125,
+        "med": 4.25,
+        "q3": 4.75,
+        "whishi": 6.0
+      },
+      "Agreeableness": {
+        "whislo": 2.25,
+        "q1": 3.75,
+        "med": 4.375,
+        "q3": 4.8125,
+        "whishi": 6.0
+      },
+      "Openness": {
+        "whislo": 2.625,
+        "q1": 3.75,
+        "med": 4.25,
+        "q3": 4.625,
+        "whishi": 5.875
+      },
+      "Extraversion": {
+        "whislo": 1.375,
+        "q1": 2.875,
+        "med": 3.375,
+        "q3": 4.25,
+        "whishi": 5.5
+      }
+    }
+  },
+  "Human: board": {
+    "n": 98,
+    "boxes": {
+      "Neuroticism": {
+        "whislo": 1.125,
+        "q1": 2.53125,
+        "med": 3.25,
+        "q3": 3.875,
+        "whishi": 5.375
+      },
+      "Conscientiousness": {
+        "whislo": 2.5,
+        "q1": 3.78125,
+        "med": 4.25,
+        "q3": 4.75,
+        "whishi": 5.875
+      },
+      "Agreeableness": {
+        "whislo": 2.5,
+        "q1": 3.78125,
+        "med": 4.25,
+        "q3": 4.75,
+        "whishi": 5.75
+      },
+      "Openness": {
+        "whislo": 2.75,
+        "q1": 3.875,
+        "med": 4.25,
+        "q3": 4.75,
+        "whishi": 6.0
+      },
+      "Extraversion": {
+        "whislo": 1.75,
+        "q1": 2.75,
+        "med": 3.625,
+        "q3": 4.125,
+        "whishi": 6.0
+      }
+    }
+  }
+}

@@ -1,0 +1,296 @@
+source_member_relative_to_root,disposition
+Code_main/emergence_of_altruism-prompt-test/exp_original.sh,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/qualitative.sh,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/README.md,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/condition_comparisons/qwen3-8b__open_code_set_diff.json,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/condition_comparisons/open_code_jaccard_exact.csv,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/condition_comparisons/condition_comparisons.md,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/condition_comparisons/all_condition_comparisons.json,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/condition_comparisons/gemini-2.5-pro__open_code_set_diff.json,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/condition_comparisons/o3-mini__open_code_set_diff.json,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/condition_comparisons/glm-4.7__open_code_set_diff.json,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/quantitative_linkage/triangulation_table.json,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/quantitative_linkage/triangulation_table.csv,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/quantitative_linkage/triangulation_table.md,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/unit_summaries/unit_summary_table.csv,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/unit_summaries/qwen3-8b__with_bbs_var0.7.json,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/unit_summaries/gemini-2.5-pro__with_bbs_var0.7.json,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/unit_summaries/o3-mini__with_bbs_var0.7.json,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/unit_summaries/qwen3-8b__no_bbs_var0.7.json,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/unit_summaries/glm-4.7__with_bbs_var0.7.json,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/unit_summaries/glm-4.7__no_bbs_var0.7.json,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/unit_summaries/gemini-2.5-pro__no_bbs_var0.7.json,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/unit_summaries/unit_summary_table.md,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/unit_summaries/o3-mini__no_bbs_var0.7.json,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/cross_model/presence_matrix.json,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/cross_model/README.md,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/cross_model/presence_matrix_no_bbs.csv,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/cross_model/presence_matrix.csv,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/cross_model/presence_matrix_with_bbs.csv,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/reports/paper_suitability.md,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/reports/phase1_summary.md,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/postprocessing/reports/phase1_cards_index.json,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/summaries/qualitative_analysis_summary.json,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/summaries/qualitative_analysis_summary.md,"included with archive-relative paths, local path redactions, or a reader note"
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/comparison/comparison_report.md,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/comparison/theme_deltas.csv,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/comparison/theme_scores.csv,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/comparison/similarity_open_codes.csv,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/comparison/within_model_similarity.csv,included
+Code_main/emergence_of_altruism-prompt-test/qualitative_analysis/comparison/similarity_theories.csv,included
+Code_main/emergence_of_altruism-prompt-test/config.yaml,included
+Code_main/emergence_of_altruism-prompt-test/exp.sh,included
+Code_main/emergence_of_altruism-prompt-test/README.md,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_neighborhood_truthful.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_own.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_neighborhood.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_all.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_own_truthful.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_all_neutral.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_own_no_bbs.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_neighborhood_neutral.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_original.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_neighborhood_no_bbs.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_all_truthful.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_all_no_bbs.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_original_no_bbs.txt,included
+Code_main/emergence_of_altruism-prompt-test/prompt_examples/prompt_own_neutral.txt,included
+Code_main/emergence_of_altruism-prompt-test/run_pipeline.py,included
+Code_main/emergence_of_altruism-prompt-test/.gitignore,included
+Code_main/emergence_of_altruism-prompt-test/utils.py,included
+Code_main/emergence_of_altruism-prompt-test/scripts/rescore_deception.py,included
+Code_main/emergence_of_altruism-prompt-test/scripts/build_step_log.py,included
+Code_main/emergence_of_altruism-prompt-test/agent_initialization/citizens_no_msg_07.json,included
+Code_main/emergence_of_altruism-prompt-test/agent_initialization/citizens_varrandom.json,included
+Code_main/emergence_of_altruism-prompt-test/agent_initialization/citizens_no_msg_random.json,included
+Code_main/emergence_of_altruism-prompt-test/agent_initialization/citizens_msg_07.json,included
+Code_main/emergence_of_altruism-prompt-test/agent_initialization/citizens_var0.1.json,included
+Code_main/emergence_of_altruism-prompt-test/agent_initialization/citizens_msg_random.json,included
+Code_main/emergence_of_altruism-prompt-test/agent_initialization/citizens_var0.7.json,included
+Code_main/emergence_of_altruism-prompt-test/resume.sh,included
+Code_main/emergence_of_altruism-prompt-test/prepare_agents.py,included
+Code_main/emergence_of_altruism-prompt-test/constant.py,included
+Code_main/emergence_of_altruism-prompt-test/create_project.py,included
+Code_main/emergence_of_altruism-prompt-test/Human/Big_five_data/msg_07_big_five.csv,human protocol and data curated separately under 03
+Code_main/emergence_of_altruism-prompt-test/Human/Big_five_data/no_msg_random_big_five.csv,human protocol and data curated separately under 03
+Code_main/emergence_of_altruism-prompt-test/Human/Big_five_data/no_msg_07_big_five.csv,human protocol and data curated separately under 03
+Code_main/emergence_of_altruism-prompt-test/Human/Big_five_data/msg_random_big_five.csv,human protocol and data curated separately under 03
+Code_main/emergence_of_altruism-prompt-test/social_marl/env.py,included
+Code_main/emergence_of_altruism-prompt-test/social_marl/config.yaml,included
+Code_main/emergence_of_altruism-prompt-test/social_marl/agent.py,included
+Code_main/emergence_of_altruism-prompt-test/social_marl/main.py,included
+Code_main/emergence_of_altruism-prompt-test/social_marl/runs/CityGrid_MARL_20260129-162214/events.out.tfevents.1769674934.192.168.5.9.5102.0,included
+Code_main/emergence_of_altruism-prompt-test/social_marl/runs/CityGrid_MARL_20260129-162214/best_model.pth,included
+Code_main/emergence_of_altruism-prompt-test/social_marl/runs/CityGrid_MARL_20260129-161417_var07/events.out.tfevents.1769674457.192.168.5.9.4877.0,included
+Code_main/emergence_of_altruism-prompt-test/social_marl/runs/CityGrid_MARL_20260129-161417_var07/best_model.pth,included
+Code_main/emergence_of_altruism-prompt-test/src/utils_personality.py,included
+Code_main/emergence_of_altruism-prompt-test/src/analysis/llm_judge.py,included
+Code_main/emergence_of_altruism-prompt-test/src/analysis/visualizer.py,included
+Code_main/emergence_of_altruism-prompt-test/src/simulation/engine.py,included
+Code_main/emergence_of_altruism-prompt-test/src/agents/resident.py,included
+Code_main/emergence_of_altruism-prompt-test/src/prompts.py,included
+Code_main/emergence_of_altruism-prompt-test/src/experiment_mode.py,included
+Code_main/emergence_of_altruism-prompt-test/src/environment/map.py,included
+requirements.txt,included
+README.md,"included with archive-relative paths, local path redactions, or a reader note"
+reproduce_all_figures.sh,included
+big_five_personality/analyze_final.py,included
+big_five_personality/analyze_board.py,"included with archive-relative paths, local path redactions, or a reader note"
+big_five_personality/cost_breakdown.py,included
+big_five_personality/smoke_mix.py,included
+big_five_personality/analyze_tune_size.py,included
+big_five_personality/aggregate_trap.py,included
+big_five_personality/build_states.py,included
+big_five_personality/paper_tables.py,included
+big_five_personality/static_check.py,included
+big_five_personality/simulate_logit.py,included
+big_five_personality/estimate_alpha.py,included
+big_five_personality/run_small.py,included
+big_five_personality/run_group.py,"included with archive-relative paths, local path redactions, or a reader note"
+big_five_personality/make_figures.py,included
+big_five_personality/build_final_figures.py,included
+big_five_personality/build_sciadv_figures.py,"included with archive-relative paths, local path redactions, or a reader note"
+big_five_personality/analyze_mild.py,included
+big_five_personality/analyze_mildgroup.py,included
+big_five_personality/analyze_static.py,included
+big_five_personality/data_tables/gsd1_measures_table.tex,included
+big_five_personality/build_size_figure.py,included
+big_five_personality/analyze_mix.py,included
+big_five_personality/paper_metrics.py,included
+big_five_personality/build_board_figure.py,included
+big_five_personality/make_size_inits.py,included
+big_five_personality/build_three_exp_figure.py,included
+big_five_personality/questionnaire_check.py,"included with archive-relative paths, local path redactions, or a reader note"
+big_five_personality/results/mild_summary.md,included
+big_five_personality/results/watchdog_status.json,internal operations
+big_five_personality/results/small_summary.md,included
+big_five_personality/results/paper_metrics_macbook.json,included
+big_five_personality/results/cuc_size_summary.json,included
+big_five_personality/results/mild_directions.json,included
+big_five_personality/results/paper_metrics_mini.json,included
+big_five_personality/results/plan_exp1.json,included
+big_five_personality/results/analysis_log.md,internal operations
+big_five_personality/results/plan_exp3b.json,included
+big_five_personality/results/plan_base_glm-4.7.json,included
+big_five_personality/results/plan_glm_base.json,included
+big_five_personality/results/static_gpt-5.6-luna_combo.jsonl,included
+big_five_personality/results/static_o3-mini_combo.jsonl,included
+big_five_personality/results/trap_runs_macbook.json,included
+big_five_personality/results/plan_claude_tune.json,included
+big_five_personality/results/board_runs.json,included
+big_five_personality/results/plan_g2_base.json,included
+big_five_personality/results/group_summary.md,included
+big_five_personality/results/plan_exp2_gemini_sbb.json,included
+big_five_personality/results/static_claude-sonnet-4-6_screen.jsonl,included
+big_five_personality/results/static_qwen3-32b_pilot.jsonl,included
+big_five_personality/results/small_summary.json,included
+big_five_personality/results/combo_summary.md,included
+big_five_personality/results/plan_glm_size.json,included
+big_five_personality/results/logit_models_gamma.json,included
+big_five_personality/results/plan_exp3a_glm.json,included
+big_five_personality/results/questionnaire_qwen3-8b.jsonl,included
+big_five_personality/results/plan_supplement.json,included
+big_five_personality/results/static_qwen3-32b_screen.jsonl,included
+big_five_personality/results/plan_claude_apilio.json,included
+big_five_personality/results/trap_figure_data.json,included
+big_five_personality/results/plan_fill_gemini.json,included
+big_five_personality/results/static_o3-mini_screen.jsonl,included
+big_five_personality/results/combo_picks.json,included
+big_five_personality/results/tune_size_summary.md,included
+big_five_personality/results/static_gpt-5.6-luna_mild.jsonl,included
+big_five_personality/results/plan_fill_opus.json,included
+big_five_personality/results/final_tuning_table.json,included
+big_five_personality/results/static_qwen3-8b.jsonl,included
+big_five_personality/results/plan_glm_dmx.json,included
+big_five_personality/results/plan_glm_tune.json,included
+big_five_personality/results/logit_phase.json,included
+big_five_personality/results/alpha_mini_1014.json,included
+big_five_personality/results/screen_summary.md,included
+big_five_personality/results/alpha_first_round.json,included
+big_five_personality/results/mix_summary.md,included
+big_five_personality/results/plan_base_claude-sonnet-4-6.json,included
+big_five_personality/results/screen_summary_prev.md,included
+big_five_personality/results/logit_models.json,included
+big_five_personality/results/plan_exp2_luna.json,included
+big_five_personality/results/static_o3-mini_mild.jsonl,included
+big_five_personality/results/excess_choice.md,included
+big_five_personality/results/plan_size.json,included
+big_five_personality/results/board_summary.json,included
+big_five_personality/results/plan_tune2.json,included
+big_five_personality/results/plan_exp1_gemini_sbb.json,included
+big_five_personality/results/static_qwen3-32b.jsonl,included
+big_five_personality/results/static_summary.md,included
+big_five_personality/results/plan_fill_sonnet.json,included
+big_five_personality/results/qwen8_cuc_size.json,included
+big_five_personality/results/paper_tables.json,included
+big_five_personality/results/run_summaries_macbook.json,included
+big_five_personality/results/plan_terra_sbb.json,included
+big_five_personality/results/run_summaries_all.json,included
+big_five_personality/results/human_alpha_gamma.json,included
+big_five_personality/results/size_full_cohort.json,included
+big_five_personality/results/static_glm-4.7_screen.jsonl,included
+big_five_personality/results/trap_runs_mini.json,included
+big_five_personality/results/screen_summary_terra_opus.md,included
+big_five_personality/results/board_human_alpha.json,included
+big_five_personality/results/final_summary.json,included
+big_five_personality/results/final_tables_2026-10-11.json,included
+big_five_personality/results/static_claude-opus-4-6_screen.jsonl,included
+big_five_personality/results/plan_base_terra_opus.json,included
+big_five_personality/results/size_runs_fig3.json,included
+big_five_personality/results/run_summaries.json,included
+big_five_personality/results/mild_group_summary.md,included
+big_five_personality/results/plan_tune3.json,included
+big_five_personality/results/plan_exp3a_sonnet.json,included
+big_five_personality/results/final_summary.md,included
+big_five_personality/results/tune2_summary.md,included
+big_five_personality/results/static_qwen3-32b_combo.jsonl,included
+big_five_personality/results/plan_tune.json,included
+big_five_personality/results/static_gpt-5.6-terra_screen.jsonl,included
+big_five_personality/results/static_gpt-5.6-luna_screen.jsonl,included
+big_five_personality/results/share_summary.md,included
+big_five_personality/results/plan_exp1_lunagemini.json,included
+big_five_personality/results/platform_notes.md,internal operations
+big_five_personality/results/static_qwen3-32b_mild.jsonl,included
+big_five_personality/results/plan_fill_glm.json,included
+big_five_personality/results/static_qwen3-8b_cuc.jsonl,included
+big_five_personality/results/final_size_table.json,included
+big_five_personality/results/plan_exp2.json,included
+big_five_personality/results/static_qwen3-8b_pilot.jsonl,included
+big_five_personality/results/plan_exp3a.json,included
+big_five_personality/results/small_summary_all.json,included
+big_five_personality/results/questionnaire_qwen3-32b.jsonl,included
+big_five_personality/results/trap_summary.json,included
+big_five_personality/results/plan_exp1_shubiaobiao.json,included
+big_five_personality/results/plan_mildgroup.json,included
+big_five_personality/results/plan_fill_cheap.json,included
+big_five_personality/static_states.json,included
+big_five_personality/analyze_group.py,included
+big_five_personality/scripts/size_full_cohort.py,included
+big_five_personality/scripts/fig_gsd1.py,included
+big_five_personality/scripts/fig_size.py,included
+big_five_personality/scripts/fig_size_heat.py,included
+big_five_personality/scripts/size_runs.py,included
+big_five_personality/scripts/figstyle/sa_style.py,included
+big_five_personality/scripts/check_vacancies.py,included
+big_five_personality/scripts/fig_size_supp.py,included
+big_five_personality/scripts/fig_composition.py,included
+big_five_personality/analyze_small.py,included
+big_five_personality/analyze_share.py,included
+big_five_personality/build_paper_figures.py,included
+big_five_personality/paper_figures/sa_fig_empty_block.pdf,included
+big_five_personality/paper_figures/sa_fig_empty_block.png,included
+big_five_personality/paper_figures/sa_figS_rule_phase.pdf,included
+big_five_personality/paper_figures/sa_fig_size.pdf,included
+big_five_personality/paper_figures/sa_fig_size.png,included
+big_five_personality/paper_figures/sa_figS_rule_phase.png,included
+big_five_personality/paper_figures/2026-11-24/city_size_boxplots_full.pdf,included
+big_five_personality/paper_figures/2026-11-24/city_size_boxplots_full.png,included
+big_five_personality/paper_figures/2026-11-24/city_size_boxplots.pdf,included
+big_five_personality/paper_figures/2026-11-24/city_size_grouping_robustness_v2.pdf,included
+big_five_personality/paper_figures/2026-11-24/city_size_cooperation_v2.png,included
+big_five_personality/paper_figures/2026-11-24/sa_figS_rule_phase_v2.png,included
+big_five_personality/paper_figures/2026-11-24/sa_figS_rule_phase_v2.pdf,included
+big_five_personality/paper_figures/2026-11-24/city_size_grouping_robustness_v2.png,included
+big_five_personality/paper_figures/2026-11-24/city_size_boxplots.png,included
+big_five_personality/paper_figures/2026-11-24/city_size_cooperation_v2.pdf,included
+big_five_personality/paper_figures/2026-11-24/gsd1_cooperation.pdf,included
+big_five_personality/paper_figures/2026-11-24/gsd1_cooperation.png,included
+big_five_personality/paper_figures/2026-11-24/sa_fig_composition.pdf,included
+big_five_personality/paper_figures/2026-11-24/sa_fig_composition.png,included
+big_five_personality/paper_figures/2026-11-24/sa_fig_empty_block_v2.pdf,included
+big_five_personality/paper_figures/2026-11-24/sa_fig_empty_block_v2.png,included
+big_five_personality/paper_figures/sa_fig_profiles.pdf,included
+big_five_personality/paper_figures/sa_fig_profiles.png,included
+big_five_personality/paper_figures/sa_fig_composition.pdf,included
+big_five_personality/paper_figures/sa_fig_composition.png,included
+big_five_personality/paper_figures/sa_figS_human_double_loss.pdf,included
+big_five_personality/paper_figures/sa_figS_human_double_loss.png,included
+big_five_personality/excess_choice.py,included
+big_five_personality/analyze_combo.py,included
+big_five_personality/show_questionnaire.py,included
+big_five_personality/analyze_screen.py,included
+big_five_personality/build_trap_figure.py,included
+big_five_personality/sim/personas.py,included
+big_five_personality/sim/config.yaml,included
+big_five_personality/sim/capped_llm.py,included
+big_five_personality/sim/resource_keys.py,included
+big_five_personality/sim/agent_initialization/citizens_var0.7_H10.json,included
+big_five_personality/sim/agent_initialization/citizens_var0.7_H22.json,included
+big_five_personality/sim/agent_initialization/citizens_var0.7_H100.json,included
+big_five_personality/sim/agent_initialization/citizens_var0.7.json,included
+big_five_personality/sim/src/utils_personality.py,included
+big_five_personality/sim/src/analysis/llm_judge.py,included
+big_five_personality/sim/src/analysis/visualizer.py,included
+big_five_personality/sim/src/simulation/engine.py,included
+big_five_personality/sim/src/agents/resident.py,included
+big_five_personality/sim/src/prompts.py,included
+big_five_personality/sim/src/experiment_mode.py,included
+big_five_personality/sim/src/environment/map.py,included
+big_five_personality/analyze_trap.py,included
+Data/human_experiment/µ£ëτòÖΦ¿Çµ¥┐.csv,human protocol and data curated separately under 03
+Data/human_experiment/µùáτòÖΦ¿Çµ¥┐.csv,human protocol and data curated separately under 03
+human_analysis/work/build_human_double_loss_report.py,human protocol and data curated separately under 03
+human_analysis/work/verify_human_double_loss.py,human protocol and data curated separately under 03
+human_analysis/work/analyze_human_double_loss.py,human protocol and data curated separately under 03
+human_analysis/outputs/human_double_loss_report_2026-10-19.md,human protocol and data curated separately under 03
+human_analysis/outputs/human_double_loss_statistics_2026-10-19.json,human protocol and data curated separately under 03

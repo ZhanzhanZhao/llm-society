@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://emergence-of-altruism.local/schemas/observation.schema.json",
+  "title": "ObservationLLMOutput",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "summary",
+    "collective_reward_history_summary",
+    "directly_observed_block_ids"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "collective_reward_history_summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "directly_observed_block_ids": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 8
+      },
+      "uniqueItems": true
+    }
+  }
+}

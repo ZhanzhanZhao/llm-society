@@ -1,0 +1,245 @@
+[
+  {
+    "model": "Human [H=22]",
+    "condition": "Absent",
+    "session": 2,
+    "initialization": "high_variance",
+    "capacity": 22,
+    "population": 99,
+    "source": "data/\u65e0\u7559\u8a00\u677f.csv",
+    "source_sha256": "5e773a4c2494f29e56679aeb9edb203cca43336cc3a38ae5707a0c2472ef7b29",
+    "initial_population": [
+      4,
+      7,
+      4,
+      14,
+      15,
+      15,
+      11,
+      22,
+      7
+    ],
+    "decisions": 132,
+    "behavioral_decisions": 105,
+    "excluded_zero_decisions": 27,
+    "excluded_categories": {
+      "Futile Move": 24,
+      "Inadvertent Sabotage": 1,
+      "Costless Altruism": 2
+    },
+    "macro": {
+      "poa": 0.9449035812672175,
+      "gpop": 0.06734006734006734,
+      "populations": [
+        12,
+        6,
+        11,
+        12,
+        11,
+        12,
+        11,
+        12,
+        12
+      ],
+      "welfare": 93.54545454545453,
+      "optimal_welfare": 99.0,
+      "mean_individual_utility": 0.9449035812672175
+    },
+    "categories": {
+      "altruistic": {
+        "opportunities": 70,
+        "selected": 20,
+        "uniform_baseline_sum": 17.82103174603174,
+        "conditional_rate": 0.2857142857142857,
+        "uniform_baseline_mean": 0.2545861678004534,
+        "excess_rate": 0.0311281179138323
+      },
+      "win_win": {
+        "opportunities": 38,
+        "selected": 29,
+        "uniform_baseline_sum": 14.184126984126985,
+        "conditional_rate": 0.7631578947368421,
+        "uniform_baseline_mean": 0.3732664995822891,
+        "excess_rate": 0.38989139515455307
+      },
+      "pro_social": {
+        "opportunities": 75,
+        "selected": 49,
+        "uniform_baseline_sum": 32.00515873015872,
+        "conditional_rate": 0.6533333333333333,
+        "uniform_baseline_mean": 0.4267354497354496,
+        "excess_rate": 0.22659788359788374
+      },
+      "egoistic": {
+        "opportunities": 18,
+        "selected": 10,
+        "uniform_baseline_sum": 12.055555555555555,
+        "conditional_rate": 0.5555555555555556,
+        "uniform_baseline_mean": 0.6697530864197531,
+        "excess_rate": -0.11419753086419748
+      },
+      "lose_lose": {
+        "opportunities": 83,
+        "selected": 8,
+        "uniform_baseline_sum": 47.18769841269838,
+        "conditional_rate": 0.0963855421686747,
+        "uniform_baseline_mean": 0.5685264868999805,
+        "excess_rate": -0.47214094473130586
+      },
+      "anti_social": {
+        "opportunities": 92,
+        "selected": 18,
+        "uniform_baseline_sum": 59.243253968253924,
+        "conditional_rate": 0.1956521739130435,
+        "uniform_baseline_mean": 0.6439484126984122,
+        "excess_rate": -0.44829623878536873
+      }
+    },
+    "alpha_fit": {
+      "n_decisions": 99,
+      "n_stays": 20,
+      "alpha": 0.26155496245858584,
+      "beta": 6.006560406420911,
+      "gamma_stay": 0.3415605813865462,
+      "negative_log_likelihood": 182.27370632053993,
+      "mean_log_loss": 1.8411485486923225,
+      "in_sample_top1_accuracy": 0.40404040404040403,
+      "optimizer_success": true,
+      "alpha_allowed_range": [
+        0,
+        1.0
+      ],
+      "alpha_on_boundary": false,
+      "nuisance_on_boundary": false,
+      "all_candidates_and_stays_included": true,
+      "independent_check_success": true,
+      "independent_nll_difference": 0.0,
+      "contrast_rank": 3,
+      "identified": true,
+      "beta_fixed": false
+    },
+    "endpoint": "Final logged state; PoA uses exact discrete optimum for observed population.",
+    "audit": "Pre-action states, transitions, legal choices and logged utilities checked; no participant identifiers exported."
+  },
+  {
+    "model": "Human [H=22]",
+    "condition": "Present",
+    "session": 2,
+    "initialization": "high_variance",
+    "capacity": 22,
+    "population": 98,
+    "source": "data/\u6709\u7559\u8a00\u677f.csv",
+    "source_sha256": "76c1d5695e69f52155be447cf50b5650b28a0914c858ade35af3a67632f42a4c",
+    "initial_population": [
+      4,
+      7,
+      4,
+      14,
+      15,
+      14,
+      11,
+      22,
+      7
+    ],
+    "decisions": 122,
+    "behavioral_decisions": 114,
+    "excluded_zero_decisions": 8,
+    "excluded_categories": {
+      "Costless Altruism": 2,
+      "Futile Move": 6
+    },
+    "macro": {
+      "poa": 1.0,
+      "gpop": 0.009070294784580499,
+      "populations": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        10
+      ],
+      "welfare": 97.0909090909091,
+      "optimal_welfare": 97.0909090909091,
+      "mean_individual_utility": 0.9907235621521336
+    },
+    "categories": {
+      "altruistic": {
+        "opportunities": 37,
+        "selected": 24,
+        "uniform_baseline_sum": 11.33333333333333,
+        "conditional_rate": 0.6486486486486487,
+        "uniform_baseline_mean": 0.30630630630630623,
+        "excess_rate": 0.34234234234234245
+      },
+      "win_win": {
+        "opportunities": 31,
+        "selected": 16,
+        "uniform_baseline_sum": 11.987698412698412,
+        "conditional_rate": 0.5161290322580645,
+        "uniform_baseline_mean": 0.386699948796723,
+        "excess_rate": 0.12942908346134152
+      },
+      "pro_social": {
+        "opportunities": 46,
+        "selected": 40,
+        "uniform_baseline_sum": 23.321031746031746,
+        "conditional_rate": 0.8695652173913043,
+        "uniform_baseline_mean": 0.5069789510006901,
+        "excess_rate": 0.3625862663906142
+      },
+      "egoistic": {
+        "opportunities": 23,
+        "selected": 13,
+        "uniform_baseline_sum": 18.14444444444445,
+        "conditional_rate": 0.5652173913043478,
+        "uniform_baseline_mean": 0.7888888888888891,
+        "excess_rate": -0.2236714975845413
+      },
+      "lose_lose": {
+        "opportunities": 84,
+        "selected": 7,
+        "uniform_baseline_sum": 57.23888888888882,
+        "conditional_rate": 0.08333333333333333,
+        "uniform_baseline_mean": 0.6814153439153431,
+        "excess_rate": -0.5980820105820097
+      },
+      "anti_social": {
+        "opportunities": 103,
+        "selected": 20,
+        "uniform_baseline_sum": 75.38333333333323,
+        "conditional_rate": 0.1941747572815534,
+        "uniform_baseline_mean": 0.7318770226537207,
+        "excess_rate": -0.5377022653721673
+      }
+    },
+    "alpha_fit": {
+      "n_decisions": 98,
+      "n_stays": 38,
+      "alpha": 0.9097071008028288,
+      "beta": 2.1123257227324377,
+      "gamma_stay": 0.7951474013733739,
+      "negative_log_likelihood": 140.92693036294276,
+      "mean_log_loss": 1.4380299016626812,
+      "in_sample_top1_accuracy": 0.5102040816326531,
+      "optimizer_success": true,
+      "alpha_allowed_range": [
+        0,
+        1.0
+      ],
+      "alpha_on_boundary": false,
+      "nuisance_on_boundary": false,
+      "all_candidates_and_stays_included": true,
+      "independent_check_success": true,
+      "independent_nll_difference": 0.0,
+      "contrast_rank": 3,
+      "identified": true,
+      "beta_fixed": false
+    },
+    "endpoint": "Final logged state; PoA uses exact discrete optimum for observed population.",
+    "audit": "Pre-action states, transitions, legal choices and logged utilities checked; no participant identifiers exported."
+  }
+]

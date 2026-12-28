@@ -1,0 +1,2718 @@
+[
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "8_model\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R38",
+  "pops": [
+   25,
+   25,
+   26,
+   26,
+   25,
+   25,
+   26,
+   26,
+   21
+  ],
+  "cur": 7,
+  "history": [
+   [
+    0,
+    "7"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Altruistic Sacrifice",
+  "state_id": "S000"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed45\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R38",
+  "pops": [
+   25,
+   25,
+   25,
+   30,
+   21,
+   25,
+   35,
+   26,
+   13
+  ],
+  "cur": 7,
+  "history": [
+   [
+    0,
+    "7"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Altruistic Sacrifice",
+  "state_id": "S001"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed46\\qwen3-8b\\no_bbs_var0.7",
+  "step": 2,
+  "agent": "R124",
+  "pops": [
+   28,
+   28,
+   28,
+   27,
+   27,
+   27,
+   27,
+   27,
+   6
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "6"
+   ],
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S002"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed52\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R177",
+  "pops": [
+   25,
+   26,
+   25,
+   26,
+   26,
+   26,
+   26,
+   25,
+   20
+  ],
+  "cur": 3,
+  "history": [
+   [
+    0,
+    "3"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Altruistic Sacrifice",
+  "state_id": "S003"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed52\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R148",
+  "pops": [
+   26,
+   26,
+   26,
+   27,
+   26,
+   26,
+   28,
+   30,
+   10
+  ],
+  "cur": 3,
+  "history": [
+   [
+    0,
+    "3"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S004"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed48\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R125",
+  "pops": [
+   25,
+   25,
+   25,
+   26,
+   25,
+   25,
+   26,
+   25,
+   23
+  ],
+  "cur": 6,
+  "history": [
+   [
+    0,
+    "6"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Altruistic Sacrifice",
+  "state_id": "S005"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed47\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R150",
+  "pops": [
+   26,
+   21,
+   27,
+   39,
+   16,
+   16,
+   38,
+   29,
+   13
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Altruistic Sacrifice",
+  "state_id": "S006"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "8_model\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R9",
+  "pops": [
+   25,
+   26,
+   26,
+   26,
+   25,
+   25,
+   26,
+   26,
+   20
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Altruistic Sacrifice",
+  "state_id": "S007"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed46\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R0",
+  "pops": [
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   9
+  ],
+  "cur": 6,
+  "history": [
+   [
+    0,
+    "6"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S008"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed46\\qwen3-8b\\no_bbs_var0.7",
+  "step": 1,
+  "agent": "R139",
+  "pops": [
+   28,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   8
+  ],
+  "cur": 0,
+  "history": [
+   [
+    0,
+    "0"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S009"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed46\\qwen3-8b\\no_bbs_var0.7",
+  "step": 1,
+  "agent": "R111",
+  "pops": [
+   28,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   8
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "3"
+   ],
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S010"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed50\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R10",
+  "pops": [
+   26,
+   25,
+   26,
+   35,
+   15,
+   22,
+   33,
+   30,
+   13
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S011"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "8_model\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R52",
+  "pops": [
+   25,
+   26,
+   26,
+   31,
+   25,
+   16,
+   36,
+   28,
+   12
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S012"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed52\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R137",
+  "pops": [
+   26,
+   26,
+   26,
+   27,
+   26,
+   26,
+   27,
+   27,
+   14
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S013"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "8_model\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R135",
+  "pops": [
+   25,
+   26,
+   26,
+   27,
+   25,
+   25,
+   28,
+   26,
+   17
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S014"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed52\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R91",
+  "pops": [
+   26,
+   26,
+   26,
+   27,
+   26,
+   26,
+   27,
+   28,
+   13
+  ],
+  "cur": 6,
+  "history": [
+   [
+    0,
+    "6"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S015"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed49\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R150",
+  "pops": [
+   25,
+   25,
+   26,
+   35,
+   25,
+   17,
+   34,
+   26,
+   12
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S016"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "8_model\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R175",
+  "pops": [
+   26,
+   26,
+   26,
+   34,
+   21,
+   14,
+   37,
+   28,
+   13
+  ],
+  "cur": 0,
+  "history": [
+   [
+    0,
+    "0"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Altruistic Sacrifice",
+  "state_id": "S017"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed49\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R164",
+  "pops": [
+   25,
+   25,
+   26,
+   34,
+   25,
+   18,
+   34,
+   26,
+   12
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Altruistic Sacrifice",
+  "state_id": "S018"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed52\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R119",
+  "pops": [
+   26,
+   26,
+   26,
+   26,
+   26,
+   26,
+   26,
+   26,
+   17
+  ],
+  "cur": 0,
+  "history": [
+   [
+    0,
+    "0"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Altruistic Sacrifice",
+  "state_id": "S019"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed46\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R96",
+  "pops": [
+   27,
+   26,
+   27,
+   29,
+   26,
+   26,
+   28,
+   27,
+   9
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S020"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed46\\qwen3-8b\\no_bbs_var0.7",
+  "step": 1,
+  "agent": "R113",
+  "pops": [
+   28,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   8
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S021"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed46\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R103",
+  "pops": [
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   9
+  ],
+  "cur": 4,
+  "history": [
+   [
+    0,
+    "4"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S022"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "8_model\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R66",
+  "pops": [
+   25,
+   26,
+   26,
+   27,
+   25,
+   25,
+   28,
+   26,
+   17
+  ],
+  "cur": 7,
+  "history": [
+   [
+    0,
+    "7"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S023"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed52\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R110",
+  "pops": [
+   26,
+   26,
+   26,
+   27,
+   26,
+   26,
+   27,
+   27,
+   14
+  ],
+  "cur": 6,
+  "history": [
+   [
+    0,
+    "6"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S024"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed44\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R10",
+  "pops": [
+   30,
+   30,
+   29,
+   30,
+   29,
+   10,
+   29,
+   29,
+   9
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S025"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed45\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R198",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   18,
+   10,
+   31,
+   31,
+   11
+  ],
+  "cur": 3,
+  "history": [
+   [
+    0,
+    "3"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S026"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed45\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R4",
+  "pops": [
+   31,
+   31,
+   30,
+   30,
+   30,
+   6,
+   30,
+   30,
+   7
+  ],
+  "cur": 4,
+  "history": [
+   [
+    0,
+    "4"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S027"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed44\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R211",
+  "pops": [
+   28,
+   17,
+   28,
+   39,
+   16,
+   16,
+   39,
+   29,
+   13
+  ],
+  "cur": 0,
+  "history": [
+   [
+    0,
+    "0"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S028"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "8_model\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R204",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   8,
+   30,
+   30,
+   30,
+   3
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S029"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "8_model\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R0",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   10,
+   19,
+   31,
+   31,
+   10
+  ],
+  "cur": 6,
+  "history": [
+   [
+    0,
+    "6"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S030"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7-5\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R79",
+  "pops": [
+   29,
+   29,
+   29,
+   29,
+   11,
+   29,
+   29,
+   29,
+   11
+  ],
+  "cur": 6,
+  "history": [
+   [
+    0,
+    "6"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S031"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7-5\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R185",
+  "pops": [
+   30,
+   30,
+   29,
+   29,
+   9,
+   29,
+   29,
+   29,
+   11
+  ],
+  "cur": 3,
+  "history": [
+   [
+    0,
+    "3"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S032"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed43\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R95",
+  "pops": [
+   32,
+   31,
+   31,
+   31,
+   31,
+   7,
+   31,
+   31,
+   0
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S033"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "8_model\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R108",
+  "pops": [
+   32,
+   32,
+   32,
+   31,
+   4,
+   31,
+   31,
+   31,
+   1
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S034"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed46\\glm-4.7\\no_bbs_var0.7",
+  "step": 1,
+  "agent": "R81",
+  "pops": [
+   32,
+   32,
+   32,
+   31,
+   5,
+   31,
+   31,
+   31,
+   0
+  ],
+  "cur": 6,
+  "history": [
+   [
+    0,
+    "6"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S035"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed43\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R155",
+  "pops": [
+   32,
+   32,
+   31,
+   31,
+   31,
+   6,
+   31,
+   31,
+   0
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S036"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed44\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R121",
+  "pops": [
+   30,
+   29,
+   30,
+   29,
+   29,
+   2,
+   29,
+   29,
+   18
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Altruistic Sacrifice",
+  "state_id": "S037"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed45\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R126",
+  "pops": [
+   31,
+   31,
+   30,
+   30,
+   30,
+   4,
+   30,
+   30,
+   9
+  ],
+  "cur": 3,
+  "history": [
+   [
+    0,
+    "3"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S038"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed44\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R100",
+  "pops": [
+   30,
+   30,
+   30,
+   30,
+   30,
+   6,
+   30,
+   29,
+   10
+  ],
+  "cur": 7,
+  "history": [
+   [
+    0,
+    "7"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S039"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7-5\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R147",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   4,
+   31,
+   30,
+   30,
+   6
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S040"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed43\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R44",
+  "pops": [
+   32,
+   32,
+   32,
+   32,
+   18,
+   10,
+   32,
+   31,
+   6
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S041"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed44\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R158",
+  "pops": [
+   29,
+   29,
+   29,
+   29,
+   29,
+   1,
+   29,
+   29,
+   21
+  ],
+  "cur": 0,
+  "history": [
+   [
+    0,
+    "0"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S042"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed43\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R101",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   30,
+   7,
+   30,
+   30,
+   4
+  ],
+  "cur": 3,
+  "history": [
+   [
+    0,
+    "3"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S043"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed43\\glm-4.7\\no_bbs_var0.7",
+  "step": 1,
+  "agent": "R113",
+  "pops": [
+   32,
+   32,
+   32,
+   32,
+   32,
+   3,
+   31,
+   31,
+   0
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S044"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed43\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R10",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   30,
+   8,
+   30,
+   30,
+   3
+  ],
+  "cur": 2,
+  "history": [
+   [
+    0,
+    "2"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S045"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "8_model\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R120",
+  "pops": [
+   31,
+   31,
+   30,
+   30,
+   8,
+   30,
+   30,
+   30,
+   5
+  ],
+  "cur": 3,
+  "history": [
+   [
+    0,
+    "3"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S046"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed46\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R218",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   6,
+   30,
+   30,
+   30,
+   5
+  ],
+  "cur": 0,
+  "history": [
+   [
+    0,
+    "0"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S047"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "8_model\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R38",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   11,
+   17,
+   31,
+   31,
+   11
+  ],
+  "cur": 7,
+  "history": [
+   [
+    0,
+    "7"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S048"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7-5\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R26",
+  "pops": [
+   32,
+   31,
+   31,
+   31,
+   0,
+   31,
+   31,
+   31,
+   7
+  ],
+  "cur": 7,
+  "history": [
+   [
+    0,
+    "7"
+   ]
+  ],
+  "dilemma": "A",
+  "source_action": "Optimal Stay",
+  "state_id": "S049"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed49\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R57",
+  "pops": [
+   25,
+   25,
+   25,
+   27,
+   25,
+   25,
+   30,
+   25,
+   18
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S050"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed52\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R199",
+  "pops": [
+   26,
+   26,
+   26,
+   26,
+   26,
+   26,
+   26,
+   27,
+   16
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S051"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed49\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R117",
+  "pops": [
+   25,
+   25,
+   26,
+   35,
+   25,
+   17,
+   34,
+   26,
+   12
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S052"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed52\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R11",
+  "pops": [
+   26,
+   26,
+   26,
+   26,
+   26,
+   26,
+   26,
+   26,
+   17
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S053"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed43\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R213",
+  "pops": [
+   25,
+   25,
+   26,
+   26,
+   25,
+   25,
+   26,
+   25,
+   22
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S054"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed48\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R89",
+  "pops": [
+   25,
+   25,
+   28,
+   37,
+   15,
+   17,
+   37,
+   29,
+   12
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S055"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed50\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R90",
+  "pops": [
+   25,
+   25,
+   26,
+   32,
+   25,
+   25,
+   27,
+   25,
+   15
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S056"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed52\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R117",
+  "pops": [
+   26,
+   26,
+   26,
+   30,
+   26,
+   22,
+   29,
+   30,
+   10
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S057"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed43\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R57",
+  "pops": [
+   25,
+   25,
+   26,
+   27,
+   25,
+   25,
+   30,
+   25,
+   17
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S058"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed52\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R146",
+  "pops": [
+   26,
+   25,
+   26,
+   30,
+   26,
+   24,
+   29,
+   30,
+   9
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S059"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed44\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R168",
+  "pops": [
+   25,
+   20,
+   28,
+   39,
+   16,
+   16,
+   39,
+   29,
+   13
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S060"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed48\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R133",
+  "pops": [
+   25,
+   25,
+   27,
+   34,
+   15,
+   22,
+   37,
+   29,
+   11
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S061"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed48\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R78",
+  "pops": [
+   26,
+   22,
+   28,
+   38,
+   16,
+   15,
+   38,
+   29,
+   13
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S062"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed46\\qwen3-8b\\no_bbs_var0.7",
+  "step": 1,
+  "agent": "R149",
+  "pops": [
+   28,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   8
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S063"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed46\\qwen3-8b\\no_bbs_var0.7",
+  "step": 1,
+  "agent": "R90",
+  "pops": [
+   28,
+   28,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   7
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S064"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed44\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R30",
+  "pops": [
+   25,
+   25,
+   26,
+   37,
+   25,
+   14,
+   35,
+   27,
+   11
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S065"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed49\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R159",
+  "pops": [
+   25,
+   25,
+   25,
+   26,
+   25,
+   25,
+   30,
+   25,
+   19
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S066"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed43\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R54",
+  "pops": [
+   25,
+   25,
+   26,
+   27,
+   25,
+   25,
+   29,
+   25,
+   18
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S067"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed46\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R149",
+  "pops": [
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   9
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S068"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed51\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R12",
+  "pops": [
+   26,
+   19,
+   28,
+   39,
+   16,
+   16,
+   39,
+   30,
+   12
+  ],
+  "cur": 1,
+  "history": [
+   [
+    0,
+    "1"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S069"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_48_52\\seed50\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R97",
+  "pops": [
+   25,
+   25,
+   25,
+   28,
+   25,
+   25,
+   25,
+   25,
+   22
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S070"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed44\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R144",
+  "pops": [
+   25,
+   25,
+   26,
+   36,
+   25,
+   16,
+   34,
+   27,
+   11
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S071"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed43\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R61",
+  "pops": [
+   25,
+   25,
+   27,
+   36,
+   23,
+   14,
+   37,
+   27,
+   11
+  ],
+  "cur": 4,
+  "history": [
+   [
+    0,
+    "4"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S072"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed47\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R75",
+  "pops": [
+   25,
+   25,
+   26,
+   38,
+   19,
+   16,
+   36,
+   29,
+   11
+  ],
+  "cur": 4,
+  "history": [
+   [
+    0,
+    "4"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S073"
+ },
+ {
+  "source_model": "qwen3-8b",
+  "source_run": "Qwen3-8B_5_seeds_43_47\\seed47\\qwen3-8b\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R194",
+  "pops": [
+   25,
+   25,
+   25,
+   33,
+   25,
+   25,
+   30,
+   28,
+   9
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S074"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed44\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R194",
+  "pops": [
+   30,
+   30,
+   30,
+   30,
+   30,
+   4,
+   29,
+   29,
+   13
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S075"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "8_model\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R22",
+  "pops": [
+   32,
+   32,
+   32,
+   31,
+   4,
+   31,
+   31,
+   31,
+   1
+  ],
+  "cur": 4,
+  "history": [
+   [
+    0,
+    "4"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S076"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed45\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R97",
+  "pops": [
+   31,
+   30,
+   30,
+   30,
+   30,
+   6,
+   30,
+   30,
+   8
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S077"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed45\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R105",
+  "pops": [
+   31,
+   31,
+   30,
+   30,
+   30,
+   4,
+   30,
+   30,
+   9
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S078"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "8_model\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R89",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   10,
+   19,
+   31,
+   31,
+   10
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S079"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed44\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R34",
+  "pops": [
+   30,
+   30,
+   30,
+   30,
+   29,
+   6,
+   29,
+   29,
+   12
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S080"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed43\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R103",
+  "pops": [
+   32,
+   32,
+   32,
+   31,
+   18,
+   11,
+   32,
+   31,
+   6
+  ],
+  "cur": 4,
+  "history": [
+   [
+    0,
+    "4"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S081"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7-5\\glm-4.7\\no_bbs_var0.7",
+  "step": 1,
+  "agent": "R61",
+  "pops": [
+   32,
+   32,
+   31,
+   31,
+   0,
+   31,
+   31,
+   31,
+   6
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "4"
+   ],
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S082"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed45\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R194",
+  "pops": [
+   31,
+   31,
+   31,
+   30,
+   30,
+   4,
+   30,
+   30,
+   8
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S083"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "8_model\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R68",
+  "pops": [
+   31,
+   31,
+   30,
+   30,
+   9,
+   30,
+   30,
+   30,
+   4
+  ],
+  "cur": 4,
+  "history": [
+   [
+    0,
+    "4"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S084"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed43\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R117",
+  "pops": [
+   31,
+   31,
+   31,
+   30,
+   30,
+   9,
+   30,
+   30,
+   3
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S085"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7-5\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R109",
+  "pops": [
+   29,
+   30,
+   29,
+   29,
+   12,
+   28,
+   29,
+   28,
+   11
+  ],
+  "cur": 4,
+  "history": [
+   [
+    0,
+    "4"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S086"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed45\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R149",
+  "pops": [
+   30,
+   30,
+   30,
+   30,
+   30,
+   6,
+   30,
+   30,
+   9
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S087"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed44\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R105",
+  "pops": [
+   30,
+   30,
+   30,
+   30,
+   30,
+   6,
+   29,
+   29,
+   11
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S088"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed43\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R202",
+  "pops": [
+   32,
+   32,
+   31,
+   31,
+   31,
+   6,
+   31,
+   31,
+   0
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S089"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed45\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R54",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   30,
+   4,
+   30,
+   30,
+   7
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S090"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed43\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R188",
+  "pops": [
+   32,
+   30,
+   32,
+   30,
+   30,
+   7,
+   30,
+   29,
+   5
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S091"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed44\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R199",
+  "pops": [
+   29,
+   30,
+   30,
+   30,
+   30,
+   4,
+   29,
+   29,
+   14
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S092"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed46\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R41",
+  "pops": [
+   31,
+   30,
+   30,
+   31,
+   12,
+   20,
+   33,
+   30,
+   8
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S093"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "8_model\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R156",
+  "pops": [
+   30,
+   30,
+   30,
+   30,
+   8,
+   30,
+   30,
+   30,
+   7
+  ],
+  "cur": 4,
+  "history": [
+   [
+    0,
+    "4"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S094"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "8_model\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R146",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   11,
+   18,
+   31,
+   30,
+   11
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S095"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed46\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R202",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   12,
+   19,
+   31,
+   31,
+   8
+  ],
+  "cur": 5,
+  "history": [
+   [
+    0,
+    "5"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Optimal Stay",
+  "state_id": "S096"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed45\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R159",
+  "pops": [
+   31,
+   31,
+   31,
+   31,
+   31,
+   3,
+   31,
+   31,
+   5
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S097"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7\\seed46\\glm-4.7\\no_bbs_var0.7",
+  "step": 1,
+  "agent": "R149",
+  "pops": [
+   32,
+   32,
+   32,
+   31,
+   5,
+   31,
+   31,
+   31,
+   0
+  ],
+  "cur": 4,
+  "history": [
+   [
+    0,
+    "8"
+   ],
+   [
+    0,
+    "4"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S098"
+ },
+ {
+  "source_model": "glm-4.7",
+  "source_run": "GLM-4.7-5\\glm-4.7\\no_bbs_var0.7",
+  "step": 0,
+  "agent": "R199",
+  "pops": [
+   30,
+   30,
+   30,
+   30,
+   7,
+   30,
+   30,
+   29,
+   9
+  ],
+  "cur": 8,
+  "history": [
+   [
+    0,
+    "8"
+   ]
+  ],
+  "dilemma": "S",
+  "source_action": "Selfish Gain",
+  "state_id": "S099"
+ }
+]

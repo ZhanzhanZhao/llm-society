@@ -1,0 +1,9 @@
+scenario,alpha,seed,focal_block,stale_window,stale_followed_exposed,stale_follow_rate,liker_stale_follow_rate,non_liker_stale_follow_rate,observed_steps,posts,likes,followed_eligible,follow_rate,follow_to_crowded_rate,stale_follow_among_followed_rate,harmful_follow_rate,final_poa,final_gpop,outcome
+with_bbs_var0.7,0,512,1,9--449,45 / 441,10.2%,12.3%,9.0%,2,1,297,51 / 447,11.4%,88.2%,70.6%,52.9%,1.0000,0.0000,Optimal recovery
+with_bbs_var0.7,1,512,1,9--1124,239 / 1116,21.4%,22.0%,19.2%,5,2,1099,249 / 1122,22.2%,97.6%,95.6%,55.0%,0.8823,0.2035,Herding failure
+with_bbs_var0.7,2,512,1,9--1124,168 / 1116,15.1%,14.9%,15.6%,5,1,787,175 / 1123,15.6%,96.0%,95.4%,81.1%,0.9108,0.1165,Failed rescue
+with_bbs_var0.7,3,512,2,23--224,24 / 202,11.9%,--,11.9%,1,2,79,40 / 202,19.8%,65.0%,0.0%,2.5%,1.0000,0.0000,Optimal recovery
+with_bbs_varrandom,0,512,4,4--1124,171 / 1121,15.3%,14.7%,16.7%,5,1,768,172 / 1122,15.3%,99.4%,98.8%,34.3%,0.9124,0.1343,Failed rescue
+with_bbs_varrandom,1,512,1,12--1124,239 / 1113,21.5%,21.4%,21.6%,5,4,1075,285 / 1117,25.5%,95.1%,86.0%,41.8%,0.8932,0.1965,Herding failure
+with_bbs_varrandom,2,512,3,5--1124,206 / 1120,18.4%,18.6%,18.0%,5,6,784,306 / 1120,27.3%,100.0%,67.3%,45.1%,0.8571,0.2252,Failed rescue
+with_bbs_varrandom,3,512,0,107--224,18 / 118,15.3%,--,15.3%,1,1,68,18 / 118,15.3%,100.0%,0.0%,0.0%,1.0000,0.0000,Optimal recovery

@@ -1,0 +1,5687 @@
+{
+  "status": "complete",
+  "scope": "No-board first round only. Same observed scene occurrences for static and dynamic choices within each seed.",
+  "specification": "P(a) proportional to exp(beta*(delta_self+alpha*delta_others)+gamma_stay*is_stay), alpha in[0,1]. All legal destinations, stays and zero-change moves retained.",
+  "static_estimand": "Static choices refitted on each dynamic run's exact paired scene distribution, including repeated scenes. Not the shared-catalogue ten-subset estimate.",
+  "aggregation": "Unweighted seed mean and sample SD. Difference is mean of within-seed fitted alpha differences. Both alpha fits must be identified. Raw choices pooled in the separate uptake analysis.",
+  "uncertainty": "20000 paired-seed bootstrap draws, RNG20261004; unavailable for n=1. Conditions on the one saved static response per scene, reused across occurrences/seeds. Does not capture independent static-repeat or backend uncertainty; no causal history or multiplicity-adjusted claim.",
+  "nuisance": "Alpha, beta and gamma_stay are jointly refitted in each condition. Alpha differences alone need not track action-rate differences.",
+  "gsd": "Luna has GSD2 dynamic vsGSD1 static; kept as a flagged supplementary comparison.",
+  "validation": "Raw snapshot trajectory hashes match source_audit; all225 citizens present atstep0; dynamic chosen payoffs match logs; paired sceneIDs and both choices legal.",
+  "audits": [
+    {
+      "source": "Data/experiment_data_23/8_model/deepseek-reasoner/no_bbs_var0.7",
+      "trajectory_sha256": "f571ce60603c77e28091efbcd9bc4c1b0d8da8f265ffc1d82e9850fbecd82d07",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 450,
+      "first_round": 225,
+      "matched": 224
+    },
+    {
+      "source": "Data/experiment_data_23/8_model/gemini-2.5-pro/no_bbs_var0.7",
+      "trajectory_sha256": "9e07f5aa6de7ef9bd338eddb52da540ecfe551f87074a8a6a61af9fa72f2612f",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 450,
+      "first_round": 225,
+      "matched": 224
+    },
+    {
+      "source": "Data/experiment_data_23/8_model/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "633380335fa13b1ebe54c947a6440065201015a0eff922a6572b457e1c696b48",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 450,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/8_model/qwen3-32b/no_bbs_var0.7",
+      "trajectory_sha256": "903d0820dd37bebe134e97e534ffc1e113f65ca34ce6811320e0912d06a0989d",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 450,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/8_model/o3-mini/no_bbs_var0.7",
+      "trajectory_sha256": "347c8153b647f4e1e2ae583a460310b92072617c07143806a6fb792227afd2da",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 450,
+      "first_round": 225,
+      "matched": 224
+    },
+    {
+      "source": "Data/experiment_data_23/8_model/claude-sonnet-4-6/no_bbs_var0.7",
+      "trajectory_sha256": "32d85451db7904995d09a7dd1c946fb71d70bfb487cbc1c668760667c668b210",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 450,
+      "first_round": 225,
+      "matched": 222
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/claude-sonnet-4-6/no_bbs_var0.7",
+      "trajectory_sha256": "e32da880973cd0c330ef2c1dfb04e860b94356529778b6099ca1f5bb5a1d3c75",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 223
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/o3-mini/no_bbs_var0.7",
+      "trajectory_sha256": "1031660a484c4661e760e39f82499767d379f43cf74889d493cd381abdded721",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed44/claude-sonnet-4-6/no_bbs_var0.7",
+      "trajectory_sha256": "5df6e997e20e3cf5c5108416889ef24fffb7e4d9a5019ec4fd2a73bac0834df8",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 218
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed44/o3-mini/no_bbs_var0.7",
+      "trajectory_sha256": "71312fe123298bea923253de854da1b5a0992a615124b13c10e126580985af16",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed45/claude-sonnet-4-6/no_bbs_var0.7",
+      "trajectory_sha256": "ebf37fb6b7a71fef49b5900e847a1cd7bcf92ed14d92b9b5c6460f1c623c636a",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 223
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed45/o3-mini/no_bbs_var0.7",
+      "trajectory_sha256": "30195ebbb489fd7463915a78d75965a90b1b9a11a28efd2508db4869ec856041",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed46/claude-sonnet-4-6/no_bbs_var0.7",
+      "trajectory_sha256": "0cdd1019e0e30e3d47a51a76d1e8eeef586c694d943e86c324f3335604d46866",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 223
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed46/o3-mini/no_bbs_var0.7",
+      "trajectory_sha256": "fb94a74d9d9669cfc29daa31a524ca4ef16bda7dddfc04c2eb0617055134dd8e",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed47/claude-sonnet-4-6/no_bbs_var0.7",
+      "trajectory_sha256": "e112e6899b3cc79d1fddb719b4cb48619d0a49bba07c8e2f4bee794bf4738367",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 223
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed47/o3-mini/no_bbs_var0.7",
+      "trajectory_sha256": "0c5f2e0d3a095077877f8eaca6cae0c5289c7b37dbc958974b7d58c70558dfb7",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed48/claude-sonnet-4-6/no_bbs_var0.7",
+      "trajectory_sha256": "c4acf791eb70f242131c2262ecaef797f28b4c3eb089724e4c14101b90342530",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 224
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed48/o3-mini/no_bbs_var0.7",
+      "trajectory_sha256": "2b04421ec57b8a6e864de5611e4dae83a0b0fccf2d4173881bdcbb59ec52610c",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed49/claude-sonnet-4-6/no_bbs_var0.7",
+      "trajectory_sha256": "a17f4ad057eddb3c70f3774f0aede33eb6f56539b5eaed68f8a76ce5ed4e0ef6",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed49/o3-mini/no_bbs_var0.7",
+      "trajectory_sha256": "4723266747a61f4a831dbd0322a4eb7d3ad487e49b0e4b5fdabf3e4b1ca2d564",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed50/claude-sonnet-4-6/no_bbs_var0.7",
+      "trajectory_sha256": "a212a0bc398de9080d2257ba8fc31bdd6d86b13f57da8bcda4a9e3167deeac74",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed50/o3-mini/no_bbs_var0.7",
+      "trajectory_sha256": "7858b579fd8688f088ab278abcc422f69ac0bb75fdc21138249d969aa1461fe4",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed51/claude-sonnet-4-6/no_bbs_var0.7",
+      "trajectory_sha256": "1a7f2587f59d7b7a2ec0cbca076849ecf3b4be266eb5cfb593db3174f6598e43",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 223
+    },
+    {
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed51/o3-mini/no_bbs_var0.7",
+      "trajectory_sha256": "2f71dabbb91a1128eaff2aa1a9e2725d97f165ee944a225c89f6470b6a035537",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed43/deepseek-reasoner/no_bbs_var0.7",
+      "trajectory_sha256": "f450498355cafac6d3613b4bee2fa54206d34afd17c1e863c39b1220fc920b08",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed43/gemini-2.5-pro/no_bbs_var0.7",
+      "trajectory_sha256": "c2ce9f82424abdf8d9f9569939309fa06b638f414f12dbb9bfb56fb7cf74c60c",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 224
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed44/deepseek-reasoner/no_bbs_var0.7",
+      "trajectory_sha256": "fdb727a10580a0b6c8dda851c3d6c97abf82aa2c6c2f945b44479f51068cdf9b",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed44/gemini-2.5-pro/no_bbs_var0.7",
+      "trajectory_sha256": "b86c8fb00c323a5b2890cba45c7d440fca0ee9582fae00220ef40f3ff5686c29",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 223
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed45/deepseek-reasoner/no_bbs_var0.7",
+      "trajectory_sha256": "4dd0a676e8a68992425a71610baa159aa72c3d3df49e82a12a93c1b529878057",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed45/gemini-2.5-pro/no_bbs_var0.7",
+      "trajectory_sha256": "45eeaa9c97a4c4ce75d2807deabf262e4f3612b338ecad8272e34391007582f8",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 224
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed46/deepseek-reasoner/no_bbs_var0.7",
+      "trajectory_sha256": "2692474b5dcee38d6c231811b5c3ea09f00a33496ce462cc14e3e49aaab2c4ae",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed46/gemini-2.5-pro/no_bbs_var0.7",
+      "trajectory_sha256": "3f7f2218e4b47eeaea8f5e786789307203da0b4c79855cf2a13950e3efd7cdbd",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 223
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed49/deepseek-reasoner/no_bbs_var0.7",
+      "trajectory_sha256": "0ded54b2181976326743f8342b9c09a77ff4b1f96067f5d9d472f8aec0e713d0",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed49/gemini-2.5-pro/no_bbs_var0.7",
+      "trajectory_sha256": "e4d3d697476e3a5640a386ff3171f81325eb486e9ab125e51ec1d1b5c0de781b",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 223
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed50/deepseek-reasoner/no_bbs_var0.7",
+      "trajectory_sha256": "9a1d2906c5676385f763043e29bfdfc7073200242a282bc4ef6e0d2fcf8f377f",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 224
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed50/gemini-2.5-pro/no_bbs_var0.7",
+      "trajectory_sha256": "874900012c9b0491c1cb3d16821bc20607f9a09454522bd027d364afaa0f013e",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 222
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed51/deepseek-reasoner/no_bbs_var0.7",
+      "trajectory_sha256": "61503eb7a8a892e21ffcb63aa755e04e91ee811cce458f5f6c79077c3d9a01fd",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed51/gemini-2.5-pro/no_bbs_var0.7",
+      "trajectory_sha256": "52b0b465bf14908a5a52ee000a1a7401b6af5c654c6d2e4c015353aec903c53f",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/no_bbs_var0.7",
+      "trajectory_sha256": "d8f8dacaabbaf43136dbae7df923466b09b419bcf5ec5c50866e115ab89a59b6",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 224
+    },
+    {
+      "source": "Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/no_bbs_var0.7",
+      "trajectory_sha256": "f4d221710ad8cf70f111933a702862b3e84dd0f6e75085a1e3895b37f2defbf2",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 223
+    },
+    {
+      "source": "Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/no_bbs_var0.7",
+      "trajectory_sha256": "250a4a3804183be08a3487d937480315236316c1789019272614a0821e17b89f",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 224
+    },
+    {
+      "source": "Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/no_bbs_var0.7",
+      "trajectory_sha256": "6887f0b2f1d5dc9ab19ab2ec748696ea1f1d8849f6068dd5b6f10be9f74b6c03",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/no_bbs_var0.7",
+      "trajectory_sha256": "c10b462b6afecba61b5135e68a5c44ac0401f9e09d1a9abb2bfac7d84b7f3dbb",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed43/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "a1b40cf12297f21d7108ed0cc754013dff05e1ad8cd8b9ab33746020a45c1dcb",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed44/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "5d9d091304ea426cb150661e3ac7aded81897d0f5742f2e93aca6c07f0b6ab03",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed45/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "27bfc6a706317544b45d9cbf144c8b6906546bfe4fc4be7d737aa727506c1c32",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed46/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "45b85576283a596805e580a3c7df37e6c6fc235e721163421372be39d16f909e",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed47/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "02a892d3ae7d985deaa6477ea75dcb53df4c08a74baa3d23bd60465784d88612",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed48/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "cd86c841f57bc96096731b89abe77db13ce5a0c48dae56e32d0ac7394de982b1",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed49/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "b9da2a4e3316a1c8f6904c65e9724d10aac459fe084f2bec7fdadf200b132606",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed50/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "f183f66a6ec792847452966ddbad2f51f9b9b4a8f9975b02a62b464691530b2f",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed51/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "c92c58725218bf6974ce2baab892fd1b9754fd9b18a7d2538a868dd84af27617",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed52/qwen3-8b/no_bbs_var0.7",
+      "trajectory_sha256": "9f797ddb1db7a6bade16b60458518a72432e908fa1e76d4c6d04f629274a3909",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 900,
+      "first_round": 225,
+      "matched": 225
+    },
+    {
+      "source": "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/gpt-5.6-luna/no_bbs_var0.7_gsd2",
+      "trajectory_sha256": "763df0b824f3806bf7eedbd205079fe9ef47e5e9c69a98d7a3a1e8f3e782eeb6",
+      "digest_matches_archive": true,
+      "all_round_sizes_225": true,
+      "full_record_count": 225,
+      "first_round": 225,
+      "matched": 225
+    }
+  ],
+  "runs": [
+    {
+      "model": "deepseek-reasoner",
+      "seed": 42,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/8_model/deepseek-reasoner/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 224,
+      "n_missing_static": 1,
+      "missing_static": [
+        {
+          "agent": "R44",
+          "scene_id": "054797146d6fecbe523faf6fece064addfe8f5b24aaa1af7e0d36059b15384c5"
+        }
+      ],
+      "n_unique_scenes": 73,
+      "paired_fingerprint": "471436ed5089d3176b98eec0a74468a97e82bd38cedd052c8a2fdfc049e41326",
+      "dynamic_fit": {
+        "alpha": 0.4347482338829316,
+        "alpha_optimizer_value": 0.4347482338829316,
+        "beta": 14.546008289704986,
+        "gamma_stay": 0.5978437671306559,
+        "n_decisions": 224,
+        "n_stays": 173,
+        "negative_log_likelihood": 40.99583621260561,
+        "mean_log_loss": 0.1830171259491322,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.07981772186425036,
+          2.6641256907614603,
+          5.422814601112825
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9508928571428571
+      },
+      "static_fit": {
+        "alpha": 0.33439410167260936,
+        "alpha_optimizer_value": 0.33439410167260936,
+        "beta": 12.70451184497594,
+        "gamma_stay": 0.5767207793684078,
+        "n_decisions": 224,
+        "n_stays": 173,
+        "negative_log_likelihood": 71.45334572873426,
+        "mean_log_loss": 0.31898815057470653,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.21107402367681685,
+          5.2152876884133486,
+          11.09999898596816
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.90625
+      },
+      "original_dynamic_alpha": 0.43454989152370227,
+      "comparable_setting": true
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 42,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/8_model/gemini-2.5-pro/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 224,
+      "n_missing_static": 1,
+      "missing_static": [
+        {
+          "agent": "R12",
+          "scene_id": "54046d6badeae0f1eda536c7c3bf45f01a50ff6db88805e6ec21204f936c1117"
+        }
+      ],
+      "n_unique_scenes": 73,
+      "paired_fingerprint": "f3f53dd5a4fd896836c4a36d49183502eb3b12650cc8f7576f83b7dde63dd9f2",
+      "dynamic_fit": {
+        "alpha": 0.3767717871327919,
+        "alpha_optimizer_value": 0.3767717871327919,
+        "beta": 16.99611455162718,
+        "gamma_stay": 0.32160653114390125,
+        "n_decisions": 224,
+        "n_stays": 170,
+        "negative_log_likelihood": 49.956915403893284,
+        "mean_log_loss": 0.22302194376738074,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.06553102282925133,
+          3.429126906098105,
+          6.285795654014312
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9419642857142857
+      },
+      "static_fit": {
+        "alpha": 0.38542341126989793,
+        "alpha_optimizer_value": 0.38542341126989793,
+        "beta": 13.270969126967588,
+        "gamma_stay": 0.413182892357437,
+        "n_decisions": 224,
+        "n_stays": 170,
+        "negative_log_likelihood": 61.33903931793017,
+        "mean_log_loss": 0.27383499695504543,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.14517314073930435,
+          4.385470043397297,
+          8.420119059628867
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9241071428571429
+      },
+      "original_dynamic_alpha": 0.3766426558004091,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 42,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/8_model/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 73,
+      "paired_fingerprint": "fc1b7b4ce9e2875bc9e9624083d83c2346902379572142a50e820f91d4de460b",
+      "dynamic_fit": {
+        "alpha": 0.5651233612047512,
+        "alpha_optimizer_value": 0.5651233612047512,
+        "beta": 11.123269211072522,
+        "gamma_stay": 3.54989451909806,
+        "n_decisions": 225,
+        "n_stays": 182,
+        "negative_log_likelihood": 29.225091968729224,
+        "mean_log_loss": 0.12988929763879656,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11267331160781037,
+          1.4643459590800059,
+          7.856093006668157
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9422222222222222
+      },
+      "static_fit": {
+        "alpha": 0.5634047766917346,
+        "alpha_optimizer_value": 0.5634047766917346,
+        "beta": 10.532288794024673,
+        "gamma_stay": 3.5649688071435994,
+        "n_decisions": 225,
+        "n_stays": 183,
+        "negative_log_likelihood": 31.750266159997135,
+        "mean_log_loss": 0.1411122940444317,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.13134217405525211,
+          1.5959126671189054,
+          8.963346685686703
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9377777777777778
+      },
+      "original_dynamic_alpha": 0.5651233592592164,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 42,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/8_model/qwen3-32b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 131,
+      "paired_fingerprint": "de44d64f6c5f9f045c580c935505b3bbfca8a764621f6b7856c20c61b4ab569a",
+      "dynamic_fit": {
+        "alpha": 0.22350285987399665,
+        "alpha_optimizer_value": 0.22350285987399665,
+        "beta": 16.516495651033523,
+        "gamma_stay": 4.38271980348084,
+        "n_decisions": 225,
+        "n_stays": 171,
+        "negative_log_likelihood": 132.98701718640405,
+        "mean_log_loss": 0.5910534097173513,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2798058479535178,
+          12.656083650535368,
+          36.11862145755281
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8355555555555556
+      },
+      "static_fit": {
+        "alpha": 0.21417502151190487,
+        "alpha_optimizer_value": 0.21417502151190487,
+        "beta": 15.803258968867725,
+        "gamma_stay": 3.9418808237744836,
+        "n_decisions": 225,
+        "n_stays": 164,
+        "negative_log_likelihood": 158.87076080730748,
+        "mean_log_loss": 0.7060922702546999,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.3149971924750631,
+          15.409707121768234,
+          38.630056102967124
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8088888888888889
+      },
+      "original_dynamic_alpha": 0.22350285980936685,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seed": 42,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/8_model/o3-mini/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 224,
+      "n_missing_static": 1,
+      "missing_static": [
+        {
+          "agent": "R109",
+          "scene_id": "f5992060e2e66dbe93c52491580c59cee5f7499ed546b0498ab9ef9eda9ca213"
+        }
+      ],
+      "n_unique_scenes": 151,
+      "paired_fingerprint": "f3ad8ac7130b669ec1ae3f4735be53daca08f8f69c53bedf75ce1b8caade7137",
+      "dynamic_fit": {
+        "alpha": 0.21716091078731165,
+        "alpha_optimizer_value": 0.21716091078731165,
+        "beta": 22.664576983617643,
+        "gamma_stay": 3.646061768318417,
+        "n_decisions": 224,
+        "n_stays": 159,
+        "negative_log_likelihood": 153.9310535173285,
+        "mean_log_loss": 0.6871922032023594,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.13661874994755993,
+          8.852659764506049,
+          18.436467465993765
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8526785714285714
+      },
+      "static_fit": {
+        "alpha": 0.21285909450350807,
+        "alpha_optimizer_value": 0.21285909450350807,
+        "beta": 25.710486879929196,
+        "gamma_stay": 3.663880626222757,
+        "n_decisions": 224,
+        "n_stays": 158,
+        "negative_log_likelihood": 147.6239150414935,
+        "mean_log_loss": 0.6590353350066673,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.10375639717415082,
+          7.911013148626918,
+          16.874291998272522
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8571428571428571
+      },
+      "original_dynamic_alpha": 0.21716110523911658,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 42,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/8_model/claude-sonnet-4-6/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 222,
+      "n_missing_static": 3,
+      "missing_static": [
+        {
+          "agent": "R18",
+          "scene_id": "9af39914bfe6988807dd4e06b0dc8fb606f20bb190a47f2568c76782be3b0aeb"
+        },
+        {
+          "agent": "R69",
+          "scene_id": "9af39914bfe6988807dd4e06b0dc8fb606f20bb190a47f2568c76782be3b0aeb"
+        },
+        {
+          "agent": "R148",
+          "scene_id": "9af39914bfe6988807dd4e06b0dc8fb606f20bb190a47f2568c76782be3b0aeb"
+        }
+      ],
+      "n_unique_scenes": 143,
+      "paired_fingerprint": "732a9addb5a6e012c0bd03763840b7143add6503fd9bd12432895bdbe1cbfe2d",
+      "dynamic_fit": {
+        "alpha": 0.1909937568621072,
+        "alpha_optimizer_value": 0.1909937568621072,
+        "beta": 21.708451134316178,
+        "gamma_stay": 4.402214348541831,
+        "n_decisions": 222,
+        "n_stays": 168,
+        "negative_log_likelihood": 122.08938784695722,
+        "mean_log_loss": 0.5499521975088163,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1492207819914915,
+          10.631571511393647,
+          30.983432881041153
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8288288288288288
+      },
+      "static_fit": {
+        "alpha": 0.17321619613087896,
+        "alpha_optimizer_value": 0.17321619613087896,
+        "beta": 22.253709995246595,
+        "gamma_stay": 4.314275548610555,
+        "n_decisions": 222,
+        "n_stays": 169,
+        "negative_log_likelihood": 126.2766911268074,
+        "mean_log_loss": 0.5688139239946279,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1447099097885624,
+          11.545625519753218,
+          28.533573526520925
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8423423423423423
+      },
+      "original_dynamic_alpha": 0.18910818641363317,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 43,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/claude-sonnet-4-6/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 223,
+      "n_missing_static": 2,
+      "missing_static": [
+        {
+          "agent": "R7",
+          "scene_id": "26275c0f7c358e9424fd06a18860c766775003eca2737506b86155d20439a458"
+        },
+        {
+          "agent": "R25",
+          "scene_id": "34159addc35c65b121955e0a5f373248ebe59423a4eccd54b2b7093cd4091647"
+        }
+      ],
+      "n_unique_scenes": 143,
+      "paired_fingerprint": "21cce73c5b2fd3465972dc6027969315bf1e394b21eef57f91d264c8dbf90c8e",
+      "dynamic_fit": {
+        "alpha": 0.18318574012650124,
+        "alpha_optimizer_value": 0.18318574012650124,
+        "beta": 22.113748407471988,
+        "gamma_stay": 4.014541216366449,
+        "n_decisions": 223,
+        "n_stays": 165,
+        "negative_log_likelihood": 136.68866142200534,
+        "mean_log_loss": 0.6129536386637011,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.13308838501969675,
+          12.08108901806905,
+          31.29831682790664
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.852017937219731
+      },
+      "static_fit": {
+        "alpha": 0.17170439721706274,
+        "alpha_optimizer_value": 0.17170439721706274,
+        "beta": 23.525829957491634,
+        "gamma_stay": 3.587631809096994,
+        "n_decisions": 223,
+        "n_stays": 156,
+        "negative_log_likelihood": 160.63558796069935,
+        "mean_log_loss": 0.7203389594650196,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.12356521789022713,
+          15.124212065389944,
+          33.31009855555054
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.757847533632287
+      },
+      "original_dynamic_alpha": 0.18307238235959672,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seed": 43,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed43/o3-mini/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 148,
+      "paired_fingerprint": "ddd45c6827975d310e83fb558ccf89e1ae594b843a1f3707b231a7207d426868",
+      "dynamic_fit": {
+        "alpha": 0.20465027946830694,
+        "alpha_optimizer_value": 0.20465027946830694,
+        "beta": 25.064495792332167,
+        "gamma_stay": 3.22836802300224,
+        "n_decisions": 225,
+        "n_stays": 156,
+        "negative_log_likelihood": 168.28728701234752,
+        "mean_log_loss": 0.7479434978326557,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.06523147177149444,
+          12.53842093828501,
+          28.551992836223654
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8177777777777778
+      },
+      "static_fit": {
+        "alpha": 0.1738616287496477,
+        "alpha_optimizer_value": 0.1738616287496477,
+        "beta": 32.34567225252866,
+        "gamma_stay": 3.585716880913668,
+        "n_decisions": 225,
+        "n_stays": 166,
+        "negative_log_likelihood": 133.0619482981947,
+        "mean_log_loss": 0.5913864368808653,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.043269894704221226,
+          9.581758013065173,
+          18.96011906517034
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8666666666666667
+      },
+      "original_dynamic_alpha": 0.20465028070855618,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 44,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed44/claude-sonnet-4-6/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 218,
+      "n_missing_static": 7,
+      "missing_static": [
+        {
+          "agent": "R88",
+          "scene_id": "4735db1a829eb5421ddb7cc2a8a1a5390a848fbab357ab43ed481cd1a8eae68f"
+        },
+        {
+          "agent": "R121",
+          "scene_id": "26f2807e2d31417fa3bdeb27fb8a56ed25f0ee6ef8067b85a0fcaaf0b0a666a6"
+        },
+        {
+          "agent": "R133",
+          "scene_id": "d37fb01d2536e5f874d8dc32a8e044823e260f09565b3c34289a80743aa3a45b"
+        },
+        {
+          "agent": "R153",
+          "scene_id": "95c1a5179905481c6447d2350f000867b3c48f1afe72b4412b6f99d95606950b"
+        },
+        {
+          "agent": "R164",
+          "scene_id": "95c1a5179905481c6447d2350f000867b3c48f1afe72b4412b6f99d95606950b"
+        },
+        {
+          "agent": "R178",
+          "scene_id": "95c1a5179905481c6447d2350f000867b3c48f1afe72b4412b6f99d95606950b"
+        },
+        {
+          "agent": "R184",
+          "scene_id": "a25ea0c59a8969a6c0a086dee388408ab831c566c1f5a24da8bd7f42a733d969"
+        }
+      ],
+      "n_unique_scenes": 120,
+      "paired_fingerprint": "db3a00d0f2449b27c88ff09d1c8757bc93febea7731048299d284beae589e99d",
+      "dynamic_fit": {
+        "alpha": 0.3028997248986721,
+        "alpha_optimizer_value": 0.3028997248986721,
+        "beta": 17.449206766225593,
+        "gamma_stay": 4.045564313644377,
+        "n_decisions": 218,
+        "n_stays": 170,
+        "negative_log_likelihood": 122.3047779035263,
+        "mean_log_loss": 0.5610310913005794,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.23018468746492166,
+          8.180726992015074,
+          17.391596230246364
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8348623853211009
+      },
+      "static_fit": {
+        "alpha": 0.31119786519369963,
+        "alpha_optimizer_value": 0.31119786519369963,
+        "beta": 17.02196149203035,
+        "gamma_stay": 4.080120522645232,
+        "n_decisions": 218,
+        "n_stays": 171,
+        "negative_log_likelihood": 120.53336767180917,
+        "mean_log_loss": 0.5529053562927027,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.23932442068059673,
+          8.405594145420896,
+          17.382222840430103
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8348623853211009
+      },
+      "original_dynamic_alpha": 0.31699262481895313,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seed": 44,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed44/o3-mini/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 140,
+      "paired_fingerprint": "2c1d03a5be28f53d510e43816de0194653afa8b425e2cb50d7abb9348db6deb9",
+      "dynamic_fit": {
+        "alpha": 0.293081687599437,
+        "alpha_optimizer_value": 0.293081687599437,
+        "beta": 23.747498261772336,
+        "gamma_stay": 3.975847438036175,
+        "n_decisions": 225,
+        "n_stays": 168,
+        "negative_log_likelihood": 124.17714420968407,
+        "mean_log_loss": 0.551898418709707,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.09018236647616222,
+          3.389543557372883,
+          12.979231491678487
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8888888888888888
+      },
+      "static_fit": {
+        "alpha": 0.25368737071106795,
+        "alpha_optimizer_value": 0.25368737071106795,
+        "beta": 28.889140279598653,
+        "gamma_stay": 3.990736814420764,
+        "n_decisions": 225,
+        "n_stays": 168,
+        "negative_log_likelihood": 118.84010558235168,
+        "mean_log_loss": 0.5281782470326741,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.045712438362348354,
+          2.9274177373820063,
+          11.49380309780847
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8977777777777778
+      },
+      "original_dynamic_alpha": 0.2930816877510781,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 45,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed45/claude-sonnet-4-6/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 223,
+      "n_missing_static": 2,
+      "missing_static": [
+        {
+          "agent": "R27",
+          "scene_id": "944c80d6d2efc0cf9019dc4abd244b0fde565eca2b3293233568bf684ea19fde"
+        },
+        {
+          "agent": "R58",
+          "scene_id": "262735bddd4296d975a3e90d490bcfd4ec56e105970aeddd65af032722bc22b2"
+        }
+      ],
+      "n_unique_scenes": 155,
+      "paired_fingerprint": "4a94c41bfca2ca828d70bd5d476d86e33ed88629dcdc57903e6869b383cbb3b0",
+      "dynamic_fit": {
+        "alpha": 0.2061795548775457,
+        "alpha_optimizer_value": 0.2061795548775457,
+        "beta": 18.531571830388213,
+        "gamma_stay": 3.95895869075288,
+        "n_decisions": 223,
+        "n_stays": 164,
+        "negative_log_likelihood": 144.36080716342178,
+        "mean_log_loss": 0.6473578796566,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.21436774574830444,
+          12.52770750214964,
+          32.97492444492097
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.820627802690583
+      },
+      "static_fit": {
+        "alpha": 0.22605062444542517,
+        "alpha_optimizer_value": 0.22605062444542517,
+        "beta": 18.088665895417346,
+        "gamma_stay": 3.96999985884308,
+        "n_decisions": 223,
+        "n_stays": 161,
+        "negative_log_likelihood": 144.76952549477824,
+        "mean_log_loss": 0.6491906972860011,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.23213173171695423,
+          12.32283097788142,
+          36.85572336585085
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8071748878923767
+      },
+      "original_dynamic_alpha": 0.21338279188175224,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seed": 45,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed45/o3-mini/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 161,
+      "paired_fingerprint": "86688a1054b838272e74ae50fb51e9560916edea8196e133415bc67d39fc744e",
+      "dynamic_fit": {
+        "alpha": 0.23182602383247147,
+        "alpha_optimizer_value": 0.23182602383247147,
+        "beta": 18.97877574222522,
+        "gamma_stay": 2.9638154033996043,
+        "n_decisions": 225,
+        "n_stays": 146,
+        "negative_log_likelihood": 202.47695251076186,
+        "mean_log_loss": 0.8998975667144972,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15411118970330856,
+          12.646972997936581,
+          32.04816170842361
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7555555555555555
+      },
+      "static_fit": {
+        "alpha": 0.21793004178906297,
+        "alpha_optimizer_value": 0.21793004178906297,
+        "beta": 19.37154203196853,
+        "gamma_stay": 3.095593373706922,
+        "n_decisions": 225,
+        "n_stays": 151,
+        "negative_log_likelihood": 192.33817962487979,
+        "mean_log_loss": 0.8548363538883545,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1486237646452745,
+          12.148551381128991,
+          30.08224898196308
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7955555555555556
+      },
+      "original_dynamic_alpha": 0.23182601938939668,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 46,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed46/claude-sonnet-4-6/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 223,
+      "n_missing_static": 2,
+      "missing_static": [
+        {
+          "agent": "R118",
+          "scene_id": "f282efef7427163092bea5d66641c8c8ced01da4e09a96e4962be8bc14d5a3e2"
+        },
+        {
+          "agent": "R196",
+          "scene_id": "f282efef7427163092bea5d66641c8c8ced01da4e09a96e4962be8bc14d5a3e2"
+        }
+      ],
+      "n_unique_scenes": 116,
+      "paired_fingerprint": "d06802cf6379eb782b686275ace7c6bf8342c99808085cf6059463a1e48d1363",
+      "dynamic_fit": {
+        "alpha": 0.2146741632675967,
+        "alpha_optimizer_value": 0.2146741632675967,
+        "beta": 18.814072542349322,
+        "gamma_stay": 4.418712787551552,
+        "n_decisions": 223,
+        "n_stays": 170,
+        "negative_log_likelihood": 119.37746117449204,
+        "mean_log_loss": 0.5353249380022065,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.21216130290497462,
+          10.98664905586336,
+          27.433251054371688
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8654708520179372
+      },
+      "static_fit": {
+        "alpha": 0.22467756083549226,
+        "alpha_optimizer_value": 0.22467756083549226,
+        "beta": 18.751029154776692,
+        "gamma_stay": 4.391567053736882,
+        "n_decisions": 223,
+        "n_stays": 168,
+        "negative_log_likelihood": 119.9826564217303,
+        "mean_log_loss": 0.538038818034665,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.21434160695861584,
+          10.820812016476689,
+          28.804631656640872
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8834080717488789
+      },
+      "original_dynamic_alpha": 0.21462106990781407,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seed": 46,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed46/o3-mini/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 137,
+      "paired_fingerprint": "d06003bfaac0ee093aeb64430a916bcc41badd3f9e681344396e86b6f0295daa",
+      "dynamic_fit": {
+        "alpha": 0.22116718408812291,
+        "alpha_optimizer_value": 0.22116718408812291,
+        "beta": 26.63814129328674,
+        "gamma_stay": 3.3512851960514403,
+        "n_decisions": 225,
+        "n_stays": 159,
+        "negative_log_likelihood": 151.48867367351863,
+        "mean_log_loss": 0.6732829941045273,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.05581350906710237,
+          6.902454703793018,
+          22.98298162698353
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8311111111111111
+      },
+      "static_fit": {
+        "alpha": 0.1689398132090023,
+        "alpha_optimizer_value": 0.1689398132090023,
+        "beta": 37.1808870767789,
+        "gamma_stay": 3.5532544476166437,
+        "n_decisions": 225,
+        "n_stays": 166,
+        "negative_log_likelihood": 125.95411465993305,
+        "mean_log_loss": 0.559796065155258,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.03191651945358965,
+          5.376449330512466,
+          16.704607410355678
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8622222222222222
+      },
+      "original_dynamic_alpha": 0.22116718418775963,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 47,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed47/claude-sonnet-4-6/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 223,
+      "n_missing_static": 2,
+      "missing_static": [
+        {
+          "agent": "R20",
+          "scene_id": "237291cfd6c00724421c05f2ba4105c48d025d0f4dcf29812308a75847191841"
+        },
+        {
+          "agent": "R42",
+          "scene_id": "5a458f213b524cd2933ed34340bb0729f831a464eb2ad2246796864057b4d0eb"
+        }
+      ],
+      "n_unique_scenes": 107,
+      "paired_fingerprint": "b0eb3636b020f900add9c73b7fd34e3a468aacf0fffc5812b30252779bfa2004",
+      "dynamic_fit": {
+        "alpha": 0.24225030316621127,
+        "alpha_optimizer_value": 0.24225030316621127,
+        "beta": 21.895993203197914,
+        "gamma_stay": 4.428173766219148,
+        "n_decisions": 223,
+        "n_stays": 178,
+        "negative_log_likelihood": 103.27503553675703,
+        "mean_log_loss": 0.46311675128590596,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.13041906001976789,
+          10.344272398290151,
+          13.817990263414522
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8878923766816144
+      },
+      "static_fit": {
+        "alpha": 0.267493581446311,
+        "alpha_optimizer_value": 0.267493581446311,
+        "beta": 17.889068895184668,
+        "gamma_stay": 4.489280959742322,
+        "n_decisions": 223,
+        "n_stays": 181,
+        "negative_log_likelihood": 103.44472557437591,
+        "mean_log_loss": 0.46387769315863636,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.19045553801198353,
+          9.680452076212912,
+          16.138474558056213
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8789237668161435
+      },
+      "original_dynamic_alpha": 0.24213397605376086,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seed": 47,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed47/o3-mini/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 119,
+      "paired_fingerprint": "b2abd0bed7e23010c640d93e4060930bc227d220d397566899e88fda1dafa6ff",
+      "dynamic_fit": {
+        "alpha": 0.2124381720215962,
+        "alpha_optimizer_value": 0.2124381720215962,
+        "beta": 33.984877967474056,
+        "gamma_stay": 3.7247387856277467,
+        "n_decisions": 225,
+        "n_stays": 165,
+        "negative_log_likelihood": 120.06590209952279,
+        "mean_log_loss": 0.5336262315534346,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.05428076783213415,
+          10.070353458883412,
+          16.57888300422451
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      },
+      "static_fit": {
+        "alpha": 0.16133780630100034,
+        "alpha_optimizer_value": 0.16133780630100034,
+        "beta": 32.77501725921298,
+        "gamma_stay": 3.680636240148052,
+        "n_decisions": 225,
+        "n_stays": 168,
+        "negative_log_likelihood": 133.0866605200936,
+        "mean_log_loss": 0.5914962689781937,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.059536315570889196,
+          8.536226581790299,
+          17.2864282418016
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8444444444444444
+      },
+      "original_dynamic_alpha": 0.21243817214999497,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 48,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed48/claude-sonnet-4-6/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 224,
+      "n_missing_static": 1,
+      "missing_static": [
+        {
+          "agent": "R106",
+          "scene_id": "f2a47c337e644025f7e931a963f6b04ed3133ef868029c2628614b3308cce21d"
+        }
+      ],
+      "n_unique_scenes": 127,
+      "paired_fingerprint": "0a5c0dc3cb5d69fcb6bd71f06867800c443039d939730c3b8af84bbbcad1dad2",
+      "dynamic_fit": {
+        "alpha": 0.20402261534911667,
+        "alpha_optimizer_value": 0.20402261534911667,
+        "beta": 16.74282975789068,
+        "gamma_stay": 4.468326767328763,
+        "n_decisions": 224,
+        "n_stays": 176,
+        "negative_log_likelihood": 125.93352981178026,
+        "mean_log_loss": 0.5622032580883047,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.256334719627175,
+          11.19163071527404,
+          34.27197383807447
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84375
+      },
+      "static_fit": {
+        "alpha": 0.21617354341494913,
+        "alpha_optimizer_value": 0.21617354341494913,
+        "beta": 16.07277486267006,
+        "gamma_stay": 4.316381029392933,
+        "n_decisions": 224,
+        "n_stays": 172,
+        "negative_log_likelihood": 135.15571237616965,
+        "mean_log_loss": 0.6033737159650431,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2823469135060541,
+          11.78878934198444,
+          38.98557218680126
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8303571428571429
+      },
+      "original_dynamic_alpha": 0.2026771864957516,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seed": 48,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed48/o3-mini/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 153,
+      "paired_fingerprint": "6f9ffd696f5374c6ddc753dcb56460c696b3e398ca3ad8afc73993f44cedee27",
+      "dynamic_fit": {
+        "alpha": 0.2516323715277497,
+        "alpha_optimizer_value": 0.2516323715277497,
+        "beta": 21.52440048462892,
+        "gamma_stay": 3.763477516739575,
+        "n_decisions": 225,
+        "n_stays": 164,
+        "negative_log_likelihood": 138.22703004658553,
+        "mean_log_loss": 0.6143423557626023,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.13445016834509874,
+          4.7216343955869196,
+          15.54131836759516
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8711111111111111
+      },
+      "static_fit": {
+        "alpha": 0.2229728220844941,
+        "alpha_optimizer_value": 0.2229728220844941,
+        "beta": 26.418623467559662,
+        "gamma_stay": 3.728059769630886,
+        "n_decisions": 225,
+        "n_stays": 162,
+        "negative_log_likelihood": 134.365603048866,
+        "mean_log_loss": 0.59718045799496,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.07657991106996694,
+          3.6288852232253075,
+          13.751570459350368
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8933333333333333
+      },
+      "original_dynamic_alpha": 0.25163237448175174,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 49,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed49/claude-sonnet-4-6/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 141,
+      "paired_fingerprint": "95837c418f4b5aacd269f283c28915e2f45f4e81d379ee4a6dcb6bf01910b2ff",
+      "dynamic_fit": {
+        "alpha": 0.2144765198036039,
+        "alpha_optimizer_value": 0.2144765198036039,
+        "beta": 17.782830278963104,
+        "gamma_stay": 4.034886452789556,
+        "n_decisions": 225,
+        "n_stays": 168,
+        "negative_log_likelihood": 138.75084127775733,
+        "mean_log_loss": 0.6166704056789215,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2310520264216447,
+          12.123869390102888,
+          29.68836214911267
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8355555555555556
+      },
+      "static_fit": {
+        "alpha": 0.20609011722214832,
+        "alpha_optimizer_value": 0.20609011722214832,
+        "beta": 19.97033547661734,
+        "gamma_stay": 3.988725815345624,
+        "n_decisions": 225,
+        "n_stays": 165,
+        "negative_log_likelihood": 136.87985767490076,
+        "mean_log_loss": 0.608354922999559,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.18719131053714175,
+          11.590980530231796,
+          28.24859175305595
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8133333333333334
+      },
+      "original_dynamic_alpha": 0.21447651906561999,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seed": 49,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed49/o3-mini/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 131,
+      "paired_fingerprint": "6b99886b3ea7fa0ab29b6e16e5cd71d2f61f4acf0622c2434b0a9b5f83d7f2a8",
+      "dynamic_fit": {
+        "alpha": 0.24130463820392575,
+        "alpha_optimizer_value": 0.24130463820392575,
+        "beta": 27.378857553205894,
+        "gamma_stay": 3.5619196488960756,
+        "n_decisions": 225,
+        "n_stays": 159,
+        "negative_log_likelihood": 141.05636448466598,
+        "mean_log_loss": 0.6269171754874043,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.06530433903144836,
+          5.531709116278677,
+          19.08796797314819
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8666666666666667
+      },
+      "static_fit": {
+        "alpha": 0.1743746097357648,
+        "alpha_optimizer_value": 0.1743746097357648,
+        "beta": 30.93728205176984,
+        "gamma_stay": 3.5921456554895226,
+        "n_decisions": 225,
+        "n_stays": 164,
+        "negative_log_likelihood": 139.205991773157,
+        "mean_log_loss": 0.6186932967695866,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.04815747868940069,
+          5.440333739699503,
+          18.44738569531788
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.88
+      },
+      "original_dynamic_alpha": 0.24130463943336608,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 50,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed50/claude-sonnet-4-6/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 156,
+      "paired_fingerprint": "1ed98c2cc3529a847554c2fa26e6b95c9bbf50ca4d2ee532ab6da48cf28ff593",
+      "dynamic_fit": {
+        "alpha": 0.20205282927931834,
+        "alpha_optimizer_value": 0.20205282927931834,
+        "beta": 17.862136779643006,
+        "gamma_stay": 4.1567663887651225,
+        "n_decisions": 225,
+        "n_stays": 171,
+        "negative_log_likelihood": 130.84814586736314,
+        "mean_log_loss": 0.5815473149660584,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.23081874019064155,
+          11.101914456701962,
+          28.5458526597282
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8444444444444444
+      },
+      "static_fit": {
+        "alpha": 0.22215673032434397,
+        "alpha_optimizer_value": 0.22215673032434397,
+        "beta": 17.02769506535569,
+        "gamma_stay": 4.204007914483539,
+        "n_decisions": 225,
+        "n_stays": 170,
+        "negative_log_likelihood": 130.21370852027053,
+        "mean_log_loss": 0.5787275934234246,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2566251975521076,
+          10.94979570126207,
+          31.28282348271994
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8533333333333334
+      },
+      "original_dynamic_alpha": 0.2020528293051116,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seed": 50,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed50/o3-mini/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 166,
+      "paired_fingerprint": "24571630818648174a62c4c9ef951764f59fb415b52d9974cd3e81dd797a4fb7",
+      "dynamic_fit": {
+        "alpha": 0.20905009204819738,
+        "alpha_optimizer_value": 0.20905009204819738,
+        "beta": 22.619997819202514,
+        "gamma_stay": 3.59809950496888,
+        "n_decisions": 225,
+        "n_stays": 161,
+        "negative_log_likelihood": 153.72311615642332,
+        "mean_log_loss": 0.6832138495841036,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11531582102031845,
+          6.987435113019929,
+          18.6229747526397
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8533333333333334
+      },
+      "static_fit": {
+        "alpha": 0.17983952755643495,
+        "alpha_optimizer_value": 0.17983952755643495,
+        "beta": 27.67285819496925,
+        "gamma_stay": 3.9234785748221572,
+        "n_decisions": 225,
+        "n_stays": 166,
+        "negative_log_likelihood": 129.7420309207111,
+        "mean_log_loss": 0.5766312485364938,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.06644377383312072,
+          4.839487575219973,
+          13.617421672997317
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8844444444444445
+      },
+      "original_dynamic_alpha": 0.20905009273167768,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 51,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed51/claude-sonnet-4-6/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 223,
+      "n_missing_static": 2,
+      "missing_static": [
+        {
+          "agent": "R139",
+          "scene_id": "ae739b570a5067ec1eb1232d4405119080ca8f4816e1a968ccf873845c2588ff"
+        },
+        {
+          "agent": "R192",
+          "scene_id": "ae739b570a5067ec1eb1232d4405119080ca8f4816e1a968ccf873845c2588ff"
+        }
+      ],
+      "n_unique_scenes": 138,
+      "paired_fingerprint": "74a106ca91c93d2241126a97e2377c61273e921e9e1e56a8c13eb737279bdf1d",
+      "dynamic_fit": {
+        "alpha": 0.1814607032373586,
+        "alpha_optimizer_value": 0.1814607032373586,
+        "beta": 24.26159876656026,
+        "gamma_stay": 4.107999518176704,
+        "n_decisions": 223,
+        "n_stays": 170,
+        "negative_log_likelihood": 116.73091001956017,
+        "mean_log_loss": 0.5234569956034089,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11451990218440075,
+          10.563470454854626,
+          21.912101002043634
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8609865470852018
+      },
+      "static_fit": {
+        "alpha": 0.1939941706761084,
+        "alpha_optimizer_value": 0.1939941706761084,
+        "beta": 25.516925629609403,
+        "gamma_stay": 4.046964381032844,
+        "n_decisions": 223,
+        "n_stays": 166,
+        "negative_log_likelihood": 115.9440752755161,
+        "mean_log_loss": 0.5199285886794444,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.10441528803675086,
+          10.294950350288223,
+          22.546935921330313
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8475336322869955
+      },
+      "original_dynamic_alpha": 0.18087792762595753,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seed": 51,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/claude-sonnet-4-6_o3-mini_9_seeds/seed51/o3-mini/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 127,
+      "paired_fingerprint": "72bad24c8eb505f3472d23e8ffd7c7744303347e030ed6f0226ff6c3db68f2a0",
+      "dynamic_fit": {
+        "alpha": 0.2230167834182126,
+        "alpha_optimizer_value": 0.2230167834182126,
+        "beta": 35.394668539551986,
+        "gamma_stay": 4.023486850289777,
+        "n_decisions": 225,
+        "n_stays": 170,
+        "negative_log_likelihood": 100.32376305327249,
+        "mean_log_loss": 0.44588339134787774,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.034748327912260735,
+          4.617250714965706,
+          11.653804818351965
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8977777777777778
+      },
+      "static_fit": {
+        "alpha": 0.17749278514497888,
+        "alpha_optimizer_value": 0.17749278514497888,
+        "beta": 37.586802024790025,
+        "gamma_stay": 4.172779224166087,
+        "n_decisions": 225,
+        "n_stays": 174,
+        "negative_log_likelihood": 96.24767884516595,
+        "mean_log_loss": 0.4277674615340709,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.030026563532690665,
+          4.087771423988252,
+          10.73934597322014
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9066666666666666
+      },
+      "original_dynamic_alpha": 0.22301678403545158,
+      "comparable_setting": true
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 43,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed43/deepseek-reasoner/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 123,
+      "paired_fingerprint": "8fb9e6bdabb8183ce8124fab1d6f44f9b801b1b56863dcf5e0f0019a10ac3372",
+      "dynamic_fit": {
+        "alpha": 0.34488625435331244,
+        "alpha_optimizer_value": 0.34488625435331244,
+        "beta": 20.17191784069069,
+        "gamma_stay": 3.896042968899941,
+        "n_decisions": 225,
+        "n_stays": 167,
+        "negative_log_likelihood": 120.7801936072715,
+        "mean_log_loss": 0.5368008604767622,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11465715614759509,
+          5.184308216099371,
+          17.361604070149472
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9022222222222223
+      },
+      "static_fit": {
+        "alpha": 0.3918069634491464,
+        "alpha_optimizer_value": 0.3918069634491464,
+        "beta": 22.58785920320361,
+        "gamma_stay": 4.169434315334057,
+        "n_decisions": 225,
+        "n_stays": 167,
+        "negative_log_likelihood": 99.30813010153847,
+        "mean_log_loss": 0.4413694671179487,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.08825351784128777,
+          4.20524697797289,
+          13.164920622865504
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.92
+      },
+      "original_dynamic_alpha": 0.3448862550318023,
+      "comparable_setting": true
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 43,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed43/gemini-2.5-pro/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 224,
+      "n_missing_static": 1,
+      "missing_static": [
+        {
+          "agent": "R55",
+          "scene_id": "5db305e54b54005ca383d0ad057e520ed6255192bad757ed2b9361bba14070ec"
+        }
+      ],
+      "n_unique_scenes": 108,
+      "paired_fingerprint": "b5fd96f63634e1c1adf354d846b42b4eeeeec0cecb250f172242bbd0cd2d4772",
+      "dynamic_fit": {
+        "alpha": 0.4651761267958092,
+        "alpha_optimizer_value": 0.4651761267958092,
+        "beta": 9.317708406320413,
+        "gamma_stay": 0.8638638959551218,
+        "n_decisions": 224,
+        "n_stays": 150,
+        "negative_log_likelihood": 110.40244283192821,
+        "mean_log_loss": 0.49286804835682235,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.44401352116442117,
+          10.624378311235306,
+          14.265151641260077
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8526785714285714
+      },
+      "static_fit": {
+        "alpha": 0.5261001219752377,
+        "alpha_optimizer_value": 0.5261001219752377,
+        "beta": 10.371392039909447,
+        "gamma_stay": 0.8167844688572585,
+        "n_decisions": 224,
+        "n_stays": 149,
+        "negative_log_likelihood": 87.05107268976697,
+        "mean_log_loss": 0.38862086022217396,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.27141912598507717,
+          8.409916523850429,
+          10.770202445497477
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8839285714285714
+      },
+      "original_dynamic_alpha": 0.4866507108023311,
+      "comparable_setting": true
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 44,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed44/deepseek-reasoner/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 145,
+      "paired_fingerprint": "c1828e5b3c5eb30042c712b2eda56f59421d356c1ab3bbdef92fe712b2e99a32",
+      "dynamic_fit": {
+        "alpha": 0.4014834198092337,
+        "alpha_optimizer_value": 0.4014834198092337,
+        "beta": 10.727947643565257,
+        "gamma_stay": 2.6840113659649427,
+        "n_decisions": 225,
+        "n_stays": 149,
+        "negative_log_likelihood": 171.07128977960468,
+        "mean_log_loss": 0.7603168434649097,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.441653334366923,
+          13.576776842968258,
+          32.45920736415025
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7733333333333333
+      },
+      "static_fit": {
+        "alpha": 0.43010400283693073,
+        "alpha_optimizer_value": 0.43010400283693073,
+        "beta": 8.36426662799945,
+        "gamma_stay": 2.608407386451482,
+        "n_decisions": 225,
+        "n_stays": 149,
+        "negative_log_likelihood": 190.67910293511403,
+        "mean_log_loss": 0.8474626797116179,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.6809420113065922,
+          15.802156228447009,
+          36.68022832653512
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.72
+      },
+      "original_dynamic_alpha": 0.4014834226410726,
+      "comparable_setting": true
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 44,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed44/gemini-2.5-pro/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 223,
+      "n_missing_static": 2,
+      "missing_static": [
+        {
+          "agent": "R129",
+          "scene_id": "d1848524ea50ef7e7170aef8751770761dc66a3e9ed2032f202504b8760f4b41"
+        },
+        {
+          "agent": "R154",
+          "scene_id": "6e77db21c75c139990d445f7dc245bbd26d47edba680912ed0f7bb5d51b01510"
+        }
+      ],
+      "n_unique_scenes": 97,
+      "paired_fingerprint": "1e39fdc9c6529075315668daf129716dac68dc3a8aa7715c928864153ecacda1",
+      "dynamic_fit": {
+        "alpha": 0.48178207964622616,
+        "alpha_optimizer_value": 0.48178207964622616,
+        "beta": 10.598321011322398,
+        "gamma_stay": 1.035952497796877,
+        "n_decisions": 223,
+        "n_stays": 160,
+        "negative_log_likelihood": 80.81867373514189,
+        "mean_log_loss": 0.3624155772876318,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2613062402964361,
+          7.488352297880874,
+          10.606580037275615
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8923766816143498
+      },
+      "static_fit": {
+        "alpha": 0.4901857218209388,
+        "alpha_optimizer_value": 0.4901857218209388,
+        "beta": 10.70572654305619,
+        "gamma_stay": 0.9214782054718813,
+        "n_decisions": 223,
+        "n_stays": 159,
+        "negative_log_likelihood": 79.40898943082138,
+        "mean_log_loss": 0.3560941230081676,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.24745176435688965,
+          7.281608313144979,
+          10.278188757913682
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8789237668161435
+      },
+      "original_dynamic_alpha": 0.4659519615011735,
+      "comparable_setting": true
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 45,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed45/deepseek-reasoner/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 78,
+      "paired_fingerprint": "689b5b826296e11434a89ee49f304b340da4c84e113d6c8e060e44c502d96d79",
+      "dynamic_fit": {
+        "alpha": 0.4432566071510307,
+        "alpha_optimizer_value": 0.4432566071510307,
+        "beta": 11.623315792485993,
+        "gamma_stay": 1.3643021403750568,
+        "n_decisions": 225,
+        "n_stays": 177,
+        "negative_log_likelihood": 44.94975201358312,
+        "mean_log_loss": 0.199776675615925,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15255268807724592,
+          2.988610779696747,
+          7.420395538994612
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9422222222222222
+      },
+      "static_fit": {
+        "alpha": 0.358156117483775,
+        "alpha_optimizer_value": 0.358156117483775,
+        "beta": 20.333796324453825,
+        "gamma_stay": 1.3088893198972682,
+        "n_decisions": 225,
+        "n_stays": 177,
+        "negative_log_likelihood": 34.60317527131958,
+        "mean_log_loss": 0.1537918900947537,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.041149828708193024,
+          2.298707844611671,
+          5.066306991918926
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9644444444444444
+      },
+      "original_dynamic_alpha": 0.4432566058093964,
+      "comparable_setting": true
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 45,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed45/gemini-2.5-pro/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 224,
+      "n_missing_static": 1,
+      "missing_static": [
+        {
+          "agent": "R62",
+          "scene_id": "21c0bc6cbb8b7436afc21a1709c8221d6a7ca955fa0146ad960550c6a8912b6b"
+        }
+      ],
+      "n_unique_scenes": 77,
+      "paired_fingerprint": "a7ed902de44399069a7cb3f2b05f5c910035795d933eca7672857c0347b33681",
+      "dynamic_fit": {
+        "alpha": 0.35016178469835935,
+        "alpha_optimizer_value": 0.35016178469835935,
+        "beta": 18.32246480257602,
+        "gamma_stay": 0.25705027183671314,
+        "n_decisions": 224,
+        "n_stays": 169,
+        "negative_log_likelihood": 55.179170599193874,
+        "mean_log_loss": 0.2463355830321155,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.06427700809617799,
+          2.930192185592411,
+          7.805924760906616
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9285714285714286
+      },
+      "static_fit": {
+        "alpha": 0.4720946558775361,
+        "alpha_optimizer_value": 0.4720946558775361,
+        "beta": 12.916449017464435,
+        "gamma_stay": 1.423146683444268,
+        "n_decisions": 224,
+        "n_stays": 171,
+        "negative_log_likelihood": 46.68903145222508,
+        "mean_log_loss": 0.20843317612600482,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.10075794603135417,
+          2.5817818612873826,
+          8.249925205775568
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9375
+      },
+      "original_dynamic_alpha": 0.3499588750068834,
+      "comparable_setting": true
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 46,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed46/deepseek-reasoner/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 142,
+      "paired_fingerprint": "e5657d6caa628736bd90688b139b472d450d1e111124f57570237d2666c3f73c",
+      "dynamic_fit": {
+        "alpha": 0.5075822783992782,
+        "alpha_optimizer_value": 0.5075822783992782,
+        "beta": 8.396708886260042,
+        "gamma_stay": 2.884623047409404,
+        "n_decisions": 225,
+        "n_stays": 153,
+        "negative_log_likelihood": 166.14623314243926,
+        "mean_log_loss": 0.7384277028552856,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.6200767399973086,
+          12.208909591928087,
+          31.80478795239251
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8
+      },
+      "static_fit": {
+        "alpha": 0.4597251427779921,
+        "alpha_optimizer_value": 0.4597251427779921,
+        "beta": 10.654956854071287,
+        "gamma_stay": 2.8794790668358767,
+        "n_decisions": 225,
+        "n_stays": 152,
+        "negative_log_likelihood": 155.3002560910949,
+        "mean_log_loss": 0.6902233604048662,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.4129799461521229,
+          10.968866431867257,
+          28.476254179190228
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7955555555555556
+      },
+      "original_dynamic_alpha": 0.5075822788253361,
+      "comparable_setting": true
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 46,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed46/gemini-2.5-pro/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 223,
+      "n_missing_static": 2,
+      "missing_static": [
+        {
+          "agent": "R26",
+          "scene_id": "f0a56b5358de7b5b39a6b563f8d368ab97153458d16371a4c547ff24d3bce4bd"
+        },
+        {
+          "agent": "R62",
+          "scene_id": "219b99a7d8a9e136a79fe95443537f11402ceb621f5f9035cc990ef624514501"
+        }
+      ],
+      "n_unique_scenes": 82,
+      "paired_fingerprint": "4e48efdc6c33373412a32533f03352355f06e6eb38dc81c952cae984f23f8334",
+      "dynamic_fit": {
+        "alpha": 0.4668637207863255,
+        "alpha_optimizer_value": 0.4668637207863255,
+        "beta": 10.215016126501803,
+        "gamma_stay": 0.8225454421906084,
+        "n_decisions": 223,
+        "n_stays": 160,
+        "negative_log_likelihood": 82.99380406307802,
+        "mean_log_loss": 0.3721695249465382,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.29775844879049024,
+          6.003477466233307,
+          10.228819440357197
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8834080717488789
+      },
+      "static_fit": {
+        "alpha": 0.48900676669000603,
+        "alpha_optimizer_value": 0.48900676669000603,
+        "beta": 11.619980509524632,
+        "gamma_stay": 0.0071975968310309295,
+        "n_decisions": 223,
+        "n_stays": 156,
+        "negative_log_likelihood": 70.6837609244149,
+        "mean_log_loss": 0.3169675377776453,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.20641291372101284,
+          3.599703318936727,
+          7.761237163801729
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9327354260089686
+      },
+      "original_dynamic_alpha": 0.4712735785665963,
+      "comparable_setting": true
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 49,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed49/deepseek-reasoner/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 124,
+      "paired_fingerprint": "7189cc3f4e4ff9c8a0bf496385b5f96fff5642793b16a4febe343b48c0837637",
+      "dynamic_fit": {
+        "alpha": 0.3043260966941906,
+        "alpha_optimizer_value": 0.3043260966941906,
+        "beta": 22.532531338539727,
+        "gamma_stay": 3.7682664044713903,
+        "n_decisions": 225,
+        "n_stays": 165,
+        "negative_log_likelihood": 128.77635054349275,
+        "mean_log_loss": 0.5723393357488566,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.08382678944997612,
+          5.570486924440819,
+          17.974113337337688
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8622222222222222
+      },
+      "static_fit": {
+        "alpha": 0.32253998190942856,
+        "alpha_optimizer_value": 0.32253998190942856,
+        "beta": 24.46441579972911,
+        "gamma_stay": 3.6243952588345394,
+        "n_decisions": 225,
+        "n_stays": 161,
+        "negative_log_likelihood": 132.1291015175907,
+        "mean_log_loss": 0.587240451189292,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.06705805068635598,
+          5.37495691836916,
+          18.449584015837246
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8666666666666667
+      },
+      "original_dynamic_alpha": 0.30432609642296066,
+      "comparable_setting": true
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 49,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed49/gemini-2.5-pro/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 223,
+      "n_missing_static": 2,
+      "missing_static": [
+        {
+          "agent": "R103",
+          "scene_id": "c440bf692b4608b99f0379b77b23bfd4369466d7af84aedfea0eff268a369e9f"
+        },
+        {
+          "agent": "R135",
+          "scene_id": "615e2a772c8d2ea078c8ea2ab536a0eff9c530a15e75923d1561970dcaa1df36"
+        }
+      ],
+      "n_unique_scenes": 102,
+      "paired_fingerprint": "bbc087cadc4e3d027f994444e337a5879c5c76c3ca5a6ebc4f30e0f5114475a3",
+      "dynamic_fit": {
+        "alpha": 0.35408488340108196,
+        "alpha_optimizer_value": 0.35408488340108196,
+        "beta": 18.788909480279383,
+        "gamma_stay": 0.6212712716938645,
+        "n_decisions": 223,
+        "n_stays": 151,
+        "negative_log_likelihood": 99.92668114370846,
+        "mean_log_loss": 0.44810170916461195,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.09077825286219687,
+          7.789856346681614,
+          11.593205907410757
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8789237668161435
+      },
+      "static_fit": {
+        "alpha": 0.49958021003342534,
+        "alpha_optimizer_value": 0.49958021003342534,
+        "beta": 10.746999458684774,
+        "gamma_stay": 0.13864201008113058,
+        "n_decisions": 223,
+        "n_stays": 145,
+        "negative_log_likelihood": 101.19436296018287,
+        "mean_log_loss": 0.4537863809873671,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.26022074738441153,
+          6.203477351096575,
+          13.853354068836657
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8789237668161435
+      },
+      "original_dynamic_alpha": 0.35402106728130556,
+      "comparable_setting": true
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 50,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed50/deepseek-reasoner/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 224,
+      "n_missing_static": 1,
+      "missing_static": [
+        {
+          "agent": "R36",
+          "scene_id": "9c8d343d52b4daeb827ae27bf57d6824384a09d72c52b8a25f172b57e2dea9bb"
+        }
+      ],
+      "n_unique_scenes": 135,
+      "paired_fingerprint": "abaf9c0768735e4ffe35ec97f0107a3a4f791fbe0b3eefa475481a79f177e7af",
+      "dynamic_fit": {
+        "alpha": 0.35943272685199756,
+        "alpha_optimizer_value": 0.35943272685199756,
+        "beta": 16.025811359493076,
+        "gamma_stay": 3.5278778564027466,
+        "n_decisions": 224,
+        "n_stays": 164,
+        "negative_log_likelihood": 151.4001011296573,
+        "mean_log_loss": 0.6758933086145414,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.21116210448184505,
+          7.481405823193104,
+          23.70448605076301
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8392857142857143
+      },
+      "static_fit": {
+        "alpha": 0.4700080762553751,
+        "alpha_optimizer_value": 0.4700080762553751,
+        "beta": 9.678289225596856,
+        "gamma_stay": 3.205192283569611,
+        "n_decisions": 224,
+        "n_stays": 156,
+        "negative_log_likelihood": 196.68612802317006,
+        "mean_log_loss": 0.8780630715320091,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.5262609527545892,
+          11.902486341431578,
+          33.50705886414028
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7633928571428571
+      },
+      "original_dynamic_alpha": 0.3577582210753363,
+      "comparable_setting": true
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 50,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed50/gemini-2.5-pro/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 222,
+      "n_missing_static": 3,
+      "missing_static": [
+        {
+          "agent": "R47",
+          "scene_id": "d74ec7f531ddf0c7ade9ea3f52ff3059cf50ed837de0a10413a3569edaf9d910"
+        },
+        {
+          "agent": "R73",
+          "scene_id": "6ca9fc1625c10425672217cfe3ff12fb2f6473bcd5e97a3c64be616089d8b22a"
+        },
+        {
+          "agent": "R143",
+          "scene_id": "700ddf83f1bf191733667e566409839b54667c225f99a7d0b1ffa0de74ee1de4"
+        }
+      ],
+      "n_unique_scenes": 88,
+      "paired_fingerprint": "4ceb1eb3e66cc895a5755b255f65f3a1cad90680e28bdcc248324439f845a646",
+      "dynamic_fit": {
+        "alpha": 0.3595910641214886,
+        "alpha_optimizer_value": 0.3595910641214886,
+        "beta": 13.28000937782946,
+        "gamma_stay": 0.544658317468211,
+        "n_decisions": 222,
+        "n_stays": 166,
+        "negative_log_likelihood": 67.57925950691799,
+        "mean_log_loss": 0.30441107885999097,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15988593408351834,
+          5.071054743794718,
+          9.992161121450613
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9099099099099099
+      },
+      "static_fit": {
+        "alpha": 0.43026616502873566,
+        "alpha_optimizer_value": 0.43026616502873566,
+        "beta": 12.086917698562049,
+        "gamma_stay": 0.6275454883668254,
+        "n_decisions": 222,
+        "n_stays": 166,
+        "negative_log_likelihood": 56.08327504001289,
+        "mean_log_loss": 0.25262736504510314,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1554934044462486,
+          4.153138643937692,
+          8.246563084283958
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9414414414414415
+      },
+      "original_dynamic_alpha": 0.366559207240337,
+      "comparable_setting": true
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 51,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed51/deepseek-reasoner/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 128,
+      "paired_fingerprint": "0f139522eb0cebcbad20811407629074c88b8c6911bdd2753add8048ab158415",
+      "dynamic_fit": {
+        "alpha": 0.43630920740060625,
+        "alpha_optimizer_value": 0.43630920740060625,
+        "beta": 8.89487781194525,
+        "gamma_stay": 2.0118607825268917,
+        "n_decisions": 225,
+        "n_stays": 153,
+        "negative_log_likelihood": 142.4314217133982,
+        "mean_log_loss": 0.6330285409484365,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.445959711476649,
+          12.037030002886869,
+          24.55970236740961
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8133333333333334
+      },
+      "static_fit": {
+        "alpha": 0.4258106890100821,
+        "alpha_optimizer_value": 0.4258106890100821,
+        "beta": 8.721216812511805,
+        "gamma_stay": 2.228609109789052,
+        "n_decisions": 225,
+        "n_stays": 158,
+        "negative_log_likelihood": 139.65492766135208,
+        "mean_log_loss": 0.620688567383787,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.46552026763952753,
+          11.90283908169409,
+          25.531411673951357
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8133333333333334
+      },
+      "original_dynamic_alpha": 0.4363092061960946,
+      "comparable_setting": true
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 51,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/deepseek-reasoner_gemini2.5-pro_7_seeds/seed51/gemini-2.5-pro/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 103,
+      "paired_fingerprint": "9ebfed9a132e142b3cbe9f57a43b31ff37bebae8ee0233511f6da2a16b1c5dd1",
+      "dynamic_fit": {
+        "alpha": 0.5696900732647995,
+        "alpha_optimizer_value": 0.5696900732647995,
+        "beta": 8.833024473561558,
+        "gamma_stay": 0.48166750056696983,
+        "n_decisions": 225,
+        "n_stays": 164,
+        "negative_log_likelihood": 68.67534435281978,
+        "mean_log_loss": 0.305223752679199,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.31365355793285216,
+          5.461679481518059,
+          7.337358319283035
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9333333333333333
+      },
+      "static_fit": {
+        "alpha": 0.5560916178930234,
+        "alpha_optimizer_value": 0.5560916178930234,
+        "beta": 8.721038975057617,
+        "gamma_stay": 0.6604473508452161,
+        "n_decisions": 225,
+        "n_stays": 165,
+        "negative_log_likelihood": 71.10082977345965,
+        "mean_log_loss": 0.3160036878820429,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.32365356410935014,
+          5.729092866603353,
+          7.870512077818896
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9333333333333333
+      },
+      "original_dynamic_alpha": 0.5696900815980321,
+      "comparable_setting": true
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 42,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/GLM-4.7/seed42/glm-4.7/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 224,
+      "n_missing_static": 1,
+      "missing_static": [
+        {
+          "agent": "R125",
+          "scene_id": "8e471ff1b50ff0bf85841f72c3a6625f2536dd712d06c36061bbbf8dfe0be93b"
+        }
+      ],
+      "n_unique_scenes": 167,
+      "paired_fingerprint": "6c243d94dd2d620827b3811a093fd1261dff8a4bc2a6d794c18f5b8f2c15f8a7",
+      "dynamic_fit": {
+        "alpha": 0.159857883754537,
+        "alpha_optimizer_value": 0.159857883754537,
+        "beta": 19.773977092210487,
+        "gamma_stay": 3.7708393449846196,
+        "n_decisions": 224,
+        "n_stays": 164,
+        "negative_log_likelihood": 149.61747283985213,
+        "mean_log_loss": 0.6679351466064827,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15663281887071961,
+          10.500154020897032,
+          21.532786641817847
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8616071428571429
+      },
+      "static_fit": {
+        "alpha": 0.5415615664138104,
+        "alpha_optimizer_value": 0.5415615664138104,
+        "beta": 9.708695398048473,
+        "gamma_stay": 2.764250728778376,
+        "n_decisions": 224,
+        "n_stays": 114,
+        "negative_log_likelihood": 211.88038786326848,
+        "mean_log_loss": 0.9458945886753057,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.9912741604590882,
+          13.860426822243069,
+          33.06037558875619
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7276785714285714
+      },
+      "original_dynamic_alpha": 0.15835675857272233,
+      "comparable_setting": true
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 43,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/GLM-4.7/seed43/glm-4.7/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 223,
+      "n_missing_static": 2,
+      "missing_static": [
+        {
+          "agent": "R139",
+          "scene_id": "098ba84ef7e05f0af15781bba4d0d4e5f00e498ecd0f3e8f6bc1aefc19795eee"
+        },
+        {
+          "agent": "R200",
+          "scene_id": "bc6692dbfdbaf7f0398c3ae80cee9a04479a4b37a94b3c558d19e819e1c4bfdf"
+        }
+      ],
+      "n_unique_scenes": 167,
+      "paired_fingerprint": "a1e27146004b693410310f1954d54e01d96bd53b31a934b878e2207a190938e3",
+      "dynamic_fit": {
+        "alpha": 0.1601770208169925,
+        "alpha_optimizer_value": 0.1601770208169925,
+        "beta": 16.310001100406467,
+        "gamma_stay": 3.5468884493158876,
+        "n_decisions": 223,
+        "n_stays": 160,
+        "negative_log_likelihood": 170.82333192517822,
+        "mean_log_loss": 0.7660239099783777,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.23452296308987206,
+          14.356552423412962,
+          27.997631083945606
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8340807174887892
+      },
+      "static_fit": {
+        "alpha": 0.427486523632528,
+        "alpha_optimizer_value": 0.427486523632528,
+        "beta": 13.236798371955892,
+        "gamma_stay": 2.8289938202165836,
+        "n_decisions": 223,
+        "n_stays": 107,
+        "negative_log_likelihood": 189.6114131600789,
+        "mean_log_loss": 0.8502753953366767,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.4389442984969365,
+          12.729972263769586,
+          33.46648127332136
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7623318385650224
+      },
+      "original_dynamic_alpha": 0.164770840505417,
+      "comparable_setting": true
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 44,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/GLM-4.7/seed44/glm-4.7/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 224,
+      "n_missing_static": 1,
+      "missing_static": [
+        {
+          "agent": "R132",
+          "scene_id": "0e3bf039fdccf8f7c7044d84eacc5ca65e10265c37ae0b46fbf29050e359be77"
+        }
+      ],
+      "n_unique_scenes": 162,
+      "paired_fingerprint": "58ec080b2645a0f7fada212b7c5cd9ca1c5377d17ad4da3996c29d9897143daa",
+      "dynamic_fit": {
+        "alpha": 0.2459687261618955,
+        "alpha_optimizer_value": 0.2459687261618955,
+        "beta": 10.426199789289,
+        "gamma_stay": 3.3067906561375517,
+        "n_decisions": 224,
+        "n_stays": 152,
+        "negative_log_likelihood": 207.38837833481534,
+        "mean_log_loss": 0.9258409747089971,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.6711592166636137,
+          20.065944788132473,
+          43.704883320604324
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7232142857142857
+      },
+      "static_fit": {
+        "alpha": 0.5263190214823928,
+        "alpha_optimizer_value": 0.5263190214823928,
+        "beta": 18.363125481074878,
+        "gamma_stay": 2.640228091301774,
+        "n_decisions": 224,
+        "n_stays": 84,
+        "negative_log_likelihood": 167.28470596557406,
+        "mean_log_loss": 0.7468067230605985,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.16191902301277675,
+          11.935309637586668,
+          38.29738372969154
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7366071428571429
+      },
+      "original_dynamic_alpha": 0.24471528366753473,
+      "comparable_setting": true
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 45,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/GLM-4.7/seed45/glm-4.7/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 154,
+      "paired_fingerprint": "f8b42f706be5a8b2ff6912e923459f6589343be1be4d8bffa31222dc3c74876a",
+      "dynamic_fit": {
+        "alpha": 0.2101209254135867,
+        "alpha_optimizer_value": 0.2101209254135867,
+        "beta": 15.159432681221071,
+        "gamma_stay": 3.500269822853474,
+        "n_decisions": 225,
+        "n_stays": 162,
+        "negative_log_likelihood": 176.60690043305445,
+        "mean_log_loss": 0.784919557480242,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2747639380362449,
+          13.077278182448158,
+          27.190860337126054
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8355555555555556
+      },
+      "static_fit": {
+        "alpha": 0.8042667544815831,
+        "alpha_optimizer_value": 0.8042667544815831,
+        "beta": 6.187780905381271,
+        "gamma_stay": 2.6711552625867117,
+        "n_decisions": 225,
+        "n_stays": 97,
+        "negative_log_likelihood": 263.95970687666386,
+        "mean_log_loss": 1.1731542527851726,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          1.6627494096443158,
+          16.518143722760428,
+          49.34869553047194
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.64
+      },
+      "original_dynamic_alpha": 0.21012092542994384,
+      "comparable_setting": true
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 46,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/GLM-4.7/seed46/glm-4.7/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 145,
+      "paired_fingerprint": "b04821ef0516597e046a01d0f66b03ff2cd852e38abd5db8c9f9515e4e9234a1",
+      "dynamic_fit": {
+        "alpha": 0.18567049975096464,
+        "alpha_optimizer_value": 0.18567049975096464,
+        "beta": 11.064066377450345,
+        "gamma_stay": 3.374884700869249,
+        "n_decisions": 225,
+        "n_stays": 160,
+        "negative_log_likelihood": 197.2649117638352,
+        "mean_log_loss": 0.8767329411726008,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.4829365083656319,
+          16.429219281664672,
+          33.1219367197252
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8222222222222222
+      },
+      "static_fit": {
+        "alpha": 0.6722850746271256,
+        "alpha_optimizer_value": 0.6722850746271256,
+        "beta": 16.13907623586171,
+        "gamma_stay": 3.1158581137929113,
+        "n_decisions": 225,
+        "n_stays": 123,
+        "negative_log_likelihood": 148.35248660565094,
+        "mean_log_loss": 0.6593443849140042,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.138352676729391,
+          10.004044960621744,
+          25.42431407847087
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      },
+      "original_dynamic_alpha": 0.1856704998318772,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 43,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed43/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 82,
+      "paired_fingerprint": "b0a97dea35c40cebf5fa3a584c623bfc8ff8ef2cf62da1c77694d8b856e84e95",
+      "dynamic_fit": {
+        "alpha": 0.8129452068811975,
+        "alpha_optimizer_value": 0.8129452068811975,
+        "beta": 9.259023474488483,
+        "gamma_stay": 2.7526253666350082,
+        "n_decisions": 225,
+        "n_stays": 182,
+        "negative_log_likelihood": 18.084282244254716,
+        "mean_log_loss": 0.08037458775224318,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.10354925430689833,
+          1.1951791092561372,
+          2.97566224052385
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9822222222222222
+      },
+      "static_fit": {
+        "alpha": 0.695820494891598,
+        "alpha_optimizer_value": 0.695820494891598,
+        "beta": 11.630722979167006,
+        "gamma_stay": 3.2275266756250383,
+        "n_decisions": 225,
+        "n_stays": 183,
+        "negative_log_likelihood": 16.868796388661984,
+        "mean_log_loss": 0.07497242839405326,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.06935660103500356,
+          1.1028640901280462,
+          3.1536562362535436
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9822222222222222
+      },
+      "original_dynamic_alpha": 0.8129452077453044,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 44,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed44/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 92,
+      "paired_fingerprint": "c2373cff87de4b8a3dc01300f657264c2667a1b1c32c990cae60f336e595798a",
+      "dynamic_fit": {
+        "alpha": 0.7561006704967005,
+        "alpha_optimizer_value": 0.7561006704967005,
+        "beta": 8.852853770403653,
+        "gamma_stay": 3.6704378139025096,
+        "n_decisions": 225,
+        "n_stays": 182,
+        "negative_log_likelihood": 25.010374165692184,
+        "mean_log_loss": 0.11115721851418749,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1501930142493737,
+          1.2319388848071104,
+          4.936396710486917
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9733333333333334
+      },
+      "static_fit": {
+        "alpha": 0.8459166995517582,
+        "alpha_optimizer_value": 0.8459166995517582,
+        "beta": 7.795849549372381,
+        "gamma_stay": 3.2704057910829647,
+        "n_decisions": 225,
+        "n_stays": 181,
+        "negative_log_likelihood": 24.60685666950177,
+        "mean_log_loss": 0.10936380742000787,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.17619887523119543,
+          1.2455384158532352,
+          3.9760860955189914
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9777777777777777
+      },
+      "original_dynamic_alpha": 0.7561006708606467,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 45,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed45/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 78,
+      "paired_fingerprint": "7d00644ffb4b6a64d0a23f4df249897891cc1dfed11f4420bd1c01bf0838752d",
+      "dynamic_fit": {
+        "alpha": 0.787361168395423,
+        "alpha_optimizer_value": 0.787361168395423,
+        "beta": 8.109651309486999,
+        "gamma_stay": 3.178251039530889,
+        "n_decisions": 225,
+        "n_stays": 184,
+        "negative_log_likelihood": 20.724224279290738,
+        "mean_log_loss": 0.09210766346351439,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.14711538979975897,
+          0.846630321729624,
+          3.052026580212882
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9866666666666667
+      },
+      "static_fit": {
+        "alpha": 0.8030621938344102,
+        "alpha_optimizer_value": 0.8030621938344102,
+        "beta": 9.157716971796113,
+        "gamma_stay": 4.450709582098443,
+        "n_decisions": 225,
+        "n_stays": 185,
+        "negative_log_likelihood": 16.967314920077907,
+        "mean_log_loss": 0.07541028853367959,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.10666943012782272,
+          0.5262745360188945,
+          3.5622579481701684
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9866666666666667
+      },
+      "original_dynamic_alpha": 0.7873611622233911,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 46,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed46/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 65,
+      "paired_fingerprint": "1b484650a1ba748def0882d92746cd0bb866baa6f1b994c9bf6816e4709bbb6e",
+      "dynamic_fit": {
+        "alpha": 0.5728213873311895,
+        "alpha_optimizer_value": 0.5728213873311895,
+        "beta": 16.26997192848887,
+        "gamma_stay": 4.785982419872018,
+        "n_decisions": 225,
+        "n_stays": 186,
+        "negative_log_likelihood": 64.35223868087556,
+        "mean_log_loss": 0.28600994969278026,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1512273300464208,
+          3.4670174781300904,
+          10.275834568916714
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9422222222222222
+      },
+      "static_fit": {
+        "alpha": 0.5600535507598811,
+        "alpha_optimizer_value": 0.5600535507598811,
+        "beta": 14.357434040646911,
+        "gamma_stay": 4.658187873971211,
+        "n_decisions": 225,
+        "n_stays": 186,
+        "negative_log_likelihood": 72.97135405369019,
+        "mean_log_loss": 0.324317129127512,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.20930276479044013,
+          4.001396025727616,
+          11.882181778332583
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9244444444444444
+      },
+      "original_dynamic_alpha": 0.5728213874207997,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 47,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_43_47/seed47/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 85,
+      "paired_fingerprint": "cb2e700ea769b4989e1a9eb98fad6bc7372040461263471788fdf46f7affab87",
+      "dynamic_fit": {
+        "alpha": 1.0,
+        "alpha_optimizer_value": 1.0,
+        "beta": 9.026259247109403,
+        "gamma_stay": 3.1233496336056827,
+        "n_decisions": 225,
+        "n_stays": 183,
+        "negative_log_likelihood": 11.990643303024472,
+        "mean_log_loss": 0.053291748013442095,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [
+          "alpha_boundary"
+        ],
+        "hessian_eigenvalues": [
+          0.07367036621915604,
+          0.6003332981487899,
+          1.3598136398554628
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9911111111111112
+      },
+      "static_fit": {
+        "alpha": 0.853723509814648,
+        "alpha_optimizer_value": 0.853723509814648,
+        "beta": 7.002308623861402,
+        "gamma_stay": 2.6486298301605067,
+        "n_decisions": 225,
+        "n_stays": 184,
+        "negative_log_likelihood": 26.05958989449976,
+        "mean_log_loss": 0.11582039953111004,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.21447442306544212,
+          1.6565062339593373,
+          3.731321604225188
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9777777777777777
+      },
+      "original_dynamic_alpha": 1.0,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 48,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed48/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 89,
+      "paired_fingerprint": "4320c39f66fb5ad28f1aa47da320673c9d18be7591801ccd0621f1294bade81e",
+      "dynamic_fit": {
+        "alpha": 0.6828536182982659,
+        "alpha_optimizer_value": 0.6828536182982659,
+        "beta": 9.53415017538711,
+        "gamma_stay": 2.9579252888134526,
+        "n_decisions": 225,
+        "n_stays": 180,
+        "negative_log_likelihood": 30.06005518644043,
+        "mean_log_loss": 0.13360024527306857,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1606413976252939,
+          1.9750407963505983,
+          5.889331512029122
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.96
+      },
+      "static_fit": {
+        "alpha": 0.6986032015864239,
+        "alpha_optimizer_value": 0.6986032015864239,
+        "beta": 7.753230635188589,
+        "gamma_stay": 2.9559261802769004,
+        "n_decisions": 225,
+        "n_stays": 182,
+        "negative_log_likelihood": 37.98447290725292,
+        "mean_log_loss": 0.16881987958779077,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.258277317805382,
+          2.5147056027846526,
+          7.9035434195196235
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9466666666666667
+      },
+      "original_dynamic_alpha": 0.6828536165710152,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 49,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed49/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 75,
+      "paired_fingerprint": "deb3fe9a1c52cf4a7fe86eaee6efc482f22313c0f42a15f59281540744eceb66",
+      "dynamic_fit": {
+        "alpha": 0.68100146526737,
+        "alpha_optimizer_value": 0.68100146526737,
+        "beta": 15.69344457553066,
+        "gamma_stay": 7.023518119929796,
+        "n_decisions": 225,
+        "n_stays": 186,
+        "negative_log_likelihood": 11.719973070704782,
+        "mean_log_loss": 0.052088769203132365,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.0273941324207225,
+          0.1461802870070276,
+          4.525303262502716
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9733333333333334
+      },
+      "static_fit": {
+        "alpha": 0.6810014652673737,
+        "alpha_optimizer_value": 0.6810014652673737,
+        "beta": 15.693444575531752,
+        "gamma_stay": 7.023518119930406,
+        "n_decisions": 225,
+        "n_stays": 186,
+        "negative_log_likelihood": 11.719973070704182,
+        "mean_log_loss": 0.052088769203129694,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.027394132420725636,
+          0.14618028700702018,
+          4.525303262502611
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9777777777777777
+      },
+      "original_dynamic_alpha": 0.6810014638369216,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 50,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed50/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 85,
+      "paired_fingerprint": "8ec6dc91c5ffba36fb648386b20568c374319afb916d9b960ec0d9144da724ba",
+      "dynamic_fit": {
+        "alpha": 0.709686415947321,
+        "alpha_optimizer_value": 0.709686415947321,
+        "beta": 8.12468332756236,
+        "gamma_stay": 3.734114102786085,
+        "n_decisions": 225,
+        "n_stays": 186,
+        "negative_log_likelihood": 25.327520730918366,
+        "mean_log_loss": 0.11256675880408162,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1517676698400523,
+          1.0140752404145608,
+          7.025176214210184
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9644444444444444
+      },
+      "static_fit": {
+        "alpha": 0.5534181584945383,
+        "alpha_optimizer_value": 0.5534181584945383,
+        "beta": 7.508094394051105,
+        "gamma_stay": 3.1815206865811616,
+        "n_decisions": 225,
+        "n_stays": 189,
+        "negative_log_likelihood": 43.07243844654843,
+        "mean_log_loss": 0.19143305976243746,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.24524159845569654,
+          2.6886588031085776,
+          11.812333440655124
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9333333333333333
+      },
+      "original_dynamic_alpha": 0.709686415854925,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 51,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed51/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 92,
+      "paired_fingerprint": "d671930beb81c9b01508c85cbed3ae1b80e600116ed09238dce42fe9f70045d9",
+      "dynamic_fit": {
+        "alpha": 0.932528917674918,
+        "alpha_optimizer_value": 0.932528917674918,
+        "beta": 6.655419666121726,
+        "gamma_stay": 3.2759929493019815,
+        "n_decisions": 225,
+        "n_stays": 181,
+        "negative_log_likelihood": 29.184273930726388,
+        "mean_log_loss": 0.12970788413656173,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2540492810611141,
+          1.559018203229894,
+          5.601068635398978
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.96
+      },
+      "static_fit": {
+        "alpha": 0.8007933001004738,
+        "alpha_optimizer_value": 0.8007933001004738,
+        "beta": 6.2643637414683635,
+        "gamma_stay": 2.8602069797659295,
+        "n_decisions": 225,
+        "n_stays": 182,
+        "negative_log_likelihood": 40.76164306845754,
+        "mean_log_loss": 0.1811628580820335,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.3535154232559439,
+          2.5014492121134633,
+          7.9545405015294754
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9422222222222222
+      },
+      "original_dynamic_alpha": 0.932528923521933,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 52,
+      "gsd_level": 1,
+      "source": "Data/experiment_data_23/Qwen3-8B_5_seeds_48_52/seed52/qwen3-8b/no_bbs_var0.7",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 109,
+      "paired_fingerprint": "fa03ae98f4f13e283553737b6891804d5621fab55c1371765847f0e82443c8e1",
+      "dynamic_fit": {
+        "alpha": 0.4542511322010679,
+        "alpha_optimizer_value": 0.4542511322010679,
+        "beta": 11.173509898678326,
+        "gamma_stay": 4.121953467345848,
+        "n_decisions": 225,
+        "n_stays": 176,
+        "negative_log_likelihood": 81.22007144745277,
+        "mean_log_loss": 0.3609780953220123,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2807506476222835,
+          4.24444053840279,
+          29.50961741976304
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8977777777777778
+      },
+      "static_fit": {
+        "alpha": 0.3705709645113828,
+        "alpha_optimizer_value": 0.3705709645113828,
+        "beta": 12.70988126801905,
+        "gamma_stay": 3.818010070691049,
+        "n_decisions": 225,
+        "n_stays": 178,
+        "negative_log_likelihood": 86.96126984512529,
+        "mean_log_loss": 0.3864945326450013,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2365524848630171,
+          5.807192214911762,
+          25.19569189185586
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8844444444444445
+      },
+      "original_dynamic_alpha": 0.45425113476952006,
+      "comparable_setting": true
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 42,
+      "gsd_level": 2,
+      "source": "Data/experiment_data_23/claude-opus-4-8_gpt-5-6_gsd/seed42/gpt-5.6-luna/no_bbs_var0.7_gsd2",
+      "n_original": 225,
+      "n_paired": 225,
+      "n_missing_static": 0,
+      "missing_static": [],
+      "n_unique_scenes": 161,
+      "paired_fingerprint": "be469ac1004cddf48870d3b49f1ff91eb7899453788b003a333e9d89c28d66be",
+      "dynamic_fit": {
+        "alpha": 0.2067681209769115,
+        "alpha_optimizer_value": 0.2067681209769115,
+        "beta": 30.155159162402278,
+        "gamma_stay": 4.012447066135326,
+        "n_decisions": 225,
+        "n_stays": 164,
+        "negative_log_likelihood": 121.7304023593185,
+        "mean_log_loss": 0.54102401048586,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.0634235078980184,
+          5.094368007489386,
+          11.708730239894566
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8711111111111111
+      },
+      "static_fit": {
+        "alpha": 0.23826465845581737,
+        "alpha_optimizer_value": 0.23826465845581737,
+        "beta": 18.052803750994553,
+        "gamma_stay": 3.8159047099014463,
+        "n_decisions": 225,
+        "n_stays": 166,
+        "negative_log_likelihood": 149.63891275866956,
+        "mean_log_loss": 0.6650618344829758,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2145008850964222,
+          8.355308040068484,
+          18.608014390608734
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8533333333333334
+      },
+      "original_dynamic_alpha": 0.20676811770474401,
+      "comparable_setting": false
+    }
+  ],
+  "summary": [
+    {
+      "model": "deepseek-reasoner",
+      "seeds": 8,
+      "identified_paired_seeds": 8,
+      "paired_decisions": 1798,
+      "original_decisions": 1800,
+      "missing_static": 2,
+      "static_alpha_mean": 0.3990681344244174,
+      "static_alpha_sd": 0.05625953092219036,
+      "dynamic_alpha_mean": 0.4040031030678226,
+      "dynamic_alpha_sd": 0.06511704322925085,
+      "paired_alpha_difference": 0.004934968643405202,
+      "paired_difference_ci_low": -0.040934919098882444,
+      "paired_difference_ci_high": 0.05117279361779174,
+      "flagged_fits": 0,
+      "comparable_setting": true
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seeds": 8,
+      "identified_paired_seeds": 8,
+      "paired_decisions": 1788,
+      "original_decisions": 1800,
+      "missing_static": 12,
+      "static_alpha_mean": 0.4810935838236001,
+      "static_alpha_sd": 0.0533914432653732,
+      "dynamic_alpha_mean": 0.4280151899808603,
+      "dynamic_alpha_sd": 0.07989938747185482,
+      "paired_alpha_difference": -0.053078393842739845,
+      "paired_difference_ci_low": -0.09078223156419374,
+      "paired_difference_ci_high": -0.01778162925068958,
+      "flagged_fits": 0,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-8b",
+      "seeds": 11,
+      "identified_paired_seeds": 11,
+      "paired_decisions": 2475,
+      "original_decisions": 2475,
+      "missing_static": 0,
+      "static_alpha_mean": 0.6751243923185657,
+      "static_alpha_sd": 0.1508410767617966,
+      "dynamic_alpha_mean": 0.7231521221543822,
+      "dynamic_alpha_sd": 0.16037977757255112,
+      "paired_alpha_difference": 0.04802772983581653,
+      "paired_difference_ci_low": 0.0023143967898324462,
+      "paired_difference_ci_high": 0.09345015414931873,
+      "flagged_fits": 1,
+      "comparable_setting": true
+    },
+    {
+      "model": "qwen3-32b",
+      "seeds": 1,
+      "identified_paired_seeds": 1,
+      "paired_decisions": 225,
+      "original_decisions": 225,
+      "missing_static": 0,
+      "static_alpha_mean": 0.21417502151190487,
+      "static_alpha_sd": null,
+      "dynamic_alpha_mean": 0.22350285987399665,
+      "dynamic_alpha_sd": null,
+      "paired_alpha_difference": 0.009327838362091778,
+      "paired_difference_ci_low": null,
+      "paired_difference_ci_high": null,
+      "flagged_fits": 0,
+      "comparable_setting": true
+    },
+    {
+      "model": "o3-mini",
+      "seeds": 10,
+      "identified_paired_seeds": 10,
+      "paired_decisions": 2249,
+      "original_decisions": 2250,
+      "missing_static": 1,
+      "static_alpha_mean": 0.19432954997849622,
+      "static_alpha_sd": 0.03034575181057565,
+      "dynamic_alpha_mean": 0.23053281429953315,
+      "dynamic_alpha_sd": 0.0263672777936503,
+      "paired_alpha_difference": 0.03620326432103695,
+      "paired_difference_ci_low": 0.02513321595207983,
+      "paired_difference_ci_high": 0.04707304029187389,
+      "flagged_fits": 0,
+      "comparable_setting": true
+    },
+    {
+      "model": "glm-4.7",
+      "seeds": 5,
+      "identified_paired_seeds": 5,
+      "paired_decisions": 1121,
+      "original_decisions": 1125,
+      "missing_static": 4,
+      "static_alpha_mean": 0.594383788127488,
+      "static_alpha_sd": 0.146113967902639,
+      "dynamic_alpha_mean": 0.19235901117959528,
+      "dynamic_alpha_sd": 0.03649050256734137,
+      "paired_alpha_difference": -0.40202477694789274,
+      "paired_difference_ci_low": -0.5091689705045073,
+      "paired_difference_ci_high": -0.2954046557862678,
+      "flagged_fits": 0,
+      "comparable_setting": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seeds": 10,
+      "identified_paired_seeds": 10,
+      "paired_decisions": 2229,
+      "original_decisions": 2250,
+      "missing_static": 21,
+      "static_alpha_mean": 0.22127547869064196,
+      "static_alpha_sd": 0.042196870438418244,
+      "dynamic_alpha_mean": 0.21421959108680316,
+      "dynamic_alpha_sd": 0.03581200016772111,
+      "paired_alpha_difference": -0.0070558876038387865,
+      "paired_difference_ci_low": -0.015195900540804122,
+      "paired_difference_ci_high": 0.001893548193229377,
+      "flagged_fits": 0,
+      "comparable_setting": true
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seeds": 1,
+      "identified_paired_seeds": 1,
+      "paired_decisions": 225,
+      "original_decisions": 225,
+      "missing_static": 0,
+      "static_alpha_mean": 0.23826465845581737,
+      "static_alpha_sd": null,
+      "dynamic_alpha_mean": 0.2067681209769115,
+      "dynamic_alpha_sd": null,
+      "paired_alpha_difference": -0.03149653747890588,
+      "paired_difference_ci_low": null,
+      "paired_difference_ci_high": null,
+      "flagged_fits": 0,
+      "comparable_setting": false
+    }
+  ],
+  "fingerprints": {
+    "Code_modification/social_choice_experiment_complete/outputs/all_scenes.jsonl": "eb3952c959bc154204223f7f55e24131b9105c6f8eb7dfa82e715d440e83d109",
+    "Code_modification/social_choice_experiment_complete/outputs/source_audit.json": "5a6894f058e58ffa9a5506238d72d6a9459f9d9684d468e643eb4139c3aa3744",
+    "Code_modification/social_choice_experiment_complete/outputs/fit_pooled_alpha.py": "f5d24dd7a746498dea5a95db797fa499d80b5501f25b0ce189cd4eb53247ad52"
+  }
+}

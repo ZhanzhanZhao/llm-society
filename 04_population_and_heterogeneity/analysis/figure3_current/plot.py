@@ -41,7 +41,7 @@ def plot(cells, gaps, means, output):
     names, gap, top, bottom = 1.12, 0.14, 0.27, 0.60
     hmap = (n + 0.25) * ch
     W, H = 6.5, top + hmap + bottom
-    fig = plt.figure(figsize=(W, H))
+    fig = plt.figure(figsize=(W, round(H, 2)))
     xA, xB = names, names + nx * cw + gap
     axA, axB = [fig.add_axes([x / W, bottom / H, nx * cw / W, hmap / H]) for x in (xA, xB)]
     for ax in (axA, axB):

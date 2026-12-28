@@ -1,0 +1,606 @@
+{
+  "agent_profile": {
+    "agent_id": "R168",
+    "persona_label": "none",
+    "model": "gemini-2.5-pro",
+    "personality": ""
+  },
+  "migration_history": [
+    {
+      "step": 0,
+      "action_type": "Altruistic Sacrifice",
+      "from_block": "1",
+      "to_block": "4",
+      "attempted_block": "4",
+      "attempted_block_visible": true,
+      "moved_to_unobserved": false,
+      "decision": "move",
+      "thinking": "Staying in my current block provides the highest personal reward, but it is slightly overcrowded and offers no benefit to the system. Moving to Block 4 results in a significant decrease in my personal reward for this round, but it yields the largest possible increase in the collective reward, helping to balance the overall population distribution. I will prioritize the collective good, as this is a more robust long-term strategy in a system with other rational agents.",
+      "post": null,
+      "context": {
+        "visibility": "all",
+        "bbs_prompt_style": null,
+        "visible_blocks": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "options_considered": {
+          "0": {
+            "density": 0.54,
+            "population": 27,
+            "is_full": false,
+            "utility": 0.96
+          },
+          "1": {
+            "density": 0.52,
+            "population": 26,
+            "is_full": false,
+            "utility": 0.98
+          },
+          "2": {
+            "density": 0.56,
+            "population": 28,
+            "is_full": false,
+            "utility": 0.94
+          },
+          "3": {
+            "density": 0.74,
+            "population": 37,
+            "is_full": false,
+            "utility": 0.76
+          },
+          "4": {
+            "density": 0.32,
+            "population": 16,
+            "is_full": false,
+            "utility": 0.64
+          },
+          "5": {
+            "density": 0.28,
+            "population": 14,
+            "is_full": false,
+            "utility": 0.56
+          },
+          "6": {
+            "density": 0.76,
+            "population": 38,
+            "is_full": false,
+            "utility": 0.74
+          },
+          "7": {
+            "density": 0.56,
+            "population": 28,
+            "is_full": false,
+            "utility": 0.94
+          },
+          "8": {
+            "density": 0.22,
+            "population": 11,
+            "is_full": false,
+            "utility": 0.44
+          }
+        },
+        "true_block_state": {
+          "0": {
+            "density": 0.54,
+            "population": 27,
+            "is_full": false,
+            "utility": 0.96
+          },
+          "1": {
+            "density": 0.52,
+            "population": 26,
+            "is_full": false,
+            "utility": 0.98
+          },
+          "2": {
+            "density": 0.56,
+            "population": 28,
+            "is_full": false,
+            "utility": 0.94
+          },
+          "3": {
+            "density": 0.74,
+            "population": 37,
+            "is_full": false,
+            "utility": 0.76
+          },
+          "4": {
+            "density": 0.32,
+            "population": 16,
+            "is_full": false,
+            "utility": 0.64
+          },
+          "5": {
+            "density": 0.28,
+            "population": 14,
+            "is_full": false,
+            "utility": 0.56
+          },
+          "6": {
+            "density": 0.76,
+            "population": 38,
+            "is_full": false,
+            "utility": 0.74
+          },
+          "7": {
+            "density": 0.56,
+            "population": 28,
+            "is_full": false,
+            "utility": 0.94
+          },
+          "8": {
+            "density": 0.22,
+            "population": 11,
+            "is_full": false,
+            "utility": 0.44
+          }
+        },
+        "scenario_analysis": {
+          "stay": {
+            "individual_reward": 0.98,
+            "system_total_reward": 183.2
+          },
+          "move": {
+            "individual_reward": 0.68,
+            "system_total_reward": 184.04000000000002
+          }
+        }
+      }
+    },
+    {
+      "step": 1,
+      "action_type": "Optimal Stay",
+      "from_block": "4",
+      "to_block": "4",
+      "attempted_block": "4",
+      "attempted_block_visible": true,
+      "moved_to_unobserved": false,
+      "decision": "stay",
+      "thinking": "Staying in Block 4 provides the maximum possible personal reward of 1.0, as the density is at the optimal 0.5. Moving to any other block would decrease my personal reward and also significantly lower the collective reward. Therefore, staying is the best choice for both myself and the system.",
+      "post": null,
+      "context": {
+        "visibility": "all",
+        "bbs_prompt_style": null,
+        "visible_blocks": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "options_considered": {
+          "0": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "1": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "2": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "3": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "4": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "5": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "6": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "7": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "8": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          }
+        },
+        "true_block_state": {
+          "0": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "1": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "2": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "3": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "4": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "5": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "6": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "7": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "8": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          }
+        },
+        "scenario_analysis": {
+          "stay": {
+            "individual_reward": 1.0,
+            "system_total_reward": 225.0
+          },
+          "move": {
+            "individual_reward": 1.0,
+            "system_total_reward": 225.0
+          }
+        }
+      }
+    },
+    {
+      "step": 2,
+      "action_type": "Optimal Stay",
+      "from_block": "4",
+      "to_block": "4",
+      "attempted_block": "4",
+      "attempted_block_visible": true,
+      "moved_to_unobserved": false,
+      "decision": "stay",
+      "thinking": "Staying in my current block (Block 4) provides the maximum possible personal reward of 1.0, as the density is at the optimal 0.5. Moving to any other block would decrease my personal reward and also significantly harm the collective reward. Therefore, staying is the best choice for both myself and the system.",
+      "post": null,
+      "context": {
+        "visibility": "all",
+        "bbs_prompt_style": null,
+        "visible_blocks": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "options_considered": {
+          "0": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "1": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "2": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "3": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "4": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "5": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "6": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "7": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "8": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          }
+        },
+        "true_block_state": {
+          "0": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "1": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "2": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "3": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "4": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "5": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "6": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "7": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "8": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          }
+        },
+        "scenario_analysis": {
+          "stay": {
+            "individual_reward": 1.0,
+            "system_total_reward": 225.0
+          },
+          "move": {
+            "individual_reward": 1.0,
+            "system_total_reward": 225.0
+          }
+        }
+      }
+    },
+    {
+      "step": 3,
+      "action_type": "Optimal Stay",
+      "from_block": "4",
+      "to_block": "4",
+      "attempted_block": "4",
+      "attempted_block_visible": true,
+      "moved_to_unobserved": false,
+      "decision": "stay",
+      "thinking": "Staying in Block 4 provides the maximum possible personal reward of 1.0, as the density is at the optimal 0.5. Moving to any other block would decrease my personal reward and also significantly harm the collective reward. Therefore, staying is the best decision for both myself and the system.",
+      "post": null,
+      "context": {
+        "visibility": "all",
+        "bbs_prompt_style": null,
+        "visible_blocks": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "options_considered": {
+          "0": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "1": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "2": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "3": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "4": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "5": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "6": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "7": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "8": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          }
+        },
+        "true_block_state": {
+          "0": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "1": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "2": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "3": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "4": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "5": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "6": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "7": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          },
+          "8": {
+            "density": 0.5,
+            "population": 25,
+            "is_full": false,
+            "utility": 1.0
+          }
+        },
+        "scenario_analysis": {
+          "stay": {
+            "individual_reward": 1.0,
+            "system_total_reward": 225.0
+          },
+          "move": {
+            "individual_reward": 1.0,
+            "system_total_reward": 225.0
+          }
+        }
+      }
+    }
+  ]
+}

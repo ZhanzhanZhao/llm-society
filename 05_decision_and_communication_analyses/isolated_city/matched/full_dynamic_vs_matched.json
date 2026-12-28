@@ -1,0 +1,4308 @@
+{
+  "comparison": [
+    {
+      "model": "deepseek-reasoner",
+      "image_S3_alpha": 0.3898,
+      "recomputed_full_first_round_alpha": 0.3898196531915106,
+      "recomputed_full_first_round_sd": 0.07534148434599455,
+      "matched_dynamic_alpha": 0.39549077393282006,
+      "matched_decisions": 2127,
+      "full_decisions": 2250,
+      "matches_S3_at_4_decimals": true
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "image_S3_alpha": 0.4481,
+      "recomputed_full_first_round_alpha": 0.4481242708396519,
+      "recomputed_full_first_round_sd": 0.08128672537428121,
+      "matched_dynamic_alpha": 0.4018961158780206,
+      "matched_decisions": 2119,
+      "full_decisions": 2250,
+      "matches_S3_at_4_decimals": true
+    },
+    {
+      "model": "qwen3-8b",
+      "image_S3_alpha": 0.75,
+      "recomputed_full_first_round_alpha": 0.7500422234468412,
+      "recomputed_full_first_round_sd": 0.14050631239895325,
+      "matched_dynamic_alpha": 0.7500422232285664,
+      "matched_decisions": 2250,
+      "full_decisions": 2250,
+      "matches_S3_at_4_decimals": true
+    },
+    {
+      "model": "qwen3-32b",
+      "image_S3_alpha": 0.2403,
+      "recomputed_full_first_round_alpha": 0.2402604318314249,
+      "recomputed_full_first_round_sd": 0.04651364148750343,
+      "matched_dynamic_alpha": 0.2590744757598046,
+      "matched_decisions": 861,
+      "full_decisions": 2250,
+      "matches_S3_at_4_decimals": true
+    },
+    {
+      "model": "o3-mini",
+      "image_S3_alpha": 0.2305,
+      "recomputed_full_first_round_alpha": 0.23053283384690976,
+      "recomputed_full_first_round_sd": 0.02636726678444611,
+      "matched_dynamic_alpha": 0.23053281451649332,
+      "matched_decisions": 2249,
+      "full_decisions": 2250,
+      "matches_S3_at_4_decimals": true
+    },
+    {
+      "model": "glm-4.7",
+      "image_S3_alpha": 0.3042,
+      "recomputed_full_first_round_alpha": 0.30418250915575606,
+      "recomputed_full_first_round_sd": 0.1238486960416183,
+      "matched_dynamic_alpha": 0.251275924383561,
+      "matched_decisions": 1952,
+      "full_decisions": 2250,
+      "matches_S3_at_4_decimals": true
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "image_S3_alpha": 0.2159,
+      "recomputed_full_first_round_alpha": 0.21593954960491163,
+      "recomputed_full_first_round_sd": 0.03986994003417531,
+      "matched_dynamic_alpha": 0.21421959085130293,
+      "matched_decisions": 2229,
+      "full_decisions": 2250,
+      "matches_S3_at_4_decimals": true
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "image_S3_alpha": 0.2031,
+      "recomputed_full_first_round_alpha": 0.2030860804933542,
+      "recomputed_full_first_round_sd": 0.041582546680407395,
+      "matched_dynamic_alpha": 0.19268439654635222,
+      "matched_decisions": 1082,
+      "full_decisions": 2250,
+      "matches_S3_at_4_decimals": true
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "image_S3_alpha": 0.2651,
+      "recomputed_full_first_round_alpha": 0.2650802433370493,
+      "recomputed_full_first_round_sd": 0.04798572921369361,
+      "matched_dynamic_alpha": 0.2943975465963193,
+      "matched_decisions": 1517,
+      "full_decisions": 2250,
+      "matches_S3_at_4_decimals": true
+    },
+    {
+      "model": "claude-opus-4-6",
+      "image_S3_alpha": 0.2311,
+      "recomputed_full_first_round_alpha": 0.23110151591363548,
+      "recomputed_full_first_round_sd": 0.03406217154700787,
+      "matched_dynamic_alpha": 0.2222905356354794,
+      "matched_decisions": 738,
+      "full_decisions": 2250,
+      "matches_S3_at_4_decimals": true
+    }
+  ],
+  "full_fit_by_seed": [
+    {
+      "model": "deepseek-reasoner",
+      "seed": 42,
+      "fit": {
+        "alpha": 0.43454989353719575,
+        "alpha_optimizer_value": 0.43454989353719575,
+        "beta": 14.597478532290708,
+        "gamma_stay": 0.5952495521166034,
+        "n_decisions": 225,
+        "n_stays": 173,
+        "negative_log_likelihood": 41.018736187726134,
+        "mean_log_loss": 0.1823054941676717,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.0798689072321014,
+          2.6604457303326066,
+          5.438943814455308
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9511111111111111
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 43,
+      "fit": {
+        "alpha": 0.3448862548870554,
+        "alpha_optimizer_value": 0.3448862548870554,
+        "beta": 20.17191767922036,
+        "gamma_stay": 3.8960429503106506,
+        "n_decisions": 225,
+        "n_stays": 167,
+        "negative_log_likelihood": 120.78019360727073,
+        "mean_log_loss": 0.5368008604767588,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11465715784011798,
+          5.18430826172685,
+          17.361604305013874
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9022222222222223
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 44,
+      "fit": {
+        "alpha": 0.40148342010768645,
+        "alpha_optimizer_value": 0.40148342010768645,
+        "beta": 10.727947618927518,
+        "gamma_stay": 2.6840113638648178,
+        "n_decisions": 225,
+        "n_stays": 149,
+        "negative_log_likelihood": 171.07128977960434,
+        "mean_log_loss": 0.7603168434649081,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.4416533362840758,
+          13.576776867369269,
+          32.45920740605648
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7733333333333333
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 45,
+      "fit": {
+        "alpha": 0.4432566067306695,
+        "alpha_optimizer_value": 0.4432566067306695,
+        "beta": 11.623315817313149,
+        "gamma_stay": 1.3643021456438547,
+        "n_decisions": 225,
+        "n_stays": 177,
+        "negative_log_likelihood": 44.94975201358277,
+        "mean_log_loss": 0.1997766756159234,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15255268733628824,
+          2.988610774053785,
+          7.420395534832807
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9422222222222222
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 46,
+      "fit": {
+        "alpha": 0.5075822795171496,
+        "alpha_optimizer_value": 0.5075822795171496,
+        "beta": 8.39670893001218,
+        "gamma_stay": 2.884623071060676,
+        "n_decisions": 225,
+        "n_stays": 153,
+        "negative_log_likelihood": 166.14623314243934,
+        "mean_log_loss": 0.7384277028552859,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.6200767323423236,
+          12.208909426145437,
+          31.804787762241276
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 47,
+      "fit": {
+        "alpha": 0.2519168431207112,
+        "alpha_optimizer_value": 0.2519168431207112,
+        "beta": 47.77077651645581,
+        "gamma_stay": 3.788637825177344,
+        "n_decisions": 225,
+        "n_stays": 173,
+        "negative_log_likelihood": 90.62507928801055,
+        "mean_log_loss": 0.40277813016893577,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.01149429296822567,
+          2.7499551767046664,
+          10.601095137791434
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.92
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 48,
+      "fit": {
+        "alpha": 0.4161277085944679,
+        "alpha_optimizer_value": 0.4161277085944679,
+        "beta": 11.450426399130668,
+        "gamma_stay": 3.3278015922945126,
+        "n_decisions": 225,
+        "n_stays": 158,
+        "negative_log_likelihood": 176.9053841529011,
+        "mean_log_loss": 0.7862461517906715,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.49556666552733925,
+          8.30205098531324,
+          28.470277282812976
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8266666666666667
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 49,
+      "fit": {
+        "alpha": 0.3043260967477053,
+        "alpha_optimizer_value": 0.3043260967477053,
+        "beta": 22.532531402109594,
+        "gamma_stay": 3.7682664079829524,
+        "n_decisions": 225,
+        "n_stays": 165,
+        "negative_log_likelihood": 128.7763505434928,
+        "mean_log_loss": 0.572339335748857,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.08382678893452364,
+          5.570486909296948,
+          17.974113276314462
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8666666666666667
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 50,
+      "fit": {
+        "alpha": 0.3577582212718596,
+        "alpha_optimizer_value": 0.3577582212718596,
+        "beta": 16.290337936774492,
+        "gamma_stay": 3.509619867026264,
+        "n_decisions": 225,
+        "n_stays": 164,
+        "negative_log_likelihood": 153.79881847429309,
+        "mean_log_loss": 0.6835503043301915,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2046358013116582,
+          7.401326230164018,
+          24.013004695029622
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "seed": 51,
+      "fit": {
+        "alpha": 0.43630920740060497,
+        "alpha_optimizer_value": 0.43630920740060497,
+        "beta": 8.894877811945335,
+        "gamma_stay": 2.0118607825268695,
+        "n_decisions": 225,
+        "n_stays": 153,
+        "negative_log_likelihood": 142.4314217133976,
+        "mean_log_loss": 0.6330285409484339,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.44595971147678026,
+          12.037030002889127,
+          24.55970236741098
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8133333333333334
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 42,
+      "fit": {
+        "alpha": 0.3766426577711542,
+        "alpha_optimizer_value": 0.3766426577711542,
+        "beta": 17.0475622615724,
+        "gamma_stay": 0.32017834455749733,
+        "n_decisions": 225,
+        "n_stays": 170,
+        "negative_log_likelihood": 49.974276870564054,
+        "mean_log_loss": 0.2221078972025069,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.06564459148616925,
+          3.42368525915662,
+          6.295478112868464
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9422222222222222
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 43,
+      "fit": {
+        "alpha": 0.48665071168776336,
+        "alpha_optimizer_value": 0.48665071168776336,
+        "beta": 8.78144182025617,
+        "gamma_stay": 0.8670469539662655,
+        "n_decisions": 225,
+        "n_stays": 150,
+        "negative_log_likelihood": 113.22445002237174,
+        "mean_log_loss": 0.5032197778772077,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.491869474030905,
+          10.928742306934712,
+          14.684609080934768
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 44,
+      "fit": {
+        "alpha": 0.4659519629266368,
+        "alpha_optimizer_value": 0.4659519629266368,
+        "beta": 11.156264334817958,
+        "gamma_stay": 1.0117090834282174,
+        "n_decisions": 225,
+        "n_stays": 160,
+        "negative_log_likelihood": 84.37204210150684,
+        "mean_log_loss": 0.3749868537844748,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2501938022079002,
+          7.55419563228944,
+          10.7460082744583
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8844444444444445
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 45,
+      "fit": {
+        "alpha": 0.3499588750928445,
+        "alpha_optimizer_value": 0.3499588750928445,
+        "beta": 18.407825652883027,
+        "gamma_stay": 0.25632531657745405,
+        "n_decisions": 225,
+        "n_stays": 169,
+        "negative_log_likelihood": 55.21109288260814,
+        "mean_log_loss": 0.24538263503381397,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.06449610800755685,
+          2.921956192929953,
+          7.812466902342351
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9377777777777778
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 46,
+      "fit": {
+        "alpha": 0.47127357788419516,
+        "alpha_optimizer_value": 0.47127357788419516,
+        "beta": 10.23212644507366,
+        "gamma_stay": 0.8086548436422586,
+        "n_decisions": 225,
+        "n_stays": 160,
+        "negative_log_likelihood": 83.5151082617442,
+        "mean_log_loss": 0.37117825894108536,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.29409729179349753,
+          5.962747941791112,
+          10.438644112511138
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8844444444444445
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 47,
+      "fit": {
+        "alpha": 0.5493483188081799,
+        "alpha_optimizer_value": 0.5493483188081799,
+        "beta": 9.226138445749891,
+        "gamma_stay": 0.8189428587909805,
+        "n_decisions": 225,
+        "n_stays": 163,
+        "negative_log_likelihood": 76.48611658080824,
+        "mean_log_loss": 0.3399382959147033,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.29678283191488175,
+          5.834204857559913,
+          7.40516272482243
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9244444444444444
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 48,
+      "fit": {
+        "alpha": 0.4911462561798711,
+        "alpha_optimizer_value": 0.4911462561798711,
+        "beta": 12.026979792538,
+        "gamma_stay": 0.012621026565740224,
+        "n_decisions": 225,
+        "n_stays": 160,
+        "negative_log_likelihood": 69.80048096704611,
+        "mean_log_loss": 0.3102243598535383,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1828163418702012,
+          4.582193065218718,
+          8.053429147704858
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9155555555555556
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 49,
+      "fit": {
+        "alpha": 0.3540210674071198,
+        "alpha_optimizer_value": 0.3540210674071198,
+        "beta": 18.810002701734494,
+        "gamma_stay": 0.6208967068176084,
+        "n_decisions": 225,
+        "n_stays": 151,
+        "negative_log_likelihood": 99.9329668619417,
+        "mean_log_loss": 0.44414651938640753,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.09117561447874678,
+          7.787546090091325,
+          11.586935606089837
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.88
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 50,
+      "fit": {
+        "alpha": 0.3665592073739496,
+        "alpha_optimizer_value": 0.3665592073739496,
+        "beta": 12.473343999219667,
+        "gamma_stay": 0.5211908317379975,
+        "n_decisions": 225,
+        "n_stays": 166,
+        "negative_log_likelihood": 75.84059226903459,
+        "mean_log_loss": 0.33706929897348703,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1992229861020521,
+          5.661104140628778,
+          11.248081170634485
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9022222222222223
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "seed": 51,
+      "fit": {
+        "alpha": 0.5696900732648044,
+        "alpha_optimizer_value": 0.5696900732648044,
+        "beta": 8.833024473561567,
+        "gamma_stay": 0.48166750056694635,
+        "n_decisions": 225,
+        "n_stays": 164,
+        "negative_log_likelihood": 68.67534435281937,
+        "mean_log_loss": 0.30522375267919716,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.3136535579331703,
+          5.4616794815180425,
+          7.337358319287377
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9333333333333333
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 42,
+      "fit": {
+        "alpha": 0.5651233657720368,
+        "alpha_optimizer_value": 0.5651233657720368,
+        "beta": 11.123269095178143,
+        "gamma_stay": 3.5498945327180147,
+        "n_decisions": 225,
+        "n_stays": 182,
+        "negative_log_likelihood": 29.225091968728915,
+        "mean_log_loss": 0.12988929763879517,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11267331360694408,
+          1.4643459506668675,
+          7.856093052370902
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9422222222222222
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 43,
+      "fit": {
+        "alpha": 0.8129452072656824,
+        "alpha_optimizer_value": 0.8129452072656824,
+        "beta": 9.259023470059136,
+        "gamma_stay": 2.7526253654229467,
+        "n_decisions": 225,
+        "n_stays": 182,
+        "negative_log_likelihood": 18.084282244255057,
+        "mean_log_loss": 0.0803745877522447,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.10354925436267531,
+          1.195179109139924,
+          2.9756622389119785
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9822222222222222
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 44,
+      "fit": {
+        "alpha": 0.756100680346677,
+        "alpha_optimizer_value": 0.756100680346677,
+        "beta": 8.85285364758502,
+        "gamma_stay": 3.6704378303621756,
+        "n_decisions": 225,
+        "n_stays": 182,
+        "negative_log_likelihood": 25.010374165692348,
+        "mean_log_loss": 0.11115721851418821,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15019301664626558,
+          1.2319388744235122,
+          4.936396726407025
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9733333333333334
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 45,
+      "fit": {
+        "alpha": 0.787361168395421,
+        "alpha_optimizer_value": 0.787361168395421,
+        "beta": 8.109651309487043,
+        "gamma_stay": 3.178251039530879,
+        "n_decisions": 225,
+        "n_stays": 184,
+        "negative_log_likelihood": 20.724224279290684,
+        "mean_log_loss": 0.09210766346351415,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.14711538979977687,
+          0.8466303217295681,
+          3.0520265802127513
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9866666666666667
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 46,
+      "fit": {
+        "alpha": 0.5728213873311899,
+        "alpha_optimizer_value": 0.5728213873311899,
+        "beta": 16.269971928488815,
+        "gamma_stay": 4.78598241987203,
+        "n_decisions": 225,
+        "n_stays": 186,
+        "negative_log_likelihood": 64.35223868087562,
+        "mean_log_loss": 0.2860099496927805,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15122733004681696,
+          3.467017478131576,
+          10.275834568917064
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9422222222222222
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 47,
+      "fit": {
+        "alpha": 1.0,
+        "alpha_optimizer_value": 1.0,
+        "beta": 9.026259247109204,
+        "gamma_stay": 3.1233496336055007,
+        "n_decisions": 225,
+        "n_stays": 183,
+        "negative_log_likelihood": 11.990643303024795,
+        "mean_log_loss": 0.05329174801344353,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [
+          "alpha_boundary"
+        ],
+        "hessian_eigenvalues": [
+          0.07367036621963453,
+          0.6003332981497524,
+          1.3598136398562093
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9911111111111112
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 48,
+      "fit": {
+        "alpha": 0.6828536182982745,
+        "alpha_optimizer_value": 0.6828536182982745,
+        "beta": 9.534150175387197,
+        "gamma_stay": 2.9579252888135112,
+        "n_decisions": 225,
+        "n_stays": 180,
+        "negative_log_likelihood": 30.060055186439772,
+        "mean_log_loss": 0.13360024527306566,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.16064139762451066,
+          1.9750407963477647,
+          5.889331512026193
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.96
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 49,
+      "fit": {
+        "alpha": 0.6810014652673778,
+        "alpha_optimizer_value": 0.6810014652673778,
+        "beta": 15.693444575531574,
+        "gamma_stay": 7.023518119930348,
+        "n_decisions": 225,
+        "n_stays": 186,
+        "negative_log_likelihood": 11.719973070704555,
+        "mean_log_loss": 0.05208876920313135,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.02739413242226041,
+          0.14618028700883592,
+          4.525303262506618
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9733333333333334
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 50,
+      "fit": {
+        "alpha": 0.7096864180770756,
+        "alpha_optimizer_value": 0.7096864180770756,
+        "beta": 8.124683314706468,
+        "gamma_stay": 3.7341141037967724,
+        "n_decisions": 225,
+        "n_stays": 186,
+        "negative_log_likelihood": 25.327520730917772,
+        "mean_log_loss": 0.11256675880407899,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15176766979348258,
+          1.0140752345910238,
+          7.0251761874436
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9644444444444444
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "seed": 51,
+      "fit": {
+        "alpha": 0.9325289237146772,
+        "alpha_optimizer_value": 0.9325289237146772,
+        "beta": 6.655419615352404,
+        "gamma_stay": 3.275992932959063,
+        "n_decisions": 225,
+        "n_stays": 181,
+        "negative_log_likelihood": 29.184273930726782,
+        "mean_log_loss": 0.12970788413656348,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2540492834530968,
+          1.55901820660606,
+          5.601068604106638
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.96
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 42,
+      "fit": {
+        "alpha": 0.22350286011215745,
+        "alpha_optimizer_value": 0.22350286011215745,
+        "beta": 16.51649573627994,
+        "gamma_stay": 4.3827198222399195,
+        "n_decisions": 225,
+        "n_stays": 171,
+        "negative_log_likelihood": 132.987017186404,
+        "mean_log_loss": 0.5910534097173511,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2798058448765561,
+          12.656083527183176,
+          36.11862138385896
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8355555555555556
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 43,
+      "fit": {
+        "alpha": 0.24610718101821735,
+        "alpha_optimizer_value": 0.24610718101821735,
+        "beta": 15.310281846718159,
+        "gamma_stay": 3.985965893182058,
+        "n_decisions": 225,
+        "n_stays": 175,
+        "negative_log_likelihood": 139.6929874224091,
+        "mean_log_loss": 0.6208577218773738,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.30027483140425565,
+          14.759124161832075,
+          24.767540798162266
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 44,
+      "fit": {
+        "alpha": 0.23931806344629744,
+        "alpha_optimizer_value": 0.23931806344629744,
+        "beta": 13.304671422354412,
+        "gamma_stay": 3.318300623455644,
+        "n_decisions": 225,
+        "n_stays": 153,
+        "negative_log_likelihood": 198.96263494351123,
+        "mean_log_loss": 0.8842783775267166,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.33755368203378266,
+          16.193801514423722,
+          40.77829333900409
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7866666666666666
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 45,
+      "fit": {
+        "alpha": 0.22643549813957167,
+        "alpha_optimizer_value": 0.22643549813957167,
+        "beta": 15.521528818972202,
+        "gamma_stay": 2.9969983064112813,
+        "n_decisions": 225,
+        "n_stays": 144,
+        "negative_log_likelihood": 219.0710990539594,
+        "mean_log_loss": 0.9736493291287084,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2967746839135305,
+          18.017454375297103,
+          36.83492013713094
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7333333333333333
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 46,
+      "fit": {
+        "alpha": 0.30847925526042186,
+        "alpha_optimizer_value": 0.30847925526042186,
+        "beta": 13.962851585523268,
+        "gamma_stay": 4.297278193931561,
+        "n_decisions": 225,
+        "n_stays": 179,
+        "negative_log_likelihood": 122.22187824060423,
+        "mean_log_loss": 0.5432083477360188,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.40366713806846705,
+          11.748178811924417,
+          18.10268364972122
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8666666666666667
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 47,
+      "fit": {
+        "alpha": 0.21490724588347604,
+        "alpha_optimizer_value": 0.21490724588347604,
+        "beta": 13.324058534346536,
+        "gamma_stay": 3.6966097135606053,
+        "n_decisions": 225,
+        "n_stays": 166,
+        "negative_log_likelihood": 169.92377572234255,
+        "mean_log_loss": 0.7552167809881891,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.3970759639046551,
+          13.762686444511884,
+          27.274945318383196
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8088888888888889
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 48,
+      "fit": {
+        "alpha": 0.3182185293287934,
+        "alpha_optimizer_value": 0.3182185293287934,
+        "beta": 17.413702366970877,
+        "gamma_stay": 3.41437609770189,
+        "n_decisions": 225,
+        "n_stays": 155,
+        "negative_log_likelihood": 166.6114610123407,
+        "mean_log_loss": 0.7404953822770698,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.20815346747783775,
+          10.730212415035837,
+          26.112297958679207
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8044444444444444
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 49,
+      "fit": {
+        "alpha": 0.25389347337319385,
+        "alpha_optimizer_value": 0.25389347337319385,
+        "beta": 15.638706549610472,
+        "gamma_stay": 3.316864565356109,
+        "n_decisions": 225,
+        "n_stays": 152,
+        "negative_log_likelihood": 189.2507550141066,
+        "mean_log_loss": 0.8411144667293626,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.27444006887574535,
+          13.148000775670345,
+          30.79994504290027
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7866666666666666
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 50,
+      "fit": {
+        "alpha": 0.21315056530545773,
+        "alpha_optimizer_value": 0.21315056530545773,
+        "beta": 18.35000095696128,
+        "gamma_stay": 4.0135796011366685,
+        "n_decisions": 225,
+        "n_stays": 167,
+        "negative_log_likelihood": 143.68287174499625,
+        "mean_log_loss": 0.6385905410888723,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2160817121972688,
+          12.544463112260432,
+          31.816418014281627
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8533333333333334
+      }
+    },
+    {
+      "model": "qwen3-32b",
+      "seed": 51,
+      "fit": {
+        "alpha": 0.15859164644666227,
+        "alpha_optimizer_value": 0.15859164644666227,
+        "beta": 17.26188898760666,
+        "gamma_stay": 4.141014768696821,
+        "n_decisions": 225,
+        "n_stays": 169,
+        "negative_log_likelihood": 150.85346837530528,
+        "mean_log_loss": 0.6704598594458012,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.22179884523163196,
+          12.412020050941562,
+          48.462217534138205
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8266666666666667
+      }
+    },
+    {
+      "model": "o3-mini",
+      "seed": 42,
+      "fit": {
+        "alpha": 0.21716110528050037,
+        "alpha_optimizer_value": 0.21716110528050037,
+        "beta": 22.664717012003223,
+        "gamma_stay": 3.6460699342958383,
+        "n_decisions": 225,
+        "n_stays": 160,
+        "negative_log_likelihood": 153.93111684440413,
+        "mean_log_loss": 0.6841382970862406,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1366232116054361,
+          8.852774203516,
+          18.436361414839986
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8622222222222222
+      }
+    },
+    {
+      "model": "o3-mini",
+      "seed": 43,
+      "fit": {
+        "alpha": 0.20465027946830802,
+        "alpha_optimizer_value": 0.20465027946830802,
+        "beta": 25.064495792331204,
+        "gamma_stay": 3.2283680230022487,
+        "n_decisions": 225,
+        "n_stays": 156,
+        "negative_log_likelihood": 168.2872870123481,
+        "mean_log_loss": 0.7479434978326581,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.06523147177157454,
+          12.538420938284865,
+          28.551992836223775
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8222222222222222
+      }
+    },
+    {
+      "model": "o3-mini",
+      "seed": 44,
+      "fit": {
+        "alpha": 0.29308168759944,
+        "alpha_optimizer_value": 0.29308168759944,
+        "beta": 23.74749826177253,
+        "gamma_stay": 3.975847438036102,
+        "n_decisions": 225,
+        "n_stays": 168,
+        "negative_log_likelihood": 124.17714420968261,
+        "mean_log_loss": 0.5518984187097005,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.09018236647613999,
+          3.389543557372461,
+          12.979231491678407
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8977777777777778
+      }
+    },
+    {
+      "model": "o3-mini",
+      "seed": 45,
+      "fit": {
+        "alpha": 0.23182602313098793,
+        "alpha_optimizer_value": 0.23182602313098793,
+        "beta": 18.978775654849752,
+        "gamma_stay": 2.9638153962191653,
+        "n_decisions": 225,
+        "n_stays": 146,
+        "negative_log_likelihood": 202.47695251076104,
+        "mean_log_loss": 0.8998975667144935,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15411119105909069,
+          12.646973045105252,
+          32.04816185743222
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.7688888888888888
+      }
+    },
+    {
+      "model": "o3-mini",
+      "seed": 46,
+      "fit": {
+        "alpha": 0.2211671845568229,
+        "alpha_optimizer_value": 0.2211671845568229,
+        "beta": 26.63814124891653,
+        "gamma_stay": 3.3512851938676973,
+        "n_decisions": 225,
+        "n_stays": 159,
+        "negative_log_likelihood": 151.48867367351818,
+        "mean_log_loss": 0.6732829941045252,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.05581350922567138,
+          6.902454719986487,
+          22.982981677956698
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "o3-mini",
+      "seed": 47,
+      "fit": {
+        "alpha": 0.21243817213840904,
+        "alpha_optimizer_value": 0.21243817213840904,
+        "beta": 33.984877983600484,
+        "gamma_stay": 3.724738781137496,
+        "n_decisions": 225,
+        "n_stays": 165,
+        "negative_log_likelihood": 120.06590209952431,
+        "mean_log_loss": 0.5336262315534414,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.05428076776571182,
+          10.070353460101243,
+          16.57888303021308
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8488888888888889
+      }
+    },
+    {
+      "model": "o3-mini",
+      "seed": 48,
+      "fit": {
+        "alpha": 0.25163237152774837,
+        "alpha_optimizer_value": 0.25163237152774837,
+        "beta": 21.52440048462897,
+        "gamma_stay": 3.7634775167395667,
+        "n_decisions": 225,
+        "n_stays": 164,
+        "negative_log_likelihood": 138.22703004658555,
+        "mean_log_loss": 0.6143423557626024,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.13445016834502233,
+          4.72163439558699,
+          15.541318367594796
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.88
+      }
+    },
+    {
+      "model": "o3-mini",
+      "seed": 49,
+      "fit": {
+        "alpha": 0.2413046384136307,
+        "alpha_optimizer_value": 0.2413046384136307,
+        "beta": 27.37885784481698,
+        "gamma_stay": 3.561919645089974,
+        "n_decisions": 225,
+        "n_stays": 159,
+        "negative_log_likelihood": 141.05636448466507,
+        "mean_log_loss": 0.6269171754874003,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.0653043372803512,
+          5.531709058992579,
+          19.08796787612958
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8755555555555555
+      }
+    },
+    {
+      "model": "o3-mini",
+      "seed": 50,
+      "fit": {
+        "alpha": 0.20905009204819788,
+        "alpha_optimizer_value": 0.20905009204819788,
+        "beta": 22.619997819202645,
+        "gamma_stay": 3.5980995049688786,
+        "n_decisions": 225,
+        "n_stays": 161,
+        "negative_log_likelihood": 153.72311615642283,
+        "mean_log_loss": 0.6832138495841015,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11531582102034263,
+          6.987435113019742,
+          18.622974752639582
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8666666666666667
+      }
+    },
+    {
+      "model": "o3-mini",
+      "seed": 51,
+      "fit": {
+        "alpha": 0.2230167843050523,
+        "alpha_optimizer_value": 0.2230167843050523,
+        "beta": 35.39466850314123,
+        "gamma_stay": 4.023486867099847,
+        "n_decisions": 225,
+        "n_stays": 170,
+        "negative_log_likelihood": 100.32376305327128,
+        "mean_log_loss": 0.44588339134787236,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.03474832791760921,
+          4.617250715520454,
+          11.653804706504795
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9022222222222223
+      }
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 42,
+      "fit": {
+        "alpha": 0.15835675835524335,
+        "alpha_optimizer_value": 0.15835675835524335,
+        "beta": 20.168123109422144,
+        "gamma_stay": 3.756244309368079,
+        "n_decisions": 225,
+        "n_stays": 164,
+        "negative_log_likelihood": 151.4273402964704,
+        "mean_log_loss": 0.6730104013176462,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15179464268196355,
+          10.448150599313227,
+          21.72308333077898
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8755555555555555
+      }
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 43,
+      "fit": {
+        "alpha": 0.16477084157796484,
+        "alpha_optimizer_value": 0.16477084157796484,
+        "beta": 15.825166968082744,
+        "gamma_stay": 3.530883196024127,
+        "n_decisions": 225,
+        "n_stays": 161,
+        "negative_log_likelihood": 174.80583161729953,
+        "mean_log_loss": 0.7769148071879979,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.261254335368021,
+          15.105947981884128,
+          28.732057670891983
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 44,
+      "fit": {
+        "alpha": 0.24471528428597775,
+        "alpha_optimizer_value": 0.24471528428597775,
+        "beta": 10.460767441528178,
+        "gamma_stay": 3.284379350513235,
+        "n_decisions": 225,
+        "n_stays": 152,
+        "negative_log_likelihood": 210.20832795865684,
+        "mean_log_loss": 0.9342592353718082,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.6686140811852029,
+          20.26122905657481,
+          43.94825861180392
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.72
+      }
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 45,
+      "fit": {
+        "alpha": 0.21012092541358784,
+        "alpha_optimizer_value": 0.21012092541358784,
+        "beta": 15.15943268122119,
+        "gamma_stay": 3.5002698228534563,
+        "n_decisions": 225,
+        "n_stays": 162,
+        "negative_log_likelihood": 176.6069004330534,
+        "mean_log_loss": 0.7849195574802373,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2747639380361788,
+          13.077278182447866,
+          27.190860337125912
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 46,
+      "fit": {
+        "alpha": 0.18567049979655653,
+        "alpha_optimizer_value": 0.18567049979655653,
+        "beta": 11.064066376897198,
+        "gamma_stay": 3.374884701476691,
+        "n_decisions": 225,
+        "n_stays": 160,
+        "negative_log_likelihood": 197.26491176383493,
+        "mean_log_loss": 0.8767329411725997,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.4829365085131854,
+          16.42921927871164,
+          33.12193671552457
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8355555555555556
+      }
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 47,
+      "fit": {
+        "alpha": 0.46717358487672367,
+        "alpha_optimizer_value": 0.46717358487672367,
+        "beta": 9.901945390930802,
+        "gamma_stay": 1.8097397460917082,
+        "n_decisions": 225,
+        "n_stays": 157,
+        "negative_log_likelihood": 115.77321347455492,
+        "mean_log_loss": 0.5145476154424663,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.3207751625399963,
+          8.935338579587759,
+          16.61898553771689
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8666666666666667
+      }
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 48,
+      "fit": {
+        "alpha": 0.3790656573927786,
+        "alpha_optimizer_value": 0.3790656573927786,
+        "beta": 22.317787679759043,
+        "gamma_stay": 3.7642166628100857,
+        "n_decisions": 225,
+        "n_stays": 165,
+        "negative_log_likelihood": 121.48678360149363,
+        "mean_log_loss": 0.5399412604510828,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.08263184415554699,
+          3.177340057448794,
+          16.746767059896264
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8844444444444445
+      }
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 49,
+      "fit": {
+        "alpha": 0.40072190740254615,
+        "alpha_optimizer_value": 0.40072190740254615,
+        "beta": 14.837711753874819,
+        "gamma_stay": 0.805916118930493,
+        "n_decisions": 225,
+        "n_stays": 168,
+        "negative_log_likelihood": 60.36015842131701,
+        "mean_log_loss": 0.26826737076140894,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.09229349258881561,
+          5.9590434214899854,
+          7.689981071219082
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9333333333333333
+      }
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 50,
+      "fit": {
+        "alpha": 0.4635155157429795,
+        "alpha_optimizer_value": 0.4635155157429795,
+        "beta": 10.995617615877999,
+        "gamma_stay": 1.42740910577669,
+        "n_decisions": 225,
+        "n_stays": 178,
+        "negative_log_likelihood": 44.4863062967212,
+        "mean_log_loss": 0.19771691687431645,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15855125487244173,
+          3.9209648464203046,
+          6.4221178805849695
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9511111111111111
+      }
+    },
+    {
+      "model": "glm-4.7",
+      "seed": 51,
+      "fit": {
+        "alpha": 0.36771411671320214,
+        "alpha_optimizer_value": 0.36771411671320214,
+        "beta": 17.49973772620392,
+        "gamma_stay": 3.7729002492529995,
+        "n_decisions": 225,
+        "n_stays": 168,
+        "negative_log_likelihood": 126.46917345129265,
+        "mean_log_loss": 0.5620852153390784,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.13391040239846452,
+          4.729264423163295,
+          18.805583860061333
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8711111111111111
+      }
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 42,
+      "fit": {
+        "alpha": 0.18910818660060855,
+        "alpha_optimizer_value": 0.18910818660060855,
+        "beta": 21.587882839667305,
+        "gamma_stay": 4.427703109321936,
+        "n_decisions": 225,
+        "n_stays": 171,
+        "negative_log_likelihood": 123.55301023314985,
+        "mean_log_loss": 0.5491244899251104,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15065964407065818,
+          10.677122508646503,
+          32.29035810637169
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8488888888888889
+      }
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 43,
+      "fit": {
+        "alpha": 0.18307238332709141,
+        "alpha_optimizer_value": 0.18307238332709141,
+        "beta": 22.17712542239889,
+        "gamma_stay": 4.02423948344572,
+        "n_decisions": 225,
+        "n_stays": 167,
+        "negative_log_likelihood": 136.8390472672281,
+        "mean_log_loss": 0.6081735434099027,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1328661694657951,
+          12.075025650695192,
+          31.309693770096253
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8577777777777778
+      }
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 44,
+      "fit": {
+        "alpha": 0.3169926248789528,
+        "alpha_optimizer_value": 0.3169926248789528,
+        "beta": 17.342625682269592,
+        "gamma_stay": 4.062132537110906,
+        "n_decisions": 225,
+        "n_stays": 175,
+        "negative_log_likelihood": 126.85075904041614,
+        "mean_log_loss": 0.5637811512907384,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.23037769651566767,
+          8.661517949453506,
+          17.7270873109683
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8311111111111111
+      }
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 45,
+      "fit": {
+        "alpha": 0.21338279084639164,
+        "alpha_optimizer_value": 0.21338279084639164,
+        "beta": 17.69845178395665,
+        "gamma_stay": 3.9924941929952484,
+        "n_decisions": 225,
+        "n_stays": 166,
+        "negative_log_likelihood": 146.28090564182645,
+        "mean_log_loss": 0.6501373584081176,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2439528987963306,
+          12.966401254988815,
+          33.835571731762265
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8266666666666667
+      }
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 46,
+      "fit": {
+        "alpha": 0.21462107135585073,
+        "alpha_optimizer_value": 0.21462107135585073,
+        "beta": 18.853795164235514,
+        "gamma_stay": 4.427074250131024,
+        "n_decisions": 225,
+        "n_stays": 172,
+        "negative_log_likelihood": 119.46637262106867,
+        "mean_log_loss": 0.5309616560936385,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.21209031754009194,
+          10.986052156924789,
+          27.407771064759576
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8666666666666667
+      }
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 47,
+      "fit": {
+        "alpha": 0.24213397562092673,
+        "alpha_optimizer_value": 0.24213397562092673,
+        "beta": 21.346533928083602,
+        "gamma_stay": 4.3532150017295175,
+        "n_decisions": 225,
+        "n_stays": 178,
+        "negative_log_likelihood": 109.5230146062825,
+        "mean_log_loss": 0.4867689538057,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.14548684357980476,
+          11.016557192030136,
+          15.258135227770026
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.88
+      }
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 48,
+      "fit": {
+        "alpha": 0.20267718591503753,
+        "alpha_optimizer_value": 0.20267718591503753,
+        "beta": 16.560267680709487,
+        "gamma_stay": 4.396434551568756,
+        "n_decisions": 225,
+        "n_stays": 176,
+        "negative_log_likelihood": 130.20814904844414,
+        "mean_log_loss": 0.5787028846597517,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.26316424520253906,
+          11.629068563959278,
+          35.06196201068693
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 49,
+      "fit": {
+        "alpha": 0.2144765198036047,
+        "alpha_optimizer_value": 0.2144765198036047,
+        "beta": 17.782830278962905,
+        "gamma_stay": 4.034886452789554,
+        "n_decisions": 225,
+        "n_stays": 168,
+        "negative_log_likelihood": 138.75084127775762,
+        "mean_log_loss": 0.6166704056789227,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.23105202642166828,
+          12.123869390103135,
+          29.688362149113093
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 50,
+      "fit": {
+        "alpha": 0.2020528292793199,
+        "alpha_optimizer_value": 0.2020528292793199,
+        "beta": 17.86213677964284,
+        "gamma_stay": 4.156766388765142,
+        "n_decisions": 225,
+        "n_stays": 171,
+        "negative_log_likelihood": 130.8481458673632,
+        "mean_log_loss": 0.5815473149660587,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.2308187401906308,
+          11.101914456702291,
+          28.54585265972863
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8533333333333334
+      }
+    },
+    {
+      "model": "claude-sonnet-4-6",
+      "seed": 51,
+      "fit": {
+        "alpha": 0.18087792842133243,
+        "alpha_optimizer_value": 0.18087792842133243,
+        "beta": 23.926503349187797,
+        "gamma_stay": 4.112471603717113,
+        "n_decisions": 225,
+        "n_stays": 171,
+        "negative_log_likelihood": 118.39071738330081,
+        "mean_log_loss": 0.5261809661480036,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.12063505361982658,
+          10.698451885129778,
+          23.080933335313993
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8622222222222222
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 42,
+      "fit": {
+        "alpha": 0.2260789276332487,
+        "alpha_optimizer_value": 0.2260789276332487,
+        "beta": 23.577641819874067,
+        "gamma_stay": 3.931555055554718,
+        "n_decisions": 225,
+        "n_stays": 165,
+        "negative_log_likelihood": 132.49894767752875,
+        "mean_log_loss": 0.5888842119001277,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11433931020199652,
+          5.545967102293046,
+          14.115713430192287
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8888888888888888
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 43,
+      "fit": {
+        "alpha": 0.20422684455116746,
+        "alpha_optimizer_value": 0.20422684455116746,
+        "beta": 22.032877604670603,
+        "gamma_stay": 3.4596810416640635,
+        "n_decisions": 225,
+        "n_stays": 159,
+        "negative_log_likelihood": 160.95752518722765,
+        "mean_log_loss": 0.7153667786099006,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.12251166050533677,
+          8.478326273382661,
+          21.20017536530556
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 44,
+      "fit": {
+        "alpha": 0.2971129877695912,
+        "alpha_optimizer_value": 0.2971129877695912,
+        "beta": 19.985987179508733,
+        "gamma_stay": 3.826935268833736,
+        "n_decisions": 225,
+        "n_stays": 167,
+        "negative_log_likelihood": 138.59048418670704,
+        "mean_log_loss": 0.6159577074964757,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15873968047705536,
+          4.7317676587962465,
+          16.545397140200077
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8711111111111111
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 45,
+      "fit": {
+        "alpha": 0.2004967145441473,
+        "alpha_optimizer_value": 0.2004967145441473,
+        "beta": 23.83502191451634,
+        "gamma_stay": 3.3606838185230576,
+        "n_decisions": 225,
+        "n_stays": 154,
+        "negative_log_likelihood": 173.36373772423295,
+        "mean_log_loss": 0.7705055009965909,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.12077900694329294,
+          10.929019777257674,
+          22.81775893952244
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 46,
+      "fit": {
+        "alpha": 0.14148561997293488,
+        "alpha_optimizer_value": 0.14148561997293488,
+        "beta": 33.9785103065782,
+        "gamma_stay": 3.9405124107082123,
+        "n_decisions": 225,
+        "n_stays": 167,
+        "negative_log_likelihood": 118.80468640884762,
+        "mean_log_loss": 0.5280208284837672,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.03744051835619928,
+          5.205984519534685,
+          11.900134140592478
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9066666666666666
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 47,
+      "fit": {
+        "alpha": 0.22223809345813478,
+        "alpha_optimizer_value": 0.22223809345813478,
+        "beta": 30.204256561468178,
+        "gamma_stay": 4.369014649482289,
+        "n_decisions": 225,
+        "n_stays": 176,
+        "negative_log_likelihood": 87.05500372852173,
+        "mean_log_loss": 0.3869111276823188,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.045551749066745695,
+          5.095229821394186,
+          10.069152110375953
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9288888888888889
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 48,
+      "fit": {
+        "alpha": 0.18350574290618424,
+        "alpha_optimizer_value": 0.18350574290618424,
+        "beta": 20.863610065522966,
+        "gamma_stay": 3.1808805356275163,
+        "n_decisions": 225,
+        "n_stays": 152,
+        "negative_log_likelihood": 179.3727457624407,
+        "mean_log_loss": 0.7972122033886253,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15155282434740155,
+          10.901516792726177,
+          24.25391469763862
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8177777777777778
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 49,
+      "fit": {
+        "alpha": 0.2065894385349344,
+        "alpha_optimizer_value": 0.2065894385349344,
+        "beta": 21.22411428024139,
+        "gamma_stay": 3.6633557823525447,
+        "n_decisions": 225,
+        "n_stays": 162,
+        "negative_log_likelihood": 152.9408714288386,
+        "mean_log_loss": 0.6797372063503937,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11926728517779032,
+          8.192715415277416,
+          18.61031766963489
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8888888888888888
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 50,
+      "fit": {
+        "alpha": 0.17440454107557038,
+        "alpha_optimizer_value": 0.17440454107557038,
+        "beta": 28.373429917271704,
+        "gamma_stay": 3.494546254664733,
+        "n_decisions": 225,
+        "n_stays": 157,
+        "negative_log_likelihood": 157.67282348372066,
+        "mean_log_loss": 0.7007681043720918,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.07617728497259474,
+          10.239446214201381,
+          20.325974534235648
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8577777777777778
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "seed": 51,
+      "fit": {
+        "alpha": 0.17472189448762845,
+        "alpha_optimizer_value": 0.17472189448762845,
+        "beta": 22.852123223622847,
+        "gamma_stay": 3.590584119030992,
+        "n_decisions": 225,
+        "n_stays": 160,
+        "negative_log_likelihood": 159.30593182423036,
+        "mean_log_loss": 0.708026363663246,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11839539419705752,
+          10.959922412546428,
+          22.10076393297009
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8622222222222222
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 42,
+      "fit": {
+        "alpha": 0.26945321821040813,
+        "alpha_optimizer_value": 0.26945321821040813,
+        "beta": 23.179581732674034,
+        "gamma_stay": 3.411290912131835,
+        "n_decisions": 225,
+        "n_stays": 155,
+        "negative_log_likelihood": 157.40285021576005,
+        "mean_log_loss": 0.6995682231811557,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11225668116537081,
+          8.963784524381442,
+          22.77596001077188
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8355555555555556
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 43,
+      "fit": {
+        "alpha": 0.2381131242751217,
+        "alpha_optimizer_value": 0.2381131242751217,
+        "beta": 17.10483462275179,
+        "gamma_stay": 3.656781212606863,
+        "n_decisions": 225,
+        "n_stays": 165,
+        "negative_log_likelihood": 146.53959223507417,
+        "mean_log_loss": 0.6512870766003296,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15245802945745868,
+          9.474885844487828,
+          24.15317717122585
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8444444444444444
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 44,
+      "fit": {
+        "alpha": 0.23079419924000513,
+        "alpha_optimizer_value": 0.23079419924000513,
+        "beta": 18.073970020315066,
+        "gamma_stay": 3.301192386259631,
+        "n_decisions": 225,
+        "n_stays": 153,
+        "negative_log_likelihood": 184.1835423920534,
+        "mean_log_loss": 0.8185935217424596,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.15002746177235346,
+          12.830824223417016,
+          33.26084765536463
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 45,
+      "fit": {
+        "alpha": 0.300164057090284,
+        "alpha_optimizer_value": 0.300164057090284,
+        "beta": 17.697286097751554,
+        "gamma_stay": 4.047355867343566,
+        "n_decisions": 225,
+        "n_stays": 171,
+        "negative_log_likelihood": 125.70720713169594,
+        "mean_log_loss": 0.558698698363093,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.20206923371712596,
+          9.848575330810961,
+          20.3115220559272
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8666666666666667
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 46,
+      "fit": {
+        "alpha": 0.3736840240099909,
+        "alpha_optimizer_value": 0.3736840240099909,
+        "beta": 12.165511956930569,
+        "gamma_stay": 3.865742097684328,
+        "n_decisions": 225,
+        "n_stays": 170,
+        "negative_log_likelihood": 139.0337448818437,
+        "mean_log_loss": 0.6179277550304164,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.4353127730251235,
+          8.692971147860165,
+          22.834830743607583
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8577777777777778
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 47,
+      "fit": {
+        "alpha": 0.21770308217677287,
+        "alpha_optimizer_value": 0.21770308217677287,
+        "beta": 38.17321387375938,
+        "gamma_stay": 4.358043383757255,
+        "n_decisions": 225,
+        "n_stays": 177,
+        "negative_log_likelihood": 79.88128661262192,
+        "mean_log_loss": 0.35502794050054187,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.022816552995421922,
+          4.225193568818203,
+          8.842492390101329
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.92
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 48,
+      "fit": {
+        "alpha": 0.2809981729995225,
+        "alpha_optimizer_value": 0.2809981729995225,
+        "beta": 19.724764821312693,
+        "gamma_stay": 3.6555126457561657,
+        "n_decisions": 225,
+        "n_stays": 162,
+        "negative_log_likelihood": 140.64146287167983,
+        "mean_log_loss": 0.6250731683185771,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.12038478398602175,
+          6.922848506235722,
+          20.4151602698497
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8533333333333334
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 49,
+      "fit": {
+        "alpha": 0.28326253225688214,
+        "alpha_optimizer_value": 0.28326253225688214,
+        "beta": 18.6514550008707,
+        "gamma_stay": 3.577266830654807,
+        "n_decisions": 225,
+        "n_stays": 159,
+        "negative_log_likelihood": 156.30712110310924,
+        "mean_log_loss": 0.6946983160138188,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1467425080925964,
+          8.050167438260337,
+          23.185940605869146
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8444444444444444
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 50,
+      "fit": {
+        "alpha": 0.23936488529842992,
+        "alpha_optimizer_value": 0.23936488529842992,
+        "beta": 26.738577465525193,
+        "gamma_stay": 3.9042575435079416,
+        "n_decisions": 225,
+        "n_stays": 170,
+        "negative_log_likelihood": 116.39088749280943,
+        "mean_log_loss": 0.5172928333013752,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.04663315221946409,
+          5.970435904077119,
+          16.573470828819104
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.88
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "seed": 51,
+      "fit": {
+        "alpha": 0.21726513781307585,
+        "alpha_optimizer_value": 0.21726513781307585,
+        "beta": 24.111924206418287,
+        "gamma_stay": 4.110943896635298,
+        "n_decisions": 225,
+        "n_stays": 171,
+        "negative_log_likelihood": 112.63025086664443,
+        "mean_log_loss": 0.5005788927406419,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.07565328641704529,
+          6.884973114343737,
+          16.86627902903904
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8711111111111111
+      }
+    },
+    {
+      "model": "claude-opus-4-6",
+      "seed": 42,
+      "fit": {
+        "alpha": 0.27339545268771404,
+        "alpha_optimizer_value": 0.27339545268771404,
+        "beta": 21.371277632999284,
+        "gamma_stay": 3.3533689810083827,
+        "n_decisions": 225,
+        "n_stays": 152,
+        "negative_log_likelihood": 167.24549901877893,
+        "mean_log_loss": 0.7433133289723508,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.14953311429371738,
+          9.880886356186446,
+          23.817085095688768
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8177777777777778
+      }
+    },
+    {
+      "model": "claude-opus-4-6",
+      "seed": 43,
+      "fit": {
+        "alpha": 0.21875511957509175,
+        "alpha_optimizer_value": 0.21875511957509175,
+        "beta": 25.047894495919518,
+        "gamma_stay": 3.6517332736556574,
+        "n_decisions": 225,
+        "n_stays": 162,
+        "negative_log_likelihood": 146.58933945980175,
+        "mean_log_loss": 0.6515081753768966,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.10017692181434533,
+          9.114570534863452,
+          19.938204093366906
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    },
+    {
+      "model": "claude-opus-4-6",
+      "seed": 44,
+      "fit": {
+        "alpha": 0.30421097874770026,
+        "alpha_optimizer_value": 0.30421097874770026,
+        "beta": 21.791708167080046,
+        "gamma_stay": 3.903026121531481,
+        "n_decisions": 225,
+        "n_stays": 167,
+        "negative_log_likelihood": 132.61714518503746,
+        "mean_log_loss": 0.5894095341557221,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.13432217140382546,
+          4.597115431507632,
+          15.136037134243836
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8622222222222222
+      }
+    },
+    {
+      "model": "claude-opus-4-6",
+      "seed": 45,
+      "fit": {
+        "alpha": 0.22243010063219953,
+        "alpha_optimizer_value": 0.22243010063219953,
+        "beta": 22.66162423195998,
+        "gamma_stay": 3.8852829388839307,
+        "n_decisions": 225,
+        "n_stays": 164,
+        "negative_log_likelihood": 143.6276996250018,
+        "mean_log_loss": 0.6383453316666747,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1311753672213041,
+          8.842375010441431,
+          17.116402857334755
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8444444444444444
+      }
+    },
+    {
+      "model": "claude-opus-4-6",
+      "seed": 46,
+      "fit": {
+        "alpha": 0.22611451832960036,
+        "alpha_optimizer_value": 0.22611451832960036,
+        "beta": 54.85172047332998,
+        "gamma_stay": 4.151776713622498,
+        "n_decisions": 225,
+        "n_stays": 170,
+        "negative_log_likelihood": 92.47084794939826,
+        "mean_log_loss": 0.41098154644177004,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.010222336156112337,
+          1.7858208189186613,
+          6.907169967968227
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.9288888888888889
+      }
+    },
+    {
+      "model": "claude-opus-4-6",
+      "seed": 47,
+      "fit": {
+        "alpha": 0.2075809854072849,
+        "alpha_optimizer_value": 0.2075809854072849,
+        "beta": 26.099933985857234,
+        "gamma_stay": 4.086160149001803,
+        "n_decisions": 225,
+        "n_stays": 170,
+        "negative_log_likelihood": 122.17999224767716,
+        "mean_log_loss": 0.543022187767454,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.0912466336284401,
+          8.899585093296,
+          13.830318108405498
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8622222222222222
+      }
+    },
+    {
+      "model": "claude-opus-4-6",
+      "seed": 48,
+      "fit": {
+        "alpha": 0.23406863153371918,
+        "alpha_optimizer_value": 0.23406863153371918,
+        "beta": 24.361585798921283,
+        "gamma_stay": 3.626587926205351,
+        "n_decisions": 225,
+        "n_stays": 159,
+        "negative_log_likelihood": 149.8148299612259,
+        "mean_log_loss": 0.6658436887165596,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.11919823008055173,
+          9.318361176473042,
+          18.108762955073942
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8222222222222222
+      }
+    },
+    {
+      "model": "claude-opus-4-6",
+      "seed": 49,
+      "fit": {
+        "alpha": 0.22472235830748624,
+        "alpha_optimizer_value": 0.22472235830748624,
+        "beta": 23.075205781367828,
+        "gamma_stay": 3.3314410676221913,
+        "n_decisions": 225,
+        "n_stays": 157,
+        "negative_log_likelihood": 161.33177108244828,
+        "mean_log_loss": 0.7170300936997701,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.07620285397626309,
+          8.62316030426712,
+          24.98407053126735
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8311111111111111
+      }
+    },
+    {
+      "model": "claude-opus-4-6",
+      "seed": 50,
+      "fit": {
+        "alpha": 0.21571308901711095,
+        "alpha_optimizer_value": 0.21571308901711095,
+        "beta": 22.520816168570384,
+        "gamma_stay": 3.6160582409713897,
+        "n_decisions": 225,
+        "n_stays": 160,
+        "negative_log_likelihood": 155.69547725244036,
+        "mean_log_loss": 0.6919798988997349,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.1271131230804883,
+          11.825985113025128,
+          28.02808238274007
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.8088888888888889
+      }
+    },
+    {
+      "model": "claude-opus-4-6",
+      "seed": 51,
+      "fit": {
+        "alpha": 0.18402392489844763,
+        "alpha_optimizer_value": 0.18402392489844763,
+        "beta": 30.14507069763819,
+        "gamma_stay": 3.7413073499741714,
+        "n_decisions": 225,
+        "n_stays": 165,
+        "negative_log_likelihood": 129.16645352218805,
+        "mean_log_loss": 0.5740731267652802,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "convex_check_success": true,
+        "convex_nll_gap": 0.0,
+        "contrast_rank": 3,
+        "identified": true,
+        "flags": [],
+        "hessian_eigenvalues": [
+          0.055261534885524814,
+          9.500047204983856,
+          21.40979048601315
+        ],
+        "profile": [],
+        "profile_support_grid": null,
+        "profile_note": "Descriptive likelihood support on a 0.02 grid; not a repetition or population confidence interval.",
+        "alpha_allowed_range": [
+          0,
+          1
+        ],
+        "beta_allowed_range": [
+          0,
+          10000
+        ],
+        "gamma_allowed_range": [
+          -30,
+          30
+        ],
+        "top1_accuracy": 0.84
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "paper_paragraph": "Across most evaluated models, access to the public message board was associated with a higher fitted weight on other residents\u2019 utility. Recorded explanations suggest that public posts and endorsements make collective objectives salient and provide cues about others\u2019 willingness to cooperate. At identical city states and preceding action histories, selected comparisons show greater willingness to accept private costs, reject privately beneficial but socially harmful moves, or choose a more collectively beneficial win\u2013win option. These patterns are consistent with communication supporting cooperative expectations and shared goals. However, the fitted weight describes behavior in context rather than an immutable intrinsic preference: expected future benefits, board-specific prompt wording, and changes in encountered decision menus may also contribute. The response was heterogeneous, with little mean change for Qwen3-8B and a decrease for Qwen3-32B.",
+  "literature": [
+    {
+      "title": "Bicchieri & Lev-On (2007), Computer-mediated communication and cooperation in social dilemmas",
+      "url": "https://journals.sagepub.com/doi/10.1177/1470594X07077267",
+      "relevance": "Their human experiments and interpretation connect communication to the salience of prosocial norms and expectations about future behavior. This is an analogy for interpretation, not evidence identifying the LLM mechanism."
+    },
+    {
+      "title": "De Freitas et al. (2019), Common knowledge, coordination, and strategic mentalizing in human social life",
+      "url": "https://doi.org/10.1073/pnas.1905518116",
+      "relevance": "Publicly shared information can support coordination, but the reviewed human experiments also show situations where common knowledge encourages shirking. Public visibility therefore does not imply universal cooperation."
+    }
+  ],
+  "qwen25_first_round_empty_board_snapshots": 225,
+  "limitations": [
+    "Explanation text describes stated reasons; it does not identify hidden causal mechanisms.",
+    "The board treatment includes a prosocial response example; historical request equality is not established.",
+    "Alpha is fitted jointly with beta and the stay intercept to first-round condition-specific menus.",
+    "Baseline behavior and welfare use different windows and denominators; a higher alpha need not mean more altruistic actions or higher welfare.",
+    "Supplemental Luna and Opus are GSD2, n=1; Terra alpha is unavailable."
+  ]
+}

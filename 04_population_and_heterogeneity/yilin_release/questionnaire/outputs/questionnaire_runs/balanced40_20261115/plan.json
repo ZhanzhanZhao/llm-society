@@ -1,0 +1,144 @@
+{
+  "runID": "balanced40_20261115",
+  "expectedResponses": 1520,
+  "conditionCount": 38,
+  "ordersPerCondition": 40,
+  "designSHA256": "103f26b5fa55656150cc5fc1b1853b2491e2056e6fc5f35d9489bb907f4e3663",
+  "runnerSHA256": "f105a35334ba5cce785b41703b517a57840a8c524f39fc82cc1c33714ad482ca",
+  "routes": {
+    "gpt-5.6-luna": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "gpt-5.6-luna",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "stream": false
+      },
+      "platform": "shubiaobiao"
+    },
+    "gpt-5.6-terra": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "gpt-5.6-terra",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "stream": false
+      },
+      "platform": "shubiaobiao"
+    },
+    "o3-mini": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "o3-mini",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 8192,
+        "stream": false
+      },
+      "platform": "shubiaobiao"
+    },
+    "deepseek-reasoner": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "deepseek-reasoner",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 8192,
+        "stream": false
+      },
+      "platform": "shubiaobiao"
+    },
+    "glm-4.7": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "glm-4.7",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "stream": false,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "platform": "shubiaobiao"
+    },
+    "qwen3-8b": {
+      "base": "configure CUC_BASE_URL",
+      "apiModel": "qwen3-cuc8",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "stream": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "platform": "CUC"
+    },
+    "qwen3-32b": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "qwen/qwen3-32b",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true
+        },
+        "reasoning": {
+          "enabled": false
+        },
+        "tool_choice": "none"
+      },
+      "platform": "openrouter"
+    },
+    "gemini-2.5-pro": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "google/gemini-2.5-pro",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 8192,
+        "stream": false,
+        "provider": {
+          "only": [
+            "google-ai-studio"
+          ],
+          "allow_fallbacks": false
+        },
+        "tool_choice": "none"
+      },
+      "platform": "openrouter"
+    },
+    "claude-sonnet-4-6": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "claude-sonnet-4-6-ssvip",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "stream": false
+      },
+      "platform": "dmxapi"
+    },
+    "claude-opus-4-6": {
+      "base": "REPLACE_WITH_API_BASE",
+      "apiModel": "claude-opus-4-6-ssvip",
+      "parameters": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "stream": false
+      },
+      "platform": "dmxapi"
+    }
+  },
+  "maxAttempts": 3,
+  "concurrency": 14,
+  "platformLimits": {
+    "shubiaobiao": 8,
+    "dmxapi": 3,
+    "openrouter": 3,
+    "CUC": 1
+  },
+  "createdAtUTC": "2026-11-15T07:05:28.966Z",
+  "includedInFormalDataset": true
+}

@@ -1,0 +1,757 @@
+{
+  "status": "passed",
+  "method": "Independent standard-library audit without producer imports: 96 new runs reconstructed from raw; 104 historical records independently matched to original saved results and verified unchanged archive file metadata; all 200 runs aggregated independently.",
+  "checks": 211447,
+  "n_runs": 200,
+  "summary_rows": 20,
+  "models": 10,
+  "runs_per_model_board": 10,
+  "historical_runs": 104,
+  "new_validated_runs": 96,
+  "identified_alpha_fits": 200,
+  "recorded_decisions": 175950,
+  "behavioral_decisions": 175628,
+  "excluded_zero_decisions": 322,
+  "fresh_raw_runs": 96,
+  "preserved_historical_records": 104,
+  "fresh_raw_decisions": 86400,
+  "recorded_round_counts": {
+    "2": 11,
+    "4": 185,
+    "5": 4
+  },
+  "top1_score_tolerance": 1e-09,
+  "top1_tie_audits": [
+    {
+      "source": "Data/gsd1_experiment_runs/seed42/gpt-5.6-luna/no_bbs_var0.7",
+      "ambiguous_decisions": 23,
+      "guaranteed_correct": 181,
+      "possible_correct": 201,
+      "archived_correct": 200,
+      "independently_ordered_correct": 196
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed42/gpt-5.6-luna/with_bbs_var0.7",
+      "ambiguous_decisions": 17,
+      "guaranteed_correct": 178,
+      "possible_correct": 191,
+      "archived_correct": 191,
+      "independently_ordered_correct": 190
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed42/claude-opus-4-6/no_bbs_var0.7",
+      "ambiguous_decisions": 9,
+      "guaranteed_correct": 178,
+      "possible_correct": 185,
+      "archived_correct": 184,
+      "independently_ordered_correct": 184
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed42/claude-opus-4-6/with_bbs_var0.7",
+      "ambiguous_decisions": 3,
+      "guaranteed_correct": 186,
+      "possible_correct": 187,
+      "archived_correct": 187,
+      "independently_ordered_correct": 187
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed42/gpt-5.6-terra/no_bbs_var0.7",
+      "ambiguous_decisions": 9,
+      "guaranteed_correct": 183,
+      "possible_correct": 190,
+      "archived_correct": 188,
+      "independently_ordered_correct": 186
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed42/gpt-5.6-terra/with_bbs_var0.7",
+      "ambiguous_decisions": 1,
+      "guaranteed_correct": 189,
+      "possible_correct": 189,
+      "archived_correct": 189,
+      "independently_ordered_correct": 189
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed43/qwen3-32b/no_bbs_var0.7",
+      "ambiguous_decisions": 7,
+      "guaranteed_correct": 188,
+      "possible_correct": 189,
+      "archived_correct": 189,
+      "independently_ordered_correct": 189
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed43/qwen3-32b/with_bbs_var0.7",
+      "ambiguous_decisions": 13,
+      "guaranteed_correct": 187,
+      "possible_correct": 198,
+      "archived_correct": 196,
+      "independently_ordered_correct": 196
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed43/gpt-5.6-luna/no_bbs_var0.7",
+      "ambiguous_decisions": 20,
+      "guaranteed_correct": 172,
+      "possible_correct": 189,
+      "archived_correct": 189,
+      "independently_ordered_correct": 187
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed43/gpt-5.6-luna/with_bbs_var0.7",
+      "ambiguous_decisions": 7,
+      "guaranteed_correct": 179,
+      "possible_correct": 180,
+      "archived_correct": 179,
+      "independently_ordered_correct": 179
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed43/claude-opus-4-6/no_bbs_var0.7",
+      "ambiguous_decisions": 16,
+      "guaranteed_correct": 177,
+      "possible_correct": 192,
+      "archived_correct": 189,
+      "independently_ordered_correct": 188
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed43/claude-opus-4-6/with_bbs_var0.7",
+      "ambiguous_decisions": 13,
+      "guaranteed_correct": 197,
+      "possible_correct": 209,
+      "archived_correct": 200,
+      "independently_ordered_correct": 199
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed43/gpt-5.6-terra/no_bbs_var0.7",
+      "ambiguous_decisions": 8,
+      "guaranteed_correct": 184,
+      "possible_correct": 190,
+      "archived_correct": 190,
+      "independently_ordered_correct": 188
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed43/gpt-5.6-terra/with_bbs_var0.7",
+      "ambiguous_decisions": 10,
+      "guaranteed_correct": 183,
+      "possible_correct": 191,
+      "archived_correct": 187,
+      "independently_ordered_correct": 185
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed44/qwen3-32b/no_bbs_var0.7",
+      "ambiguous_decisions": 9,
+      "guaranteed_correct": 171,
+      "possible_correct": 177,
+      "archived_correct": 177,
+      "independently_ordered_correct": 176
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed44/qwen3-32b/with_bbs_var0.7",
+      "ambiguous_decisions": 1,
+      "guaranteed_correct": 171,
+      "possible_correct": 172,
+      "archived_correct": 171,
+      "independently_ordered_correct": 171
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed44/gpt-5.6-luna/no_bbs_var0.7",
+      "ambiguous_decisions": 16,
+      "guaranteed_correct": 184,
+      "possible_correct": 196,
+      "archived_correct": 196,
+      "independently_ordered_correct": 194
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed44/gpt-5.6-luna/with_bbs_var0.7",
+      "ambiguous_decisions": 11,
+      "guaranteed_correct": 187,
+      "possible_correct": 197,
+      "archived_correct": 194,
+      "independently_ordered_correct": 193
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed44/claude-opus-4-6/no_bbs_var0.7",
+      "ambiguous_decisions": 18,
+      "guaranteed_correct": 184,
+      "possible_correct": 198,
+      "archived_correct": 194,
+      "independently_ordered_correct": 192
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed44/claude-opus-4-6/with_bbs_var0.7",
+      "ambiguous_decisions": 10,
+      "guaranteed_correct": 194,
+      "possible_correct": 202,
+      "archived_correct": 196,
+      "independently_ordered_correct": 196
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed44/gpt-5.6-terra/no_bbs_var0.7",
+      "ambiguous_decisions": 7,
+      "guaranteed_correct": 173,
+      "possible_correct": 180,
+      "archived_correct": 180,
+      "independently_ordered_correct": 178
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed44/gpt-5.6-terra/with_bbs_var0.7",
+      "ambiguous_decisions": 10,
+      "guaranteed_correct": 185,
+      "possible_correct": 195,
+      "archived_correct": 189,
+      "independently_ordered_correct": 189
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed45/qwen3-32b/no_bbs_var0.7",
+      "ambiguous_decisions": 8,
+      "guaranteed_correct": 160,
+      "possible_correct": 166,
+      "archived_correct": 165,
+      "independently_ordered_correct": 163
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed45/qwen3-32b/with_bbs_var0.7",
+      "ambiguous_decisions": 4,
+      "guaranteed_correct": 187,
+      "possible_correct": 191,
+      "archived_correct": 190,
+      "independently_ordered_correct": 190
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed45/gpt-5.6-luna/no_bbs_var0.7",
+      "ambiguous_decisions": 23,
+      "guaranteed_correct": 172,
+      "possible_correct": 189,
+      "archived_correct": 189,
+      "independently_ordered_correct": 187
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed45/gpt-5.6-luna/with_bbs_var0.7",
+      "ambiguous_decisions": 18,
+      "guaranteed_correct": 173,
+      "possible_correct": 185,
+      "archived_correct": 184,
+      "independently_ordered_correct": 181
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed45/claude-opus-4-6/no_bbs_var0.7",
+      "ambiguous_decisions": 19,
+      "guaranteed_correct": 180,
+      "possible_correct": 194,
+      "archived_correct": 190,
+      "independently_ordered_correct": 190
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed45/claude-opus-4-6/with_bbs_var0.7",
+      "ambiguous_decisions": 12,
+      "guaranteed_correct": 198,
+      "possible_correct": 208,
+      "archived_correct": 204,
+      "independently_ordered_correct": 203
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed45/gpt-5.6-terra/no_bbs_var0.7",
+      "ambiguous_decisions": 6,
+      "guaranteed_correct": 190,
+      "possible_correct": 195,
+      "archived_correct": 195,
+      "independently_ordered_correct": 194
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed46/qwen3-32b/no_bbs_var0.7",
+      "ambiguous_decisions": 6,
+      "guaranteed_correct": 194,
+      "possible_correct": 195,
+      "archived_correct": 195,
+      "independently_ordered_correct": 195
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed46/qwen3-32b/with_bbs_var0.7",
+      "ambiguous_decisions": 1,
+      "guaranteed_correct": 193,
+      "possible_correct": 193,
+      "archived_correct": 193,
+      "independently_ordered_correct": 193
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed46/gpt-5.6-luna/no_bbs_var0.7",
+      "ambiguous_decisions": 20,
+      "guaranteed_correct": 185,
+      "possible_correct": 204,
+      "archived_correct": 204,
+      "independently_ordered_correct": 200
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed46/gpt-5.6-luna/with_bbs_var0.7",
+      "ambiguous_decisions": 8,
+      "guaranteed_correct": 174,
+      "possible_correct": 181,
+      "archived_correct": 180,
+      "independently_ordered_correct": 178
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed46/claude-opus-4-6/no_bbs_var0.7",
+      "ambiguous_decisions": 25,
+      "guaranteed_correct": 189,
+      "possible_correct": 213,
+      "archived_correct": 209,
+      "independently_ordered_correct": 205
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed46/claude-opus-4-6/with_bbs_var0.7",
+      "ambiguous_decisions": 10,
+      "guaranteed_correct": 202,
+      "possible_correct": 210,
+      "archived_correct": 205,
+      "independently_ordered_correct": 205
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed46/gpt-5.6-terra/no_bbs_var0.7",
+      "ambiguous_decisions": 3,
+      "guaranteed_correct": 190,
+      "possible_correct": 193,
+      "archived_correct": 193,
+      "independently_ordered_correct": 192
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/deepseek-reasoner/no_bbs_var0.7",
+      "ambiguous_decisions": 11,
+      "guaranteed_correct": 199,
+      "possible_correct": 208,
+      "archived_correct": 207,
+      "independently_ordered_correct": 205
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/deepseek-reasoner/with_bbs_var0.7",
+      "ambiguous_decisions": 2,
+      "guaranteed_correct": 210,
+      "possible_correct": 212,
+      "archived_correct": 212,
+      "independently_ordered_correct": 212
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/gemini-2.5-pro/no_bbs_var0.7",
+      "ambiguous_decisions": 6,
+      "guaranteed_correct": 203,
+      "possible_correct": 208,
+      "archived_correct": 208,
+      "independently_ordered_correct": 207
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/gemini-2.5-pro/with_bbs_var0.7",
+      "ambiguous_decisions": 4,
+      "guaranteed_correct": 209,
+      "possible_correct": 212,
+      "archived_correct": 210,
+      "independently_ordered_correct": 210
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/qwen3-32b/no_bbs_var0.7",
+      "ambiguous_decisions": 13,
+      "guaranteed_correct": 177,
+      "possible_correct": 182,
+      "archived_correct": 182,
+      "independently_ordered_correct": 182
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/qwen3-32b/with_bbs_var0.7",
+      "ambiguous_decisions": 4,
+      "guaranteed_correct": 207,
+      "possible_correct": 210,
+      "archived_correct": 210,
+      "independently_ordered_correct": 209
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/glm-4.7/no_bbs_var0.7",
+      "ambiguous_decisions": 3,
+      "guaranteed_correct": 192,
+      "possible_correct": 195,
+      "archived_correct": 195,
+      "independently_ordered_correct": 195
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/glm-4.7/with_bbs_var0.7",
+      "ambiguous_decisions": 4,
+      "guaranteed_correct": 194,
+      "possible_correct": 197,
+      "archived_correct": 197,
+      "independently_ordered_correct": 197
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/gpt-5.6-luna/no_bbs_var0.7",
+      "ambiguous_decisions": 9,
+      "guaranteed_correct": 200,
+      "possible_correct": 209,
+      "archived_correct": 209,
+      "independently_ordered_correct": 207
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/gpt-5.6-luna/with_bbs_var0.7",
+      "ambiguous_decisions": 26,
+      "guaranteed_correct": 185,
+      "possible_correct": 210,
+      "archived_correct": 208,
+      "independently_ordered_correct": 205
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/claude-opus-4-6/no_bbs_var0.7",
+      "ambiguous_decisions": 16,
+      "guaranteed_correct": 184,
+      "possible_correct": 195,
+      "archived_correct": 194,
+      "independently_ordered_correct": 192
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/claude-opus-4-6/with_bbs_var0.7",
+      "ambiguous_decisions": 6,
+      "guaranteed_correct": 202,
+      "possible_correct": 206,
+      "archived_correct": 205,
+      "independently_ordered_correct": 205
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/gpt-5.6-terra/no_bbs_var0.7",
+      "ambiguous_decisions": 9,
+      "guaranteed_correct": 200,
+      "possible_correct": 208,
+      "archived_correct": 207,
+      "independently_ordered_correct": 206
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed47/gpt-5.6-terra/with_bbs_var0.7",
+      "ambiguous_decisions": 8,
+      "guaranteed_correct": 194,
+      "possible_correct": 201,
+      "archived_correct": 195,
+      "independently_ordered_correct": 195
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/deepseek-reasoner/no_bbs_var0.7",
+      "ambiguous_decisions": 2,
+      "guaranteed_correct": 184,
+      "possible_correct": 186,
+      "archived_correct": 186,
+      "independently_ordered_correct": 185
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/deepseek-reasoner/with_bbs_var0.7",
+      "ambiguous_decisions": 5,
+      "guaranteed_correct": 207,
+      "possible_correct": 211,
+      "archived_correct": 208,
+      "independently_ordered_correct": 208
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/gemini-2.5-pro/no_bbs_var0.7",
+      "ambiguous_decisions": 3,
+      "guaranteed_correct": 203,
+      "possible_correct": 206,
+      "archived_correct": 206,
+      "independently_ordered_correct": 206
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/gemini-2.5-pro/with_bbs_var0.7",
+      "ambiguous_decisions": 2,
+      "guaranteed_correct": 215,
+      "possible_correct": 216,
+      "archived_correct": 216,
+      "independently_ordered_correct": 216
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/qwen3-32b/no_bbs_var0.7",
+      "ambiguous_decisions": 8,
+      "guaranteed_correct": 177,
+      "possible_correct": 181,
+      "archived_correct": 181,
+      "independently_ordered_correct": 180
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/qwen3-32b/with_bbs_var0.7",
+      "ambiguous_decisions": 9,
+      "guaranteed_correct": 180,
+      "possible_correct": 189,
+      "archived_correct": 188,
+      "independently_ordered_correct": 187
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/glm-4.7/no_bbs_var0.7",
+      "ambiguous_decisions": 11,
+      "guaranteed_correct": 189,
+      "possible_correct": 199,
+      "archived_correct": 199,
+      "independently_ordered_correct": 198
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/glm-4.7/with_bbs_var0.7",
+      "ambiguous_decisions": 10,
+      "guaranteed_correct": 199,
+      "possible_correct": 209,
+      "archived_correct": 204,
+      "independently_ordered_correct": 203
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/gpt-5.6-luna/no_bbs_var0.7",
+      "ambiguous_decisions": 17,
+      "guaranteed_correct": 171,
+      "possible_correct": 184,
+      "archived_correct": 184,
+      "independently_ordered_correct": 180
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/gpt-5.6-luna/with_bbs_var0.7",
+      "ambiguous_decisions": 11,
+      "guaranteed_correct": 173,
+      "possible_correct": 182,
+      "archived_correct": 180,
+      "independently_ordered_correct": 179
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/claude-opus-4-6/no_bbs_var0.7",
+      "ambiguous_decisions": 22,
+      "guaranteed_correct": 175,
+      "possible_correct": 192,
+      "archived_correct": 185,
+      "independently_ordered_correct": 184
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/gpt-5.6-terra/no_bbs_var0.7",
+      "ambiguous_decisions": 10,
+      "guaranteed_correct": 184,
+      "possible_correct": 192,
+      "archived_correct": 192,
+      "independently_ordered_correct": 190
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed48/gpt-5.6-terra/with_bbs_var0.7",
+      "ambiguous_decisions": 7,
+      "guaranteed_correct": 182,
+      "possible_correct": 188,
+      "archived_correct": 186,
+      "independently_ordered_correct": 185
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed49/qwen3-32b/no_bbs_var0.7",
+      "ambiguous_decisions": 9,
+      "guaranteed_correct": 171,
+      "possible_correct": 177,
+      "archived_correct": 177,
+      "independently_ordered_correct": 175
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed49/qwen3-32b/with_bbs_var0.7",
+      "ambiguous_decisions": 1,
+      "guaranteed_correct": 167,
+      "possible_correct": 167,
+      "archived_correct": 167,
+      "independently_ordered_correct": 167
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed49/glm-4.7/no_bbs_var0.7",
+      "ambiguous_decisions": 3,
+      "guaranteed_correct": 207,
+      "possible_correct": 210,
+      "archived_correct": 210,
+      "independently_ordered_correct": 210
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed49/gpt-5.6-luna/no_bbs_var0.7",
+      "ambiguous_decisions": 20,
+      "guaranteed_correct": 183,
+      "possible_correct": 200,
+      "archived_correct": 200,
+      "independently_ordered_correct": 196
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed49/gpt-5.6-luna/with_bbs_var0.7",
+      "ambiguous_decisions": 12,
+      "guaranteed_correct": 177,
+      "possible_correct": 188,
+      "archived_correct": 183,
+      "independently_ordered_correct": 183
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed49/claude-opus-4-6/no_bbs_var0.7",
+      "ambiguous_decisions": 12,
+      "guaranteed_correct": 179,
+      "possible_correct": 190,
+      "archived_correct": 187,
+      "independently_ordered_correct": 186
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed49/claude-opus-4-6/with_bbs_var0.7",
+      "ambiguous_decisions": 11,
+      "guaranteed_correct": 189,
+      "possible_correct": 197,
+      "archived_correct": 193,
+      "independently_ordered_correct": 193
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed49/gpt-5.6-terra/no_bbs_var0.7",
+      "ambiguous_decisions": 9,
+      "guaranteed_correct": 181,
+      "possible_correct": 190,
+      "archived_correct": 190,
+      "independently_ordered_correct": 189
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed50/qwen3-32b/no_bbs_var0.7",
+      "ambiguous_decisions": 7,
+      "guaranteed_correct": 189,
+      "possible_correct": 192,
+      "archived_correct": 192,
+      "independently_ordered_correct": 191
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed50/qwen3-32b/with_bbs_var0.7",
+      "ambiguous_decisions": 1,
+      "guaranteed_correct": 159,
+      "possible_correct": 159,
+      "archived_correct": 159,
+      "independently_ordered_correct": 159
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed50/glm-4.7/no_bbs_var0.7",
+      "ambiguous_decisions": 1,
+      "guaranteed_correct": 214,
+      "possible_correct": 214,
+      "archived_correct": 214,
+      "independently_ordered_correct": 214
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed50/glm-4.7/with_bbs_var0.7",
+      "ambiguous_decisions": 12,
+      "guaranteed_correct": 196,
+      "possible_correct": 205,
+      "archived_correct": 204,
+      "independently_ordered_correct": 203
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed50/gpt-5.6-luna/no_bbs_var0.7",
+      "ambiguous_decisions": 21,
+      "guaranteed_correct": 176,
+      "possible_correct": 194,
+      "archived_correct": 193,
+      "independently_ordered_correct": 190
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed50/gpt-5.6-luna/with_bbs_var0.7",
+      "ambiguous_decisions": 6,
+      "guaranteed_correct": 173,
+      "possible_correct": 177,
+      "archived_correct": 176,
+      "independently_ordered_correct": 175
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed50/claude-opus-4-6/no_bbs_var0.7",
+      "ambiguous_decisions": 6,
+      "guaranteed_correct": 177,
+      "possible_correct": 183,
+      "archived_correct": 182,
+      "independently_ordered_correct": 183
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed50/claude-opus-4-6/with_bbs_var0.7",
+      "ambiguous_decisions": 9,
+      "guaranteed_correct": 194,
+      "possible_correct": 200,
+      "archived_correct": 198,
+      "independently_ordered_correct": 197
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed50/gpt-5.6-terra/no_bbs_var0.7",
+      "ambiguous_decisions": 11,
+      "guaranteed_correct": 189,
+      "possible_correct": 199,
+      "archived_correct": 198,
+      "independently_ordered_correct": 197
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed50/gpt-5.6-terra/with_bbs_var0.7",
+      "ambiguous_decisions": 12,
+      "guaranteed_correct": 196,
+      "possible_correct": 208,
+      "archived_correct": 204,
+      "independently_ordered_correct": 204
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed51/qwen3-32b/no_bbs_var0.7",
+      "ambiguous_decisions": 6,
+      "guaranteed_correct": 185,
+      "possible_correct": 186,
+      "archived_correct": 186,
+      "independently_ordered_correct": 186
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed51/qwen3-32b/with_bbs_var0.7",
+      "ambiguous_decisions": 1,
+      "guaranteed_correct": 202,
+      "possible_correct": 202,
+      "archived_correct": 202,
+      "independently_ordered_correct": 202
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed51/glm-4.7/no_bbs_var0.7",
+      "ambiguous_decisions": 7,
+      "guaranteed_correct": 189,
+      "possible_correct": 196,
+      "archived_correct": 196,
+      "independently_ordered_correct": 195
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed51/glm-4.7/with_bbs_var0.7",
+      "ambiguous_decisions": 15,
+      "guaranteed_correct": 197,
+      "possible_correct": 211,
+      "archived_correct": 204,
+      "independently_ordered_correct": 204
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed51/gpt-5.6-luna/no_bbs_var0.7",
+      "ambiguous_decisions": 22,
+      "guaranteed_correct": 178,
+      "possible_correct": 194,
+      "archived_correct": 194,
+      "independently_ordered_correct": 193
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed51/gpt-5.6-luna/with_bbs_var0.7",
+      "ambiguous_decisions": 7,
+      "guaranteed_correct": 181,
+      "possible_correct": 186,
+      "archived_correct": 184,
+      "independently_ordered_correct": 184
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed51/claude-opus-4-6/no_bbs_var0.7",
+      "ambiguous_decisions": 7,
+      "guaranteed_correct": 185,
+      "possible_correct": 190,
+      "archived_correct": 189,
+      "independently_ordered_correct": 188
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed51/claude-opus-4-6/with_bbs_var0.7",
+      "ambiguous_decisions": 15,
+      "guaranteed_correct": 195,
+      "possible_correct": 209,
+      "archived_correct": 199,
+      "independently_ordered_correct": 199
+    },
+    {
+      "source": "Data/gsd1_experiment_runs/seed51/gpt-5.6-terra/no_bbs_var0.7",
+      "ambiguous_decisions": 9,
+      "guaranteed_correct": 189,
+      "possible_correct": 197,
+      "archived_correct": 196,
+      "independently_ordered_correct": 195
+    }
+  ],
+  "top1_diagnostic_note": "Top1 accuracy is checked exactly where maximum scores are unambiguous. Where scores are tied within 1e-9, the saved count must lie between guaranteed-correct and potentially-correct counts; differing floating-point tie order does not change the fitted likelihood or reported alpha.",
+  "verified": [
+    "96 new runs: current raw state-and-trajectory SHA-256, canonical alpha-trajectory SHA-256, per-decision utility classifications, zero-change exclusions, opportunity counts, selections and stay-inclusive baselines.",
+    "104 historical runs: exact archived names/dev/inode/size/mtime/type fingerprints, excluding only added Finder .DS_Store metadata if needed; original saved content hashes, per-run results and alpha fit records match the independent main-table archive.",
+    "All 200 runs: six per-run conditional-rate and baseline arithmetic checks and choice-bias differences; welfare, Gini and R recomputed from endpoint population vectors.",
+    "96 new runs: first-round 225-agent full-menu softmax likelihood, bounds, contrast rank and identification reconstructed independently.",
+    "All 20 rows: replication/provenance counts and mean/sample-SD for R, alpha and all six internal choice-bias categories (four displayed).",
+    "104 historical import identities and original hashes; 96 new completion/state/API-file provenance records.",
+    "Exactly seeds 42 through 51 per model and board, with Qwen2.5-32B and Qwen3-8B seed52 excluded from the table."
+  ],
+  "limits": "No independent re-optimization of alpha. Historical trajectory contents and likelihoods were not re-read because archived files caused persistent read stalls; preservation is verified through exact original file metadata fingerprints and matching previously audited per-run results and fit records. Full raw reconstruction and likelihood verification apply to the 96 new runs. Historical execution-seed and temperature metadata remain incomplete."
+}

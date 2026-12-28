@@ -1,0 +1,25 @@
+{
+  "gsd_level": 0,
+  "models": [
+    "claude-opus-4-6",
+    "claude-sonnet-4-6",
+    "deepseek-reasoner",
+    "gemini-2.5-pro",
+    "glm-4.7",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "o3-mini",
+    "qwen3-32b",
+    "qwen3-8b"
+  ],
+  "runs_including_separate_extras": 66,
+  "supplemental_API_audit_files": 50,
+  "temperature_requested_for_new_runs": 0,
+  "variance": 0.7,
+  "max_steps_for_supplement": 5,
+  "source_program": "Code_main/emergence_of_altruism-prompt-test",
+  "initialization": "packaged initial_agents_reference.json",
+  "no_API_calls_during_packaging": true,
+  "frozen_engine_and_prompt_policy": "Actual used source preserved; original main constant.API_KEY_MAP cleared for secret removal only"
+}
