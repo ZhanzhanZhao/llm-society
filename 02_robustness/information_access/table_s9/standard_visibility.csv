@@ -1,0 +1,9 @@
+model,board,R_full,R_own,bias_full_pp,bias_own_pp
+DeepSeek-Reasoner,off,0.829,0.401,-9.7,-40.8
+DeepSeek-Reasoner,on,1.000,1.000,+16.9,+1.7
+Gemini 3.1 Flash-Lite (High),off,0.609,0.660,-21.4,-25.6
+Gemini 3.1 Flash-Lite (High),on,1.000,0.242,+14.5,-25.9
+Qwen3-8B,off,1.000,0.395,+26.8,-38.8
+Qwen3-8B,on,1.000,0.395,+40.9,-39.1
+o3-mini,off,0.829,0.659,-14.6,-23.6
+o3-mini,on,0.829,-0.148,-9.2,-39.2

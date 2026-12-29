@@ -1,4 +1,4 @@
-"""Plot the S4 visibility and wording comparisons from the replayed city decisions."""
+"""Plot the S6.3 visibility and wording comparisons from the replayed city decisions."""
 import argparse
 import json
 from pathlib import Path

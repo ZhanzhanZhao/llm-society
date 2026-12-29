@@ -4,7 +4,7 @@
 
 How can agents routinely cooperate and still form an inefficient society? In this variant of Schelling’s city model, each resident chooses whether to stay or move. Every move changes the opportunities available to later residents. The code and data connect individual decisions to the collective outcomes that emerge.
 
-[Figure 3 data and code](04_population_and_heterogeneity/analysis/figure3_current/) · [Figure 4 data and code](04_population_and_heterogeneity/analysis/figure4_current/) · [Citation](#citation)
+[Figure 3 data and code](04_population_and_heterogeneity/analysis/figure3_current/) · [Figure 4 data and code](04_population_and_heterogeneity/analysis/figure4_current/) · [Table S9 data and code](02_robustness/information_access/table_s9/) · [Citation](#citation)
 
 ## Reproduce Figures 3 and 4
 

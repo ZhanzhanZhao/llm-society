@@ -1,0 +1,4 @@
+run_id,model,prompt,board,visibility,seed,turns,sacrifices,eligible,observed_pct,uniform_pct,R,bias_pp,source,capped,sole_block8,stays,entries,other_moves,first_empty_turn,final_block8
+qwen3_8b__optional_board__original__all__board_off,Qwen3-8B,standard,off,all,42,900,24,49,48.9796,22.1979,1.000,+26.8,summary,False,,,,,,
+qwen3_8b__optional_board__paraphrase__all__board_off,Qwen3-8B,rephrased,off,all,42,900,15,247,6.0729,15.5138,0.829,-9.4,replay,False,221,210,3,8,358,0
+qwen3_8b__optional_board__reordered__all__board_off,Qwen3-8B,reordered,off,all,42,900,25,377,6.6313,17.0285,1.000,-10.4,replay,False,351,330,13,8,,25
